@@ -16,3 +16,9 @@ O repositório é público. Antes de publicar o Word integral, revisar informaç
 ## Continuidade
 
 Consultar o documento mestre para intenção e histórico; consultar o código e os testes de cada projeto para o estado real. Não reconstruir o que já funciona. Atualizações futuras devem conservar o histórico e registrar a revisão e evidências.
+
+## Acervo numerado — 14/12/2026
+
+A revisão corrigida do catálogo está disponível em [CATALOGO-CORRIGIDO.txt](CATALOGO-CORRIGIDO.txt), extração textual integral do Word de 15 páginas, sem suas formatações originais. É um registro de referência, não os documentos técnicos completos.
+
+Pacote local `Documentacao-2026-numerada.zip`: 156 documentos Word (53 projetos numerados, 4 registros de planejamento, 95 do acervo anterior, 3 históricos e 1 catálogo), além de índice e instruções. SHA-256 do pacote: `0997a18be96dd7427db5eb50d40ba0b348feebc9c0381b5b73a1625288398443`. Maior Word: 89.041.996 bytes, abaixo de 100 MiB. **Os arquivos Word ainda não foram enviados.** A conexão disponível não transfere os bytes do ambiente de arquivos local para a API GitHub. Nenhum registro vazio ou substituto foi publicado como documento técnico.
