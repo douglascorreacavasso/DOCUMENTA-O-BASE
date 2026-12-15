@@ -33,5 +33,9 @@ class PortfolioTests(unittest.TestCase):
         with patch("auditoria_portfolio.urlopen", side_effect=HTTPError("url", 403, "Forbidden", {}, None)):
             self.assertEqual(head("A"), {"status": "http_error", "http_status": 403})
 
+    def test_restricted_or_missing_is_not_deleted(self):
+        with patch("auditoria_portfolio.urlopen", side_effect=HTTPError("url", 404, "Not Found", {}, None)):
+            self.assertEqual(head("A"), {"status": "not_found_or_restricted", "http_status": 404})
+
 if __name__ == "__main__":
     unittest.main()
