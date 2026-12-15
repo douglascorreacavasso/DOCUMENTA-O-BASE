@@ -6,6 +6,8 @@
 
 **[Consolidação Word — candidatos](atualizacoes/2026-12-15/CONSOLIDACAO-WORD.md)** — geração não destrutiva, manifesto e revisão visual obrigatória antes da publicação.
 
+**[Detector de atualidade documental](ferramentas/atualidade_documental.py)** — compara os snapshots documentados com os HEADs da auditoria e gera fila de triagem, sem repetir chamadas de rede. SHA diferente não prova mudança funcional.
+
 **[Abrir índice atualizado dos 57 projetos e iniciativas](INDICE-ATUALIZADO.md)** — numeração preservada, documentação individual e complementos das melhorias recentes.
 
 - [57 — RIP Studio](57%20-%20RIP-Studio.md) — 0.1.1-alpha.2 observada; iniciativa independente do RIP original nº 43.

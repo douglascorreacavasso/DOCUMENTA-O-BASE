@@ -10,3 +10,6 @@ Instalar Python 3.11 e python-docx==1.2.0. Na raiz: python -m unittest discover 
 2. Renderizar cada candidato em PDF/PNG e verificar visualmente todas as páginas, estilos, cabeçalhos, imagens, sumário e legibilidade.
 3. Revisar tecnicamente diferenças, fontes, capturas, versões e dados divulgáveis. O artefato é candidato, não documento oficial.
 4. Após aprovação, incorporar apenas os arquivos aprovados em commit separado e registrar hash/rollback; não criar novas cópias oficiais concorrentes.
+
+## Correção da primeira CI
+A [execução 49606405549](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions/runs/49606405549) falhou no teste de preservação com BadZipFile: a escrita reutilizava ZipInfo e mutava o offset do pacote de origem. [Correção 1cc0fe7](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/commit/1cc0fe7ac6b8472ad46b945bb88b58f5891e0c95) copia o metadado antes de escrever, mantendo as verificações. A nova execução [49617735940](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions/runs/49617735940) já passou os quatro testes unitários na consulta, com geração do acervo ainda em andamento naquele momento.

@@ -5,6 +5,7 @@ on:
       - 'INDICE-ATUALIZADO.md'
       - 'CONTINUIDADE-56.md'
       - 'ferramentas/**'
+      - 'atualizacoes/2026-12-15/revisao-integral/**'
       - 'scripts/auditar_protocolos.py'
       - '.github/workflows/auditoria.yml'
   workflow_dispatch:
@@ -25,6 +26,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python ferramentas/auditoria_portfolio.py --remote --out auditoria-portfolio.json
+      - name: Comparar atualidade documental
+        run: python ferramentas/atualidade_documental.py auditoria-portfolio.json
       - name: Gerar painel HTML local
         run: python ferramentas/painel_portfolio.py auditoria-portfolio.json --out painel-portfolio.html
       - uses: actions/upload-artifact@v4
@@ -34,4 +37,6 @@ jobs:
           path: |
             auditoria-portfolio.json
             painel-portfolio.html
+            atualidade-documental.json
+            atualidade-documental.md
           if-no-files-found: warn
