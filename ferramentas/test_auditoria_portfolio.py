@@ -1,0 +1,37 @@
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+from unittest.mock import patch
+from urllib.error import HTTPError
+from auditoria_portfolio import audit_local, read_rows, head
+
+class PortfolioTests(unittest.TestCase):
+    def test_links_and_numbers(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            line = "| 1 | [A](https://github.com/douglascorreacavasso/A) | [Word](01%20-%20A.docx) |"
+            (root / "INDICE-ATUALIZADO.md").write_text(line, encoding="utf-8")
+            (root / "CONTINUIDADE-56.md").write_text(line, encoding="utf-8")
+            rows, missing = audit_local(root)
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(len(missing), 1)
+            (root / "01 - A.docx").write_bytes(b"fixture")
+            self.assertEqual(audit_local(root)[1], [])
+            (root / "CONTINUIDADE-56.md").write_text(line.replace("/A)", "/B)"), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                audit_local(root)
+
+    def test_duplicate_number(self):
+        with TemporaryDirectory() as tmp:
+            p = Path(tmp) / "index.md"
+            row = "| 1 | [A](https://github.com/douglascorreacavasso/A) | x |\n"
+            p.write_text(row * 2, encoding="utf-8")
+            with self.assertRaises(ValueError):
+                read_rows(p)
+
+    def test_remote_error_is_not_success(self):
+        with patch("auditoria_portfolio.urlopen", side_effect=HTTPError("url", 403, "Forbidden", {}, None)):
+            self.assertEqual(head("A"), {"status": "http_error", "http_status": 403})
+
+if __name__ == "__main__":
+    unittest.main()
