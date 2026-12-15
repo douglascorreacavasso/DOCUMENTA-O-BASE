@@ -46,7 +46,7 @@ def audit_local(root):
         row["continuity"] = queue[num]["cells"][1] if len(queue[num]["cells"]) > 1 else ""
         if not row["links"]:
             missing.append({"number": num, "path": "no documentation link"})
-        for link in row["links"] + queue[num]["links"]:
+        for link in dict.fromkeys(row["links"] + queue[num]["links"]):
             if "://" in link or link.startswith("#"):
                 continue
             relative = unquote(link.split("#", 1)[0])
