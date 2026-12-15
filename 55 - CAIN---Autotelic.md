@@ -79,3 +79,8 @@ Próxima evolução: modelos condicionais por contexto, composição declarativa
 
 ## 8. Evidências
 README.md blob 143a800ffd87; lab.html 0a4e507889f1; core.js 841ebf17651d; app.js 70410c30d326; desktop.py ae2ad7113d2d; test_core.js 11e6d44e4b5a. Consultados em 14/12/2026. Documento central em Markdown para revisão; Word e capturas reais ainda pendentes.
+
+
+## Atualização — V0.1.2 teste 3 (15/12/2026)
+A documentação atual registra composição recursiva de operações declarativas e estabilização Windows nos testes 1 e 2. Teste 3: lote de exatamente 100 ciclos com pausa automática, painel da última operação realmente executada, ganhos quando medidos, motivo de rejeição, PNG do canvas e JSON de investigação. Proteção de sessão anterior, restauração validada, confirmação antes de substituição, cancelamento de imagem antiga em troca de sessão e separação de episódios quando o modo muda. Controle aleatório continua sem aprendizagem. Não interpretar descritores ou explicações operacionais como pensamentos, nem ciclos como prova de inteligência generalizada.
+[Commit](https://github.com/douglascorreacavasso/CAIN---Autotelic/commit/b4eea960b0a68cf7a4a053273fdd4013e8ad5422) · [CI Windows teste 3 aprovada](https://github.com/douglascorreacavasso/CAIN---Autotelic/actions/runs/49462162748). Workflow gerou artefato Windows x64 e documentação informa captura real no Chromium; o conteúdo das capturas não foi inspecionado nesta consulta. Não se trata de homologação em máquina física do usuário.
