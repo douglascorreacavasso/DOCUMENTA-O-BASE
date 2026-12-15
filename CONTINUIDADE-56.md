@@ -85,3 +85,5 @@ Os estados iniciais significam que as tarefas estão registradas, não despachad
 - Rodada seguinte 15/12: nº 02 recebeu colisão de círculo com paredes rotacionadas e movimento subdividido; [6 testes aprovados](https://github.com/douglascorreacavasso/Backrooms_experimento/actions/runs/49470009181). Fichas 54, 55 e 56 atualizadas com versões observadas 0.24, 0.1.2 teste 3 e 0.4. [Auditoria central aprovada](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions/runs/49462106690): cinco testes, 56 projetos, 0 links locais quebrados, 51 HEADs públicos e relatório/painel gerados. Não equivale a teste funcional de todos os produtos.
 
 - [Adequação física — rodada 02](ADEQUACAO-FISICA-56.md): status individual dos 56 projetos, distinguindo migração integrada, branch em teste, ajuste de distribuição e pendências. Não contabilizar auditoria como reorganização.
+
+- [Rodada 03](RODADA-03-56.md): 56 árvores consultadas, Amor Explosivo corrigido na main (3.100 cenários sem falhas); NexSQL, TARÔ e Infinity em validação de instaladores. Inspeção não equivale a melhoria funcional dos 52 restantes.
