@@ -1,5 +1,24 @@
 # DOCUMENTAÇÃO BASE — Portfólio Douglas Corrêa Cavasso
 
+## Atualização documental — 14/12/2026 (posterior ao catálogo R10)
+
+**[Abrir índice atualizado dos 55 projetos e iniciativas](INDICE-ATUALIZADO.md)** — numeração preservada, documentação individual e complementos das melhorias recentes.
+
+- [54 — Arquiteto Infinity](54%20-%20Arquiteto-Infinity.md) — MVP 0.15.0.
+- [55 — CAIN Autotelic](55%20-%20CAIN---Autotelic.md) — V0.1.0, independente do CAIN Lab nº 50.
+- [Atualizações técnicas dos programas](atualizacoes/2026-12-14/) — 22 complementos individuais.
+- [Catálogo Word R10](Catalogo-Projetos-2026-R10.docx) — edição histórica anterior ao nº 55.
+- [PROTOCOLO.md](PROTOCOLO.md) — norma de engenharia e continuidade.
+
+O commit histórico [8567ad2](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/commit/8567ad2623ba0df952dc69df351ad8c5fe46af58) registra os 53 arquivos Word numerados. A informação anterior de que nenhum Word havia sido enviado está desatualizada para esse acervo. O documento mestre integral e o ZIP não foram confirmados como publicados nesta revisão.
+
+**Limites da entrega atual:** fichas e complementos foram publicados em Markdown, sem sobrescrever os Word existentes. Incorporação aos Word, novas capturas reais e atualização do documento mestre binário ainda pendentes. Não há homologação nova de programas nesta rodada. Preservar fontes, histórico e dados privados.
+
+## Registro histórico do README anterior
+
+O texto abaixo permanece como registro da situação na revisão anterior; não representa o estado atual do acervo numerado.
+
+
 Repositório central de documentação. A organização final mantém **dois documentos oficiais**, sem duplicar os adendos:
 
 1. **Documentacao-Mestre-2026.docx — Revisão 8 (14/12/2026).** Documento cumulativo: histórico, arquitetura, instalação, 143 repositórios do inventário anterior, 151 fluxogramas, Studio Games 0.3.0 e integração XODÓ V5. O arquivo final foi preparado com 233.194.700 bytes e 983 arquivos de mídia. O Word ultrapassa 100 MiB; será disponibilizado como asset de Release, após envio e revisão de divulgação.
