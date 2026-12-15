@@ -8,6 +8,8 @@
 - [55 — CAIN Autotelic](55%20-%20CAIN---Autotelic.md) — V0.1.0, independente do CAIN Lab nº 50.
 - [56 — VOTRA](56%20-%20VOTRA.md) — protótipo de percepção espacial por câmera V0.1.0.
 - [Fila de continuidade dos 56 projetos](CONTINUIDADE-56.md) — tarefas independentes e critérios de aceitação.
+- [Rodada de continuidade de 15/12/2026](atualizacoes/2026-12-15/RODADA.md) — avanços observados em 17 projetos, incluindo melhoria testada do VOTRA.
+- [Auditoria automatizada do portfólio](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions) — verificação de índice, referências e HEADs públicos (não é teste de funcionamento dos programas).
 - [Atualizações técnicas dos programas](atualizacoes/2026-12-14/) — 22 complementos individuais.
 - [Catálogo Word R10](Catalogo-Projetos-2026-R10.docx) — edição histórica anterior ao nº 55.
 - [PROTOCOLO.md](PROTOCOLO.md) — norma de engenharia e continuidade.
