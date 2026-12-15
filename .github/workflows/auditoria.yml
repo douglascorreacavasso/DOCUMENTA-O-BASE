@@ -5,6 +5,7 @@ on:
       - 'INDICE-ATUALIZADO.md'
       - 'CONTINUIDADE-56.md'
       - 'ferramentas/**'
+      - 'scripts/auditar_protocolos.py'
       - '.github/workflows/auditoria.yml'
   workflow_dispatch:
 permissions:
@@ -18,6 +19,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m unittest discover -s ferramentas -p 'test_*.py' -v
+      - name: Autoteste da auditoria estática PTSA
+        run: python scripts/auditar_protocolos.py --self-test
       - name: Conferir referencias e HEADs dos repositorios
         env:
           GITHUB_TOKEN: ${{ github.token }}
