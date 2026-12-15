@@ -65,7 +65,7 @@ Fila independente por repositório, criada em 14/12/2026. Não é registro de 56
 | 53 | [PREG-O](https://github.com/douglascorreacavasso/PREG-O) | Testar OCR tabular, rastreabilidade e simulação temporal; sem negociação real. | Aguardando execução |
 | 54 | [Arquiteto-Infinity](https://github.com/douglascorreacavasso/-Arquiteto-Infinity) | Reproduzir erro do ciclo 9 e exportação de relatório/pacote; testar falhas de provedor e persistência. | Aguardando execução |
 | 55 | [CAIN---Autotelic](https://github.com/douglascorreacavasso/CAIN---Autotelic) | Validar colisões, capacidade, metas e aprendizagem contra controle aleatório, sessões separadas. | Aguardando execução |
-| 56 | [VOTRA — Visão Óptica Tridimensional em Robôs e Ambientes](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes) | Validar temporalidade da captura, calibração e profundidade métrica/relativa; preservar privacidade e abstenção. | Código publicado: base temporal; CI pendente |
+| 56 | [VOTRA — Visão Óptica Tridimensional em Robôs e Ambientes](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes) | Validar temporalidade da captura, calibração e profundidade métrica/relativa; preservar privacidade e abstenção. | Código publicado: base temporal; CI aprovada |
 
 ## Registros
 Os estados iniciais significam que as tarefas estão registradas, não despachadas para chats. Atualizações reais devem ser comprovadas por links de commit e resultado.
