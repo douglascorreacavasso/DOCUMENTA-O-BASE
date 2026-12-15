@@ -11,7 +11,7 @@ Fila independente por repositório, criada em 14/12/2026. Não é registro de 56
 | Nº | Repositório | Primeira bateria específica | Estado inicial |
 |---:|---|---|---|
 | 1 | [JOGO-Amor-explosivo](https://github.com/douglascorreacavasso/JOGO-Amor-explosivo) | Reproduzir partidas e colisões; corrigir a primeira falha e preservar pontuação e regras. | Aguardando execução |
-| 2 | [Backrooms_experimento](https://github.com/douglascorreacavasso/Backrooms_experimento) | Validar geração procedural, conectividade e colisões; impedir áreas inacessíveis. | Aguardando execução |
+| 2 | [Backrooms_experimento](https://github.com/douglascorreacavasso/Backrooms_experimento) | Validar geração procedural, conectividade e colisões; impedir áreas inacessíveis. | [Controles corrigidos; 4 testes aprovados](atualizacoes/2026-12-15/02%20-%20Backrooms_experimento.md); colisões/conectividade pendentes |
 | 3 | [bim-v2-console](https://github.com/douglascorreacavasso/bim-v2-console) | Conferir compatibilidade do console legado e fluxo de resposta; não migrar para Jarvis sem contrato. | Aguardando execução |
 | 4 | [MEGA-SENA](https://github.com/douglascorreacavasso/MEGA-SENA) | Auditar estatística e vazamento temporal; separar simulação de previsão e impedir garantias fictícias. | Aguardando execução |
 | 5 | [MANDALA-MATRIZ-NUMERO](https://github.com/douglascorreacavasso/MANDALA-MATRIZ-NUMERO) | Testar transformação matriz→mandala, determinismo e exportação sem perda. | Aguardando execução |
@@ -73,3 +73,5 @@ Os estados iniciais significam que as tarefas estão registradas, não despachad
 - Nº 56: [commit de integração da base temporal](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/commit/ce72c2ec7306fdfdd6b7b5e355533f717d8f5e87). Demais itens ainda não executados nesta rodada.
 
 - 15/12/2026: [Rodada e avanços observados em 17 projetos](atualizacoes/2026-12-15/RODADA.md). Alteração própria no VOTRA, CI aprovada; os outros 16 registros são observações de desenvolvimento já publicado. Auditoria geral de índice/HEADs em [Actions](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions), sem equivaler a teste de execução.
+
+- Rodada adicional 15/12: nº 02 Backrooms recebeu correções funcionais e quatro testes de controles aprovados. Auditoria anterior: 56 linhas, zero referências locais quebradas, 51 HEADs públicos localizados. Cinco exceções não equivalem a cinco projetos inexistentes; quatro são inacessíveis ao token público e uma não retornou commits. Não publicar dados de repositórios privados.
