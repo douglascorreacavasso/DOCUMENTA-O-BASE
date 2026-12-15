@@ -1,5 +1,5 @@
-# Continuidade de desenvolvimento — 56 projetos
-Fila independente por repositório, criada em 14/12/2026. Não é registro de 56 conversas ou agentes ativos; é um plano executável com escopo por projeto. Nenhuma tarefa é marcada concluída por mera criação deste arquivo.
+# Continuidade de desenvolvimento — 57 projetos
+Fila independente por repositório, criada em 14/12/2026 e ampliada para 57 iniciativas em 15/12/2026. O nome histórico do arquivo foi mantido para preservar links e automações. Não é registro de 56 conversas ou agentes ativos; é um plano executável com escopo por projeto. Nenhuma tarefa é marcada concluída por mera criação deste arquivo.
 
 ## Padrão transversal obrigatório — revisão 15/12/2026
 
@@ -73,6 +73,8 @@ O [PROTOCOLO.md](PROTOCOLO.md) passa a reunir os 25 capítulos encaminhados pelo
 | 55 | [CAIN---Autotelic](https://github.com/douglascorreacavasso/CAIN---Autotelic) | Validar colisões, capacidade, metas e aprendizagem contra controle aleatório, sessões separadas. | V0.1.2 teste 3 observado; CI Windows aprovada; bateria própria pendente |
 | 56 | [VOTRA — Visão Óptica Tridimensional em Robôs e Ambientes](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes) | Validar temporalidade da captura, calibração e profundidade métrica/relativa; preservar privacidade e abstenção. | V0.4 observada; base temporal e exportação verificável publicadas anteriormente; CI aprovada |
 
+| 57 | [RIP Studio](https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada) | Validar npm test, editor/persistência e extensão em ambiente autorizado; testar segurança, instalação e integração dos quatro pilares sem alterar RIP nº 43. | [Alpha observada; 24 casos de núcleo registrados, sem homologação](57%20-%20RIP-Studio.md) |
+
 ## Registros
 Os estados iniciais significam que as tarefas estão registradas, não despachadas para chats. Atualizações reais devem ser comprovadas por links de commit e resultado.
 
@@ -87,3 +89,5 @@ Os estados iniciais significam que as tarefas estão registradas, não despachad
 - [Adequação física — rodada 02](ADEQUACAO-FISICA-56.md): status individual dos 56 projetos, distinguindo migração integrada, branch em teste, ajuste de distribuição e pendências. Não contabilizar auditoria como reorganização.
 
 - [Rodada 03](RODADA-03-56.md): 56 árvores consultadas, Amor Explosivo corrigido na main (3.100 cenários sem falhas); NexSQL e TARÔ com candidatos EXE testados e publicados na main; Infinity em validação de instalador. Inspeção não equivale a melhoria funcional dos 52 restantes.
+
+- 15/12/2026 — nº 57: [RIP Studio](57%20-%20RIP-Studio.md), alpha independente; nenhuma homologação nova nesta revisão documental. [Auditoria documental](atualizacoes/2026-12-15/CONTINUIDADE-DOCUMENTAL.md).

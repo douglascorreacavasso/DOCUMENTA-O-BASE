@@ -1,4 +1,4 @@
-# Índice técnico atualizado — 14/12/2026
+# Índice técnico atualizado — 15/12/2026
 **Portfólio de Douglas Corrêa Cavasso — atualização documental posterior ao catálogo R10.**
 
 O inventário anterior registrava 55 iniciativas próprias. VOTRA foi confirmado em repositório independente e promovido de P04 para nº 56, mantendo os números anteriores. IMAGINE, ÓRBITA e HIP permanecem registros de planejamento/identidade. Sete projetos novos em 14/12/2026, conforme o critério histórico; total de repositórios não recontado nesta revisão.
@@ -60,14 +60,18 @@ O inventário anterior registrava 55 iniciativas próprias. VOTRA foi confirmado
 | 53 | [PREG-O](https://github.com/douglascorreacavasso/PREG-O) | [Word](53%20-%20PREG-O.docx) | [Revisão](atualizacoes/2026-12-14/53%20-%20PREG-O.md) |
 | 54 | [Arquiteto-Infinity](https://github.com/douglascorreacavasso/-Arquiteto-Infinity) | [Ficha técnica](54%20-%20Arquiteto-Infinity.md) | Nova ficha; Word pendente |
 | 55 | [CAIN---Autotelic](https://github.com/douglascorreacavasso/CAIN---Autotelic) | [Ficha técnica](55%20-%20CAIN---Autotelic.md) | Nova ficha; Word pendente |
-
 | 56 | [VOTRA — Visão Óptica Tridimensional em Robôs e Ambientes](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes) | [Ficha técnica](56%20-%20VOTRA.md) | V0.4.0; candidato PTSA, Word e capturas pendentes |
+
+| 57 | [RIP Studio](https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada) | [Ficha técnica](57%20-%20RIP-Studio.md) | 0.1.0-alpha.1; núcleo isolado, homologação pendente |
 
 ## Acervo anterior
 - [MYSITE-1.0 — revisão V5.1](atualizacoes/2026-12-14/Acervo%20-%20MYSITE-1.0.md)
 - [Catálogo Word R10](Catalogo-Projetos-2026-R10.docx) — versão histórica anterior ao nº 55.
 - [Catálogo textual anterior](CATALOGO-CORRIGIDO.txt) — preservado.
 - [Protocolo](PROTOCOLO.md).
+
+## Atualização adicional — 15/12/2026
+RIP Studio é a iniciativa independente nº 57, com fundação alpha confirmada no código. O nº 43 permanece preservado; os relatórios históricos de 56 projetos não foram renumerados. Consulte [a auditoria documental desta rodada](atualizacoes/2026-12-15/CONTINUIDADE-DOCUMENTAL.md).
 
 ## Estado e critérios de incorporação
 Nesta rodada: 3 fichas novas em Markdown (nº 54, 55 e 56), 21 complementos numerados e 1 complemento do acervo anterior. Os 53 Word previamente identificados permanecem intactos. Os complementos indicam fonte, fluxo, mudanças, limitações e referências de capturas quando identificadas. Não substituem a edição Word cumulativa nem uma homologação; novos prints reais, atualização binária dos documentos Word existentes e dos catálogos e auditoria do restante do portfólio estão pendentes. Capturas históricas são identificadas como tais. Nenhuma captura gerada artificialmente foi usada. A leitura de fontes não equivale a executar os testes. Não alterar o código dos produtos para uma revisão documental.
