@@ -22,9 +22,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python ferramentas/auditoria_portfolio.py --remote --out auditoria-portfolio.json
+      - name: Gerar painel HTML local
+        run: python ferramentas/painel_portfolio.py auditoria-portfolio.json --out painel-portfolio.html
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: auditoria-portfolio
-          path: auditoria-portfolio.json
+          path: |
+            auditoria-portfolio.json
+            painel-portfolio.html
           if-no-files-found: warn
