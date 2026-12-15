@@ -4,8 +4,8 @@ Escopo: 56 repositórios canônicos, PTSA e Protocolo Universal. Leitura de árv
 
 - 56/56 árvores consultadas; 55 index na raiz; BIM Console usa geração de build.
 - 10 repositórios com 15 arquivos de extensão EXE na raiz durante a coleta inicial (12 repositórios e 17 arquivos após os dois novos EXEs, sem contar mudanças concorrentes) (inclui iniciadores, duplicações, arquiteturas e binários bloqueados para distribuição). Presença nominal não significa instalador válido, aprovado ou único.
-- 4 projetos receberam alterações de código/testes ou empacotamento nesta rodada. Amor Explosivo, NexSQL e TARÔ integrados à main; Infinity permanece em branch de validação. Dois novos instaladores reais na raiz: NexSQL (27.234.312 bytes) e TARÔ (30.864.362 bytes), ambos candidatos Windows x64 testados em CI. A reorganização interna de ambos ainda não é integral.
-- 52 restantes receberam somente inspeção estática nesta rodada. Não contar isso como melhoria funcional individual.
+- 5 projetos receberam alterações de código/testes ou empacotamento nesta rodada. Amor Explosivo, NexSQL e TARÔ integrados à main; Infinity e Marketron permanecem em branches de validação. Dois novos instaladores reais na raiz: NexSQL (27.234.312 bytes) e TARÔ (30.864.362 bytes), ambos candidatos Windows x64 testados em CI. A reorganização interna de ambos ainda não é integral.
+- 51 restantes receberam somente inspeção estática nesta rodada. Não contar isso como melhoria funcional individual.
 - Não houve execução de operações externas, hardware, alterações do cérebro canônico, ou bancos reais. A atualização da cópia local deve ser feita pelo pull.
 
 | Nº | Projeto | INDEX fonte na raiz | EXE nominal na raiz | Resultado desta rodada |
@@ -58,7 +58,7 @@ Escopo: 56 repositórios canônicos, PTSA e Protocolo Universal. Leitura de árv
 | 46 | [VID-A-criar-v-deos](https://github.com/douglascorreacavasso/VID-A-criar-v-deos) | Localizado | Não localizado | Inspeção estática; sem modificação funcional nesta rodada. |
 | 47 | [PLAYER---criar-jogos](https://github.com/douglascorreacavasso/PLAYER---criar-jogos) | Localizado | Não localizado | Inspeção estática; sem modificação funcional nesta rodada. |
 | 48 | [New-API](https://github.com/douglascorreacavasso/New-API) | Localizado | Não localizado | Inspeção estática; sem modificação funcional nesta rodada. |
-| 49 | [Marketron](https://github.com/douglascorreacavasso/Marketron) | Localizado | Não localizado | Inspeção estática; sem modificação funcional nesta rodada. |
+| 49 | [Marketron](https://github.com/douglascorreacavasso/Marketron) | Localizado | Não localizado | [Adequação Marketron](atualizacoes/2026-12-15/49%20-%20Marketron%20-%20PTSA.md): 53 arquivos realocados, 128 preservados na migração; 125 testes, Node e autoteste aprovados; candidato Windows em validação. |
 | 50 | [CAIN_Lab](https://github.com/douglascorreacavasso/CAIN_Lab) | Localizado | Não localizado | Inspeção estática; sem modificação funcional nesta rodada. |
 | 51 | [GRAVA-TELA](https://github.com/douglascorreacavasso/GRAVA-TELA) | Localizado | Não localizado | Inspeção estática; sem modificação funcional nesta rodada. |
 | 52 | [Studio-Games](https://github.com/douglascorreacavasso/Studio-Games) | Localizado | Não localizado | Inspeção estática; sem modificação funcional nesta rodada. |
