@@ -1,0 +1,81 @@
+# 55 — CAIN Autotelic · documentação técnica individual
+**Idealização:** Douglas Corrêa Cavasso | **Revisão:** 14/12/2026 | **Versão observada:** 0.1.0
+[Repositório oficial](https://github.com/douglascorreacavasso/CAIN---Autotelic) · [CAIN Lab — projeto irmão](https://github.com/douglascorreacavasso/CAIN_Lab)
+
+## 1. Finalidade e identidade
+Laboratório independente para estudar criação autônoma em universo virtual delimitado. O agente gera metas internas a partir de estados observados e tenta modificá-los por operações elementares, registrando consequências. O observador fornece imagens, avaliações positivas/negativas e incentivo para continuar; não prescreve objetos ou roteiros. Não confundir com CAIN Lab (invenção funcional e ferramentas declarativas), nem com uma implementação integral de pesquisa científica ou consciência artificial.
+
+## 2. Arquitetura e contratos
+| Componente | Arquivo | Responsabilidade |
+|---|---|---|
+| Interface | lab.html / style.css | Controles, área de visualização, indicadores e registro |
+| Controlador | app.js | Eventos, desenho Canvas 2D com projeção ortográfica de coordenadas 3D, persistência |
+| Motor | core.js | Estado, operações válidas, metas, escolha de ações, física aproximada, aprendizagem |
+| Janela local | desktop.py | Servidor HTTP 127.0.0.1:8765 e pywebview |
+| Bancada | test_core.js | Invariantes, comparação experimental, restauração e limites |
+
+Entrada: seed, imagem opcional, feedback +/- e comandos do observador. Estado: dimensões e gravidade da sala, corpos com id/tipo/XYZ/raio/tonalidade, meta, histórico, modelo por classe de ação, estatísticas. Saída: universo projetado, relatórios na interface e sessão JSON. Não há API de rede para o agente, geração de código, atuadores reais ou acesso ao sistema operacional.
+
+## 3. Fluxograma do ciclo
+```mermaid
+flowchart TD
+ A[Universo vazio ou sessão restaurada] --> B[Observar nove descritores]
+ B --> C{Meta inexistente, concluída ou expirada?}
+ C -- Sim --> D[Mutar descritor de estado observado]
+ C -- Não --> E[Gerar 12 ações candidatas]
+ D --> E
+ E --> F{Modo}
+ F -- Controle aleatório --> G[Primeira candidata]
+ F -- Autotélico --> H[Explorar ou pontuar ações]
+ H --> I[Selecionar ação]
+ G --> J[Validar capacidade, paredes e distância]
+ I --> J
+ J -- Inválida --> K[Registrar bloqueio sem alterar geometria]
+ J -- Válida --> L[Aplicar ação atômica]
+ K --> M[Relaxamento gravitacional]
+ L --> M
+ M --> N[Observar estado e registrar resultado]
+ N --> O[Atualizar modelo somente no modo de aprendizagem]
+ O --> P[Atualizar indicadores e persistir sessão]
+ P --> B
+ Q[Imagem / feedback / Mais] --> H
+ R[Borracha do observador] --> B
+```
+
+## 4. Motor matemático
+O vetor de observação possui nove dimensões normalizadas: quantidade, ocupação, diversidade dos quatro tipos, dispersão, tonalidade, altura, escala, extensão média da sala e gravidade. Distância entre meta e estado: raiz da média dos quadrados das diferenças. Metas são mutações de um descritor do estado atual ou de um estado arquivado; trocadas após 45 ciclos ou quando a melhor distância fica abaixo de 0,035.
+
+O motor conhece esfera, cubo, anel e pirâmide. Operações: materializar, copiar, editar posição/raio/cor/tipo, retirar, ajustar dimensão e gravidade. A classe de ação considera operação, atributo e sinal da mudança. No modo autotélico, com 32% de exploração aleatória, a seleção escolhe a primeira candidata; nos demais casos compara doze candidatas por progresso previsto (peso 4), novidade (0,8), incerteza (0,25), sucesso (0,15), preferência (0,12) e semelhança com características de estímulo (0,14). O modelo aprende efeitos médios e sucesso por classe; não treina rede neural de visão nem inventa novas operações executáveis.
+
+Restrições: máximo 96 corpos, raio entre 0,18 e 1,2, dimensões integrais entre 8 e 24 unidades, gravidade 0–12. Cada corpo precisa permanecer contido na sala. Colisões são rejeitadas se distância entre centros for inferior à soma dos raios mais 0,035. A física de queda faz relaxamento discreto conservador por busca de deslocamento válido, não dinâmica de corpos rígidos. O desenho é esquemático: oclusão na projeção não implica interpenetração.
+
+## 5. Telas e controles (levantamento do HTML e JS)
+| Área | Controle / informação | Efeito |
+|---|---|---|
+| Cabeçalho | Pausado / explorando | Indica execução |
+| Universo | Iniciar/Pausar, Avançar ciclo | Executa continuamente ou um passo |
+| Universo | Borracha | Retira objeto clicado, sem limpeza automática |
+| Universo | Centralizar, arraste e roda | Restaura câmera, gira e aproxima |
+| Estímulos | Adicionar imagem | Reduz localmente a 16 × 16 pixels; deriva brilho, diversidade cromática e calor; limite 20 MB |
+| Estímulos | Positivo / Negativo | Registra preferência sobre descritores atuais, não uma legenda semântica |
+| Estímulos | Mais | Acrescenta 100 ciclos de exploração acelerada, acumulável até 500 |
+| Universo | Gravidade / Ritmo | Ajusta gravidade e cadência |
+| Universo | Autotélico / Controle aleatório | Altera política; pausa na troca |
+| Cognição | Ciclos, objetos, aceitos, bloqueados, metas, relações | Exibe indicadores reais do estado |
+| Experiência | Registro | Exibe eventos recentes e motivos de bloqueio |
+| Sessão | Exportar JSON / Nova sessão | Exporta estado e inicia experimento novo |
+
+**Capturas:** a interface real está em [lab.html](https://github.com/douglascorreacavasso/CAIN---Autotelic/blob/main/lab.html). Nenhum print real foi capturado ou localizado nesta rodada; não usar mockups como prova. Capturas necessárias: sala vazia, sessão em evolução, feedback por imagem, borracha, controle aleatório e exportação. Registrar commit, navegador, resolução, seed e ciclo, com dados fictícios/autorizados.
+
+## 6. Instalação e uso
+Baixar ZIP do repositório, extrair. Windows: INICIAR_WINDOWS.bat (Python 3, pywebview). Linux/macOS: Python 3 + pywebview, executar python desktop.py; pode exigir GTK/Qt. Alternativa de desenvolvimento: python -m http.server 8765 --bind 127.0.0.1 e abrir /lab.html. Não declarar instalador nativo homologado.
+
+Iniciar uma nova sessão, manter modo autotélico, avançar um ciclo para verificar funcionamento; iniciar execução, fornecer imagem autorizada se desejado, usar feedback +/- sobre o estado atual e Mais; pausar antes de exportar. Para comparar com controle aleatório, usar sessões independentes com mesma seed e orçamento; a troca de modo na interface não isola os modelos automaticamente. Importação JSON ainda indisponível na interface.
+
+## 7. Persistência, validação e limitações
+Memória local via localStorage, com até 600 estados aceitos, 250 eventos, 100 feedbacks e 120 metas encerradas. O script test_core.js define 12.000 ciclos (2 modos × 3 seeds × 2.000), checagem de invariantes em cada ciclo, restauração determinística, capacidade sem expulsão automática, borracha, paredes e 150 passos de gravidade. **Teste lido, não executado nesta revisão documental.** Não há prova de superioridade sobre controle aleatório, transferência ou cognição geral.
+
+Próxima evolução: modelos condicionais por contexto, composição declarativa de sequências validadas, transferência em diferentes salas, avaliação por sementes independentes e homologação visual/nativa. Manter liberdade de exploração dentro das regras e separação do CAIN Lab.
+
+## 8. Evidências
+README.md blob 143a800ffd87; lab.html 0a4e507889f1; core.js 841ebf17651d; app.js 70410c30d326; desktop.py ae2ad7113d2d; test_core.js 11e6d44e4b5a. Consultados em 14/12/2026. Documento central em Markdown para revisão; Word e capturas reais ainda pendentes.
