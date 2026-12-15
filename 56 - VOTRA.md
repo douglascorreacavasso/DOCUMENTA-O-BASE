@@ -1,5 +1,5 @@
 # 56 — VOTRA — Visão Óptica Tridimensional em Robôs e Ambientes
-**Idealização:** Douglas Corrêa Cavasso | **Versão observada:** 0.1.0 | **Data:** 14/12/2026
+**Idealização:** Douglas Corrêa Cavasso | **Versão oficial observada:** 0.4.0 | **Revisão:** 15/12/2026
 [Repositório oficial](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes) · [commit inicial](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/commit/a680225b9c6b4f1652512fe3d776392a6e52a9a5)
 
 ## 1. Objetivo e identidade
@@ -69,3 +69,27 @@ Nesta rodada foi implementado pacote de evidência transacional: exportação em
 O código passou a aceitar grades 2/3/4, com 4/9/16 recortes sobrepostos mais imagem integral, limiar configurável, rejeição de duplicatas de bordas e origem de detecções. Diagnóstico de exposição, contraste, nitidez heurística, tamanho aparente, ângulo com intrínsecos e tempos internos. Sensibilidade estéreo a 0,5 pixel é teórica, não precisão medida. Mais recortes têm custo de inferência.
 Duas câmeras USB: `python -m votra --source 0 --right-camera 1 --mode stereo-sbs --stereo-profile calibracao.json --static-pair`. Requer par calibrado e cena estática; grab/retrieve mede intervalo de retorno, não exposição sincronizada. Tolerância padrão 30 ms e interrupção após 30 rejeições consecutivas. Velocidades desativadas no modo par USB. Não usar esse modo para controle de robôs ou objetos em movimento. Testes físicos e precisão continuam pendentes.
 [Commit](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/commit/ee38e694ebbc93de80122a5d040fe5dc10a7fe21) · [CI sintética aprovada](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/actions/runs/49461977503).
+
+
+## 11. Rodada PTSA — diagnóstico de movimento e proteção temporal (15/12/2026)
+Linha de base: 4deb6f5be491150de78156c77a0730242719b9fe. [PR 3](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/pull/3), branch ptsa/visao-20261215. [Motor de movimento](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/commit/ae84311197f54d4f2be2fb693836700545e5698c) e [proteção temporal](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/commit/1975a64b82a845d2f7de514e770341981802f751). Não incorporados à versão oficial.
+- votra/motion_check.py: cantos Shi–Tomasi, fluxo Lucas–Kanade bidirecional, ajuste afim RANSAC e distribuição espacial mínima. Retorna unknown, dominant_motion ou low_image_motion; informa suporte, transformação e movimento mediano em pixels. Não é prova de movimento da câmera: objetos dominantes, corte, desfoque, paralaxe e iluminação podem confundir.
+- votra/__main__.py: opção explícita --motion-check, JSON image_motion. Se --fixed-camera também for usado e o movimento for dominante ou desconhecido, velocidades métricas são bloqueadas. O segundo commit invalida posições/velocidades métricas anteriores no rastreador, preservando IDs e observação visual. Baixo movimento não demonstra imobilidade física e não torna a saída apta a controle de robôs.
+- Uso no checkout candidato: `python -m votra --source video.mp4 --mode rgb --motion-check --headless --max-frames 100 --export-every 10`. Para estéreo, usar calibração real, modo correspondente e --motion-check; --fixed-camera somente se fisicamente fixa. Pesos devem estar em cache ou usar --download-models explicitamente.
+- [CI 49594029923](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/actions/runs/49594029923): 46 testes aprovados, incluindo 100 translações sintéticas com pares idênticos, textura insuficiente e reset. Segundo candidato acrescenta teste de retomada do histórico métrico; [CI 49594515056](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/actions/runs/49594515056) ainda em execução na leitura inicial.
+- Reproduzir `python -m unittest discover -s tests -v`. As 100 sementes são casos parametrizados, não ciclos PTSA independentes.
+
+## 12. Critérios de aceite, melhorias e vizinhança
+| Domínio | Estado e próximo critério |
+|---|---|
+| Captura USB/arquivo/rede | Código existente; validar matriz de câmeras, codecs, latência, perda de quadros e recuperação sem reutilizar imagens. |
+| Reconhecimento DETR | Classes fechadas; medir precisão/recall em acervo anotado, objetos pequenos e desconhecidos. A varredura em blocos não cria detalhe físico. |
+| Monocular | Relativo, sem metros. Executar pesos reais, medir ordenação e robustez em condições distintas. |
+| Estéreo | Calibração métrica obrigatória, distâncias de referência, erro por cobertura, luz, alcance; par USB é restrito a cena estática e não sincronizado por hardware. |
+| Segmentação e contornos | GrabCut candidato, comparar máscaras com verdade de referência, rejeitar falhas. |
+| Movimento e velocidade | Diagnóstico novo em pixels; ensaios com câmera imóvel/móvel, objetos em movimento e múltiplas profundidades, medir falsos positivos, timestamp real e erro em m/s. |
+| Pose, SLAM e mapa | Snapshots OTA preservados, integração não finalizada. Validar pose 6DoF, deriva, relocalização e mapa persistente. |
+| Sensores e robótica | RGB-D/ToF/LiDAR, sincronização de hardware e ROS 2 são metas; não aciona robôs hoje. |
+| Distribuição | CLI e janela OpenCV; desktop completo, instalador único por plataforma, segurança e benchmark de GPU ainda pendentes. |
+| Aprendizado | Guardar observações e experiências não prova treino neural. Exigir acervo com consentimento, splits, pesos versionados, comparação e rollback. |
+VOTRA pode consumir contornos do OCROTA e relações/memória do OTA por contrato versionado. CIS pode tratar artefatos sem inventar evidência; MRC, padrões; HIP, consistência. Preservar distinção entre ausência, candidato e evidência confirmada. Não foram produzidas novas capturas físicas nesta rodada. Rollback por não incorporar o PR ou reverter commits após integração. 

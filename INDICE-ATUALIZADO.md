@@ -42,8 +42,8 @@ O inventário anterior registrava 55 iniciativas próprias. VOTRA foi confirmado
 | 35 | [ROBOFICINA](https://github.com/douglascorreacavasso/ROBOFICINA) | [Word](35%20-%20ROBOFICINA.docx) | Não reavaliado nesta rodada |
 | 36 | [OS---OLHA-SONAR](https://github.com/douglascorreacavasso/OS---OLHA-SONAR) | [Word](36%20-%20OS---OLHA-SONAR.docx) | Não reavaliado nesta rodada |
 | 37 | [ORFEU](https://github.com/douglascorreacavasso/ORFEU) | [Word](37%20-%20ORFEU.docx) | [Revisão](atualizacoes/2026-12-14/37%20-%20ORFEU.md) |
-| 38 | [OTA](https://github.com/douglascorreacavasso/OTA) | [Word](38%20-%20OTA.docx) | [Revisão](atualizacoes/2026-12-14/38%20-%20OTA.md) |
-| 39 | [OCROTA](https://github.com/douglascorreacavasso/OCROTA) | [Word](39%20-%20OCROTA.docx) | [Revisão](atualizacoes/2026-12-14/39%20-%20OCROTA.md) |
+| 38 | [OTA](https://github.com/douglascorreacavasso/OTA) | [Documento corrente](38%20-%20OTA.md) | [Word histórico](38%20-%20OTA.docx) |
+| 39 | [OCROTA](https://github.com/douglascorreacavasso/OCROTA) | [Documento corrente](39%20-%20OCROTA.md) | [Word histórico](39%20-%20OCROTA.docx) |
 | 40 | [Pesquisador](https://github.com/douglascorreacavasso/Pesquisador) | [Word](40%20-%20Pesquisador.docx) | [Revisão](atualizacoes/2026-12-14/40%20-%20Pesquisador.md) |
 | 41 | [BOLSA-DE-VALORES](https://github.com/douglascorreacavasso/BOLSA-DE-VALORES) | [Word](41%20-%20BOLSA-DE-VALORES.docx) | Não reavaliado nesta rodada |
 | 42 | [CMP---Conexao-multi-plataformas](https://github.com/douglascorreacavasso/CMP---Conexao-multi-plataformas) | [Word](42%20-%20CMP---Conexao-multi-plataformas.docx) | Não reavaliado nesta rodada |
@@ -61,7 +61,7 @@ O inventário anterior registrava 55 iniciativas próprias. VOTRA foi confirmado
 | 54 | [Arquiteto-Infinity](https://github.com/douglascorreacavasso/-Arquiteto-Infinity) | [Ficha técnica](54%20-%20Arquiteto-Infinity.md) | Nova ficha; Word pendente |
 | 55 | [CAIN---Autotelic](https://github.com/douglascorreacavasso/CAIN---Autotelic) | [Ficha técnica](55%20-%20CAIN---Autotelic.md) | Nova ficha; Word pendente |
 
-| 56 | [VOTRA — Visão Óptica Tridimensional em Robôs e Ambientes](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes) | [Ficha técnica](56%20-%20VOTRA.md) | V0.1.0; Word e capturas pendentes |
+| 56 | [VOTRA — Visão Óptica Tridimensional em Robôs e Ambientes](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes) | [Ficha técnica](56%20-%20VOTRA.md) | V0.4.0; candidato PTSA, Word e capturas pendentes |
 
 ## Acervo anterior
 - [MYSITE-1.0 — revisão V5.1](atualizacoes/2026-12-14/Acervo%20-%20MYSITE-1.0.md)

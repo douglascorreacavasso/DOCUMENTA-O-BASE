@@ -1,0 +1,60 @@
+# 38 — OTA — Observação e percepção visual digital
+**Idealização e desenvolvimento:** Douglas Corrêa Cavasso · **Revisão técnica:** 15/12/2026 · **Estado:** núcleo digital histórico; módulos espaciais V14; candidato PTSA de revisão digital e OCR.
+[Repositório](https://github.com/douglascorreacavasso/OTA) · [Word histórico](38%20-%20OTA.docx) · [Revisão V14 anterior](atualizacoes/2026-12-14/38%20-%20OTA.md).
+Este é o documento técnico individual corrente em Markdown. O Word anterior é preservado integralmente; não houve revisão visual nem alteração dos seus bytes.
+
+## 1. Objetivo, público e fronteiras
+Observar o ambiente digital e interpretar mudanças em telas, interfaces e sequências de atividade. Destina-se à auditoria de interfaces, mimetismo visual, revisão de vídeos, apoio a agentes e investigação de defeitos. Diferenciar pixel, elemento reconhecido, ação observada, relação inferida e interpretação não confirmada. Não operar sensores nem capturar telas de terceiros sem autorização. OCROTA é o especialista em geometria de imagens; VOTRA é o especialista em percepção do ambiente físico.
+
+## 2. Inventário técnico
+| Subsistema | Implementação e estado |
+|---|---|
+| Captura e leitor originais | DESENHO.md, ESTADO.md e DOCUMENTACAO.md descrevem observação de tela, grafo de UI, OCR e leitor próprio; fonte original integral não está disponível descompactada na raiz. Integração desktop e reprodutibilidade pendentes. |
+| Revisão de capturas | ota/screen_review.py, candidato PTSA; diferença por canal, limiar, componentes conectados, caixas e área de alteração. |
+| Revisão temporal | Mesmo módulo; arquivo de vídeo local, sequência de diferenças entre quadros, índice e segundos nominais se FPS válido. |
+| OCR de screenshot | ota/screen_ocr.py, candidato PTSA; Tesseract local, TSV, palavra, caixa em pixels, confiança do motor e filtragem. Não é o leitor neural histórico. |
+| Profundidade e regiões | ota/visao3d.py e cena3d.py: estéreo calibrado, monocular relativo opcional, ROI, camadas e projeção XYZ. |
+| Planos e rastreamento | planos3d.py e rastreio3d.py: planos candidatos, associação temporal e velocidades condicionadas a requisitos. |
+| Fusão e pose | fusao3d.py e pose3d.py: fusão com poses válidas e estimativa relativa com rejeição; não é SLAM automático. |
+| Semântica e relações | semantica3d.py e grafo3d.py: SegFormer opcional e relações geométricas; inferência neural ainda não homologada. |
+| Memória e volume | memoria3d.py e volume3d.py: persistência por voxels, evidência de superfície/espaço livre/desconhecido/conflito; não malha sólida completa. |
+| Qualidade, pipeline e painel | qualidade3d.py, pipeline3d.py, painel3d.py e mudancas3d.py: alertas, relatório offline, mudanças em profundidade alinhada de câmera fixa. |
+
+## 3. Fluxo operacional
+```mermaid
+flowchart TD
+ A[Captura autorizada ou arquivo local] --> B{Origem}
+ B -->|Tela / vídeo| C[Diferença de pixels e componentes]
+ B -->|Imagem de tela| D[OCR opcional local]
+ C --> E[Relatório JSON com mudanças]
+ D --> F[Palavras, caixas e confiança]
+ B -->|Foto física / estéreo calibrado| G[Pipeline 3D]
+ G --> H[Qualidade, regiões, planos, grafo]
+ H --> I[Pose e mapa apenas com pré-requisitos]
+ I --> J[Relatório e evidência espacial]
+```
+
+## 4. Instalação e uso
+Python 3.11 recomendado para a nova bancada. Instale NumPy e OpenCV; Tesseract e pacotes de idiomas são externos e opcionais para OCR. O pipeline espacial requer requirements-visao3d.txt e pesos disponíveis para os modos neurais opcionais. Use ambiente virtual. Execute no checkout da branch candidata enquanto não incorporada.
+```bash
+python -m pip install numpy opencv-python
+python -m ota.screen_review antes.png depois.png --out mudancas.json
+python -m ota.screen_review tela.avi --out video.json --limit 300
+python -m ota.screen_ocr captura.png --out texto.json --language por+eng
+python -m unittest tests.test_screen_review tests.test_screen_ocr -v
+```
+Saídas não sobrescrevem arquivos existentes. O limiar padrão da diferença é 24 níveis por canal, área mínima 6 pixels; ajuste explicitamente conforme imagem. O vídeo usa FPS nominal, não PTS. O OCR aceita apenas idiomas instalados, com tempo limite de execução. O score do Tesseract não é probabilidade calibrada. Mudanças detectadas não revelam por si só qual ação ocorreu.
+
+## 5. Evidência e revisão PTSA de 15/12
+- Linha de base do código: a6b10695f9444786974fb4226a6f607400f9e97f.
+- [PR 2](https://github.com/douglascorreacavasso/OTA/pull/2): candidato em branch ptsa/visao-20261215. [Commit 1](https://github.com/douglascorreacavasso/OTA/commit/7a046a3d99128ebdb3e29c10d36b2d6813db68f0) e [commit 2](https://github.com/douglascorreacavasso/OTA/commit/ea90e1ee3f54150be80dcbb6f1c7da08a35f36c2).
+- [CI 49594413554](https://github.com/douglascorreacavasso/OTA/actions/runs/49594413554): 5 testes aprovados; 100 sementes para alteração/ruído, vídeo MJPG gravado e decodificado, OCR executado com texto renderizado em três escalas e entradas inválidas. São testes controlados, não 100 rodadas PTSA.
+- Referência histórica V14: 4307/4339 e 4800/4800 pixels de mudanças digitais detectados em mapa de foto real; treze regressões históricas. Não foi reexecutada a regressão integral V1–V14 neste candidato.
+- Estado verde restrito ao contrato testado dos novos motores offline; não implica captura desktop, OCR universal ou interpretação de ações em produção. Nenhuma captura de tela real do novo aplicativo foi produzida.
+
+## 6. Contratos, limites e portões de aceite
+Imagens alinhadas de mesma resolução e uint8; diferença de resolução é rejeitada. Compressão intensa, scroll, animações, foco, zoom e pequenas alterações podem produzir alarmes ou perdas. Próximo portão: acervo autorizado de telas e vídeos reais, anotação independente, precisão/recall de mudanças por região, testes por resolução/DPI/tema e taxa de falsos alarmes. Para OCR, CER/WER em português e inglês, pequenos textos, contraste, múltiplas fontes e idiomas. Para leitor próprio, recuperar código e pesos, comparar com baseline, versionar datasets e provar treino em acervo separado. Para 3D, validar modelos neurais e pose em cenas independentes, não converter monocular em metros; integrar o desktop sem regressão.
+Instaladores Windows/macOS/Linux, capturas reais, licenças de dependências e distribuição final ainda não homologados.
+
+## 7. Integrações e continuidade
+Contrato proposto: entrada autorizada + origem + timestamp/unidade + observações + evidência + incerteza. CIS revisa qualidade, MRC padrões e HIP coerência; OCROTA fornece geometria e VOTRA percepção física, quando necessário. Evitar cópias divergentes por versão e hash. Não confundir guardar experiências com treinamento comprovado. Próximas etapas: captura desktop reproduzível, reconhecimento de UI/ações com rótulos e memória digital, inferência neural, teste de 4K/8K e instalação validada. Preservar todos os módulos anteriores; rollback por não incorporar o PR ou reverter commits após eventual integração.

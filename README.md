@@ -1,12 +1,15 @@
 # DOCUMENTAÇÃO BASE — Portfólio Douglas Corrêa Cavasso
 
-## Atualização documental — 14/12/2026 (posterior ao catálogo R10)
+## Atualização documental — 15/12/2026 (posterior ao catálogo R10)
 
 **[Abrir índice atualizado dos 56 projetos e iniciativas](INDICE-ATUALIZADO.md)** — numeração preservada, documentação individual e complementos das melhorias recentes.
 
 - [54 — Arquiteto Infinity](54%20-%20Arquiteto-Infinity.md) — MVP 0.24.0.
 - [55 — CAIN Autotelic](55%20-%20CAIN---Autotelic.md) — V0.1.2 teste 3, independente do CAIN Lab nº 50.
-- [56 — VOTRA](56%20-%20VOTRA.md) — V0.4.0, percepção espacial e par USB estático experimental.
+- [38 — OTA](38%20-%20OTA.md) — documentação técnica individual corrente, revisão digital e OCR candidatos.
+- [39 — OCROTA](39%20-%20OCROTA.md) — documentação técnica individual corrente, contornos e pipeline candidatos.
+- [56 — VOTRA](56%20-%20VOTRA.md) — V0.4.0, percepção espacial, diagnóstico de movimento candidato.
+- Os Word numerados 38 e 39 são edições históricas preservadas; as fichas Markdown acima são as referências correntes. As mudanças de software estão em PRs e não são releases homologadas.
 - [Fila de continuidade dos 56 projetos](CONTINUIDADE-56.md) — tarefas independentes e critérios de aceitação.
 - [Rodada de continuidade de 15/12/2026](atualizacoes/2026-12-15/RODADA.md) — avanços observados em 17 projetos, incluindo melhoria testada do VOTRA.
 - [Painel HTML e JSON gerados pela auditoria aprovada](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions/runs/49462106690) — baixe o artefato auditoria-portfolio, extraia e abra o HTML; 56 projetos, 51 HEADs públicos localizados, zero links locais quebrados, cinco exceções de acesso/ausência.
