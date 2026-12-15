@@ -5,6 +5,8 @@ Fila independente por repositório, criada em 14/12/2026. Não é registro de 56
 
 O [PROTOCOLO.md](PROTOCOLO.md) passa a reunir os 25 capítulos encaminhados pelo autor e o Anexo A de engenharia anterior. Toda bateria deve classificar o perfil do produto, conferir estrutura de pastas, INDEX na raiz, instalador único por plataforma/arquitetura (instala ou atualiza a mesma instalação), preservação de dados, recuperação, links e evidência de homologação. Produtos web/celular/híbridos e motores/acervos seguem suas exceções justificadas. A documentação da norma não equivale à adequação dos 56 projetos; registrar o resultado individualmente, sem renomear pastas ou alterar instaladores indiscriminadamente.
 
+**Registro de aplicação:** [Adequação PTSA e Protocolo Universal — 56 repositórios](ADEQUACAO-56.md). Os 56 repositórios receberam auditor estático com normas fixadas; raízes consultadas, portais e README faltantes acrescentados. A reorganização recursiva e a homologação dos instaladores de cada projeto continuam em aberto; não marcar como concluídos apenas pela inclusão do auditor. Candidato de instalador OCROTA em branch isolada.
+
 ## Protocolo de cada rodada
 1. Consultar branch ativa, último commit, AGENTS.md/README, testes e mudanças concorrentes. Ler o documento numerado no [índice](INDICE-ATUALIZADO.md) e [protocolo](PROTOCOLO.md).
 2. Reproduzir uma falha/oportunidade específica e guardar baseline. Trabalhar em cópia/branch isolada quando possível; manter histórico e versões aprovadas.
