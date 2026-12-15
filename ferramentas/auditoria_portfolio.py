@@ -71,7 +71,8 @@ def head(repo, token=None):
                 "committed_at": data[0]["commit"]["committer"]["date"],
                 "url": f"https://github.com/{OWNER}/{repo}/commit/{sha}"}
     except HTTPError as exc:
-        return {"status": "empty_or_conflict" if exc.code == 409 else "http_error",
+        return {"status": ("empty_or_conflict" if exc.code == 409 else
+                           "not_found_or_restricted" if exc.code == 404 else "http_error"),
                 "http_status": exc.code}
     except (URLError, TimeoutError, ValueError, KeyError, TypeError, IndexError):
         return {"status": "unverified"}
@@ -80,7 +81,7 @@ def head(repo, token=None):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--remote", action="store_true", help="Read public default-branch heads")
-    p.add_argument("--out", type=Path, default=Path("auditoria-portifolio.json"))
+    p.add_argument("--out", type=Path, default=Path("auditoria-portfolio.json"))
     a = p.parse_args()
     rows, missing = audit_local(ROOT)
     projects = []
