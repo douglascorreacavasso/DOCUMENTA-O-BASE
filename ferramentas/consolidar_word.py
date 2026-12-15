@@ -1,6 +1,6 @@
 """Gera revisoes candidatas sem modificar os documentos oficiais."""
 import argparse
-from copy import deepcopy
+from copy import copy, deepcopy
 from hashlib import sha256
 import io
 import json
@@ -126,7 +126,7 @@ def append_existing(original, section):
         output = io.BytesIO()
         with ZipFile(output, "w") as dest:
             for item in src.infolist():
-                dest.writestr(item, data if item.filename == DOCXML else src.read(item.filename))
+                dest.writestr(copy(item), data if item.filename == DOCXML else src.read(item.filename))
         result = output.getvalue()
         with ZipFile(io.BytesIO(result)) as check:
             if check.testzip() or check.namelist() != names:
