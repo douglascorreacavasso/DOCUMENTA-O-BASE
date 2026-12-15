@@ -2,10 +2,12 @@
 
 ## Atualização documental — 14/12/2026 (posterior ao catálogo R10)
 
-**[Abrir índice atualizado dos 55 projetos e iniciativas](INDICE-ATUALIZADO.md)** — numeração preservada, documentação individual e complementos das melhorias recentes.
+**[Abrir índice atualizado dos 56 projetos e iniciativas](INDICE-ATUALIZADO.md)** — numeração preservada, documentação individual e complementos das melhorias recentes.
 
 - [54 — Arquiteto Infinity](54%20-%20Arquiteto-Infinity.md) — MVP 0.15.0.
 - [55 — CAIN Autotelic](55%20-%20CAIN---Autotelic.md) — V0.1.0, independente do CAIN Lab nº 50.
+- [56 — VOTRA](56%20-%20VOTRA.md) — protótipo de percepção espacial por câmera V0.1.0.
+- [Fila de continuidade dos 56 projetos](CONTINUIDADE-56.md) — tarefas independentes e critérios de aceitação.
 - [Atualizações técnicas dos programas](atualizacoes/2026-12-14/) — 22 complementos individuais.
 - [Catálogo Word R10](Catalogo-Projetos-2026-R10.docx) — edição histórica anterior ao nº 55.
 - [PROTOCOLO.md](PROTOCOLO.md) — norma de engenharia e continuidade.
