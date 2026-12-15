@@ -13,6 +13,7 @@
 - [Auditoria automatizada do portfólio](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions) — verificação de índice, referências e HEADs públicos (não é teste de funcionamento dos programas).
 - [Atualizações técnicas dos programas](atualizacoes/2026-12-14/) — 22 complementos individuais.
 - [Catálogo Word R10](Catalogo-Projetos-2026-R10.docx) — edição histórica anterior ao nº 55.
+- [Rodada 03 — verificações e melhorias reais dos 56 projetos](RODADA-03-56.md) — 56 árvores consultadas, quatro projetos com mudanças, CI e limites.
 - **[Adequação física dos 56 projetos — rodada 02](ADEQUACAO-FISICA-56.md)** — estado real por projeto, commits, executáveis e regressões; não confundir com auditoria.
 - [Adequação PTSA e Protocolo Universal — 56 repositórios](ADEQUACAO-56.md) — 56 commits de auditoria local, inventário de raiz, portais/README faltantes e candidato de instalador OCROTA; homologação geral pendente.
 - [PTSA — Protocolo de Teste Sequencial e Autoaperfeiçoamento v1.0](PTSA_PROTOCOLO_V1.0.md) — investigação, baseline, portões de qualidade, não regressão e evidências.
