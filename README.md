@@ -4,6 +4,8 @@
 
 **[Nova revisão dos 57 projetos](atualizacoes/2026-12-15/revisao-integral/README.md)** — 53 HEADs públicos, quatro registros privados sem divulgação de conteúdo, 1987 mensagens de commits observadas após complemento de paginação, fichas individuais ligadas ao índice.
 
+**[Consolidação Word — candidatos](atualizacoes/2026-12-15/CONSOLIDACAO-WORD.md)** — geração não destrutiva, manifesto e revisão visual obrigatória antes da publicação.
+
 **[Abrir índice atualizado dos 57 projetos e iniciativas](INDICE-ATUALIZADO.md)** — numeração preservada, documentação individual e complementos das melhorias recentes.
 
 - [57 — RIP Studio](57%20-%20RIP-Studio.md) — 0.1.1-alpha.2 observada; iniciativa independente do RIP original nº 43.

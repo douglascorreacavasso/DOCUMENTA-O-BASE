@@ -1,0 +1,32 @@
+name: Candidatos Word do portfolio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'ferramentas/consolidar_word.py'
+      - 'testes_word/**'
+      - '.github/workflows/candidatos-word.yml'
+permissions:
+  contents: read
+jobs:
+  candidatos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install python-docx==1.2.0
+      - run: python -m unittest discover -s testes_word -v
+      - run: python ferramentas/consolidar_word.py --out candidatos-word --revision "$GITHUB_SHA"
+      - name: Confirmar que o acervo original nao foi modificado
+        if: always()
+        run: git diff --exit-code -- '*.docx'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: candidatos-word-nao-homologados
+          path: candidatos-word/
+          if-no-files-found: warn
+          retention-days: 14
