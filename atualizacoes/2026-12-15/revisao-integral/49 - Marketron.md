@@ -35,7 +35,20 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 - 2026-12-14T15:53:53Z — [f8e1e66ac3](https://github.com/douglascorreacavasso/Marketron/commit/f8e1e66ac35031f236b464d4de428f9fea57e5b1): feat: roteiro com duas a seis cenas e ordenacao editavel
 - 2026-12-14T14:05:49Z — [06a862a568](https://github.com/douglascorreacavasso/Marketron/commit/06a862a5680e98cdb4756e81ffb16846f50c8a43): feat: roteiro audiovisual de tres cenas com duracao e CTA editaveis
 
-**Limite:** 25 registros dentro da janela; pode haver mais alterações anteriores.
+**Limite da coleta inicial:** 25 registros; ver complemento paginado abaixo.
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Complemento paginado — mesmo HEAD
+Janela completa para este HEAD fixado, conforme paginação retornada. Total observado: 34. Registros adicionais: 9. Não equivale a revisar todos os diffs ou executar testes.
+
+- 2026-12-14T12:47:38Z — [156e554b4b](https://github.com/douglascorreacavasso/Marketron/commit/156e554b4b51475dc99c506370959af8fe3fa591): feat: videos horizontais e verticais com duracao e movimento configuraveis
+- 2026-12-14T12:01:32Z — [412fecce2e](https://github.com/douglascorreacavasso/Marketron/commit/412fecce2e63705bdf7c7694f9427d6beac8ef84): feat: paletas personalizadas com contraste e modelos reutilizaveis
+- 2026-12-14T11:33:01Z — [235c838171](https://github.com/douglascorreacavasso/Marketron/commit/235c838171ff5567706ad77b3a6fe67179317478): feat: comparar variantes por formato sem salvar e bloquear geracao repetida
+- 2026-12-14T11:17:37Z — [bf2c11d4be](https://github.com/douglascorreacavasso/Marketron/commit/bf2c11d4be95a8bba1d16450b332263f36050822): feat: briefing de campanha e previa local sem salvar
+- 2026-12-14T06:44:44Z — [4f3847cd33](https://github.com/douglascorreacavasso/Marketron/commit/4f3847cd3306a659f68390ba96a12b14e00b4dee): feat: estilos visuais e variantes locais de anuncios com fotos e margens
+- 2026-12-14T04:45:17Z — [ea0e294c6c](https://github.com/douglascorreacavasso/Marketron/commit/ea0e294c6c1763f68f1bb22508f7757a5255d2d7): fix: evitar fila duplicada e cancelar anuncios devolvidos para ajuste
+- 2026-12-14T04:28:24Z — [a574789f6f](https://github.com/douglascorreacavasso/Marketron/commit/a574789f6f78f0b878d4b3e66e9d3268f6e6edf6): fix: aprimorar carrossel e preservar dados de marketing do VA
+- 2026-12-14T04:09:44Z — [4ac3fca561](https://github.com/douglascorreacavasso/Marketron/commit/4ac3fca56141376d8a47c0b165334ee3b26304f6): feat: sintetizar trilhas locais e informar producao audiovisual parcial
+- 2026-12-14T03:09:20Z — [e6c786aa25](https://github.com/douglascorreacavasso/Marketron/commit/e6c786aa258668f6f35a2379f8c4c2ecbe1d59cf): fix: preservar artes e videos e evitar alegacoes comerciais inventadas

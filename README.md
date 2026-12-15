@@ -2,7 +2,7 @@
 
 ## Atualização documental — 15/12/2026 (posterior ao catálogo R10)
 
-**[Nova revisão dos 57 projetos](atualizacoes/2026-12-15/revisao-integral/README.md)** — 53 HEADs públicos, quatro registros privados sem divulgação de conteúdo, complementos individuais ligados ao índice e atualizações das fichas RIP Studio, Infinity e CAIN Autotelic.
+**[Nova revisão dos 57 projetos](atualizacoes/2026-12-15/revisao-integral/README.md)** — 53 HEADs públicos, quatro registros privados sem divulgação de conteúdo, 1987 mensagens de commits observadas após complemento de paginação, fichas individuais ligadas ao índice.
 
 **[Abrir índice atualizado dos 57 projetos e iniciativas](INDICE-ATUALIZADO.md)** — numeração preservada, documentação individual e complementos das melhorias recentes.
 

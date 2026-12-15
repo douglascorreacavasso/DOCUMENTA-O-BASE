@@ -35,7 +35,18 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 - 2026-12-14T16:00:59Z — [5c2330b5bf](https://github.com/douglascorreacavasso/PREG-O/commit/5c2330b5bf9fdb8d4f1d5582fad2e0d1b09d1946): migração: preservar documentação consolidada e decisões de arquitetura
 - 2026-12-14T16:00:40Z — [37266f5f14](https://github.com/douglascorreacavasso/PREG-O/commit/37266f5f14a728f4cd8e57f452692b06ca33c5ec): migração: completar testes de integração, carteira e regressão
 
-**Limite:** 25 registros dentro da janela; pode haver mais alterações anteriores.
+**Limite da coleta inicial:** 25 registros; ver complemento paginado abaixo.
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Complemento paginado — mesmo HEAD
+Janela completa para este HEAD fixado, conforme paginação retornada. Total observado: 32. Registros adicionais: 7. Não equivale a revisar todos os diffs ou executar testes.
+
+- 2026-12-14T16:00:24Z — [8f6b46cdf8](https://github.com/douglascorreacavasso/PREG-O/commit/8f6b46cdf801bd72028abe47460eb1193f6685cc): migração: preservar bancadas de PDF, OCR, diário e revisão
+- 2026-12-14T16:00:06Z — [cb6819dcb1](https://github.com/douglascorreacavasso/PREG-O/commit/cb6819dcb16fa496188c6480df844b5b4feb4c2a): migração: preservar testes de análise, núcleo e HTTP
+- 2026-12-14T15:59:48Z — [2cefca4d2e](https://github.com/douglascorreacavasso/PREG-O/commit/2cefca4d2e7f50a310518801110edd68d8095d90): migração: interface integral, biblioteca e inicializadores
+- 2026-12-14T15:59:34Z — [b529e371ea](https://github.com/douglascorreacavasso/PREG-O/commit/b529e371ea776eea73e1575f6ef7e1a9e76d5807): migração: supervisor, serviços locais, armazenamento e painel
+- 2026-12-14T15:59:20Z — [d4ad7b4799](https://github.com/douglascorreacavasso/PREG-O/commit/d4ad7b4799060a081b7122ae57b0d119b72aa269): migração: núcleo de simulação, carteira e integração OCR
+- 2026-12-14T15:59:06Z — [2c4a504163](https://github.com/douglascorreacavasso/PREG-O/commit/2c4a50416394ab87e2e11f9f5c0734e406a663c5): migração: módulos de análise, documentos e diário v0.0.22
+- 2026-12-14T15:53:58Z — [d460f13464](https://github.com/douglascorreacavasso/PREG-O/commit/d460f134642e43d5e2e0f158c60624ed2394fc1a): Initial commit

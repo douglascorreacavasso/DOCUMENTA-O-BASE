@@ -3,6 +3,34 @@
 ## Escopo e método
 57 iniciativas do índice consultadas individualmente por histórico padrão ou metadados. 53 HEADs públicos identificados, quatro repositórios privados (04, 05, 06, 08) com conteúdo omitido nesta base pública. 727 mensagens de commits dentro da janela desde 14/12/2026 às 00h BRT; 20 históricos atingiram limite de 25, com lacunas possíveis. A coleta é um levantamento inicial, não revisão integral de todos os diffs. Foram lidos também os READMEs fixados de RIP Studio, ORFEU, ORIGAMI, XODÓ, Studio-XODÓ, MRC, PLAYER, Studio Games, Infinity e CAIN Autotelic. Não foram consultadas todas as branches, releases ou CI nesta coleta, nem executados programas. O acervo Word original permanece intacto; complementos individuais são Markdown. Não publicar dados privados.
 
+## Complemento de paginação
+As 20 amostras limitadas a 25 foram ampliadas até a última página retornada para os mesmos HEADs fixados. Foram acrescentados 1260 registros, elevando o total de mensagens observadas de 727 para **1987**. A tabela original abaixo registra a coleta inicial; a tabela complementar registra as contagens finais dos 20 projetos. A janela é a mesma, desde 14/12/2026 às 00h BRT até o respectivo snapshot anterior, não até o HEAD atual. Nenhum commit foi confundido com teste funcional.
+
+| Nº | Registros finais | Adicionais |
+|---:|---:|---:|
+| 7 | 80 | 55 |
+| 10 | 42 | 17 |
+| 11 | 149 | 124 |
+| 12 | 77 | 52 |
+| 18 | 44 | 19 |
+| 28 | 45 | 20 |
+| 29 | 59 | 34 |
+| 30 | 64 | 39 |
+| 33 | 27 | 2 |
+| 35 | 29 | 4 |
+| 37 | 61 | 36 |
+| 39 | 42 | 17 |
+| 40 | 26 | 1 |
+| 47 | 66 | 41 |
+| 49 | 34 | 9 |
+| 50 | 77 | 52 |
+| 52 | 390 | 365 |
+| 53 | 32 | 7 |
+| 54 | 281 | 256 |
+| 55 | 135 | 110 |
+
+[CI da revisão anterior aprovada](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions/runs/49600125785) para seu próprio commit. 
+
 ## Mudanças de destaque
 | Nº | Programa | Revisão observada |
 |---:|---|---|
@@ -85,6 +113,6 @@
 | 57 | [RIP-STUDIO-Planejamento-da-arquitetura-unificada](57%20-%20RIP-STUDIO-Planejamento-da-arquitetura-unificada.md) | 3 | janela retornada |
 
 ## Critérios e pendências
-- Próxima rodada: completar históricos truncados, conferir diffs e CI por funcionalidade, preservar versões aprovadas, validar capturas e instalação.
+- Próxima rodada: conferir diffs e CI por funcionalidade, preservar versões aprovadas, validar capturas e instalação. Paginação dos 20 históricos concluída para os snapshots fixados.
 - Atualizar Word individual de cada projeto com revisões verificadas; preparar Word 54–57 e catálogo mestre. Não tratar complementos como Word atualizado.
 - [Índice central](../../../INDICE-ATUALIZADO.md) · [Protocolo](../../../PROTOCOLO.md) · [PTSA](../../../PTSA_PROTOCOLO_V1.0.md).

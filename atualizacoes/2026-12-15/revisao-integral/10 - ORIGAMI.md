@@ -35,7 +35,7 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 - 2026-12-14T12:01:01Z — [b8de6daede](https://github.com/douglascorreacavasso/ORIGAMI/commit/b8de6daede33251505417d1ad7fed65351b84dd6): fix(origami): compensar deformacao da inflacao por eixo
 - 2026-12-14T11:33:42Z — [142a857c56](https://github.com/douglascorreacavasso/ORIGAMI/commit/142a857c562f6a3dc2db3e63c31067e10bafa29a): fix(origami): reduzir estiramento na inflacao sem romper costuras
 
-**Limite:** 25 registros dentro da janela; pode haver mais alterações anteriores.
+**Limite da coleta inicial:** 25 registros; ver complemento paginado abaixo.
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
@@ -48,3 +48,24 @@ Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens
 - Máscaras V1: histórico recente registra auditoria de seis modelos anteriores em três ângulos, eliminação não destrutiva de vértices órfãos e diagnóstico exportável. Não confundir projeções vetoriais com captura da interface.
 - Física e Dobras: manter separadas simulação e validação mecânica; aproximações e interpenetrações em modelos complexos ainda declaradas.
 - Fontes: [manual da mesa](https://github.com/douglascorreacavasso/ORIGAMI/blob/63096edb30e43e60496b150934fbd2d997904057/documentos/mesa_mimetismo.md), [changelog](https://github.com/douglascorreacavasso/ORIGAMI/blob/63096edb30e43e60496b150934fbd2d997904057/CHANGELOG.md).
+
+## Complemento paginado — mesmo HEAD
+Janela completa para este HEAD fixado, conforme paginação retornada. Total observado: 42. Registros adicionais: 17. Não equivale a revisar todos os diffs ou executar testes.
+
+- 2026-12-14T11:17:37Z — [967e530886](https://github.com/douglascorreacavasso/ORIGAMI/commit/967e5308864106f7f47eb953338cf14d4abfa882): fix(origami): preservar alturas e folga da pilha na inflacao
+- 2026-12-14T06:44:09Z — [61644ab78e](https://github.com/douglascorreacavasso/ORIGAMI/commit/61644ab78e1074398fe23a59a0b68f364d93a735): fix(origami): auditar malhas densas com orcamento de pares
+- 2026-12-14T04:45:38Z — [e97633c760](https://github.com/douglascorreacavasso/ORIGAMI/commit/e97633c76002aea22e742f1170b546fd4119da45): fix(origami): avaliar colisoes entre amostras e preservar candidatos validos
+- 2026-12-14T04:30:33Z — [7303e84660](https://github.com/douglascorreacavasso/ORIGAMI/commit/7303e846607c9542cf156462ad9027ecc7e3a6df): test(colisoes): conservar resultado de 225 quadros e malha dispersa
+- 2026-12-14T04:30:25Z — [23cb2942e9](https://github.com/douglascorreacavasso/ORIGAMI/commit/23cb2942e9d764ac46503f459fe10ede8d0d0d14): perf(colisoes): reduzir pares de placas por varredura espacial sem mudar critério
+- 2026-12-14T04:21:59Z — [6c3f61a3af](https://github.com/douglascorreacavasso/ORIGAMI/commit/6c3f61a3af31940b2b0eaea829048c40a2c77ae8): test(colapso): verificar repetição exata de quadros e limite de memória
+- 2026-12-14T04:21:50Z — [21062a1851](https://github.com/douglascorreacavasso/ORIGAMI/commit/21062a185176df834009e48dda3c353c049e46d5): perf(colapso): memorizar refino angular exato e ângulos materiais sem mudar geometria
+- 2026-12-14T04:11:38Z — [4bcf37dc43](https://github.com/douglascorreacavasso/ORIGAMI/commit/4bcf37dc432ecdb39124c816756a2fb2d34ae6c2): test(vincos): verificar colisões entre faixas em 63 quadros
+- 2026-12-14T04:11:36Z — [d5641db212](https://github.com/douglascorreacavasso/ORIGAMI/commit/d5641db2121d94883a53ffb98362b37321cd5947): fix(vincos): impedir interseção entre faixas visuais de costuras distintas
+- 2026-12-14T04:10:05Z — [e9f2e00fa3](https://github.com/douglascorreacavasso/ORIGAMI/commit/e9f2e00fa32279a47fd0bc87632ec1219c6acb9b): fix(origami): detectar cruzamento interior entre triangulos
+- 2026-12-14T04:09:04Z — [21fb74208f](https://github.com/douglascorreacavasso/ORIGAMI/commit/21fb74208f9b2150299a8704cdc83c31b5a83787): fix(dobra): registrar cruzamentos oblíquos antes e depois da acomodação
+- 2026-12-14T03:10:38Z — [06e2f5124a](https://github.com/douglascorreacavasso/ORIGAMI/commit/06e2f5124aaef120f0172c2ed99006f46077b308): fix(dobra): auditar folga original sem ocultar sobreposição pela acomodação
+- 2026-12-14T03:09:18Z — [c15e4ed9bb](https://github.com/douglascorreacavasso/ORIGAMI/commit/c15e4ed9bba992c7bac5ca0c75e02084f2f50316): fix(origami): detectar sobreposicao coplanar nas juncoes curvas
+- 2026-12-14T03:09:02Z — [76e24111c0](https://github.com/douglascorreacavasso/ORIGAMI/commit/76e24111c0e6977fdbd78b43c61d5e7c7511da00): test(costuras): cobrir junções T e preservar geometria de 63 quadros
+- 2026-12-14T03:08:54Z — [9163882432](https://github.com/douglascorreacavasso/ORIGAMI/commit/9163882432c51f28895670cdf08558b5184e80d6): fix(costuras): reconhecer vincos subdivididos e medir frestas por segmentos materiais
+- 2026-12-14T03:04:53Z — [97c988c11a](https://github.com/douglascorreacavasso/ORIGAMI/commit/97c988c11aea7a55e5b46b8ad2e1ec98fac9d991): test(bases): exigir aprovacao dimensional nos 505 quadros
+- 2026-12-14T03:04:50Z — [eaf15bc8b4](https://github.com/douglascorreacavasso/ORIGAMI/commit/eaf15bc8b4b4e935862af088f36744d4ad052491): fix(colapso): atingir tolerancia dimensional nas bases com refino angular adaptativo

@@ -35,7 +35,267 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 - 2026-12-15T05:12:19Z — [cec66e6d20](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/cec66e6d20936741b88463c9e10a8b6eabae7b96): Unifica validação das respostas de diagnóstico e execução; rejeita mídia explícita sem texto
 - 2026-12-15T05:11:44Z — [212dbeaf39](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/212dbeaf39e5c44845576fc549df3f34db488046): Integra evidências persistentes e bloqueio durável de incompatibilidade confirmada, com reteste explícito
 
-**Limite:** 25 registros dentro da janela; pode haver mais alterações anteriores.
+**Limite da coleta inicial:** 25 registros; ver complemento paginado abaixo.
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Complemento paginado — mesmo HEAD
+Janela completa para este HEAD fixado, conforme paginação retornada. Total observado: 281. Registros adicionais: 256. Não equivale a revisar todos os diffs ou executar testes.
+
+- 2026-12-15T05:11:23Z — [36d3643e85](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/36d3643e85f35854e658932849888778d7ae045e): v0.23: memória local de compatibilidade com escopo por servidor/credencial e validade de evidências positivas
+- 2026-12-15T04:43:58Z — [766ec72a3f](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/766ec72a3ffd9cfb06071fa00038d4eb379560e6): Publica instalador Windows validado 0.22.0
+- 2026-12-15T04:40:02Z — [7021b2d80c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/7021b2d80c5dcfa149a64c3df53602325670438c): Mostra modelos excluídos no painel e remove seleção incompatível ao marcar todos
+- 2026-12-15T04:39:40Z — [6246c8af7e](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/6246c8af7ed69a59ae30e03ca12902bc011a7aa6): Fecha v0.22: VERSION
+- 2026-12-15T04:39:37Z — [a689bca4cb](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a689bca4cba83dc748a3b1700fff5a2ecec5ad67): Fecha v0.22: CHANGELOG.md
+- 2026-12-15T04:39:35Z — [3b31658a73](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/3b31658a73f8062b1b95d1108c163d055d4dd2dc): Fecha v0.22: README.md
+- 2026-12-15T04:39:32Z — [555d6b1c0b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/555d6b1c0b1fbc2d3fbb7300154cd44be00e3328): Fecha v0.22: tests/test\_model\_capabilities.py
+- 2026-12-15T04:39:30Z — [8b0c9b5442](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/8b0c9b5442e3a8be5a82bb216567469b473e9640): Fecha v0.22: tests/test\_scheduler.py
+- 2026-12-15T04:39:27Z — [4f86358b69](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/4f86358b69eba67be638fc2ff302a07859511e4c): Fecha v0.22: tests/test\_local\_catalog.py
+- 2026-12-15T04:39:00Z — [366a21e1ea](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/366a21e1ea0c1d5e6a60f33a451c25a999d23426): Protege também início em lote; prioriza metadados locais de modelos selecionados
+- 2026-12-15T04:38:39Z — [37fff210d1](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/37fff210d11c8bfef251ab90e369dfa4b03b4bb7): Simulações: seleção de todos, imagem/áudio/embeddings, preferência inválida, metadados e orçamento
+- 2026-12-15T04:38:22Z — [fcd73a1842](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/fcd73a1842ef88ac7fe85659339b4825b71356e5): v0.22: seleção textual segura e classificação visível — tests/test\_engine.py
+- 2026-12-15T04:38:19Z — [aab70c556f](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/aab70c556f9d876ef8c2621578867ac7bd36250b): v0.22: seleção textual segura e classificação visível — ui/index.html
+- 2026-12-15T04:38:17Z — [bb4794faad](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/bb4794faade14b42936a302ad3eb6c47e385b484): v0.22: seleção textual segura e classificação visível — ui/app.js
+- 2026-12-15T04:37:48Z — [a4ce865a27](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a4ce865a2774b2b2450f2b489c639e977b4ee5ee): v0.22: filtro obrigatório de modalidade no catálogo, candidatos, preflight e chamadas
+- 2026-12-15T04:37:03Z — [18bd1b3fdb](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/18bd1b3fdb11e6185e422de8605342fa7f4065d7): Classificador conservador de modalidades: texto, visão, geração de mídia e desconhecido
+- 2026-12-15T04:20:09Z — [c760cc4abe](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/c760cc4abe96822e490a0c3bf088fbd40d66d8af): Documenta e fecha v0.21: VERSION
+- 2026-12-15T04:20:06Z — [bccfbd7e96](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/bccfbd7e9649ce7f89fc58ac8f7e954e5d247613): Documenta e fecha v0.21: docs/arquitetura.md
+- 2026-12-15T04:20:03Z — [0a616728a1](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0a616728a1893a9636798ac7e07f56d32bf4ac83): Documenta e fecha v0.21: CHANGELOG.md
+- 2026-12-15T04:20:00Z — [ee34e84d5c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ee34e84d5cad33fe1f5c6dcf4638228b510279de): Documenta e fecha v0.21: README.md
+- 2026-12-15T04:19:56Z — [c6d2f63126](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/c6d2f63126841ffb1bea2da727d43ee42a29c469): feat: integrate preflight and call-boundary pause with concurrent project scheduler
+- 2026-12-15T04:19:36Z — [84beff40a1](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/84beff40a188c51e9ce5d94537a17d56aca5b52e): Testes de escala com 50 projetos, justiça, prioridade, pausa e persistência
+- 2026-12-15T04:19:15Z — [e1e2cb756f](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e1e2cb756fdb05c9b50bac7ba4ecfab9f6f36850): Central de projetos pesquisável, seleção em lote e prioridade dinâmica
+- 2026-12-15T04:18:55Z — [1ef5cdb7fe](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/1ef5cdb7fe9634022458463514ce71fb79698b52): v0.21: central de fila — ui/style.css
+- 2026-12-15T04:18:53Z — [c10f6c235c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/c10f6c235ce9d74e4ce637ab42563e60cfee53cf): v0.21: central de fila — ui/index.html
+- 2026-12-15T04:18:50Z — [e82e82f7e8](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e82e82f7e8017cee46b05aa2ac30e07dbadd32c4): v0.21: central de fila — app.py
+- 2026-12-15T04:18:30Z — [e0c99a7952](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e0c99a795266801cf7373d2d74f494838a36dcfd): v0.21: escalonador por tentativa, prioridades com envelhecimento e controle em lote
+- 2026-12-15T04:16:09Z — [75f964cea9](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/75f964cea98f137fa5ce7783c44b44bf57b833ad): Publica instalador Windows validado 0.20.0
+- 2026-12-15T04:12:51Z — [dfde370dfd](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/dfde370dfde76c4d0f7b1a0069a79db39a5aba5b): feat: integrate reliable local discovery and searchable multi-select remote catalogs
+- 2026-12-15T04:10:12Z — [add94cf2fa](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/add94cf2fa73e0f16c80fbda714be699e985ee77): Publica instalador Windows validado 0.19.0
+- 2026-12-15T04:07:20Z — [0c4afe98a1](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0c4afe98a1b953a684a873d23a3e460a4ff82725): Fecha v0.19: VERSION
+- 2026-12-15T04:07:17Z — [878fa30ff9](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/878fa30ff935f9e5d8e3c20439b30162a2e83b1d): Fecha v0.19: docs/arquitetura.md
+- 2026-12-15T04:07:14Z — [9c2f659d26](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/9c2f659d260369cb857583f85e11917a0907bdfe): Fecha v0.19: CHANGELOG.md
+- 2026-12-15T04:07:12Z — [c995cbb021](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/c995cbb0217de1d7a156dfde9b89060c211432f8): Fecha v0.19: README.md
+- 2026-12-15T04:07:09Z — [3cdda06416](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/3cdda06416745cc02124abb14ca888b84d083c3b): Fecha v0.19: ui/app.js
+- 2026-12-15T04:06:45Z — [f9b41d5ed5](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/f9b41d5ed5144903dcbd0e2bce05883f8631a0b3): Testa concorrência real entre especialistas, exclusão por provedor, orçamento, privacidade e ZIP
+- 2026-12-15T04:06:23Z — [4ebe2e1637](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/4ebe2e16377da5191387e2e8c273378c9b70ed11): v0.19: servidores hospedados e controle de paralelismo — ui/app.js
+- 2026-12-15T04:06:20Z — [73d7fb79be](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/73d7fb79be70a8ff0c378a3e45a59a9f07d89e5b): v0.19: servidores hospedados e controle de paralelismo — ui/index.html
+- 2026-12-15T04:06:17Z — [ab6055f85b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ab6055f85b295a68bcd22847e4fee02bc8ec020c): v0.19: servidores hospedados e controle de paralelismo — app.py
+- 2026-12-15T04:06:04Z — [aaf470c454](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/aaf470c45454cd4b2025a3850d0e38da9d82aa9f): v0.19: pool de inferência hospedada e especialistas paralelos com exclusão por provedor
+- 2026-12-15T02:34:13Z — [6a5a429a00](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/6a5a429a0096184a1ae2e7a1c34b8b411ad1bf05): Publica instalador Windows validado 0.18.0
+- 2026-12-15T02:27:16Z — [d61bf81399](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/d61bf8139957d51a661efcdd310eb7ce6d75a5a5): Completa v0.18: VERSION
+- 2026-12-15T02:27:14Z — [8a0e84619c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/8a0e84619ca8b17c89ba5ef27b5583ba53f81ccf): Completa v0.18: CHANGELOG.md
+- 2026-12-15T02:27:11Z — [80d19ef0a0](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/80d19ef0a02a68181159e182283511efac171ec9): Completa v0.18: README.md
+- 2026-12-15T02:27:09Z — [f6b8d1a024](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/f6b8d1a0241efd7054b6596a115e2188f312d982): Completa v0.18: ui/app.js
+- 2026-12-15T02:27:06Z — [53fa8861ec](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/53fa8861ec408816c6a4829abe84e038a9968c87): Completa v0.18: deliveries.py
+- 2026-12-15T02:27:03Z — [0d7399a3f9](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0d7399a3f93ced15e4fa2daaded4ec52b35e970e): Completa v0.18: engine.py
+- 2026-12-15T02:26:37Z — [65c81c6c7a](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/65c81c6c7adc55433be363238e917b49d6a8f5e1): Testa edição durante execução, histórico, reabertura, quase duplicatas e HTTP 400
+- 2026-12-15T02:26:21Z — [a95da55d58](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a95da55d588340ab7c8efaaca5a58a0c48929dfd): v0.18: editor de objetivo no espaço de trabalho — ui/style.css
+- 2026-12-15T02:26:18Z — [79edb86cdb](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/79edb86cdb8c37fbb2db01260f63629b2c9f47db): v0.18: editor de objetivo no espaço de trabalho — ui/app.js
+- 2026-12-15T02:26:15Z — [e1dec8ca92](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e1dec8ca9284d36d1dff45ff5bec88e1dff1a315): v0.18: editor de objetivo no espaço de trabalho — ui/index.html
+- 2026-12-15T02:26:12Z — [f5457357eb](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/f5457357eb70d05b6fcc9052dffa2fad11747cbf): v0.18: editor de objetivo no espaço de trabalho — app.py
+- 2026-12-15T02:25:59Z — [f53b8133e7](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/f53b8133e7d6b25bce66780ae5b932ac5d6c26e3): v0.18: edição versionada do objetivo, rejeição de quase duplicatas e espera por HTTP 400
+- 2026-12-15T02:23:52Z — [a82368d3e7](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a82368d3e76394c2f0d8dd0d7e7a5540a3ae7b4a): Fecha v0.17: VERSION
+- 2026-12-15T02:23:49Z — [fd52308333](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/fd52308333668b5bb19030b78e6c94d3a51e70af): Fecha v0.17: docs/arquitetura.md
+- 2026-12-15T02:23:47Z — [a107e8078c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a107e8078cfe18f289758d218f013e29376ffc44): Fecha v0.17: CHANGELOG.md
+- 2026-12-15T02:23:44Z — [02c2417137](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/02c241713747560c8b00379877dc35bcf369d6b3): Fecha v0.17: README.md
+- 2026-12-15T02:23:25Z — [cbcbc1a97c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/cbcbc1a97c51d2bd8dd5051a88917ac9b7def79c): Teste de persistência de credenciais reais DPAPI entre instalação e atualização — packaging/smoke.ps1
+- 2026-12-15T02:23:22Z — [4fcf19ea56](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/4fcf19ea56057311ab891142ad45144c6d5e40a3): Teste de persistência de credenciais reais DPAPI entre instalação e atualização — app.py
+- 2026-12-15T02:23:11Z — [30ffaeefff](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/30ffaeefff9c985d4cf4ff52844c11fc307a1516): Testa persistência, alteração seletiva, falha do cofre e DPAPI real Windows
+- 2026-12-15T02:22:56Z — [e1f8ac34e9](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e1f8ac34e92a71123fd9a794928b4e04336855ff): v0.17: informa chaves protegidas, preservação e remoção explícita — ui/app.js
+- 2026-12-15T02:22:53Z — [09525336ff](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/09525336ff75c6b1537cb01858c4b02b8c21bee5): v0.17: informa chaves protegidas, preservação e remoção explícita — ui/index.html
+- 2026-12-15T02:22:40Z — [8026054e84](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/8026054e846487e6c34a5c86e66ce1f4ba0d9715): v0.17: persiste credenciais criptografadas e modelos por padrão; preserva chaves vazias e configurações anteriores
+- 2026-12-15T02:22:10Z — [dc2793ba27](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/dc2793ba272b66d79b600505dff448309c969567): v0.17: cofre DPAPI protegido pelo usuário Windows
+- 2026-12-15T02:20:03Z — [e528b5cfcd](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e528b5cfcd712824506f273752b0405e0105856e): Fecha v0.16: VERSION
+- 2026-12-15T02:20:01Z — [7b71e142b7](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/7b71e142b76d187c15f04daa3f3f05011da0c9c5): Fecha v0.16: docs/arquitetura.md
+- 2026-12-15T02:19:58Z — [bf47076d50](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/bf47076d507fc2fdfdbf48161c14a9f5e5f2c013): Fecha v0.16: CHANGELOG.md
+- 2026-12-15T02:19:56Z — [e258daf678](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e258daf678056821439c54131c61990d5ea9fef8): Fecha v0.16: README.md
+- 2026-12-15T02:19:32Z — [b7b4d9c1c5](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/b7b4d9c1c5e61eb14af80d32156b57ab9bee4846): Testa gateways, rotas gratuitas, rotação, privacidade e migração de preferências
+- 2026-12-15T02:19:16Z — [e564e61f4b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e564e61f4b670b05ed5c7a7f3aea12a7b8cabc58): Interface de modo gratuito e diagnóstico de credenciais: ui/app.js
+- 2026-12-15T02:19:13Z — [e59c2b5fb2](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e59c2b5fb2bcec051e8e26c61819729a5ac9909e): Interface de modo gratuito e diagnóstico de credenciais: ui/index.html
+- 2026-12-15T02:19:11Z — [3d1d460b09](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/3d1d460b0919f56e7e674fc0da3c2364d164aeba): Interface de modo gratuito e diagnóstico de credenciais: app.py
+- 2026-12-15T02:19:02Z — [8027fb4a70](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/8027fb4a70bdabfe40a90cd4006ddf90c59b2564): Modo conservador sem rotas pagas e suspensão de credenciais inválidas
+- 2026-12-15T02:18:30Z — [16847b724e](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/16847b724e6358a42e79fe7aa4640facd2c5bff9): v0.16: ui/style.css — configuração dos novos gateways
+- 2026-12-15T02:18:28Z — [928b798cee](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/928b798ceefe4d391e451551adc1ced809df4f69): v0.16: app.py — configuração dos novos gateways
+- 2026-12-15T02:18:25Z — [c17671df31](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/c17671df311f90622ee697077ef1d6dce9355202): v0.16: ui/app.js — configuração dos novos gateways
+- 2026-12-15T02:18:22Z — [6b901107ec](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/6b901107ecdeb6807621706bb0ac8009768451d8): v0.16: ui/index.html — configuração dos novos gateways
+- 2026-12-15T02:18:10Z — [ab27a6ec83](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ab27a6ec83dad6219a186cc0c503cdd504e1de89): v0.16: cinco gateways oficiais, catálogo, fallback rotativo e OpenRouter gratuito restrito
+- 2026-12-15T02:07:58Z — [d076bf4649](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/d076bf46498694fd1afe22b1fab648f6562e912d): Publica instalador Windows validado 0.15.0
+- 2026-12-15T02:05:07Z — [9dc3bce000](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/9dc3bce000c08d1f4850c2a8ea82ca5b8998c537): feat: remember model selections without credentials and invalidate stale local catalog
+- 2026-12-15T02:04:13Z — [4c67de770c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/4c67de770c7dec2d61fab0b09d401d196a40b4a2): Fecha v0.14: VERSION
+- 2026-12-15T02:04:11Z — [8c6e431ee0](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/8c6e431ee038fc8e34a56af7e71a1245e5e72ba9): Fecha v0.14: CHANGELOG.md
+- 2026-12-15T02:04:08Z — [739e5e6467](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/739e5e64670c3fb0da3e64aec2e8cd78e3747002): Fecha v0.14: README.md
+- 2026-12-15T02:03:49Z — [23eb54319e](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/23eb54319e8e854c974944440e44b739bf8de8de): Reproduz 8/50 ciclos e falha no ciclo 9; valida relatório e ZIP parcial
+- 2026-12-15T02:03:18Z — [549730e272](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/549730e272451ab1df7c6086794daedce8b9683e): Reproduz ciclo 9: JSON inválido, recuperação restrita ao revisor e limite de chamadas
+- 2026-12-15T02:03:02Z — [e6779e9d43](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e6779e9d43430199b30bce31fbe30a05dcba426a): v0.14: exportação visível e cópia de diagnóstico — ui/app.js
+- 2026-12-15T02:02:59Z — [c19277232d](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/c19277232d35650e69bc4beb8995dfb566215f2d): v0.14: exportação visível e cópia de diagnóstico — ui/index.html
+- 2026-12-15T02:02:56Z — [23a0e5d5e4](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/23a0e5d5e4f101afa3bed8820e543cc118a25d18): v0.14: exportação visível e cópia de diagnóstico — app.py
+- 2026-12-15T02:02:40Z — [0ca3bcfd39](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0ca3bcfd39c37b8f2a6552727d3ecdf46a639a8a): v0.14: valida parecer antes de aceitar resposta, fallback e retentativa limitada
+- 2026-12-15T00:52:15Z — [0749cb612b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0749cb612b77880573b7248ecb854c0c9da8df60): Publica instalador Windows validado 0.13.0
+- 2026-12-15T00:50:00Z — [6633a8eaac](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/6633a8eaac0798fdb8fea6a8425e041f0c335000): Estabilidade local e documentação: VERSION
+- 2026-12-15T00:49:53Z — [e17bc635cc](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e17bc635cc78d107eff07cd17f4a0494301c33fa): Estabilidade local e documentação: docs/arquitetura.md
+- 2026-12-15T00:49:51Z — [0b232b2220](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0b232b22205b24fb098b26aca96a7880a589cfb5): Estabilidade local e documentação: CHANGELOG.md
+- 2026-12-15T00:49:48Z — [aa762ef1c1](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/aa762ef1c1e0b4ce89c222f69177bb17e0dbaa05): Estabilidade local e documentação: README.md
+- 2026-12-15T00:49:45Z — [74104f8387](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/74104f8387d7395fe5f1cb7ba4f26b9de1e9420b): Estabilidade local e documentação: ui/index.html
+- 2026-12-15T00:48:54Z — [43d903046a](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/43d903046a6b3af9042cee2b94832984ae9dbba2): Regressões de envelopes malformados, fallback local, timeout e retenção
+- 2026-12-15T00:48:41Z — [43b09fd821](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/43b09fd821daa7d1dd7b01ec7a157a39ee97dc4b): Testes de exclusão entre processos, liberação e prazo da trava Ollama
+- 2026-12-15T00:47:50Z — [7c6b0ee9b7](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/7c6b0ee9b7431dc1040c7aa35443367b06952ca7): v0.13: valida envelopes dos motores, serializa Ollama e evita duplicar chamadas após timeout
+- 2026-12-15T00:47:24Z — [a5ca341168](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a5ca3411689dbd92990ef0795d5db6b4077048a9): Adiciona trava cooperativa local de geração Ollama entre BIM e Infinity
+- 2026-12-14T20:46:42Z — [a535b8c187](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a535b8c1876dd5cde57178357ebe7b145acc1466): Publica instalador Windows validado 0.12.0
+- 2026-12-14T20:44:31Z — [2f2c867319](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/2f2c867319b447dc1f5d6dbb39bc1bda7a17b8a1): Documenta v0.12: VERSION
+- 2026-12-14T20:44:28Z — [7f00fc06d2](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/7f00fc06d2e184a126aeaaeed144621715bd6dd3): Documenta v0.12: docs/arquitetura.md
+- 2026-12-14T20:44:26Z — [7873518756](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/787351875618f572d420f01f8fd78b314daed398): Documenta v0.12: CHANGELOG.md
+- 2026-12-14T20:44:23Z — [1109d81d46](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/1109d81d46423e2d0202f6322bbcf7868b883c39): Documenta v0.12: README.md
+- 2026-12-14T20:44:06Z — [7bf939c2df](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/7bf939c2df301df6bf3fcb4251f83b267fe35dc8): Classifica interrupções de saída e valida Retry-After
+- 2026-12-14T20:43:57Z — [61c660d7f5](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/61c660d7f5110dfaf81e27ea1ed98b3f3173e438): Testa pools, Claude, renovação por contexto e respeito às cotas
+- 2026-12-14T20:43:37Z — [2c9433e800](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/2c9433e800cbcc71b70a93e05e5e35e139b9d21e): v0.12: ui/app.js — múltiplos modelos e Claude
+- 2026-12-14T20:43:33Z — [842931cf76](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/842931cf765998a8a52488ea61bb1ba41969b88d): v0.12: ui/index.html — múltiplos modelos e Claude
+- 2026-12-14T20:43:30Z — [1a708049b1](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/1a708049b10fd5b11172023bd366d4ffccbd7526): v0.12: app.py — múltiplos modelos e Claude
+- 2026-12-14T20:43:10Z — [82dbf5bcf6](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/82dbf5bcf650321b742a228e2a3bdfc46f1e852e): v0.12: Claude API, pools de modelos remotos e continuidade por tipo de limite
+- 2026-12-14T20:23:26Z — [58dbc7714b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/58dbc7714b4482be56d10bdb74cc96dee4500807): Publica instalador Windows validado 0.11.0
+- 2026-12-14T20:21:07Z — [2ea387db83](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/2ea387db8390d7ef5d7c900707d7df40fd2d8511): Corrige teste de preferência para localizar agente pelo papel, não ordem SQLite
+- 2026-12-14T20:20:48Z — [74b531bd48](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/74b531bd481f420c5e69406f38a962377ba0753b): Documenta e fecha v0.11: VERSION
+- 2026-12-14T20:20:46Z — [06f22c5e36](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/06f22c5e369e12be64187dad1c6fa751cebc2aa2): Documenta e fecha v0.11: docs/arquitetura.md
+- 2026-12-14T20:20:43Z — [3c63fd7c51](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/3c63fd7c51e534e02245fc9e1f493076ea4ff834): Documenta e fecha v0.11: CHANGELOG.md
+- 2026-12-14T20:20:41Z — [b4b8904d5c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/b4b8904d5c20f64e15ac2c258e461afbdbb65291): Documenta e fecha v0.11: README.md
+- 2026-12-14T20:20:38Z — [c61986c117](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/c61986c117a12adfd65968aeddde7879a68bd7e8): Documenta e fecha v0.11: tests/test\_engine.py
+- 2026-12-14T20:20:35Z — [0610c78407](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0610c78407e187dfd5374ceb35ba40a4aefee427): Documenta e fecha v0.11: engine.py
+- 2026-12-14T20:20:01Z — [7446b78f6a](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/7446b78f6ac313754066bbed3c61b38ef04c2a13): Completa v0.11: tests/test\_engine.py
+- 2026-12-14T20:19:59Z — [629e4f6bd0](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/629e4f6bd0ee28f1c84d204b21734f3cc9e860ab): Completa v0.11: ui/app.js
+- 2026-12-14T20:19:56Z — [159d831ed7](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/159d831ed709ae74b14c44ab53d5d21a7c4dcf73): Completa v0.11: deliveries.py
+- 2026-12-14T20:19:53Z — [ef88d5139c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ef88d5139c0d75c0d4b42afafc8e0c2ff9ba4609): Completa v0.11: ui/app.js
+- 2026-12-14T20:19:50Z — [c7aec87cb4](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/c7aec87cb42a87f22adb85ff33f4fcba663db8e6): Completa v0.11: app.py
+- 2026-12-14T20:19:34Z — [ea260f50dd](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ea260f50dd9a3c7db59781093bb0851c32deeb8c): Persiste posições do grafo por projeto e inclui relatório do revisor na auditoria
+- 2026-12-14T20:19:13Z — [865b24f3e6](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/865b24f3e61ea7b248b08843200fc9cacc2738ef): Testes de feedback, revisão com teto, multimodalidade e preferência de modelos
+- 2026-12-14T20:18:36Z — [162c7dcc80](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/162c7dcc8042d2ecacc6079a187c12643d485a09): v0.11: rede animada por mensagens reais, posições arrastáveis, chat e resultado
+- 2026-12-14T20:17:53Z — [f0b1709fce](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/f0b1709fceb2dfe87b1669728c7bd91b8e849d23): v0.11: ui/style.css — rede, orientação e entrega separada
+- 2026-12-14T20:17:51Z — [cd7f34c416](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/cd7f34c416625255d61ec0f7ed7ef52ca627a422): v0.11: ui/index.html — rede, orientação e entrega separada
+- 2026-12-14T20:17:48Z — [0ce93d5e98](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0ce93d5e9840c61ff66013d842b4e10756246830): v0.11: app.py — rede, orientação e entrega separada
+- 2026-12-14T20:17:25Z — [4b8fb460b8](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/4b8fb460b8280a98053ddb2c160262a7a1d4483a): Preferência manual opcional de modelo por agente, sem quebrar fallback ou privacidade
+- 2026-12-14T20:16:58Z — [0790183428](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0790183428cfce4863b2e93dce7ef42000f04177): Revisão por objetivo com teto explícito e resposta separada do revisor
+- 2026-12-14T20:16:05Z — [7bcacab71d](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/7bcacab71d892d602d37537beaa87c7aa4ec8e3c): Envia anexos reais aos especialistas multimodais com consentimento e auditoria
+- 2026-12-14T20:15:23Z — [d9b8f72d47](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/d9b8f72d47aa12cc99df5489c6cc751499becb4b): v0.11: chat persistente do usuário, anexos locais e relatório separado
+- 2026-12-14T20:14:45Z — [ec9e7dd8d5](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ec9e7dd8d5bc4e0b22db02eec5cc58a2122f6656): Publica instalador Windows validado 0.10.0
+- 2026-12-14T20:12:49Z — [905a951feb](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/905a951feb89cf345b32bc311387e44ee2c1aa56): Documenta v0.10: VERSION
+- 2026-12-14T20:12:46Z — [1274bb4219](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/1274bb421992f5f7586636dcfdb86b3b2749f63b): Documenta v0.10: docs/arquitetura.md
+- 2026-12-14T20:12:43Z — [0a153ceca5](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0a153ceca5c0809519527f5e48fd0b71e728d993): Documenta v0.10: CHANGELOG.md
+- 2026-12-14T20:12:41Z — [d83a472448](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/d83a472448c053576559b0cb0b18e9f8fc9bed34): Documenta v0.10: README.md
+- 2026-12-14T20:12:19Z — [9cf86ecafa](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/9cf86ecafa984ba2484ece87e1a13c4b879c3faf): Completa diagnóstico sequencial: ui/app.js
+- 2026-12-14T20:12:16Z — [87716c7980](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/87716c79800c55a5a25a8b9abb8ac5036a7073a2): Completa diagnóstico sequencial: ui/index.html
+- 2026-12-14T20:12:14Z — [ac8db76677](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ac8db76677c7bab32e60cb2b7153922be53fc9bf): Completa diagnóstico sequencial: engine.py
+- 2026-12-14T20:11:43Z — [b44f514a79](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/b44f514a79e11d78501f0669e0ed512f1a8b85b8): Testa perfis, diagnóstico, seleção automática e atividade por agente
+- 2026-12-14T20:11:22Z — [d5c4bb612d](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/d5c4bb612d456debfe3acff77afd626bacbb1adc): v0.10: cartões vivos de agentes, cópia estável e seleção guiada de modelos
+- 2026-12-14T20:10:46Z — [243e97c0e2](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/243e97c0e2fc524bd483c66e4aae3e209c086f44): v0.10: ui/style.css — painel de operações e diagnósticos
+- 2026-12-14T20:10:43Z — [de494da87e](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/de494da87ebb2bfa4fe3f0f7da7a32b4ceee53f9): v0.10: ui/index.html — painel de operações e diagnósticos
+- 2026-12-14T20:10:40Z — [a82f156c0d](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a82f156c0d41113fdb278ae9086e6b3c5433518d): v0.10: app.py — painel de operações e diagnósticos
+- 2026-12-14T20:10:13Z — [6b0dfb4498](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/6b0dfb44980af27dc45f4d99b30b85b581b47601): Automatiza composição complementar de equipes e protege diagnóstico de motores
+- 2026-12-14T20:09:48Z — [6736920af5](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/6736920af5cfa2b77dba9c92a84362beacb81b56): v0.10: perfis Ollama, roteamento automático por peso, benchmark e atividade real por agente
+- 2026-12-14T20:04:00Z — [12ed64774b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/12ed64774b10560286da3d90c525a55d1c8501f8): Publica instalador Windows validado 0.9.0
+- 2026-12-14T20:02:17Z — [bbb85de651](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/bbb85de6513a0d9e8083f5e8979204fff2063ee3): Documenta v0.9: VERSION
+- 2026-12-14T20:02:14Z — [b033816b8a](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/b033816b8ac5587eefe550f9b20da3d69d01d968): Documenta v0.9: docs/arquitetura.md
+- 2026-12-14T20:02:11Z — [db27cc322b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/db27cc322b1641bc5b065f2b337f9ceb7e6d4bdc): Documenta v0.9: CHANGELOG.md
+- 2026-12-14T20:02:09Z — [b3642e4bd2](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/b3642e4bd207e2b62003a415a966cce5ef4a0e89): Documenta v0.9: README.md
+- 2026-12-14T20:01:49Z — [b1a4be30c8](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/b1a4be30c8f8c401bd3266f41fa450c2b00a9810): v0.9: tests/test\_engine.py — configuração guiada GPT/Gemini
+- 2026-12-14T20:01:46Z — [18a7095e9f](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/18a7095e9fb487c8bd8b42fe37783fbe1c4f858c): v0.9: ui/app.js — configuração guiada GPT/Gemini
+- 2026-12-14T20:01:43Z — [2554b0c9a4](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/2554b0c9a4c9b3ebe9276d9187c510d6a7e60466): v0.9: ui/index.html — configuração guiada GPT/Gemini
+- 2026-12-14T20:01:40Z — [5579dc8f5b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/5579dc8f5bf8b2bf8c3c788aa79346730ece1dc5): v0.9: app.py — configuração guiada GPT/Gemini
+- 2026-12-14T20:01:23Z — [1980a7c50a](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/1980a7c50a3535657d151c6c4500d280889ee92e): v0.9: descoberta autenticada dos catálogos GPT e Gemini
+- 2026-12-14T20:00:41Z — [899a456511](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/899a456511bfcdb395baba8d21976941a14f01a2): v0.9: tests/test\_engine.py — arquivo de conversas
+- 2026-12-14T20:00:38Z — [3b19e2580d](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/3b19e2580d41a9966a828a8dfc283f14963ce6a8): v0.9: ui/app.js — arquivo de conversas
+- 2026-12-14T20:00:36Z — [7b460a3f86](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/7b460a3f861f85112a721a6d6f1860a9e93d56a9): v0.9: ui/index.html — arquivo de conversas
+- 2026-12-14T20:00:33Z — [800c18636c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/800c18636c8f20f3af254301014b9eda407626fb): v0.9: app.py — arquivo de conversas
+- 2026-12-14T20:00:09Z — [6324d75872](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/6324d75872cf77b64e25b7d669eb175e517d5bf9): v0.9: histórico paginado e recuperação lexical de sessões arquivadas
+- 2026-12-14T19:54:50Z — [5c58273469](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/5c5827346920f0a452632b25ff3f56fcc709334b): Publica instalador Windows validado 0.8.0
+- 2026-12-14T19:52:36Z — [461b27f60d](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/461b27f60d64fbbc71e39811c1c3f854018ea42e): v0.8: VERSION
+- 2026-12-14T19:52:34Z — [5c4db0c5fe](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/5c4db0c5fea0de7db891c23627f50b9ce21d42e9): v0.8: index.html
+- 2026-12-14T19:52:31Z — [5bffdd6548](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/5bffdd6548958491caaacbe464323dabba70e5d3): v0.8: docs/arquitetura.md
+- 2026-12-14T19:52:28Z — [a87a4ff263](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a87a4ff263c822d1b6b20e6973f3bd4ad3829191): v0.8: CHANGELOG.md
+- 2026-12-14T19:52:26Z — [ee84df476b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ee84df476b5173a41fc3cfce14558cfa42c43bb1): v0.8: README.md
+- 2026-12-14T19:52:08Z — [ebc6570844](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ebc6570844b45742603645133e2dcf641eaa50fb): Testa seleção adaptativa integrada sem mudar especialista e revisor
+- 2026-12-14T19:51:52Z — [64da851c13](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/64da851c13b174814895d48b6f8dadefb145d114): v0.8: tests/test\_engine.py — roteamento adaptativo
+- 2026-12-14T19:51:49Z — [f6caec9bb6](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/f6caec9bb631adfa950ad9b7f461811ca8ca8bf6): v0.8: ui/app.js — roteamento adaptativo
+- 2026-12-14T19:51:46Z — [0880566944](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0880566944c408e9efdfda6052d16448b9fe7011): v0.8: ui/index.html — roteamento adaptativo
+- 2026-12-14T19:51:43Z — [fb55a568fc](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/fb55a568fc78846d76fc7d788a3021afabdafe5b): v0.8: app.py — roteamento adaptativo
+- 2026-12-14T19:51:28Z — [2ceb8a3967](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/2ceb8a39677fa8edd50c7bdd287fb9ec3a7e20ad): v0.8: seleção adaptativa auditável de modelos locais para planejamento
+- 2026-12-14T19:41:38Z — [34faead40d](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/34faead40d34a855726e0ed96e8b430bf19a65c8): Publica instalador Windows validado 0.7.0
+- 2026-12-14T19:40:15Z — [6c964ffd92](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/6c964ffd92838debb24afd1b4d502991a785a327): feat: optional project GitHub repository, full Ollama catalog and multi-model routing, API setup guidance
+- 2026-12-14T19:28:11Z — [c18ca06f06](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/c18ca06f06516b729194eac102bdea50ab5d7389): Publica instalador Windows validado 0.6.0
+- 2026-12-14T19:26:10Z — [df86485771](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/df86485771467b7bd999b88613b982561965adf2): Compila, testa e publica instalador Windows único na raiz
+- 2026-12-14T19:25:56Z — [99ecb0171c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/99ecb0171c79d32eea9cf58c613edfd29b8db850): Documenta distribuição Windows: docs/arquitetura.md
+- 2026-12-14T19:25:53Z — [c03a4fc173](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/c03a4fc17347f63cf42c81898b1681c5b38e73e2): Documenta distribuição Windows: CHANGELOG.md
+- 2026-12-14T19:25:50Z — [ffe2000e14](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ffe2000e145b026a4c9b0fddafdf1437119add05): Documenta distribuição Windows: index.html
+- 2026-12-14T19:25:48Z — [09165ee149](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/09165ee149c36d2c3a8110087b8f2cec56f72a48): Documenta distribuição Windows: README.md
+- 2026-12-14T19:25:27Z — [fba35f99ae](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/fba35f99ae1d6f6bc22c5be549fc68a78195f24d): Adiciona autoteste do executável e proteção de atualização
+- 2026-12-14T19:25:12Z — [3b8971151e](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/3b8971151eb119ddfc7c33d852f25b633c08f444): Instalador Windows: packaging/smoke.ps1
+- 2026-12-14T19:25:10Z — [48472da049](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/48472da0496aadf4417b4e4261cea7532cda2293): Instalador Windows: packaging/build.ps1
+- 2026-12-14T19:25:08Z — [70a62734be](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/70a62734bef5fa592cf2ca680922123970cdcfc8): Instalador Windows: packaging/make\_icon.py
+- 2026-12-14T19:25:05Z — [2f4255727b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/2f4255727bd0ea3e69ad0e1f1614441c495791e5): Instalador Windows: packaging/installer.iss
+- 2026-12-14T19:25:03Z — [392829885c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/392829885c5f7b18a71e3f6f45a2eca1c853edf6): Instalador Windows: VERSION
+- 2026-12-14T19:13:13Z — [e28a3168c7](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e28a3168c745a5529cd09a78e0351802c869a09b): Documenta v0.6: docs/arquitetura.md
+- 2026-12-14T19:13:09Z — [5a6bcbc055](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/5a6bcbc055db09432ce0dcae2e14a88a70d84d0d): Documenta v0.6: CHANGELOG.md
+- 2026-12-14T19:13:07Z — [973f5a2b26](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/973f5a2b26631fa4c5fc6a7c08c8654b9594fbfc): Documenta v0.6: index.html
+- 2026-12-14T19:13:04Z — [8c74579a7f](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/8c74579a7f786cfe9ade5decf23306d9caf2324f): Documenta v0.6: README.md
+- 2026-12-14T19:12:46Z — [eae6678ba4](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/eae6678ba44198c1669974af8bcec2130b87bda7): Testa entregas reais, hashes, isolamento, escape HTML e rejeições
+- 2026-12-14T19:12:44Z — [799e792ba3](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/799e792ba30820dfa293d81b876e2da8b0e16a15): Isola feedback de entrega ao trocar de projeto
+- 2026-12-14T19:12:26Z — [09c7b7a879](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/09c7b7a8797fc390faf5c9db6889b3d6292c0bde): v0.6: integra pacote de entrega — .github/workflows/tests.yml
+- 2026-12-14T19:12:24Z — [cb35655e82](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/cb35655e827b03acfb7140c310249140bfdbcfc1): v0.6: integra pacote de entrega — ui/app.js
+- 2026-12-14T19:12:21Z — [82aa58c380](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/82aa58c3800804ca79f224376403a25b38a4c00f): v0.6: integra pacote de entrega — ui/index.html
+- 2026-12-14T19:12:18Z — [12c4e9eb49](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/12c4e9eb4985e391d51e7547b8131c45529331e8): v0.6: integra pacote de entrega — app.py
+- 2026-12-14T19:12:06Z — [d87953612e](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/d87953612e8b94c6f2a4f657028c78aa4670abf6): v0.6: pacote real de entregas com HTML, JSONL e manifesto de integridade
+- 2026-12-14T19:10:38Z — [0206be7d24](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0206be7d248956376b8c24c5c0be8e9918dc7741): Documenta v0.5: docs/arquitetura.md
+- 2026-12-14T19:10:35Z — [e026a60786](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e026a60786330be58d3841cc620c5aa6d6bc27f5): Documenta v0.5: CHANGELOG.md
+- 2026-12-14T19:10:33Z — [e55e9adc0c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e55e9adc0cdbf4dc60e49c08dedb0909e79d7236): Documenta v0.5: index.html
+- 2026-12-14T19:10:30Z — [223afd3738](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/223afd3738578dc9bd394b73456f1998e789e948): Documenta v0.5: README.md
+- 2026-12-14T19:10:14Z — [916aaf9b16](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/916aaf9b1611dd06b6de596097f0482d43cbc11c): v0.5: tests/test\_engine.py — orçamento e métricas
+- 2026-12-14T19:10:12Z — [0129edc752](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0129edc7525551e85dc9d8ce5ba0594c474d8de3): v0.5: ui/app.js — orçamento e métricas
+- 2026-12-14T19:10:09Z — [27f19509c0](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/27f19509c0b2057a47a510be2f9e39f9811218ca): v0.5: ui/index.html — orçamento e métricas
+- 2026-12-14T19:10:06Z — [51921b224b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/51921b224b6e21887a694d15dd52727f0e18197a): v0.5: app.py — orçamento e métricas
+- 2026-12-14T19:09:44Z — [c153325769](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/c1533257697d9fe38449a4b80f961b0450d5bb65): v0.5: orçamento persistente de chamadas e métricas por modelo
+- 2026-12-14T18:59:57Z — [097b91ad72](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/097b91ad7265bc163dbe0a623d8b73a51f8cbbcf): Documenta v0.4: docs/arquitetura.md
+- 2026-12-14T18:59:54Z — [86b41a8a7a](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/86b41a8a7a44806a056cc1f49dc70e862a90be82): Documenta v0.4: CHANGELOG.md
+- 2026-12-14T18:59:52Z — [8f3f0383dd](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/8f3f0383dd8ecd63050b92e1a33e7587a0f01b2f): Documenta v0.4: index.html
+- 2026-12-14T18:59:49Z — [fd17e4fbc5](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/fd17e4fbc57900a7a684a20b117c05ce4afe079b): Documenta v0.4: README.md
+- 2026-12-14T18:59:35Z — [ae7496fac9](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ae7496fac9b3971e91575ffebbeee84550443a07): Protege pausa na transição entre rejeição e retentativa
+- 2026-12-14T18:59:23Z — [94aa8a3f97](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/94aa8a3f97da51aff10132aeb47901ee7916f0ec): v0.4: integra retroalimentação e testes — tests/test\_engine.py
+- 2026-12-14T18:59:21Z — [3a18e5dbe0](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/3a18e5dbe0c1475dbab7c1f27f96c62aabf0937c): v0.4: integra retroalimentação e testes — ui/app.js
+- 2026-12-14T18:59:18Z — [97ec4ce43f](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/97ec4ce43fdda04bc72eb7816e13c03d85e23898): v0.4: integra retroalimentação e testes — ui/index.html
+- 2026-12-14T18:59:15Z — [2815ae1e1c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/2815ae1e1c0521a43439d4542c598945f09ee96c): v0.4: integra retroalimentação e testes — app.py
+- 2026-12-14T18:58:50Z — [0d73be3d9c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0d73be3d9c862f01be120a3f2104d0764892c192): v0.4: retroalimentação corretiva com retentativas limitadas e pausa segura
+- 2026-12-14T18:58:01Z — [a6549d912a](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a6549d912ae72c53ebe471c0fa90db259f1cab03): Documenta v0.3 e roteiro de teste: docs/arquitetura.md
+- 2026-12-14T18:57:58Z — [4e24d9a129](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/4e24d9a129358188dd36c1f4d5e66486e467f772): Documenta v0.3 e roteiro de teste: CHANGELOG.md
+- 2026-12-14T18:57:56Z — [720c28acf4](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/720c28acf4dfdc9ad64be87f3a4a29ef4840f6d3): Documenta v0.3 e roteiro de teste: index.html
+- 2026-12-14T18:57:53Z — [ea8980cb6c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ea8980cb6c3b5ccbc2e25ce4803b47d2eb285cb0): Documenta v0.3 e roteiro de teste: README.md
+- 2026-12-14T18:57:31Z — [506fa36dfc](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/506fa36dfc628387fff4369d847759b5e3a2c327): v0.3: tests/test\_engine.py
+- 2026-12-14T18:57:27Z — [194fdde8fa](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/194fdde8fadfdb55d56005b0090115e9ef1355ae): v0.3: ui/app.js
+- 2026-12-14T18:57:24Z — [e2c0acb45b](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e2c0acb45b8cc1f12359e967701346e9afcd6318): v0.3: ui/style.css
+- 2026-12-14T18:57:22Z — [e34ec3e804](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e34ec3e804b0d53e5f0cbc4e078177000f83361e): v0.3: ui/index.html
+- 2026-12-14T18:57:18Z — [ea5a8b9c42](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/ea5a8b9c422c62e0b811066276027ab85363e79f): v0.3: app.py
+- 2026-12-14T18:56:56Z — [558b943d90](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/558b943d907aa83cde9fbc0287a4a5e026ff41e7): v0.3: equipes por objetivo e especialistas individuais no ciclo
+- 2026-12-14T18:54:22Z — [a04bda2859](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a04bda28598467a7d9a2a5811ec1c85c90f178c7): Registra mudanças v0.2.0 sem apagar histórico
+- 2026-12-14T18:54:11Z — [faeabb5500](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/faeabb550052210ddf0620dec28049e596bcc6ae): Documenta evolução v0.2.0: docs/arquitetura.md
+- 2026-12-14T18:54:08Z — [acbd8a2af3](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/acbd8a2af3b028df1d047e925966c7e83c847efb): Documenta evolução v0.2.0: index.html
+- 2026-12-14T18:54:06Z — [e20aa2aab5](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/e20aa2aab5f2a757be31bf4b87dab9173030d187): Documenta evolução v0.2.0: README.md
+- 2026-12-14T18:53:45Z — [b45db18eb4](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/b45db18eb41ad0748d3fda56dd051700c62dd13c): v0.2: tests/test\_engine.py
+- 2026-12-14T18:53:41Z — [7a90342db6](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/7a90342db6df9d3eb09482d3f503728de7dabe66): v0.2: ui/index.html
+- 2026-12-14T18:53:39Z — [6adc3ab564](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/6adc3ab5645d71e4009fbbc74e6e8db77dd4aff3): v0.2: ui/app.js
+- 2026-12-14T18:53:36Z — [a47df1e335](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a47df1e33575793dc28fc457ae0f0d29ea549c99): v0.2: app.py
+- 2026-12-14T18:53:18Z — [a49180c96c](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a49180c96ce36a258e9c0157fbd559dc2eb2c124): v0.2: sessões persistentes por agente e auditoria de chamadas com cooldown
+- 2026-12-14T18:41:23Z — [132b7d40b9](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/132b7d40b9027e036086694923df04e683d5d13a): Documenta e organiza: .github/workflows/tests.yml
+- 2026-12-14T18:41:20Z — [a4129a0cd7](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a4129a0cd72e738bab531046fd4b3c47926cce69): Documenta e organiza: index.html
+- 2026-12-14T18:41:18Z — [6661f548e3](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/6661f548e352883081caad8ca9ec6f0fdaf6ef20): Documenta e organiza: docs/documento-mestre.md
+- 2026-12-14T18:41:16Z — [8015036f93](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/8015036f9322a040c75e8bde0b840557a3b4e3c7): Documenta e organiza: docs/testes.txt
+- 2026-12-14T18:41:14Z — [d4be9dad61](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/d4be9dad612d708d24b4ba9cef93d5bc7e3d7d74): Documenta e organiza: docs/arquitetura.md
+- 2026-12-14T18:39:47Z — [87b57d87a1](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/87b57d87a10006bc231af13a726a7472a1b0579d): Adiciona interface Infinity Glass: ui/app.js
+- 2026-12-14T18:39:45Z — [03ad3dcefd](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/03ad3dcefd10e24a9fc1dd675434ed577e9b46ce): Adiciona interface Infinity Glass: ui/style.css
+- 2026-12-14T18:39:42Z — [316300ae5e](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/316300ae5eb1d50edea0a021329f32638f25c463): Adiciona interface Infinity Glass: ui/index.html
+- 2026-12-14T18:38:46Z — [35e8a8af4e](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/35e8a8af4e7c20f8cd598014b3db6cc7c3737851): Organiza MVP: .gitignore
+- 2026-12-14T18:38:44Z — [f3e0993f0e](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/f3e0993f0e7b657cf975c6348890e31a2b4b8d05): Organiza MVP: tests/test\_engine.py
+- 2026-12-14T18:38:42Z — [908de1aa3a](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/908de1aa3a22c903507f6ad8601ed666a663f388): Organiza MVP: GERAR\_EXE\_WINDOWS.bat
+- 2026-12-14T18:38:40Z — [2c4336994e](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/2c4336994e5fa10de82347b05e62ad324a35f38f): Organiza MVP: ABRIR\_WINDOWS.bat
+- 2026-12-14T18:38:38Z — [7c215d23f6](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/7c215d23f61ed55545886f408d93a0207689b3d1): Organiza MVP: INSTALAR\_WINDOWS.bat
+- 2026-12-14T18:38:36Z — [041e16f18a](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/041e16f18a44dc3c1aef71545dcd97103019ec05): Organiza MVP: requirements.txt
+- 2026-12-14T18:38:34Z — [a34265efa3](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/a34265efa3e20d005a99e85059f5b6f237584526): Organiza MVP: app.py
+- 2026-12-14T18:37:54Z — [0cd5e4ec3f](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/0cd5e4ec3f231083ad206fa8c16e8c08cb47898f): Adiciona núcleo de agentes, provedores e ciclos verificáveis
+- 2026-12-14T18:37:09Z — [37bf7b9d3f](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/37bf7b9d3ff94c9b52ab8c618d0b94e9ffb6a494): Inicializa Arquiteto Infinity — documentação do MVP
+- 2026-12-14T18:35:58Z — [510088e0f2](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/510088e0f27fadeda37e3997905bcd190d684a39): Initial commit

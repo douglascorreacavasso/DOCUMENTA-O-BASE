@@ -35,7 +35,28 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 - 2026-12-14T16:39:38Z — [122f3d7fcf](https://github.com/douglascorreacavasso/OCROTA/commit/122f3d7fcfe4d64ef64237c202c0e1bfda2e22f8): feat: renderização nativa de superfícies 3D com z-buffer CPU
 - 2026-12-14T16:33:28Z — [9f0abfb722](https://github.com/douglascorreacavasso/OCROTA/commit/9f0abfb7222a086a8a93a862a3385d6d08a1912a): feat: histórico de medições 3D e exportação JSON CSV com identificação do modelo
 
-**Limite:** 25 registros dentro da janela; pode haver mais alterações anteriores.
+**Limite da coleta inicial:** 25 registros; ver complemento paginado abaixo.
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Complemento paginado — mesmo HEAD
+Janela completa para este HEAD fixado, conforme paginação retornada. Total observado: 42. Registros adicionais: 17. Não equivale a revisar todos os diffs ou executar testes.
+
+- 2026-12-14T16:27:38Z — [14e9ed82ce](https://github.com/douglascorreacavasso/OCROTA/commit/14e9ed82ce1640d7e7b7542c9fcb47b35aa09ca2): feat: medição interativa de pontos 3D com coordenadas métricas originais
+- 2026-12-14T16:09:51Z — [68271a71f8](https://github.com/douglascorreacavasso/OCROTA/commit/68271a71f8c87bd6a6be0befc8729f65e5576dae): feat: visualizador desktop de pontos com filtros e acesso pelo laboratório
+- 2026-12-14T16:05:04Z — [470d53c65a](https://github.com/douglascorreacavasso/OCROTA/commit/470d53c65a8285a2cda57acacca1a27ee1443f73): feat: interface desktop local com acompanhamento do pipeline e validação documentada
+- 2026-12-14T15:59:07Z — [d35ab82a31](https://github.com/douglascorreacavasso/OCROTA/commit/d35ab82a313d1742beb35a7667c2f39982ed4cf6): ci: automatiza regressão estéreo e teste integrado com evidências
+- 2026-12-14T15:58:51Z — [c9029fb28d](https://github.com/douglascorreacavasso/OCROTA/commit/c9029fb28dc217486db6d30fc05eb0fb0dd148c4): feat: integra pipeline 3D local com manifesto e teste de integração real
+- 2026-12-14T15:54:52Z — [d07611bd71](https://github.com/douglascorreacavasso/OCROTA/commit/d07611bd71fc7fa95b4e383ee762a308b6d26b25): feat: diagnostica e compensa desequilíbrio de nitidez estéreo com benchmark
+- 2026-12-14T15:51:47Z — [9360c95fcc](https://github.com/douglascorreacavasso/OCROTA/commit/9360c95fccf9b60b5770a949c6d797ca71830d20): feat: recupera lacunas de disparidade com consenso e suporte espacial conservador
+- 2026-12-14T14:06:49Z — [e662b4534c](https://github.com/douglascorreacavasso/OCROTA/commit/e662b4534ce945722a674398a24c94d863ea7873): feat: consenso fotométrico por pixel com auditoria de cobertura e precisão
+- 2026-12-14T12:46:20Z — [3199d908fa](https://github.com/douglascorreacavasso/OCROTA/commit/3199d908faea114f4d661224f3417d84523038f3): feat: seleciona automaticamente perfil de iluminação estéreo por cobertura
+- 2026-12-14T12:02:52Z — [354748cf88](https://github.com/douglascorreacavasso/OCROTA/commit/354748cf88665e4e4db8f624643c182c03dee7c0): feat: normaliza iluminação estéreo e mede robustez a exposição desigual
+- 2026-12-14T11:33:07Z — [0af266b618](https://github.com/douglascorreacavasso/OCROTA/commit/0af266b618b9607aee4ce5bbccdbd50cc44b5dd9): feat: verifica disparidades em múltiplas escalas e avalia cobertura seletiva
+- 2026-12-14T11:18:01Z — [590b681473](https://github.com/douglascorreacavasso/OCROTA/commit/590b6814738cd5dd90192252c89f3c01ad18fb44): feat: adiciona consenso StereoBM e SGBM para rejeitar falsas correspondências
+- 2026-12-14T06:44:36Z — [c2825776e8](https://github.com/douglascorreacavasso/OCROTA/commit/c2825776e8e03adde933a84d5db125269e94552a): feat: triagem regional por consistência estéreo com avaliação de erros residuais
+- 2026-12-14T04:46:16Z — [51a348d180](https://github.com/douglascorreacavasso/OCROTA/commit/51a348d180d4db9b6ed466bd6f45c19b27e459a5): feat: mede regiões 3D e documenta erros contra referência estéreo
+- 2026-12-14T04:10:03Z — [b49a12d43c](https://github.com/douglascorreacavasso/OCROTA/commit/b49a12d43cd7a86204fbdfe5b98ab286ff11b661): feat: segmenta regiões conectadas por continuidade de profundidade
+- 2026-12-14T03:09:44Z — [42cb7ec55f](https://github.com/douglascorreacavasso/OCROTA/commit/42cb7ec55fd583dd971b854a1278e54c07a58937): feat: adiciona visualizador experimental WebGL de superfícies e valida faces PLY
+- 2026-12-14T03:04:41Z — [7504613b70](https://github.com/douglascorreacavasso/OCROTA/commit/7504613b702eea04ed4da2e7767b7c21aa2ba483): feat: adiciona visualizador 3D local de pontos e filtros de camadas

@@ -35,7 +35,30 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 - 2026-12-14T06:43:57Z — [0061dfb94d](https://github.com/douglascorreacavasso/ARTEZAO/commit/0061dfb94d7e8807aee1072cae5ba5f9720702c8): fix(tie-dye): impede confirmação duplicada e ações durante troca de etapa
 - 2026-12-14T04:45:15Z — [82c0f7e437](https://github.com/douglascorreacavasso/ARTEZAO/commit/82c0f7e437c944b9995ca16854c92ae3a4c5315a): fix(tie-dye): preserva pose na câmera e recusa malha incompleta
 
-**Limite:** 25 registros dentro da janela; pode haver mais alterações anteriores.
+**Limite da coleta inicial:** 25 registros; ver complemento paginado abaixo.
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Complemento paginado — mesmo HEAD
+Janela completa para este HEAD fixado, conforme paginação retornada. Total observado: 44. Registros adicionais: 19. Não equivale a revisar todos os diffs ou executar testes.
+
+- 2026-12-14T04:32:52Z — [2876146094](https://github.com/douglascorreacavasso/ARTEZAO/commit/28761460943a325f2fc38eda4653a66248bc3d1f): chore(cache): distribuir interpolação angular atualizada
+- 2026-12-14T04:32:50Z — [b6738b5676](https://github.com/douglascorreacavasso/ARTEZAO/commit/b6738b567682062f0edae8438fcb3aa6b6f8aaea): test(desenrolar): verificar continuidade angular de normais opostas
+- 2026-12-14T04:32:36Z — [e0b3765298](https://github.com/douglascorreacavasso/ARTEZAO/commit/e0b376529884932aac71bc5c2e095ddca92946fe): fix(desenrolar): interpolar orientação da espessura sem salto entre normais opostas
+- 2026-12-14T04:24:22Z — [a390c795f9](https://github.com/douglascorreacavasso/ARTEZAO/commit/a390c795f95da9b136bac322d973eb095402c7b0): chore(cache): distribuir trilha de desenrolamento
+- 2026-12-14T04:24:20Z — [9c3fb40d85](https://github.com/douglascorreacavasso/ARTEZAO/commit/9c3fb40d85f28f99a2f6f86935ca1768feb89a96): test(desenrolar): recuperar checkpoints exatos sob orçamento de memória
+- 2026-12-14T04:24:03Z — [b9da3596bd](https://github.com/douglascorreacavasso/ARTEZAO/commit/b9da3596bd5e36372d91aea792f908f717e0fcad): fix(desenrolar): retornar pelas poses calculadas em vez de interpolar toda a camiseta
+- 2026-12-14T04:24:00Z — [337ceb7b50](https://github.com/douglascorreacavasso/ARTEZAO/commit/337ceb7b503e82fc749f8ae8c2a48e2c23c3d17a): feat(espiral): trilha de retorno limitada em memória com poses reais do motor
+- 2026-12-14T04:17:49Z — [6491c83262](https://github.com/douglascorreacavasso/ARTEZAO/commit/6491c83262a47e3449772928864ce2f07f2793eb): test(espiral): restrição do piso e deformação após 24 passos em dois sentidos
+- 2026-12-14T04:17:34Z — [722c2e51f3](https://github.com/douglascorreacavasso/ARTEZAO/commit/722c2e51f30a068a163e8b467078c13c71a789c3): fix(bancada): ativar refinamento final das arestas na espiral
+- 2026-12-14T04:17:32Z — [6fbb3fd0c9](https://github.com/douglascorreacavasso/ARTEZAO/commit/6fbb3fd0c9861ec97dd7f4f5fb3e6bcf190f60e3): fix(espiral): projeções finais alternadas com restrição do piso
+- 2026-12-14T04:10:00Z — [4a09635fb5](https://github.com/douglascorreacavasso/ARTEZAO/commit/4a09635fb5cb8032b500df65dc63f62d426cf30e): fix(espiral): sincroniza alvo e sentido com estado real do solver
+- 2026-12-14T03:17:23Z — [632d68fe6f](https://github.com/douglascorreacavasso/ARTEZAO/commit/632d68fe6f6f2c5423c6e45b46a9e0ccb08325c0): test(espiral): medir colisões e deformações iniciais na camiseta real
+- 2026-12-14T03:17:12Z — [e3f9b20f53](https://github.com/douglascorreacavasso/ARTEZAO/commit/e3f9b20f53cc7d0e62860640048654dacc0d6313): fix(bancada): aplicar início gradual e travar sentido de giro após início do solver
+- 2026-12-14T03:17:09Z — [df1b0a3200](https://github.com/douglascorreacavasso/ARTEZAO/commit/df1b0a32007639147dad64568c8da531041c73f7): fix(espiral): partida plana e rampa gradual de força do guia
+- 2026-12-14T03:08:53Z — [8fa4b06aa0](https://github.com/douglascorreacavasso/ARTEZAO/commit/8fa4b06aa0db09d6f9021fb7a57f1fdfa8b50304): perf(tie-dye): evita releituras Canvas e cancela lavagem ao sair
+- 2026-12-14T03:05:50Z — [fed4ba67d0](https://github.com/douglascorreacavasso/ARTEZAO/commit/fed4ba67d0350fbc5c19bc0f820032a052731b11): test(espiral): ancoragem estável e simetria do guia em dois sentidos
+- 2026-12-14T03:05:48Z — [2bf24df792](https://github.com/douglascorreacavasso/ARTEZAO/commit/2bf24df792794f0f27c6c50e4e59784d29b75477): chore(cache): distribuir motor espiral atualizado V95
+- 2026-12-14T03:05:25Z — [149d952dc7](https://github.com/douglascorreacavasso/ARTEZAO/commit/149d952dc7e73a0c9f1d387ab0f035ecd8a9ee32): fix(espiral): garfo ancorado ao repouso e pregas espelhadas pelo sentido de giro
+- 2026-12-14T03:03:24Z — [4bf9824ba9](https://github.com/douglascorreacavasso/ARTEZAO/commit/4bf9824ba932814e9d1dcefcdcf3a13275161c21): fix(boot): exige recursos essenciais e integra catálogo ao CI

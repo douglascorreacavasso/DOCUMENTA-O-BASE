@@ -35,7 +35,12 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 - 2026-12-14T04:10:20Z — [d09412f4a4](https://github.com/douglascorreacavasso/Pesquisador/commit/d09412f4a4d0e723e00b3e3ba877add77c2a750a): Publica dossiês atomicamente sem sobrescrever exportações anteriores
 - 2026-12-14T03:09:27Z — [fbf329222a](https://github.com/douglascorreacavasso/Pesquisador/commit/fbf329222ae9cc0524be120c97fd422c5beef15a): Preserva quadros válidos e exporta relatório da comparação visual
 
-**Limite:** 25 registros dentro da janela; pode haver mais alterações anteriores.
+**Limite da coleta inicial:** 25 registros; ver complemento paginado abaixo.
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Complemento paginado — mesmo HEAD
+Janela completa para este HEAD fixado, conforme paginação retornada. Total observado: 26. Registros adicionais: 1. Não equivale a revisar todos os diffs ou executar testes.
+
+- 2026-12-14T03:04:07Z — [615353cb9d](https://github.com/douglascorreacavasso/Pesquisador/commit/615353cb9d5a8ee9ae63d4f67423a64130cae833): Acrescenta isolamento em fundos graduais com componentes conexos

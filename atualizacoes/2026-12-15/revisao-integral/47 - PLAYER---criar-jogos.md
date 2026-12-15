@@ -35,7 +35,7 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 - 2026-12-15T13:49:28Z — [eae0bcc0f4](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/eae0bcc0f485c51f4879add88676cc649b7e5ff4): PLAYER: testes de jogabilidade dos exemplos 3D, evidência Chromium e runner de regressão
 - 2026-12-15T13:44:44Z — [8130609762](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/81306097620e4c52d26bd333966d7f0b8b72b9b8): PLAYER: primeira mesa e runtime 3D integrado ao projeto com sólidos e objetivos
 
-**Limite:** 25 registros dentro da janela; pode haver mais alterações anteriores.
+**Limite da coleta inicial:** 25 registros; ver complemento paginado abaixo.
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
@@ -47,3 +47,48 @@ Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens
 - HEAD registra arquitetura PLAYER Absolute, cruzamento com Studio Games e plano profissional, além de correção de checkout do gate Windows. Não converter planejamento em recurso implementado.
 - README identifica editor experimental de jogos, cenários e personagens. Distribuição local, instalador único e regressões devem ser verificados; manter motores existentes.
 - Próximo portão: matriz por gênero e motor, testes de malhas/rig/texturas, integração de projeto e exportações, comparando com referência em condições equivalentes. Nenhuma paridade Unity ou homologação foi comprovada nesta coleta.
+
+## Complemento paginado — mesmo HEAD
+Janela completa para este HEAD fixado, conforme paginação retornada. Total observado: 66. Registros adicionais: 41. Não equivale a revisar todos os diffs ou executar testes.
+
+- 2026-12-15T13:43:04Z — [4e2cd16c65](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/4e2cd16c65dd5d4d6a1666594019110d4e5a093d): PLAYER: auditoria estrutural e plano diretor de 96 frentes de desenvolvimento
+- 2026-12-15T07:11:48Z — [8f6299fd85](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/8f6299fd8541397ce770c270b98ad7f8c943f1a9): PLAYER: deformação por quaternions duais e diagnóstico anatômico por cápsulas
+- 2026-12-15T06:32:58Z — [4342444816](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/43424448165619a5ecb610b7a3aae9f7e7d986d7): PLAYER: proteção de contatos de duração curta e regressão direta de compressão do rig
+- 2026-12-15T06:32:29Z — [e402973fd1](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/e402973fd11cb8c0a0a00cd0a34d17a78bd6eff2): PLAYER: motor de contato contínuo AABB com deslizamento e bancada de sólidos
+- 2026-12-15T06:31:24Z — [bb118fd27f](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/bb118fd27f0e684319881f17f11f60b93a0717e5): PLAYER: proteção volumétrica por componente fechado durante deformações do rig
+- 2026-12-15T05:44:49Z — [b7e3cfd2cc](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/b7e3cfd2ccb2812860be8ff480a2f5837e27ef5f): Adicionar README bilíngue de acesso, modalidade e normas sem substituir fontes
+- 2026-12-15T05:40:36Z — [b001d175cd](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/b001d175cd1ce776942cfb7b0530e8125d1aeeaa): Criar portal raiz conforme modalidade e estado real, sem downloads fictícios
+- 2026-12-15T05:37:24Z — [fb6dca5126](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/fb6dca5126f5ee6e5a1a8df857aa9ad55126e7eb): Adotar auditor estático PTSA v1.0 e protocolo universal de organização
+- 2026-12-15T04:20:23Z — [1f272d179b](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/1f272d179b9b69d29e402469e090c92dd793f9d9): PLAYER: impedir colapso intermediário de triângulos por certificação do vetor área
+- 2026-12-15T04:17:34Z — [f4375ec218](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/f4375ec218aaec2ed7b8e8be39f54ea2eccf94ee): PLAYER: varredura contínua conservadora de triângulos não incidentes
+- 2026-12-15T04:15:13Z — [51f4172745](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/51f41727459711739edceb58640bf54ba862497a): PLAYER: reproduzir interpenetração de partes articuladas e proteger correção de câmera
+- 2026-12-15T04:14:24Z — [424572c972](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/424572c972ee9eed34524f712e3115daf0a7d885): PLAYER: varredura axial contra sólidos para impedir atravessamento de paredes no motor 2D
+- 2026-12-15T04:13:45Z — [90795e5809](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/90795e5809b9b0f3d07371d77f27795f7cf502a5): PLAYER: corrigir tolerância de superfícies quase coplanares e regressão de relevo em quinas
+- 2026-12-15T04:11:18Z — [07c3c2fad3](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/07c3c2fad3dd04fb262dbd97a751aca13c305a7e): PLAYER: regra transversal de solidez e bloqueio de auto-interseções em malhas e rig
+- 2026-12-15T04:06:05Z — [17a6a2414c](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/17a6a2414cc178c880e68c5dc1704c45e6e00d6e): PLAYER: importação OBJ, pintura de pesos e limites articulares opcionais
+- 2026-12-15T02:18:02Z — [fec09afcec](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/fec09afcecd7b430fcef766848f46e16f249001b): PLAYER: cinemática inversa para mãos e pés, ciclos contínuos e edição segura do rig
+- 2026-12-15T01:54:16Z — [7a331cab2c](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/7a331cab2c8bfb69b36b0be0f2bb05d89c92952c): PLAYER: timeline editável de poses e arena fictícia de NPCs com eventos
+- 2026-12-15T01:53:20Z — [427231cab4](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/427231cab471f0c132de1b3ef8ced0db5f42ab6f): PLAYER: rig articulado, biblioteca de poses e motores de navegação e objetivos NPC
+- 2026-12-15T00:45:45Z — [fd2a017090](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/fd2a0170907893f9c3ffe5b180c9313c26874121): PLAYER: auditoria de fases, teste headless no motor real e validação de fusões
+- 2026-12-15T00:29:03Z — [d9f0f2f288](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/d9f0f2f2884f8cbfb36c5e5c5213f489a609d6c5): PLAYER: memória de componentes e fusão 2D entre projetos com prévia e desfazer seguro
+- 2026-12-15T00:27:35Z — [8327d7e3fd](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/8327d7e3fd5706e68752c8f66eea299bbe6d8027): PLAYER: motores de física observada e evidências cinemáticas com calibração explícita
+- 2026-12-15T00:26:12Z — [9bb5dbd445](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/9bb5dbd44521ea4894a32c6c5c2f8ccc5c9c2ff7): PLAYER: extração de sprites e montagem de animações aplicáveis ao jogo 2D
+- 2026-12-14T21:42:59Z — [58b00aaf31](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/58b00aaf31260140a9c305e32fa909dd14efce1b): PLAYER: reconhecimento por exemplos e reconstrução assistida de fases 2D
+- 2026-12-14T21:18:05Z — [66e95ef3ce](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/66e95ef3ce2ccc07d46de5430937964749c743f7): feat(mesh): import XODO N4 mesh JSON into editable PLAYER workspace
+- 2026-12-14T21:16:32Z — [b118f4934e](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/b118f4934ebb2364d0a0436be5fa3343fe01be5f): PLAYER: motores de compensação visual e comparação de reconstruções
+- 2026-12-14T20:39:22Z — [261f38c246](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/261f38c246629e278190ae4172e5d89a8af24b4a): PLAYER: motores de movimento, rastreamento e hipóteses de comportamento em vídeos
+- 2026-12-14T20:16:20Z — [c3ac5d2358](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/c3ac5d2358ac21053000d4536177ed8b966076af): PLAYER: motores especializados de escultura, topologia, colisores e LOD
+- 2026-12-14T20:00:02Z — [f1e7e07a14](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/f1e7e07a143d59ecaf9f9b8a62e4cebfed238fc6): PLAYER: quatro motores especializados de superfície e orquestração multimotor
+- 2026-12-14T19:58:38Z — [5adffcb709](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/5adffcb709bd0be965f21f94b427a061d6dfb0ce): PLAYER: pincéis por arraste com interpolação e desfazer por gesto
+- 2026-12-14T19:57:46Z — [0090ac76dc](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/0090ac76dc8fc931b96931c56bf183c9a81db951): PLAYER: materiais independentes por face com herança em operações topológicas
+- 2026-12-14T19:26:38Z — [53ba5b1e64](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/53ba5b1e649a0f87ad76b6edb55811e9d52f92c2): PLAYER: pincéis multicanal, marcas persistentes e exportação consistente
+- 2026-12-14T19:10:27Z — [570494f4b5](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/570494f4b5a4ee91a1fae729e4704c04add3e0fb): PLAYER: materiais locais por célula com restauração independente e testes
+- 2026-12-14T19:09:47Z — [51fc1b3a7f](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/51fc1b3a7fef59d1f042e858785cd3a37b4d3379): PLAYER: relevo por receita de textura, proteção contra inversão e limpeza de controles duplicados
+- 2026-12-14T19:02:16Z — [8c019d0426](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/8c019d0426aa46ffb5fa4504a8406660d3f7888a): PLAYER: oficina procedural de texturas, mapas PNG e aplicação em fases 2D
+- 2026-12-14T18:58:58Z — [d2fa608232](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/d2fa608232644cfe1c74e053333ace84619555c0): PLAYER: edição de arestas, corte compartilhado, soldagem e atlas UV
+- 2026-12-14T18:58:19Z — [ff3d9cba62](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/ff3d9cba627cd9edb8a559b7295983578ee09c3a): PLAYER: exemplos N1–N10, seleção de arestas, corte e inset
+- 2026-12-14T18:57:39Z — [a256285399](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/a25628539990259dfef06bcf3ba7904b9dab148e): PLAYER: fluxo de mimetismo por observação com cenas e reconstrução 2D editável
+- 2026-12-14T18:52:54Z — [1749666178](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/1749666178edf7fa5f63601a953c106e059f0673): PLAYER: bancada de edição de malhas, adaptador Blender e testes reproduzíveis
+- 2026-12-14T18:51:40Z — [e85258633d](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/e85258633d8f2b788c3ae6451a108e98205b693a): PLAYER: editor geométrico nativo, topologia, normais, UV e modificadores
+- 2026-12-14T18:47:52Z — [0fcc812a89](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/0fcc812a8991a844b349238f39a902dd8ebc7a6d): PLAYER: bancada WebGL N1–N10, navegação e persistência de receitas
+- 2026-12-14T18:46:35Z — [fa3b229b60](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/fa3b229b609a0fbc67e9b172588e447d708bfe2d): PLAYER: núcleo dos dez perfis gráficos e malha com displacement

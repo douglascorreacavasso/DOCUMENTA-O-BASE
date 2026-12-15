@@ -35,7 +35,13 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 - 2026-12-14T04:23:19Z — [c4128877c9](https://github.com/douglascorreacavasso/HEM---HIPNOSE-E-MEDITACAO/commit/c4128877c9f40e69e9a741c600dda1b260023d25): HEM: corrige teto do limitador estéreo e fades em sessões curtas
 - 2026-12-14T04:14:34Z — [e21eb30c21](https://github.com/douglascorreacavasso/HEM---HIPNOSE-E-MEDITACAO/commit/e21eb30c21b75dce3b45b2e269f02ecf9be96e7c): HEM: isola lotes de voz e valida WAV antes da publicação
 
-**Limite:** 25 registros dentro da janela; pode haver mais alterações anteriores.
+**Limite da coleta inicial:** 25 registros; ver complemento paginado abaixo.
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Complemento paginado — mesmo HEAD
+Janela completa para este HEAD fixado, conforme paginação retornada. Total observado: 27. Registros adicionais: 2. Não equivale a revisar todos os diffs ou executar testes.
+
+- 2026-12-14T03:12:17Z — [aa4d969049](https://github.com/douglascorreacavasso/HEM---HIPNOSE-E-MEDITACAO/commit/aa4d96904995c9f5ba3dfc39b4362034f072335c): HEM: incorpora resumo voluntário de práticas ao grafo GEP
+- 2026-12-14T03:03:50Z — [d79aed935f](https://github.com/douglascorreacavasso/HEM---HIPNOSE-E-MEDITACAO/commit/d79aed935fc74d2c459f6af3efaa7f914e4f931c): HEM: separa preferências por objetivo e recupera históricos JSON

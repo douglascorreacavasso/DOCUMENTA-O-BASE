@@ -35,7 +35,15 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 - 2026-12-14T03:11:04Z — [498ac0d276](https://github.com/douglascorreacavasso/ROBOFICINA/commit/498ac0d2763559d2abea8289ff4b1925f50d6edf): Documenta estudo compacto, resultados e limites de validação BMO
 - 2026-12-14T03:11:01Z — [dfe7866840](https://github.com/douglascorreacavasso/ROBOFICINA/commit/dfe78668400c52a05d89bdb89b382045db4939ee): Regressão do perfil compacto e confronto com corpo e frente BMO
 
-**Limite:** 25 registros dentro da janela; pode haver mais alterações anteriores.
+**Limite da coleta inicial:** 25 registros; ver complemento paginado abaixo.
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Complemento paginado — mesmo HEAD
+Janela completa para este HEAD fixado, conforme paginação retornada. Total observado: 29. Registros adicionais: 4. Não equivale a revisar todos os diffs ou executar testes.
+
+- 2026-12-14T03:10:37Z — [367ebdfabe](https://github.com/douglascorreacavasso/ROBOFICINA/commit/367ebdfabe6dd3fa5db0d1fb720063432855b261): Adiciona comparação lateral interativa do quadril compacto à aba Juntas
+- 2026-12-14T03:10:16Z — [1d8e1e4ea5](https://github.com/douglascorreacavasso/ROBOFICINA/commit/1d8e1e4ea574b3cda1ff8acb41093023905b255a): Adiciona perfil geométrico reversível do candidato compacto de quadril
+- 2026-12-14T03:09:48Z — [572a27e679](https://github.com/douglascorreacavasso/ROBOFICINA/commit/572a27e6796de3c9b477ff115161ec0ea63da029): Valida candidatos compactos dos dois quadris a cada grau
+- 2026-12-14T03:09:22Z — [2f1b2fc787](https://github.com/douglascorreacavasso/ROBOFICINA/commit/2f1b2fc787b0378d71cafd09e73bbbbfa3767614): Triagem de afastamentos compactos incluindo carcaça e placa frontal BMO
