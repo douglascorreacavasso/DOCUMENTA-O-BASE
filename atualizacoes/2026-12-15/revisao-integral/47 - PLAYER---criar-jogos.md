@@ -39,3 +39,11 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Leitura técnica complementar
+[README no snapshot](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/blob/051f93a7b06744d90b1a461abb3b13b4304c8e51/README.md). As informações declaradas no README foram cruzadas com os títulos de commits; não são testes reexecutados.
+
+### Arquitetura e maturidade
+- HEAD registra arquitetura PLAYER Absolute, cruzamento com Studio Games e plano profissional, além de correção de checkout do gate Windows. Não converter planejamento em recurso implementado.
+- README identifica editor experimental de jogos, cenários e personagens. Distribuição local, instalador único e regressões devem ser verificados; manter motores existentes.
+- Próximo portão: matriz por gênero e motor, testes de malhas/rig/texturas, integração de projeto e exportações, comparando com referência em condições equivalentes. Nenhuma paridade Unity ou homologação foi comprovada nesta coleta.

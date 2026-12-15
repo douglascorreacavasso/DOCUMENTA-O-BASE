@@ -39,3 +39,12 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Leitura técnica complementar
+[README no snapshot](https://github.com/douglascorreacavasso/XOD-/blob/ee652ec4484e9348f627033c835cd0d774eaebe0/README.md). As informações declaradas no README foram cruzadas com os títulos de commits; não são testes reexecutados.
+
+### Evolução e integração
+- O jogo mantém acesso navegador/celular e versão local PC com progresso separado. Build do navegador: python PROGRAMA/build_celular.py; teste de regras indicado: node PROGRAMA/ferramentas/testes_regras.mjs 100000.
+- Integração V5 declara M001 gratuito, estação de trabalho, árvore cumulativa, 413 mundos de referência e 121 marcos; a geometria jogável é paramétrica, não o GLB integral.
+- O HEAD registra auditoria de 770 cenários, 413 mundos documentais e fluxos evolutivos. Os números são escopos de auditoria declarados, não aprovação automática da textura, malha ou navegação. Física vertical e dispositivos reais seguem pendentes.
+- [Relatório V5](https://github.com/douglascorreacavasso/XOD-/blob/ee652ec4484e9348f627033c835cd0d774eaebe0/DOCUMENTACAO/INTEGRACAO_V5_APROVADA_14DEZ.md).

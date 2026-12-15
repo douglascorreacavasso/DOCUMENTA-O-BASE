@@ -39,3 +39,12 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Leitura técnica complementar
+[README no snapshot](https://github.com/douglascorreacavasso/ORIGAMI/blob/63096edb30e43e60496b150934fbd2d997904057/README.md). As informações declaradas no README foram cruzadas com os títulos de commits; não são testes reexecutados.
+
+### Escopo funcional e documentação atual
+- Mesa de Mimetismo: aberturas reais, espelhamento de eixo livre, compensação frontal aproximada, edição de faces e conectores, JSON/OBJ/STL. O README registra teste de geração/planificação de 45 referências, não aprovação visual.
+- Máscaras V1: histórico recente registra auditoria de seis modelos anteriores em três ângulos, eliminação não destrutiva de vértices órfãos e diagnóstico exportável. Não confundir projeções vetoriais com captura da interface.
+- Física e Dobras: manter separadas simulação e validação mecânica; aproximações e interpenetrações em modelos complexos ainda declaradas.
+- Fontes: [manual da mesa](https://github.com/douglascorreacavasso/ORIGAMI/blob/63096edb30e43e60496b150934fbd2d997904057/documentos/mesa_mimetismo.md), [changelog](https://github.com/douglascorreacavasso/ORIGAMI/blob/63096edb30e43e60496b150934fbd2d997904057/CHANGELOG.md).

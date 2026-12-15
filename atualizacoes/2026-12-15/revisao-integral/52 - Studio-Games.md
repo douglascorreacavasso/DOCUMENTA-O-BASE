@@ -39,3 +39,12 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Leitura técnica complementar
+[README no snapshot](https://github.com/douglascorreacavasso/Studio-Games/blob/d7b592c372083a4e7402d42ffa90fdb1ea56eef0/README.md). As informações declaradas no README foram cruzadas com os títulos de commits; não são testes reexecutados.
+
+### Estado documentado 0.4.0
+- Oficina com projetos de até 64 níveis, transições por tempo/portal, histórico de edição, mundos, ambientes, itens, personagens, NPCs, regras, animação e biblioteca de modelos.
+- README descreve física AABB experimental, dez gêneros e quatro câmeras, formatos de workspace/cena e integração de níveis. Não há persistência de inventário entre visitas nem biblioteca global compartilhada declarada; GLB e exportação de jogos completos permanecem pendentes no escopo lido.
+- HEAD registra novas famílias de jogos, regras declarativas e limites de verificação; distinguir amostras de jogos completos e estilos de motores reais.
+- npm test; npm install/npm start para candidato; builds nativos e plugin VS Code precisam de validação. [Arquitetura](https://github.com/douglascorreacavasso/Studio-Games/blob/d7b592c372083a4e7402d42ffa90fdb1ea56eef0/docs/ARQUITETURA.md).

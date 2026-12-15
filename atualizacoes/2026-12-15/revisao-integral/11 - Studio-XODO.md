@@ -39,3 +39,12 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Leitura técnica complementar
+[README no snapshot](https://github.com/douglascorreacavasso/Studio-XODO/blob/a183770fa9eaa242886ed5da1d8c1837edbf078b/README.md). As informações declaradas no README foram cruzadas com os títulos de commits; não são testes reexecutados.
+
+### Estado documentado V33
+- Território de 2–1000 u, preservação de medidas dos objetos, redução bloqueada quando corta peças, trajetórias XYZ, estados temporizados, plataformas de embarque e cortes visuais de andares.
+- Editor de móveis isolado com catálogo JSON, 15 modelos iniciais, dez padrões de textura; 310 mundos e 400 cômodos V32 preservados segundo README. Mundos procedurais e miniaturas geométricas não são reproduções artesanais.
+- README registra 54 verificações Chromium em três resoluções e 310 pontos de nascimento válidos. Não prova conclusão de todos os percursos, Android físico ou física articulada completa.
+- Histórico mais recente estende diretriz de complexidade a quartos, museus e mundos persistentes; avaliar implementação real separadamente. Testes indicados: node testes/motion-bench.js e python testes/teste-interface.py.

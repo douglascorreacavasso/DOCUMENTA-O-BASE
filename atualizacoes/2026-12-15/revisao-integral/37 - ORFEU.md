@@ -39,3 +39,12 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Leitura técnica complementar
+[README no snapshot](https://github.com/douglascorreacavasso/ORFEU/blob/120a085a9ecbb4278d621020c12b6d489c8db50c/README.md). As informações declaradas no README foram cruzadas com os títulos de commits; não são testes reexecutados.
+
+### Novidades de áudio e estúdio registradas
+- Histórico registra bancada de qualidade sonora, LUFS/loudness, picos reais, nivelamento por trecho e lote, acabamento analógico Hi-Fi e comparação A/B.
+- Paridade etapa 1: geração lossless, semente, compasso, mix e balanço estéreo. Etapa 2: stems float sem MP3 e pacote DAW alinhado com manifesto verificável. São incrementos registrados; não há prova nesta coleta de superioridade a Suno/Udio nem clonagem perfeita.
+- README mantém execução local via BAT, documentação e motores locais; dados de voz/treino não integram a publicação. Símbolo oficial observado: onda de cinco barras azuis; marca do executável e barra de tarefas ainda requerem homologação Windows.
+- [Auditoria de paridade](https://github.com/douglascorreacavasso/ORFEU/blob/120a085a9ecbb4278d621020c12b6d489c8db50c/documentos/AUDITORIA_PARIDADE_SUNO_UDIO_20261215.md).

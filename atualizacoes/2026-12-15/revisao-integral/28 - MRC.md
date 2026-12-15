@@ -39,3 +39,12 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+## Leitura técnica complementar
+[README no snapshot](https://github.com/douglascorreacavasso/MRC/blob/2d9826110bec1b8f6e9db366f7ed67a06539156d/README.md). As informações declaradas no README foram cruzadas com os títulos de commits; não são testes reexecutados.
+
+### Versão e distribuição observadas
+- 0.1.6: README vincula [CI Windows 49597333703](https://github.com/douglascorreacavasso/MRC/actions/runs/49597333703), registra 43 testes, navegação, compilação e instalação aprovados. O pacote 0.1.6 é artefato; a raiz contém versão 0.1.3 segundo o README. Não trocar instaladores sem validar hash e versão.
+- Núcleo MCR_V4/V6, interface, configuração, ferramentas, pesquisas e documentos separados; pesquisa legada exige workspace compatível. Não equivale a integração integral de todos os motores.
+- HEAD registra estimativa de alinhamento audiovisual com validação temporal. O README ressalva código posterior ao commit 3d42f25; não estender aprovação do instalador a todos os commits posteriores.
+- Resultados estatísticos históricos são experimentais; não implicam previsão confiável de sorteios.
