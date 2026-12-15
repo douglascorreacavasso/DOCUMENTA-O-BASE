@@ -4,7 +4,7 @@
 
 **[Nova revisão dos 57 projetos](atualizacoes/2026-12-15/revisao-integral/README.md)** — 53 HEADs públicos, quatro registros privados sem divulgação de conteúdo, 1987 mensagens de commits observadas após complemento de paginação, fichas individuais ligadas ao índice.
 
-**[Consolidação Word — candidatos](atualizacoes/2026-12-15/CONSOLIDACAO-WORD.md)** — geração não destrutiva, manifesto e revisão visual obrigatória antes da publicação.
+**[Consolidação Word — candidatos](atualizacoes/2026-12-15/CONSOLIDACAO-WORD.md)** — CI aprovada: 53 candidatos, zero bloqueados, quatro privados omitidos. [Artefato temporário de revisão](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions/runs/49617735940/artifacts/16915493834); Word oficiais preservados, revisão visual obrigatória.
 
 **[Detector de atualidade documental](ferramentas/atualidade_documental.py)** — compara os snapshots documentados com os HEADs da auditoria e gera fila de triagem, sem repetir chamadas de rede. SHA diferente não prova mudança funcional.
 
