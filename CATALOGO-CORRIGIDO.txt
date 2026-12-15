@@ -641,3 +641,5 @@ A versão histórica acima mantém a numeração e o texto originais. O índice 
 55. CAIN Autotelic | 14/12/2026 | GitHub: CAIN---Autotelic | Laboratório independente de metas internas e aprendizagem em universo virtual controlado, V0.1.0. Não substitui o CAIN Lab nº 50.
 Contagem atual pelo critério do catálogo R10: 55 iniciativas próprias, 6 novas em 14/12. Consulta paginada: 149 resultados de repositórios (inclui forks e acervos).
 Fichas novas e 22 complementos técnicos publicados em Markdown. Os Word anteriores permanecem preservados; revisão binária e capturas atuais pendentes.
+
+56. VOTRA — Visão Óptica Tridimensional em Robôs e Ambientes | 14/12/2026 | GitHub: VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes | V0.1.0, protótipo local de percepção por câmera; promoção do planejamento P04. Total de iniciativas próprias: 56. Não é homologação de precisão ou compatibilidade.
