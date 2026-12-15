@@ -1,0 +1,30 @@
+name: Auditoria do portfolio
+on:
+  push:
+    paths:
+      - 'INDICE-ATUALIZADO.md'
+      - 'CONTINUIDADE-56.md'
+      - 'ferramentas/**'
+      - '.github/workflows/auditoria.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s ferramentas -p 'test_*.py' -v
+      - name: Conferir referencias e HEADs dos repositorios
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python ferramentas/auditoria_portfolio.py --remote --out auditoria-portfolio.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: auditoria-portfolio
+          path: auditoria-portfolio.json
+          if-no-files-found: warn
