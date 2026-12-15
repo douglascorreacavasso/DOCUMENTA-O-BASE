@@ -60,7 +60,7 @@ def render(report):
 <p id="result" aria-live="polite">{len(projects)} projetos exibidos</p>
 <div class="table"><table><thead><tr><th>Nº</th><th>Projeto</th><th>Estado</th><th>Commit</th><th>Data UTC</th><th>Próxima bateria</th><th>Registro de continuidade</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 <h2>Referências locais</h2><ul>{problems}</ul></main>
-""" + """<script>
+""" + r"""<script>
 const q=document.getElementById('query'),s=document.getElementById('status'),rs=[...document.querySelectorAll('tbody tr')];
 function filter(){let n=0;for(const row of rs){const show=(!s.value||row.dataset.status===s.value)&&row.textContent.toLowerCase().includes(q.value.trim().toLowerCase());row.hidden=!show;n+=Number(show)}document.getElementById('result').textContent=n+' projetos exibidos'}
 q.addEventListener('input',filter);s.addEventListener('change',filter);
