@@ -86,4 +86,4 @@ Os estados iniciais significam que as tarefas estão registradas, não despachad
 
 - [Adequação física — rodada 02](ADEQUACAO-FISICA-56.md): status individual dos 56 projetos, distinguindo migração integrada, branch em teste, ajuste de distribuição e pendências. Não contabilizar auditoria como reorganização.
 
-- [Rodada 03](RODADA-03-56.md): 56 árvores consultadas, Amor Explosivo corrigido na main (3.100 cenários sem falhas); NexSQL, TARÔ e Infinity em validação de instaladores. Inspeção não equivale a melhoria funcional dos 52 restantes.
+- [Rodada 03](RODADA-03-56.md): 56 árvores consultadas, Amor Explosivo corrigido na main (3.100 cenários sem falhas); NexSQL e TARÔ com candidatos EXE testados e publicados na main; Infinity em validação de instalador. Inspeção não equivale a melhoria funcional dos 52 restantes.
