@@ -1,0 +1,57 @@
+# 56 — VOTRA — Visão Óptica Tridimensional em Robôs e Ambientes
+**Idealização:** Douglas Corrêa Cavasso | **Versão observada:** 0.1.0 | **Data:** 14/12/2026
+[Repositório oficial](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes) · [commit inicial](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/commit/a680225b9c6b4f1652512fe3d776392a6e52a9a5)
+
+## 1. Objetivo e identidade
+Percepção óptica do ambiente físico por webcam, câmera de robô, vídeo ou stream autorizado. Detectar objetos, estimar profundidade e posição, acompanhar movimento e relações espaciais. Não é capturador de tela. Independente do OCROTA (imagem/OCR espacial) e OTA (observação, relações e ações); reaproveita snapshots de motores de ambos, com origem e hashes em ORIGEM.md. O nome VOTRA deixa de ser proposta e passa a projeto numerado nº 56.
+
+## 2. Arquitetura
+| Módulo | Responsabilidade |
+|---|---|
+| votra/__main__.py | Captura OpenCV, CLI, janela local, exportação |
+| votra/engine.py | DETR, detecção multiescala opcional, fusão de regiões, sobreposição |
+| votra/visao3d.py | Depth Anything V2 monocular, apenas profundidade relativa |
+| votra/ocrota_quality.py e ocrota_depth.py | Consistência de disparidade estéreo e profundidade métrica |
+| votra/cena3d.py | Intrínsecos e projeção XYZ em eixos da câmera |
+| votra/rastreio3d.py e grafo3d.py | Associação temporal e relações espaciais candidatas |
+| semantica3d.py e pose3d.py | Motores preservados para futura integração |
+| tests/test_engine.py | Testes sintéticos do contrato de percepção |
+| index.html | Vitrine pública, não solicita câmera |
+
+## 3. Fluxograma
+```mermaid
+flowchart TD
+ A[Webcam / vídeo / stream autorizado] --> B[Captura OpenCV]
+ B --> C[Quadro RGB e tempo]
+ C --> D[DETR e detecção multiescala]
+ C --> E{Modo de profundidade}
+ E -- RGB --> F[Desconhecida]
+ E -- Monocular --> G[Profundidade relativa]
+ E -- Estéreo retificado --> H[Disparidade consistente + calibração]
+ H --> I[Z métrico e projeção XYZ]
+ F --> J[Associar região e confiança]
+ G --> J
+ I --> J
+ D --> J
+ J --> K[Rastreamento e relações]
+ K --> L[Janela e sobreposição]
+ K --> M[Exportação explícita: imagens, JSON, PLY métrico]
+```
+
+## 4. Contratos e limites
+Entrada: quadro RGB; no estéreo, metades sincronizadas/retificadas, fx, fy, cx, cy, baseline real e offset. Saída: regiões bbox, classe pré-treinada, score, cobertura, profundidade relativa ou Z métrico candidato, posição XYZ, IDs temporários, velocidade quando aplicável e relações candidatas. Z óptico não equivale a distância radial ou tamanho de objeto. Sem escala monocular em metros. Profundidade candidata usa mediana da região central da caixa, cobertura mínima 60% e rejeição de dispersão superior a max(0,08 m, 15% da mediana). Não é máscara de instância. Proximidade não comprova contato; oclusão é hipótese. Não aciona robôs, não identifica pessoas biometricamente, não grava por padrão.
+
+## 5. Uso e interface
+Python 3.11 recomendado; Windows instalar.bat e iniciar.bat; Linux/macOS instalar.sh e iniciar.sh. Primeira execução pode baixar pesos com consentimento explícito; posterior pode utilizar cache offline. Exemplos:
+- python -m votra --source 0 --download-models
+- python -m votra --source video.mp4 --headless --max-frames 30 --export-every 10
+- python -m votra --source stereo.mp4 --mode stereo-sbs --intrinsics 700 700 320 240 --baseline-m 0.12
+Os números de calibração são exemplos, não parâmetros universais. Janela atual exibe caixas, ID, classe, score e Z/relativo/desconhecido. S exporta imagens antes/depois, mapa, JSON e PLY quando métrico; Q/Esc fecha. Nenhum frame salvo sem comando explícito. Não publicar streams privados ou credenciais.
+
+## 6. Validação e continuidade
+Teste existente: python -m unittest discover -s tests -v. Casos incluem profundidade sem metros fictícios, escala estéreo, ausência e mistura de profundidade, rastreamento e multiescala. Testes lidos, não executados nesta revisão documental. Homologação de câmera física, modelos neurais e precisão em metros ainda não demonstrada. Próximas etapas: calibrador, sincronização de pares, sensor RGB-D/ToF/LiDAR, segmentação por instância, mapa e pose, desempenho, interface desktop e instaladores. Medir erros em distâncias reais e condições de luz/movimento; preservar abstenção.
+
+## 7. Capturas
+Prints reais da janela webcam, cena estéreo calibrada, saída desconhecida e exportação PLY ainda pendentes de coleta. Não substituir por arte conceitual. Registrar commit, câmera, resolução, modo, calibração e data; usar cenários autorizados sem dados privados.
+
+**Fontes:** README.md blob f76d058933e1, ORIGEM.md 0463e8b39030, engine.py 4705dbe87b51, __main__.py 9b1b9d3e83b8, tests/test_engine.py 1621f72cc22e.
