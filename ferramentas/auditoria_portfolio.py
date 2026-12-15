@@ -26,7 +26,8 @@ def read_rows(path):
         num = int(match[1])
         if num in rows:
             raise ValueError(f"Duplicate number: {num}")
-        rows[num] = {"repo": match[2], "links": LINK.findall(match[3])}
+        rows[num] = {"repo": match[2], "links": LINK.findall(match[3]),
+                     "cells": [x.strip() for x in match[3].strip().rstrip("|").split("|")]}
     if not rows or sorted(rows) != list(range(1, max(rows) + 1)):
         raise ValueError(f"Missing project numbers in {path.name}")
     if len({r["repo"].casefold() for r in rows.values()}) != len(rows):
@@ -41,9 +42,11 @@ def audit_local(root):
         raise ValueError("Index and continuity queue disagree")
     missing = []
     for num, row in index.items():
+        row["task"] = queue[num]["cells"][0] if queue[num]["cells"] else ""
+        row["continuity"] = queue[num]["cells"][1] if len(queue[num]["cells"]) > 1 else ""
         if not row["links"]:
             missing.append({"number": num, "path": "no documentation link"})
-        for link in row["links"]:
+        for link in row["links"] + queue[num]["links"]:
             if "://" in link or link.startswith("#"):
                 continue
             relative = unquote(link.split("#", 1)[0])
@@ -86,10 +89,11 @@ def main():
     rows, missing = audit_local(ROOT)
     projects = []
     for n, row in sorted(rows.items()):
-        item = {"number": n, "repository": OWNER + "/" + row["repo"]}
+        item = {"number": n, "repository": OWNER + "/" + row["repo"],
+                "task": row["task"], "continuity": row["continuity"]}
         item.update(head(row["repo"], os.getenv("GITHUB_TOKEN")) if a.remote else {"status": "not_checked"})
         projects.append(item)
-    report = {"schema": 1, "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+    report = {"schema": 2, "generated_at_utc": datetime.now(timezone.utc).isoformat(),
               "project_count": len(rows), "missing_document_links": missing,
               "projects": projects, "note": "HEAD observation is not a test or proof of functionality."}
     a.out.parent.mkdir(parents=True, exist_ok=True)
