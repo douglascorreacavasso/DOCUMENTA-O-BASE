@@ -13,7 +13,7 @@
 - [Auditoria automatizada do portfólio](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions) — verificação de índice, referências e HEADs públicos (não é teste de funcionamento dos programas).
 - [Atualizações técnicas dos programas](atualizacoes/2026-12-14/) — 22 complementos individuais.
 - [Catálogo Word R10](Catalogo-Projetos-2026-R10.docx) — edição histórica anterior ao nº 55.
-- [PROTOCOLO.md](PROTOCOLO.md) — norma de engenharia e continuidade.
+- **[PROTOCOLO.md — norma universal obrigatória, revisão 15/12/2026](PROTOCOLO.md)** — 25 capítulos consolidados e Anexo A de engenharia. Estrutura de pastas, index na raiz, instalador único por plataforma que instala/atualiza, preservação de dados, exceções web/celular/híbridas e homologação.
 
 O commit histórico [8567ad2](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/commit/8567ad2623ba0df952dc69df351ad8c5fe46af58) registra os 53 arquivos Word numerados. A informação anterior de que nenhum Word havia sido enviado está desatualizada para esse acervo. O documento mestre integral e o ZIP não foram confirmados como publicados nesta revisão.
 
