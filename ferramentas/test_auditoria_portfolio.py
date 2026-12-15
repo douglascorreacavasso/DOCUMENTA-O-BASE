@@ -37,5 +37,17 @@ class PortfolioTests(unittest.TestCase):
         with patch("auditoria_portfolio.urlopen", side_effect=HTTPError("url", 404, "Not Found", {}, None)):
             self.assertEqual(head("A"), {"status": "not_found_or_restricted", "http_status": 404})
 
+    def test_queue_task_and_broken_evidence(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "ref.md").write_text("ok",encoding="utf-8")
+            prefix = "| 1 | [A](https://github.com/douglascorreacavasso/A) | "
+            (root / "INDICE-ATUALIZADO.md").write_text(prefix+"[Ref](ref.md) | ok |",encoding="utf-8")
+            (root / "CONTINUIDADE-56.md").write_text(prefix+"Testar motor | [Prova](missing.md) |",encoding="utf-8")
+            rows,missing = audit_local(root)
+            self.assertEqual(rows[1]["task"],"Testar motor")
+            self.assertEqual(rows[1]["continuity"],"[Prova](missing.md)")
+            self.assertEqual(missing,[{"number":1,"path":"missing.md"}])
+
 if __name__ == "__main__":
     unittest.main()
