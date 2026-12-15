@@ -41,3 +41,6 @@ Em ambiente de desenvolvimento autorizado: npm install, npm test, npm start. A r
 - [Norma universal](PROTOCOLO.md) · [PTSA](PTSA_PROTOCOLO_V1.0.md)
 
 **Estado:** alpha documentada, não homologada. Word individual e capturas atuais pendentes. A numeração nº 57 é uma decisão editorial desta revisão, sem renumerar o acervo.
+
+## 8. Atualização alpha.2 — 15/12/2026
+[HEAD c7c0e97](https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/commit/c7c0e97e6cdd513d27facd08fcceb7af975bda63) e [README fixado](https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/blob/c7c0e97e6cdd513d27facd08fcceb7af975bda63/README.md): versão corrente declarada **0.1.1-alpha.2**, editor gráfico experimental com ligações, arraste e layout salvo, 21 tipos escalares, exportação JS de DAG, simulação de cenários e memória opcional de totais. Não executa código arbitrário; Electron, extensão, paridade n8n e instalador continuam sem homologação. Academia ainda indica 56 entradas. [Histórico recente](atualizacoes/2026-12-15/revisao-integral/57%20-%20RIP-STUDIO-Planejamento-da-arquitetura-unificada.md). Os dados da seção inicial são históricos da alpha.1; esta coleta não reexecutou testes.

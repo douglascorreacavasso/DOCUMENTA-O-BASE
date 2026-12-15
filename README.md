@@ -2,12 +2,14 @@
 
 ## Atualização documental — 15/12/2026 (posterior ao catálogo R10)
 
+**[Nova revisão dos 57 projetos](atualizacoes/2026-12-15/revisao-integral/README.md)** — 53 HEADs públicos, quatro registros privados sem divulgação de conteúdo, complementos individuais ligados ao índice e atualizações das fichas RIP Studio, Infinity e CAIN Autotelic.
+
 **[Abrir índice atualizado dos 57 projetos e iniciativas](INDICE-ATUALIZADO.md)** — numeração preservada, documentação individual e complementos das melhorias recentes.
 
-- [57 — RIP Studio](57%20-%20RIP-Studio.md) — 0.1.0-alpha.1; iniciativa independente do RIP original nº 43.
+- [57 — RIP Studio](57%20-%20RIP-Studio.md) — 0.1.1-alpha.2 observada; iniciativa independente do RIP original nº 43.
 - [Auditoria e continuidade documental](atualizacoes/2026-12-15/CONTINUIDADE-DOCUMENTAL.md) — inclusão nº 57, prioridades de atualização e limites de homologação.
-- [54 — Arquiteto Infinity](54%20-%20Arquiteto-Infinity.md) — MVP 0.24.0.
-- [55 — CAIN Autotelic](55%20-%20CAIN---Autotelic.md) — V0.1.2 teste 3, independente do CAIN Lab nº 50.
+- [54 — Arquiteto Infinity](54%20-%20Arquiteto-Infinity.md) — MVP 0.25.0 observado.
+- [55 — CAIN Autotelic](55%20-%20CAIN---Autotelic.md) — V0.1.2 teste 8 observado, independente do CAIN Lab nº 50.
 - [38 — OTA](38%20-%20OTA.md) — documentação técnica individual corrente, revisão digital e OCR candidatos.
 - [39 — OCROTA](39%20-%20OCROTA.md) — documentação técnica individual corrente, contornos e pipeline candidatos.
 - [56 — VOTRA](56%20-%20VOTRA.md) — V0.4.0, percepção espacial, diagnóstico de movimento candidato.

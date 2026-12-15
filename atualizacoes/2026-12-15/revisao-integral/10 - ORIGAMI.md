@@ -1,0 +1,41 @@
+# 10 — ORIGAMI | atualização 15/12/2026
+
+[Índice e documento anterior](../../../INDICE-ATUALIZADO.md) · [Repositório](https://github.com/douglascorreacavasso/ORIGAMI)
+
+**Estado:** HEAD público observado.
+
+[HEAD fixado](https://github.com/douglascorreacavasso/ORIGAMI/commit/63096edb30e43e60496b150934fbd2d997904057) · 2026-12-15T05:49:30Z.
+
+## Mudanças registradas na branch padrão
+Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens abaixo reproduzem registros de desenvolvimento, não homologação independente.
+
+- 2026-12-15T05:49:30Z — [63096edb30](https://github.com/douglascorreacavasso/ORIGAMI/commit/63096edb30e43e60496b150934fbd2d997904057): Máscaras V1: evidência vetorial de seis modelos históricos em três ângulos
+- 2026-12-15T05:49:16Z — [f0d9c23366](https://github.com/douglascorreacavasso/ORIGAMI/commit/f0d9c23366153d88bdbb49a35f60af054b517ae0): Máscaras V1: carrega cópias históricas sem vértices órfãos, preservando faces
+- 2026-12-15T05:49:14Z — [d421f0fa87](https://github.com/douglascorreacavasso/ORIGAMI/commit/d421f0fa87e69848d0cc63795d0e61285d6c2877): Máscaras V1: disponibiliza auditoria histórica na mesa
+- 2026-12-15T05:49:12Z — [3151e82368](https://github.com/douglascorreacavasso/ORIGAMI/commit/3151e823680b490707225f2e61b9b0230f2cc4de): Máscaras V1: painel de projeções reais das malhas históricas e diagnóstico exportável
+- 2026-12-15T05:48:52Z — [ecf61061d3](https://github.com/douglascorreacavasso/ORIGAMI/commit/ecf61061d34465aaccbbd0cdf85968ccbc6b3792): Máscaras V1: resultados reais de auditoria histórica e testes de escala
+- 2026-12-15T05:48:50Z — [86ea30616a](https://github.com/douglascorreacavasso/ORIGAMI/commit/86ea30616a5f35bda3756fa9d432096a0ebbe89e): Máscaras V1: diagnóstico e compactação não destrutiva de malhas históricas
+- 2026-12-15T05:45:16Z — [c00ed0b167](https://github.com/douglascorreacavasso/ORIGAMI/commit/c00ed0b167020c1d65c83380b699a55483b340e4): Document folding V1 evidence, scope and pending integrations
+- 2026-12-15T05:44:48Z — [6035cdc238](https://github.com/douglascorreacavasso/ORIGAMI/commit/6035cdc238d973437018de8aefc231498cb4b269): Add deterministic navigation and stale timer regression stress test
+- 2026-12-15T05:44:46Z — [284ff93f14](https://github.com/douglascorreacavasso/ORIGAMI/commit/284ff93f14e6aa7bdc7cc5343b0185407d59b185): Fix folding animation timer lifecycle on navigation and recipe changes
+- 2026-12-15T05:44:04Z — [40eeb6972f](https://github.com/douglascorreacavasso/ORIGAMI/commit/40eeb6972f2c597aa794cfc3d02128d451ced4d7): Record actual embedded folding motor screening, including failures
+- 2026-12-15T05:44:02Z — [508a53a67b](https://github.com/douglascorreacavasso/ORIGAMI/commit/508a53a67b34e26c70516584128ed4c211568607): Add reproducible folding frame screening across built-in recipes
+- 2026-12-15T05:35:39Z — [cc4b1a5394](https://github.com/douglascorreacavasso/ORIGAMI/commit/cc4b1a5394ea0172867908286c31dd7831f22b3a): Adotar auditor estático PTSA v1.0 e protocolo universal de organização
+- 2026-12-15T02:05:36Z — [e7e02417f8](https://github.com/douglascorreacavasso/ORIGAMI/commit/e7e02417f8552645af829b6f3dd3dfbc41d3fd83): fix(origami): adicionar sincronizacao segura do motor embutido no index
+- 2026-12-14T19:27:31Z — [335f331f80](https://github.com/douglascorreacavasso/ORIGAMI/commit/335f331f80d2334257cbf26f14e13efa1dd75b22): fix(origami): detectar cruzamentos rasos entre placas quase paralelas
+- 2026-12-14T16:55:11Z — [25b55e31f0](https://github.com/douglascorreacavasso/ORIGAMI/commit/25b55e31f02820182476da4661c71e6ae26cd4ba): fix(origami): separar sobreposicoes em microfaces sem deformar papel
+- 2026-12-14T16:52:42Z — [6a3c5a0776](https://github.com/douglascorreacavasso/ORIGAMI/commit/6a3c5a077660c625c4110d278e294f029cc3d1d0): perf(origami): indexar costuras por varredura de intervalos
+- 2026-12-14T16:50:35Z — [e800d03ac9](https://github.com/douglascorreacavasso/ORIGAMI/commit/e800d03ac931e07d24ce263bd4f032d15ebdc1db): fix(origami): preservar ordem fisica das camadas 3D ao virar
+- 2026-12-14T16:43:55Z — [af1cd1f7ad](https://github.com/douglascorreacavasso/ORIGAMI/commit/af1cd1f7ad036e48a0874d5d8076c1c1329c16dd): fix(origami): distinguir microcosturas e evitar vincos falsos por arredondamento
+- 2026-12-14T16:09:10Z — [24263aacab](https://github.com/douglascorreacavasso/ORIGAMI/commit/24263aacab3fd272ce145bdbfdfc06faced25338): fix(origami): preservar juncoes em T na separacao de submalhas
+- 2026-12-14T15:58:58Z — [51a6718899](https://github.com/douglascorreacavasso/ORIGAMI/commit/51a671889918c00c9aa07065970816eab8e86cd4): fix(origami): preservar costuras de submalhas na separacao de camadas
+- 2026-12-14T15:54:02Z — [88da828d0f](https://github.com/douglascorreacavasso/ORIGAMI/commit/88da828d0fa2e789f6a55b01935ef07ac98f4c39): fix(origami): virar estados mistos como conjunto rigido
+- 2026-12-14T14:05:32Z — [80a1eb47a3](https://github.com/douglascorreacavasso/ORIGAMI/commit/80a1eb47a3746d9ac672120c745a4a25e2eec314): fix(origami): evitar colisao de chaves no cache de alturas
+- 2026-12-14T12:47:02Z — [0c3a6131c3](https://github.com/douglascorreacavasso/ORIGAMI/commit/0c3a6131c3d76da0c3215bc192ee8288d1679984): perf(origami): reduzir calculos da compensacao sem mudar a geometria
+- 2026-12-14T12:01:01Z — [b8de6daede](https://github.com/douglascorreacavasso/ORIGAMI/commit/b8de6daede33251505417d1ad7fed65351b84dd6): fix(origami): compensar deformacao da inflacao por eixo
+- 2026-12-14T11:33:42Z — [142a857c56](https://github.com/douglascorreacavasso/ORIGAMI/commit/142a857c562f6a3dc2db3e63c31067e10bafa29a): fix(origami): reduzir estiramento na inflacao sem romper costuras
+
+**Limite:** 25 registros dentro da janela; pode haver mais alterações anteriores.
+
+## Próxima revisão técnica
+Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
