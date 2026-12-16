@@ -1,0 +1,8 @@
+{
+  "app_id": "DouglasCorreaCavasso.ExemploPython",
+  "nome": "Exemplo Python",
+  "versao": "1.0.0",
+  "modo": "python",
+  "executavel": "ExemploPython.exe",
+  "python": { "entrada": "app.py", "janela": false, "dados": ["dados;dados"] }
+}

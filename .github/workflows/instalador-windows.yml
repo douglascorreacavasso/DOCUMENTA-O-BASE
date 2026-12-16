@@ -1,0 +1,174 @@
+# Instalador Windows universal — workflow reutilizável.
+# Cada repositório chama este arquivo com um .github/workflows/instalador.yml de poucas linhas
+# e um instalador.json na raiz (ver instalador-universal/README.md).
+name: Instalador Windows universal
+
+on:
+  workflow_call:
+    inputs:
+      pasta_projeto:
+        description: Pasta (dentro do repositório) que contém o instalador.json
+        type: string
+        default: '.'
+      publicar:
+        description: Publica Release vX.Y.Z se ainda não existir (nunca sobrescreve)
+        type: boolean
+        default: false
+      ref_central:
+        description: Versão (branch/tag) do instalador-universal a usar
+        type: string
+        default: main
+    outputs:
+      versao:
+        value: ${{ jobs.construir.outputs.versao }}
+      tag:
+        value: ${{ jobs.construir.outputs.tag }}
+
+jobs:
+  construir:
+    runs-on: windows-2022
+    timeout-minutes: 75
+    permissions:
+      contents: read
+    defaults:
+      run:
+        shell: pwsh
+    outputs:
+      versao: ${{ steps.cfg.outputs.versao }}
+      tag: ${{ steps.cfg.outputs.tag }}
+      instalador: ${{ steps.cfg.outputs.instalador }}
+      nome: ${{ steps.cfg.outputs.nome }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: projeto
+          lfs: true
+      - uses: actions/checkout@v4
+        with:
+          repository: douglascorreacavasso/DOCUMENTA-O-BASE
+          ref: ${{ inputs.ref_central }}
+          path: _central
+          sparse-checkout: instalador-universal
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+
+      - name: Conferir sintaxe dos scripts PowerShell
+        run: |
+          foreach ($f in Get-ChildItem _central/instalador-universal -Filter *.ps1) {
+            $t = $null; $e = $null
+            [System.Management.Automation.Language.Parser]::ParseFile($f.FullName, [ref]$t, [ref]$e) | Out-Null
+            if ($e.Count) { throw "$($f.Name): $($e | Out-String)" }
+            $bom = [IO.File]::ReadAllBytes($f.FullName)[0..2]
+            if (-not ($bom[0] -eq 0xEF -and $bom[1] -eq 0xBB -and $bom[2] -eq 0xBF)) { throw "$($f.Name) sem BOM UTF-8 (acentos quebram no PowerShell 5.1)" }
+          }
+          # Windows PowerShell 5.1 é o que roda nos PCs dos usuários: confere com ele também.
+          powershell.exe -NoProfile -Command "foreach(`$f in Get-ChildItem _central/instalador-universal -Filter *.ps1){`$e=`$null;[System.Management.Automation.Language.Parser]::ParseFile(`$f.FullName,[ref]`$null,[ref]`$e)|Out-Null;if(`$e.Count){Write-Error (`$f.Name+': '+(`$e|Out-String));exit 1}}"
+          if ($LASTEXITCODE -ne 0) { throw 'Sintaxe inválida no PowerShell 5.1' }
+
+      - name: Ler instalador.json
+        id: cfg
+        run: python _central/instalador-universal/configuracao.py "projeto/${{ inputs.pasta_projeto }}/instalador.json" --github-output --salvar _build/config.json
+
+      - name: Construir o programa
+        id: build
+        run: python _central/instalador-universal/construir.py --projeto "projeto/${{ inputs.pasta_projeto }}" --saida _build
+
+      - name: Inno Setup
+        run: |
+          $iscc = Join-Path ${env:ProgramFiles(x86)} 'Inno Setup 6\ISCC.exe'
+          if (-not (Test-Path $iscc)) { choco install innosetup --no-progress -y; if ($LASTEXITCODE -ne 0) { throw 'Falha ao instalar Inno Setup' } }
+          if (-not (Test-Path $iscc)) { throw 'ISCC ausente' }
+          "ISCC=$iscc" >> $env:GITHUB_ENV
+
+      - name: Gerar instaladores (atual e anterior sintético 0.0.0)
+        run: |
+          $comum = @('--projeto', "projeto/${{ inputs.pasta_projeto }}", '--payload', '${{ steps.build.outputs.payload }}', '--repo', '${{ github.repository }}', '--saida', '_build/instalador')
+          $issAtual = python _central/instalador-universal/gerar_iss.py @comum --iss _build/iss/atual.iss
+          if ($LASTEXITCODE -ne 0) { throw 'gerar_iss atual falhou' }
+          $issAnterior = python _central/instalador-universal/gerar_iss.py @comum --iss _build/iss/anterior.iss --versao 0.0.0
+          if ($LASTEXITCODE -ne 0) { throw 'gerar_iss anterior falhou' }
+          & $env:ISCC $issAtual; if ($LASTEXITCODE -ne 0) { throw 'ISCC (atual) falhou' }
+          & $env:ISCC $issAnterior; if ($LASTEXITCODE -ne 0) { throw 'ISCC (anterior) falhou' }
+          $exe = "_build/instalador/${{ steps.cfg.outputs.instalador }}"
+          $bytes = [IO.File]::ReadAllBytes((Resolve-Path $exe))
+          if ($bytes[0] -ne 0x4D -or $bytes[1] -ne 0x5A) { throw 'Instalador não é um executável Windows' }
+
+      - name: Homologar (anterior -> atual, atualizador, fumaça, downgrade, reparo, desinstalação)
+        run: >
+          ./_central/instalador-universal/testar_instalacao.ps1
+          -Instalador "_build/instalador/${{ steps.cfg.outputs.instalador }}"
+          -Anterior "_build/instalador/anterior-0.0.0.exe"
+          -Config _build/config.json
+          -Evidencias _build/evidencias
+
+      - name: SHA256 e manifesto
+        run: |
+          $nome = '${{ steps.cfg.outputs.instalador }}'
+          $pub = New-Item -ItemType Directory -Force _build/publicar
+          Copy-Item "_build/instalador/$nome" $pub
+          $h = (Get-FileHash "$pub/$nome" -Algorithm SHA256).Hash.ToLowerInvariant()
+          Set-Content "$pub/SHA256.txt" "$h  $nome" -Encoding ascii
+          [ordered]@{
+            nome = '${{ steps.cfg.outputs.nome }}'; versao = '${{ steps.cfg.outputs.versao }}'; instalador = $nome
+            sha256 = $h; bytes = (Get-Item "$pub/$nome").Length; commit = '${{ github.sha }}'
+            workflow_run = '${{ github.run_id }}'; arquitetura = 'x64'; homologacao = 'CI Windows Server 2022'
+          } | ConvertTo-Json | Set-Content "$pub/release.json" -Encoding utf8
+          Copy-Item _build/evidencias/resultado.txt "$pub/HOMOLOGACAO.txt"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidencias-instalador
+          path: _build/evidencias/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        with:
+          name: instalador-windows
+          path: _build/publicar/
+          if-no-files-found: error
+
+  publicar:
+    needs: construir
+    if: ${{ inputs.publicar }}
+    runs-on: ubuntu-latest
+    # Sem bloco permissions: herda o token de quem chama. Só o instalador.yml dos repositórios
+    # que publicam concede contents: write; o autoteste do central roda só com leitura.
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: instalador-windows
+          path: publicar
+      - name: Criar Release (nunca sobrescreve)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.construir.outputs.tag }}
+          NOME: ${{ needs.construir.outputs.nome }}
+          VERSAO: ${{ needs.construir.outputs.versao }}
+          INSTALADOR: ${{ needs.construir.outputs.instalador }}
+        run: |
+          set -euo pipefail
+          cd publicar
+          grep -q "^PASS:" HOMOLOGACAO.txt
+          sha256sum -c SHA256.txt
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "::notice::Release $TAG já existe; nada foi alterado. Para publicar, aumente 'versao' no instalador.json."
+            exit 0
+          fi
+          {
+            echo "Instalador Windows x64 de $NOME $VERSAO."
+            echo
+            echo "- Baixe **$INSTALADOR** e execute. Instala sem administrador, em %LOCALAPPDATA%\\Programs."
+            echo "- Já instalado? Ele atualiza na mesma pasta, sem perguntas, preservando seus dados. Downgrade é bloqueado."
+            echo "- Atualização automática diária (só com o programa fechado) e atalho \"Verificar atualizações\" no menu Iniciar."
+            echo
+            echo "Homologado no CI (Windows Server 2022):"
+            echo '```'
+            cat HOMOLOGACAO.txt
+            echo '```'
+            echo "Sem assinatura digital: o Windows SmartScreen pode pedir \"Mais informações > Executar assim mesmo\"."
+          } > notas.md
+          gh release create "$TAG" "$INSTALADOR" SHA256.txt release.json HOMOLOGACAO.txt \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "$NOME $VERSAO — Windows x64" --notes-file notas.md --latest

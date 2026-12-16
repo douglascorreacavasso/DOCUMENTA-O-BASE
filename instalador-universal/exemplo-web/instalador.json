@@ -1,0 +1,8 @@
+{
+  "app_id": "DouglasCorreaCavasso.ExemploWeb",
+  "nome": "Exemplo Web",
+  "versao": "1.0.0",
+  "modo": "web",
+  "executavel": "ExemploWeb.exe",
+  "web": { "raiz": "site", "indice": "index.html" }
+}
