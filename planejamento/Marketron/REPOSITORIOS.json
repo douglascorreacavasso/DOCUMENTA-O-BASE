@@ -1,0 +1,58 @@
+{
+  "revision": "1.1",
+  "status": "design",
+  "apps": [
+    {
+      "repository": "Pesquisador-de-Marketing",
+      "app": "Pesquisador de Marketing",
+      "app_id": "Marketron.pesquisador-marketing",
+      "identity": {
+        "symbol": "lupa com três nós conectados, representando descoberta e padrões",
+        "primary": "#22D3EE",
+        "secondary": "#A5F3FC",
+        "svg": "identidade/pesquisador-marketing/icone.svg",
+        "png": "identidade/pesquisador-marketing/logo.png",
+        "ico": "identidade/pesquisador-marketing/app.ico"
+      }
+    },
+    {
+      "repository": "Criador-de-Conteudo-de-Marketing",
+      "app": "Criador de Conteúdo de Marketing",
+      "app_id": "Marketron.criador-marketing",
+      "identity": {
+        "symbol": "quadro de imagem, lápis e brilho, representando composição criativa",
+        "primary": "#C084FC",
+        "secondary": "#F0ABFC",
+        "svg": "identidade/criador-marketing/icone.svg",
+        "png": "identidade/criador-marketing/logo.png",
+        "ico": "identidade/criador-marketing/app.ico"
+      }
+    },
+    {
+      "repository": "Publicador-de-Marketing",
+      "app": "Publicador de Marketing",
+      "app_id": "Marketron.publicador-marketing",
+      "identity": {
+        "symbol": "plano de envio com três destinos, representando distribuição controlada",
+        "primary": "#34D399",
+        "secondary": "#A7F3D0",
+        "svg": "identidade/publicador-marketing/icone.svg",
+        "png": "identidade/publicador-marketing/logo.png",
+        "ico": "identidade/publicador-marketing/app.ico"
+      }
+    },
+    {
+      "repository": "Analista-de-Marketing",
+      "app": "Analista de Marketing",
+      "app_id": "Marketron.analista-marketing",
+      "identity": {
+        "symbol": "gráfico de barras e curva de evolução, representando evidências e aprendizado",
+        "primary": "#FBBF24",
+        "secondary": "#FDE68A",
+        "svg": "identidade/analista-marketing/icone.svg",
+        "png": "identidade/analista-marketing/logo.png",
+        "ico": "identidade/analista-marketing/app.ico"
+      }
+    }
+  ]
+}

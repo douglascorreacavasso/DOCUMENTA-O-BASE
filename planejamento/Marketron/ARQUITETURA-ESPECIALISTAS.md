@@ -33,3 +33,6 @@ Cada especialista: especificação, código, telas funcionais, banco, manual, mo
 - [Catalogo-Projetos-2026-R10.docx](../../Catalogo-Projetos-2026-R10.docx), Ecossistema B.
 - [Especificação do Marketron](https://github.com/douglascorreacavasso/Marketron/blob/main/documentos/ESPECIFICACAO_MARKETRON_VA.md) e matriz de encerramento.
 - Esclarecimento do autor em 16/12/2026: Pesquisador especializado em técnicas e padrões de marketing na internet, para adaptar aos produtos próprios.
+
+## Fundação V1.1
+[Estrutura de repositórios, nomes e identidade](ESTRUTURA-REPOSITORIOS.md). As quatro fichas foram ampliadas com módulos, persistência, rotas propostas, estados, ordem de implementação e ensaios. A criação dos repositórios pelo autor precede a implantação dos esqueletos. Nenhum dos quatro aplicativos foi declarado construído nesta revisão.

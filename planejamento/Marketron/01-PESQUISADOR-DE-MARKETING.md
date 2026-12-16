@@ -53,3 +53,31 @@ R1: núcleo de missões, importação manual, pesquisa por consultas, evidência
 Aplicação desktop Windows utilizável isoladamente, com banco SQLite próprio, interface e identidade próprias, documentação e modo aula com dados fictícios, instalador único, atualização e rollback conforme protocolo universal/PTSA. Reutilizar bibliotecas e ferramentas existentes mediante contrato versionado, sem copiar integralmente outros programas nem exigir suas instalações para o núcleo local. Cada especialista tem histórico, diagnóstico, exportação e importação manual; integração com Marketron por arquivo ou API local autenticada, opcional. Modo sem IA e custo zero por padrão; conectores com IA/custo só mediante autorização e verificação de capacidades. Respeitar licenças, termos de acesso, consentimento, privacidade e limites de plataformas. Não copiar marcas, artes ou textos de terceiros; não inventar especificações, resultados ou provas. Sem chamadas externas no modo aula.
 
 Contratos comuns em ARQUITETURA-ESPECIALISTAS.md. Evidências reais, testes unitários, integrados, regressão e homologação Windows são exigidos antes de anunciar conclusão. Não há código nem instalador aprovado por esta especificação.
+
+## 8. Estrutura técnica V1.1 — implementação prevista
+| Módulo | Responsabilidade | Entrada → saída |
+|---|---|---|
+| missions | Cadastro, revisão, objetivos, limites, cancelamento | Briefing → missão versionada |
+| query_planner | Matriz de consultas por intenção, técnica, canal, categoria e idioma | Missão → consultas rastreáveis |
+| sources | Adaptadores para pesquisa autorizada, importação local, cache e limites | Consulta/arquivo → evidências |
+| evidence_store | Metadados, deduplicação, hash e direitos de uso | Evidência → referência estável |
+| feature_extractor | Classificação de estrutura textual e visual com regras/anotação | Referência → características |
+| pattern_lab | Agrupamento, frequência, suporte, exceções, independência de fontes | Características → padrões |
+| recipe_engine | Formaliza sequência, condições, métricas, limites, versões | Padrão → receita |
+| adaptation | Substitui contexto por fatos e ativos próprios; valida alegações | Receita + produto → briefing |
+| feedback | Aprende com resultados próprios, preserva versões e contraexemplos | RecipeFeedback → proposta de revisão |
+| export | Dossiê e ResearchPack validado | Missão → pacote |
+
+### Persistência
+Tabelas mínimas: missions(id, product_id, product_revision, objective, status, constraints_json); queries(id, mission_id, query_text, source_adapter, status); sources(id, canonical_url, publisher, license, retrieved_at); evidence(id, source_id, content_hash, published_at, excerpt, permitted_asset_path); features(id, evidence_id, kind, value, extraction_method, reviewed); patterns(id, technique, context_json, evidence_count, limitations); recipes(id, version, pattern_id, steps_json, applicability_json, claim_rules); adaptations(id, recipe_id, product_revision, brief_json); feedback(id, adaptation_id, analysis_id, evidence_json). Chave única por conteúdo/fonte e por versão de receita; vínculos e transações; registrar falhas sem apagar fontes.
+### API local proposta
+GET /health, GET /capabilities, POST /missions, GET /missions/{id}, POST /missions/{id}/queries, POST /evidence/import, POST /missions/{id}/analyze, POST /recipes/{id}/adapt, GET /missions/{id}/export, POST /feedback/import. Operações longas retornam job_id; GET /jobs/{id} informa progresso real; POST /jobs/{id}/cancel cancela cooperativamente. Modo offline bloqueia consultas externas, mas permite análise de corpus local.
+### Interface e estados
+Central com barra de busca e filtros à esquerda, resultados/evidências no centro, painel de fonte e revisão à direita. Mesa de mimetismo em três colunas (referência, abstração, adaptação). Cada técnica exibe amostra, fontes e evidência, não uma promessa de sucesso. Estados de missão: draft → queued → researching → reviewing → ready; partial, failed, cancelled. Reinício mantém checkpoint.
+### Ordem de entrega
+R1.1 CRUD de missões + importador; R1.2 evidências e rastreabilidade; R2.1 taxonomia das técnicas e revisão; R2.2 padrões e receitas; R3.1 adaptação por fatos; R3.2 mesa visual; R4 adaptadores opcionais e política de acesso; R5 retorno de experimentos e homologação. Nenhuma coleta massiva antes de verificar autorização.
+### Ensaios adicionais
+Separar estudo científico, guia oficial, caso promocional e anúncio observado; fonte duplicada não conta duas vezes; detectar alegação sem evidência; indisponibilidade de fonte não impede importação manual; preservar receita anterior ao revisar; verificar que a adaptação altera marcas, textos e ativos, mantendo somente estratégia abstrata. Avaliação humana de 20 referências e 10 adaptações, com matriz de erros.
+
+## Identidade visual e distribuição
+Nome de repositório recomendado: `Pesquisador-de-Marketing`. Nome de aplicativo: **Pesquisador de Marketing**. Identidade gráfica: lupa com três nós conectados, representando descoberta e padrões. Paleta principal #22D3EE, destaque #A5F3FC, fundo azul-noite. Ícone vetorial original em [identidade/pesquisador-marketing/icone.svg](identidade/pesquisador-marketing/icone.svg); formatos de distribuição e vínculo ao programa definidos em ESTRUTURA-REPOSITORIOS.md. A marca e os nomes finais ficam sujeitos à aprovação do autor.

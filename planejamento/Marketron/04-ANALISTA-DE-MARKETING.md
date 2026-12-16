@@ -44,3 +44,29 @@ A1: importação, validação, deduplicação, indicadores e painel. A2: Radar, 
 Aplicação desktop Windows utilizável isoladamente, com banco SQLite próprio, interface e identidade próprias, documentação e modo aula com dados fictícios, instalador único, atualização e rollback conforme protocolo universal/PTSA. Reutilizar bibliotecas e ferramentas existentes mediante contrato versionado, sem copiar integralmente outros programas nem exigir suas instalações para o núcleo local. Cada especialista tem histórico, diagnóstico, exportação e importação manual; integração com Marketron por arquivo ou API local autenticada, opcional. Modo sem IA e custo zero por padrão; conectores com IA/custo só mediante autorização e verificação de capacidades. Respeitar licenças, termos de acesso, consentimento, privacidade e limites de plataformas. Não copiar marcas, artes ou textos de terceiros; não inventar especificações, resultados ou provas. Sem chamadas externas no modo aula.
 
 Contratos comuns em ARQUITETURA-ESPECIALISTAS.md. Evidências reais, testes unitários, integrados, regressão e homologação Windows são exigidos antes de anunciar conclusão. Não há código nem instalador aprovado por esta especificação.
+
+## 7. Estrutura técnica V1.1 — implementação prevista
+| Módulo | Entrada → saída |
+|---|---|
+| ingest | CSV/JSON, dados autorizados CMP/VA → lote bruto rastreável |
+| normalize | Lote + esquema de métrica → eventos validados/deduplicados |
+| metrics | Eventos compatíveis → indicadores e cobertura |
+| radar | Séries temporais → tendências e lacunas |
+| funnel | Etapas compatíveis → conversões/gargalos |
+| experiment_design | Hipótese + métrica + efeito mínimo → plano e amostra |
+| experiment_lab | Grupos + plano → efeito, IC, p ajustado, conclusão |
+| recipe_evaluation | Receita + contexto + dados próprios → evidência por versão |
+| recommendations | Diagnóstico → propostas justificadas sem execução automática |
+| reports_feedback | Resultados → AnalysisReport e RecipeFeedback |
+
+### Persistência
+imports(id, source, file_hash, received_at, status); metric_events(id, origin_key UNIQUE, campaign_id, product_id, publication_id, variant_id, recipe_version, metric, value, unit, denominator_kind, interval_start, interval_end, granularity); experiments(id, hypothesis, primary_metric, min_effect, sample_plan_json, locked_at, status); variants(id, experiment_id, creative_revision); analyses(id, input_hash, method_version, report_json, created_at); recommendations(id, analysis_id, action, justification, status); feedback(id, recipe_version, analysis_id, context_json, evidence_state); decisions(id, recommendation_id, actor, action, reason, timestamp). Não misturar impressões e alcance ou diferentes granularidades; conservar versão da análise.
+### API local proposta
+POST /imports, GET /imports/{id}/quality, GET /metrics, POST /analyses, POST /experiments, POST /experiments/{id}/lock, POST /experiments/{id}/evaluate, GET /reports/{id}, POST /recommendations/{id}/decision, GET /reports/{id}/feedback. Filtros explícitos por período, produto, campanha, canal e receita. Importar repetidamente não duplica eventos; conflitos de dados vão para revisão.
+### Interface e etapas
+Painel de KPIs com denominador e cobertura visíveis; gráficos de janelas equivalentes, filtros, aviso de dados ausentes. Laboratório separa planejamento, coleta, encerramento e análise; mostra efeito e incerteza, não apenas vencedor. Memória relaciona receita e contexto. A1 ingestão/indicadores; A2 radar/funil; A3 testes e efeitos; A4 memória/recomendações; A5 integração, aula, homologação. M01/M15/M16/M17 são referência de reaproveitamento, não garantia de equivalência.
+### Ensaios adicionais
+Lotes duplicados e correções de métrica; dados ausentes e zero real; mistura de denominadores; períodos incompletos; grupos não comparáveis; múltiplos testes, empate, efeito pequeno significativo, evidência negativa; não promover estratégia sem contexto; auditar cálculo em conjunto de referência independente; garantir que recomendação não muda agenda sem decisão do gerente.
+
+## Identidade visual e distribuição
+Nome de repositório recomendado: `Analista-de-Marketing`. Nome de aplicativo: **Analista de Marketing**. Identidade gráfica: gráfico de barras e curva de evolução, representando evidências e aprendizado. Paleta principal #FBBF24, destaque #FDE68A, fundo azul-noite. Ícone vetorial original em [identidade/analista-marketing/icone.svg](identidade/analista-marketing/icone.svg); formatos de distribuição e vínculo ao programa definidos em ESTRUTURA-REPOSITORIOS.md. A marca e os nomes finais ficam sujeitos à aprovação do autor.

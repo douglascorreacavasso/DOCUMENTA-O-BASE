@@ -46,3 +46,31 @@ C1: extrair núcleo reutilizável de redator/designer/vídeo atual com testes de
 Aplicação desktop Windows utilizável isoladamente, com banco SQLite próprio, interface e identidade próprias, documentação e modo aula com dados fictícios, instalador único, atualização e rollback conforme protocolo universal/PTSA. Reutilizar bibliotecas e ferramentas existentes mediante contrato versionado, sem copiar integralmente outros programas nem exigir suas instalações para o núcleo local. Cada especialista tem histórico, diagnóstico, exportação e importação manual; integração com Marketron por arquivo ou API local autenticada, opcional. Modo sem IA e custo zero por padrão; conectores com IA/custo só mediante autorização e verificação de capacidades. Respeitar licenças, termos de acesso, consentimento, privacidade e limites de plataformas. Não copiar marcas, artes ou textos de terceiros; não inventar especificações, resultados ou provas. Sem chamadas externas no modo aula.
 
 Contratos comuns em ARQUITETURA-ESPECIALISTAS.md. Evidências reais, testes unitários, integrados, regressão e homologação Windows são exigidos antes de anunciar conclusão. Não há código nem instalador aprovado por esta especificação.
+
+## 8. Estrutura técnica V1.1 — implementação prevista
+| Módulo | Entrada → saída |
+|---|---|
+| briefing | ResearchPack + catálogo autorizado → briefing imutável |
+| assets | Ativos, licença e hash → biblioteca versionada |
+| copywriter | Briefing + receita → textos editáveis e revisão de fatos |
+| canvas | Camadas, máscaras, textos, guias → projeto gráfico editável |
+| carousel | Layout/cartões → sequência de peças |
+| timeline | Cenas, clipes, legenda, transições → roteiro editável |
+| audio | Faixas, recortes, volume, efeitos → mixagem e auditoria |
+| render | Projeto + perfil → PNG/JPEG/MP4/WAV/SRT ou fallback declarado |
+| quality | Artefatos + regras → diagnóstico e bloqueios |
+| approval_export | Revisão aprovada → CreativePack com manifesto |
+
+### Persistência
+projects(id, product_id, product_revision, brief_json, current_revision); assets(id, sha256, relative_path, license, source); revisions(id, project_id, parent_id, manifest_json, status); layers(id, revision_id, z_order, kind, transform_json, asset_id, style_json); scenes(id, revision_id, position, duration_ms, scene_json); audio_tracks(id, revision_id, asset_id, offset_ms, trim_json, gain); profiles(id, version, channel, constraints_json, source); renders(id, revision_id, profile_id, path, sha256, status); approvals(id, revision_id, manifest_hash, approved_at, actor). Originais imutáveis; ações desfazer/refazer versionam projeto, não destroem a fonte.
+### API local proposta
+POST /projects, POST /projects/{id}/assets/import, POST /projects/{id}/revisions, POST /projects/{id}/preview, POST /projects/{id}/render, GET /jobs/{id}, POST /jobs/{id}/cancel, GET /revisions/{id}/quality, POST /revisions/{id}/approve, GET /revisions/{id}/export. Aprovação vinculada ao hash; editar a revisão exige nova aprovação. Arquivo ausente ou renderizador indisponível resulta em estado parcial explícito.
+### Interface e estados
+Mesa gráfica: biblioteca à esquerda, tela central com zoom e área segura, propriedades/camadas à direita, histórico inferior. Vídeo: monitor, cenas, timeline, waveform, legendas, controles; preview sem gravação. Comparador apresenta 3 variantes e seus diagnósticos. Estados draft, rendering, partial, review, approved, exported, failed; nunca published. Layout responsivo, foco teclado, atalhos e contraste.
+### Ordem de entrega
+C1 biblioteca dos motores atuais com golden tests; C2 projeto/camadas e logos; C3 áudio e timeline/legendas; C4 perfis, página promocional, CreativePack; C5 auditoria, modo aula e instalador. Não remover M04–M06 do Marketron durante esta migração.
+### Ensaios adicionais
+Abrir projeto, mover camada, desfazer, salvar e reabrir; checar pixel/dimensão e fontes; comparar prévia/exportação; validar duração e sincronismo, texto longo, contraste, foto corrompida, ausência de FFmpeg, licença e aprovação invalidada. Testar exportação com 3 produtos e 6 formatos, inspeção visual e regressão.
+
+## Identidade visual e distribuição
+Nome de repositório recomendado: `Criador-de-Conteudo-de-Marketing`. Nome de aplicativo: **Criador de Conteúdo de Marketing**. Identidade gráfica: quadro de imagem, lápis e brilho, representando composição criativa. Paleta principal #C084FC, destaque #F0ABFC, fundo azul-noite. Ícone vetorial original em [identidade/criador-marketing/icone.svg](identidade/criador-marketing/icone.svg); formatos de distribuição e vínculo ao programa definidos em ESTRUTURA-REPOSITORIOS.md. A marca e os nomes finais ficam sujeitos à aprovação do autor.
