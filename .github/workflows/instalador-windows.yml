@@ -71,6 +71,10 @@ jobs:
           powershell.exe -NoProfile -Command "foreach(`$f in Get-ChildItem _central/instalador-universal -Filter *.ps1){`$e=`$null;[System.Management.Automation.Language.Parser]::ParseFile(`$f.FullName,[ref]`$null,[ref]`$e)|Out-Null;if(`$e.Count){Write-Error (`$f.Name+': '+(`$e|Out-String));exit 1}}"
           if ($LASTEXITCODE -ne 0) { throw 'Sintaxe inválida no PowerShell 5.1' }
 
+      - name: Testar funções reais de segurança do atualizador (PowerShell 5.1)
+        shell: powershell
+        run: ./_central/instalador-universal/testar_seguranca_atualizador.ps1
+
       - name: Ler instalador.json
         id: cfg
         run: python _central/instalador-universal/configuracao.py "projeto/${{ inputs.pasta_projeto }}/instalador.json" --github-output --salvar _build/config.json
