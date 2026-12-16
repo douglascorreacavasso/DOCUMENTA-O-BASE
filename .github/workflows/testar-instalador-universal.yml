@@ -1,0 +1,34 @@
+# Autoteste do instalador universal: constrói, instala, atualiza, repara e desinstala
+# os dois projetos de exemplo no Windows a cada mudança em instalador-universal/.
+name: Testar instalador universal
+
+on:
+  pull_request:
+    paths:
+      - 'instalador-universal/**'
+      - '.github/workflows/instalador-windows.yml'
+      - '.github/workflows/testar-instalador-universal.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'instalador-universal/**'
+      - '.github/workflows/instalador-windows.yml'
+      - '.github/workflows/testar-instalador-universal.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exemplo-web:
+    uses: ./.github/workflows/instalador-windows.yml
+    with:
+      pasta_projeto: instalador-universal/exemplo-web
+      sufixo_artefato: '-exemplo-web'
+      ref_central: ${{ github.head_ref || github.ref_name }}
+  exemplo-python:
+    uses: ./.github/workflows/instalador-windows.yml
+    with:
+      pasta_projeto: instalador-universal/exemplo-python
+      sufixo_artefato: '-exemplo-python'
+      ref_central: ${{ github.head_ref || github.ref_name }}
