@@ -24,6 +24,16 @@ if (Test-Path $chave) { throw 'Já existe instalação deste programa no runner;
 $destino = Join-Path $env:RUNNER_TEMP ("instalado-" + $cfg.pasta)
 $dadosUsuario = $null
 $relatorio = New-Object System.Collections.Generic.List[string]
+$provasDados = @{}
+$originaisDados = @{}
+function Conferir-DadosPreservados([string]$Etapa) {
+    foreach ($arquivo in $provasDados.Keys) {
+        if (!(Test-Path -LiteralPath $arquivo -PathType Leaf) -or (Get-FileHash -LiteralPath $arquivo -Algorithm SHA256).Hash -ne $provasDados[$arquivo]) {
+            throw "Dados preservados alterados em $($Etapa): $arquivo"
+        }
+    }
+    if ($provasDados.Count) { Passo "dados preservados ($Etapa): $($provasDados.Count) arquivos com hash idêntico" }
+}
 function Passo([string]$Texto) { $relatorio.Add("OK  $Texto"); Write-Host "OK  $Texto" }
 
 function Rodar-Setup([string]$Exe, [string]$Log, [string[]]$Extra = @(), [bool]$Sucesso = $true, [switch]$Desinstalacao) {
@@ -50,6 +60,20 @@ $configAnterior = Get-Content -LiteralPath (Join-Path $destino '_atualizador\atu
 if ($configAnterior.versao -ne '0.0.0') { throw 'Configuração do atualizador anterior incorreta' }
 $dadosUsuario = Join-Path $destino 'dados-do-usuario-teste.txt'
 Set-Content -LiteralPath $dadosUsuario -Value 'preservar' -Encoding ascii
+foreach ($raiz in $cfg.dados_preservados) {
+    $pastaDadosTeste = Join-Path $destino $raiz
+    if (!(Test-Path -LiteralPath $pastaDadosTeste -PathType Container)) { throw "Diretório de dados não criado: $raiz" }
+    $arquivo = Join-Path $pastaDadosTeste ('fixture-usuario-'+[guid]::NewGuid().ToString('N')+'.txt')
+    Set-Content -LiteralPath $arquivo -Value 'arquivo-criado-pelo-usuario' -Encoding ascii
+    $provasDados[$arquivo] = (Get-FileHash -LiteralPath $arquivo -Algorithm SHA256).Hash
+}
+foreach ($relativo in $cfg.teste_fumaca.arquivos_mutaveis) {
+    $arquivo = Join-Path $destino $relativo
+    if (!(Test-Path -LiteralPath $arquivo -PathType Leaf)) { throw "Seed ausente: $relativo" }
+    $originaisDados[$arquivo] = [IO.File]::ReadAllBytes($arquivo)
+    Set-Content -LiteralPath $arquivo -Value 'arquivo-do-usuario-modificado' -Encoding ascii
+    $provasDados[$arquivo] = (Get-FileHash -LiteralPath $arquivo -Algorithm SHA256).Hash
+}
 Passo 'instalação da versão anterior (0.0.0)'
 
 # 2) atualização sem /DIR: tem de reaproveitar a pasta
@@ -62,6 +86,7 @@ if (((Get-Content -LiteralPath (Join-Path $destino 'versao.txt') -Raw).Trim()) -
 $configAtual = Get-Content -LiteralPath (Join-Path $destino '_atualizador\atualizacao.json') -Raw | ConvertFrom-Json
 if ($configAtual.versao -ne $cfg.versao) { throw 'Configuração do atualizador atual incorreta' }
 $hashExe = (Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash
+Conferir-DadosPreservados 'upgrade'
 Passo "atualização 0.0.0 -> $($cfg.versao) na mesma pasta, dados preservados; versões internas coerentes"
 
 # 3) atualizador
@@ -110,6 +135,7 @@ if ($json.instalada -ne $cfg.versao) { throw "Atualizador leu versão instalada 
 Passo "atualizador respondeu ($($json.estado); publicada: $($json.disponivel))"
 
 # 4) fumaça: o programa abre e não morre com erro
+foreach ($arquivo in $originaisDados.Keys) { [IO.File]::WriteAllBytes($arquivo,$originaisDados[$arquivo]) }
 $arg = [string]$cfg.teste_fumaca.argumentos
 if ($cfg.modo -eq 'web') {
     $p = Start-Process -FilePath $exe -ArgumentList '--teste' -WorkingDirectory $destino -Wait -PassThru
@@ -134,12 +160,17 @@ if ($cfg.modo -eq 'web') {
     }
 }
 Start-Sleep -Seconds 2
+foreach ($arquivo in $originaisDados.Keys) {
+    Set-Content -LiteralPath $arquivo -Value 'arquivo-do-usuario-modificado' -Encoding ascii
+}
+Conferir-DadosPreservados 'antes do downgrade'
 
 # 5) downgrade recusado
 Rodar-Setup $Anterior '05-downgrade.log' @() $false
 if ((Versao-Registrada) -ne $cfg.versao) { throw 'Downgrade alterou a versão' }
 if ((Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash -ne $hashExe) { throw 'Downgrade alterou o executável' }
 if ((Get-Content -LiteralPath $dadosUsuario -Raw).Trim() -ne 'preservar') { throw 'Downgrade alterou dados' }
+Conferir-DadosPreservados 'downgrade'
 Passo 'downgrade bloqueado'
 
 # 6) reparo (mesma versão, silencioso)
@@ -148,6 +179,7 @@ Rodar-Setup $Instalador '06-reparo.log'
 if (-not (Test-Path $exe)) { throw 'Reparo não restaurou o executável' }
 if ((Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash -ne $hashExe) { throw 'Reparo restaurou executável divergente' }
 if ((Get-Content -LiteralPath $dadosUsuario -Raw).Trim() -ne 'preservar') { throw 'Reparo alterou dados' }
+Conferir-DadosPreservados 'reparo'
 Passo 'reparo restaurou arquivo removido com SHA256 idêntico'
 
 # 7) desinstalação
@@ -159,6 +191,7 @@ if (Test-Path $exe) { throw 'Executável continua após desinstalar' }
 if (Test-Path $chave) { throw 'Registro continua após desinstalar' }
 if (Tarefa) { throw 'Tarefa agendada continua após desinstalar' }
 if ((Get-Content -LiteralPath $dadosUsuario -Raw).Trim() -ne 'preservar') { throw 'Desinstalação apagou dados do usuário' }
+Conferir-DadosPreservados 'desinstalação'
 Passo 'desinstalação removeu programa, registro e tarefa; dados do usuário preservados'
 
 $hash = (Get-FileHash -LiteralPath $Instalador -Algorithm SHA256).Hash.ToLowerInvariant()

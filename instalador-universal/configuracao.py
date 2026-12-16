@@ -46,7 +46,19 @@ def carregar(caminho):
     _exigir(RE_EXE.match(cfg["executavel"]), "executavel: nome simples terminado em .exe")
 
     cfg.setdefault("pasta", re.sub(r"[^A-Za-z0-9._-]+", "-", cfg["nome"]).strip("-") or cfg["app_id"])
+    _exigir(isinstance(cfg["pasta"], str) and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,79}", cfg["pasta"])
+            and not cfg["pasta"].endswith("."), "pasta: nome simples e seguro")
     cfg.setdefault("icone", "")
+    dados = cfg.setdefault("dados_preservados", [])
+    _exigir(isinstance(dados, list), "dados_preservados: lista de diretórios")
+    reservados = {"_atualizador", "versao.txt", cfg["executavel"].casefold()}
+    usados = set()
+    for raiz in dados:
+        _exigir(isinstance(raiz, str) and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,79}", raiz)
+                and not raiz.endswith(".") and raiz.casefold() not in reservados
+                and not raiz.lower().startswith("unins"), "dados_preservados: diretório simples, não reservado")
+        _exigir(raiz.casefold() not in usados, "dados_preservados: diretório duplicado")
+        usados.add(raiz.casefold())
     cfg["instalador"] = f"{cfg['pasta']}-Setup-Windows-x64.exe"
     cfg["tag"] = f"v{cfg['versao']}"
 
@@ -73,6 +85,14 @@ def carregar(caminho):
     fumaca = cfg.setdefault("teste_fumaca", {})
     fumaca.setdefault("argumentos", "")
     fumaca.setdefault("espera_segundos", 15)
+    fixtures = fumaca.setdefault("arquivos_mutaveis", [])
+    _exigir(isinstance(fixtures, list), "teste_fumaca.arquivos_mutaveis: lista de arquivos")
+    for fixture in fixtures:
+        _exigir(isinstance(fixture, str) and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*(/[A-Za-z0-9][A-Za-z0-9._-]*)+", fixture)
+                and all(not p.endswith(".") for p in fixture.split("/"))
+                and fixture.split("/")[0].casefold() in usados,
+                "teste_fumaca.arquivos_mutaveis: arquivo relativo dentro de dados_preservados")
+    _exigir(len(set(x.casefold() for x in fixtures)) == len(fixtures), "teste_fumaca.arquivos_mutaveis: duplicado")
     return cfg
 
 

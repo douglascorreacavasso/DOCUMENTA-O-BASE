@@ -10,6 +10,13 @@
   },
   "teste_fumaca": {
     "argumentos": "--teste",
-    "espera_segundos": 15
-  }
+    "espera_segundos": 15,
+    "arquivos_mutaveis": [
+      "dados/config.txt"
+    ]
+  },
+  "dados_preservados": [
+    "dados",
+    "SAIDA"
+  ]
 }
