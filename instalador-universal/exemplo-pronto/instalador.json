@@ -1,0 +1,15 @@
+{
+  "app_id": "DouglasCorreaCavasso.ExemploPronto",
+  "nome": "Exemplo Pronto",
+  "versao": "1.0.0",
+  "modo": "pronto",
+  "executavel": "ExemploPronto.exe",
+  "pronto": {
+    "comando": "./build.ps1",
+    "pasta_saida": "dist/ExemploPronto"
+  },
+  "teste_fumaca": {
+    "argumentos": "--teste",
+    "espera_segundos": 15
+  }
+}

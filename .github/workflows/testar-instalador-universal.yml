@@ -1,5 +1,5 @@
 # Autoteste do instalador universal: constrói, instala, atualiza, repara e desinstala
-# os dois projetos de exemplo no Windows a cada mudança em instalador-universal/.
+# os três projetos de exemplo no Windows a cada mudança em instalador-universal/.
 name: Testar instalador universal
 
 on:
@@ -31,4 +31,10 @@ jobs:
     with:
       pasta_projeto: instalador-universal/exemplo-python
       sufixo_artefato: '-exemplo-python'
+      ref_central: ${{ github.head_ref || github.ref_name }}
+  exemplo-pronto:
+    uses: ./.github/workflows/instalador-windows.yml
+    with:
+      pasta_projeto: instalador-universal/exemplo-pronto
+      sufixo_artefato: '-exemplo-pronto'
       ref_central: ${{ github.head_ref || github.ref_name }}

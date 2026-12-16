@@ -95,7 +95,7 @@ reparo restaura arquivo apagado → desinstala (programa, registro e tarefa remo
 | `gerar_iss.py` | gera o script Inno Setup |
 | `atualizador.ps1` | atualização automática e manual, tarefa agendada |
 | `testar_instalacao.ps1` | homologação no runner Windows |
-| `exemplo-web/`, `exemplo-python/` | projetos de teste do autoteste |
+| `exemplo-web/`, `exemplo-python/`, `exemplo-pronto/` | projetos de teste do autoteste |
 
 ## Segurança e concorrência (R4)
 
@@ -103,3 +103,7 @@ reparo restaura arquivo apagado → desinstala (programa, registro e tarefa remo
 - O download exige asset único, URL oficial exata, tamanho anunciado e uma única linha de SHA-256 correspondente ao nome do instalador. O registro Windows e a existência do executável são conferidos após a atualização.
 - Registro e remoção da tarefa não dependem da trava do atualizador, para permitir a chamada pelo instalador filho. Consultas concorrentes respondem `estado: ocupado` com código 4.
 - A bancada Windows testa as funções reais de versão, origem e hash e a concorrência entre processos. Isso não substitui a prova entre Releases oficiais nem assinatura digital.
+
+## Modo pronto e consistência de versões (R5)
+
+O terceiro exemplo central usa um executável .NET Framework compilado pelo próprio projeto, sem PyInstaller, com arquivo auxiliar e teste de abertura. O instalador universal empacota somente a saída do build. Ele não substitui um instalador próprio já distribuído sem auditoria de identidade e migração. A versão 0.0.0 de homologação continua sintética, mas agora tem marcador `versao.txt` e configuração próprios. Os testes comparam também o SHA-256 do executável antes/depois da tentativa de downgrade e do reparo. A prova entre duas Releases oficiais continua independente.
