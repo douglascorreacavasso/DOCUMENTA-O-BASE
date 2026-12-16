@@ -111,3 +111,7 @@ O terceiro exemplo central usa um executável .NET Framework compilado pelo pró
 ## Dados mutáveis no diretório do programa (R6)
 
 Para programas legados que escrevem ao lado do executável, declare `"dados_preservados": ["dados", "SAIDA"]` no `instalador.json`. São nomes simples de diretórios na raiz do programa instalado. Seus arquivos iniciais só são copiados quando não existem; arquivos modificados e criados pelo usuário não devem ser sobrescritos em upgrade/reparo nem removidos na desinstalação. A bancada testa isso com hashes e colisão de nome de um seed declarado em `teste_fumaca.arquivos_mutaveis`. A migração de instalações antigas que registraram dados como arquivos comuns ainda exige teste específico. Não usar para bibliotecas/código que precisam ser atualizados. Nenhuma alteração automática nos aplicativos.
+
+## Prova complementar com HTTP simulado
+
+No exemplo nativo central, o CI instala o pacote anterior real e executa seu atualizador original. Apenas a API e o download são simulados com arquivos locais. Verifica adiamento com programa aberto, recusa do checksum adulterado, atualização com execução real do setup filho, preservação de dados, tarefa, versão, abertura e desinstalação. O relatório `prova-local/resultado-local.txt` é independente. Não equivale à prova de duas Releases oficiais do New-API; não publica nada nem habilita a fase 3.
