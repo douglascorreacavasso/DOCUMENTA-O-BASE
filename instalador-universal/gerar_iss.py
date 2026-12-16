@@ -58,7 +58,8 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 Name: "autoatualizar"; Description: "Verificar e instalar atualizações automaticamente (diariamente, só com o programa fechado)"; GroupDescription: "Atualizações:"
 
 [Files]
-Source: "$payload\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "$payload\*"; DestDir: "{app}"; Excludes: "\versao.txt"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "$arquivo_versao"; DestDir: "{app}"; DestName: "versao.txt"; Flags: ignoreversion
 Source: "$central\atualizador.ps1"; DestDir: "{app}\_atualizador"; Flags: ignoreversion
 Source: "$atualizacao_json"; DestDir: "{app}\_atualizador"; DestName: "atualizacao.json"; Flags: ignoreversion
 
@@ -164,13 +165,17 @@ def gerar(projeto, payload, repo, saida, iss, versao=None):
         "app_id": cfg["app_id"], "nome": cfg["nome"], "pasta": cfg["pasta"], "versao": cfg["versao"],
         "repo": repo, "instalador": cfg["instalador"], "executavel": cfg["executavel"],
     }, ensure_ascii=False, indent=2), encoding="utf-8")
+    # A versão anterior de homologação deve ter seu próprio marcador, sem
+    # alterar o payload que também é usado no instalador atual.
+    arquivo_versao = iss.with_name(iss.stem + "-versao.txt")
+    arquivo_versao.write_text(cfg["versao"] + "\n", encoding="ascii")
     icone = (Path(projeto) / cfg["icone"]).resolve() if cfg["icone"] else None
     texto = MODELO.substitute(
         versao=cfg["versao"], app_id=cfg["app_id"], nome=cfg["nome"], pasta=cfg["pasta"], repo=repo,
         executavel=cfg["executavel"], saida=str(Path(saida).resolve()),
         base_saida=Path(cfg["instalador"]).stem if not versao else f"anterior-{versao}",
         icone_setup=f"SetupIconFile={icone}" if icone and icone.is_file() else "",
-        payload=str(payload), central=str(AQUI), atualizacao_json=str(atualizacao),
+        payload=str(payload), central=str(AQUI), atualizacao_json=str(atualizacao), arquivo_versao=str(arquivo_versao),
     )
     # Inno Setup 6 lê .iss UTF-8 com BOM (acentos corretos nas mensagens).
     iss.write_text(texto, encoding="utf-8-sig", newline="\r\n")

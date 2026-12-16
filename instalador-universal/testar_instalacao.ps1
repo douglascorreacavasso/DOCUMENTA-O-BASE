@@ -45,6 +45,9 @@ function Tarefa { Get-ScheduledTask -TaskPath '\Douglas Cavasso\' -TaskName "Atu
 # 1) versão anterior
 Rodar-Setup $Anterior '01-anterior.log' @(('/DIR="' + $destino + '"'))
 if ((Versao-Registrada) -ne '0.0.0') { throw 'Versão anterior não registrada' }
+if ((Get-Content -LiteralPath (Join-Path $destino 'versao.txt') -Raw).Trim() -ne '0.0.0') { throw 'Marcador da versão anterior incorreto' }
+$configAnterior = Get-Content -LiteralPath (Join-Path $destino '_atualizador\atualizacao.json') -Raw | ConvertFrom-Json
+if ($configAnterior.versao -ne '0.0.0') { throw 'Configuração do atualizador anterior incorreta' }
 $dadosUsuario = Join-Path $destino 'dados-do-usuario-teste.txt'
 Set-Content -LiteralPath $dadosUsuario -Value 'preservar' -Encoding ascii
 Passo 'instalação da versão anterior (0.0.0)'
@@ -56,7 +59,10 @@ $exe = Join-Path $destino $cfg.executavel
 if (-not (Test-Path $exe)) { throw "Executável não está na pasta original: $exe" }
 if ((Get-Content -LiteralPath $dadosUsuario -Raw).Trim() -ne 'preservar') { throw 'Dados do usuário alterados na atualização' }
 if (((Get-Content -LiteralPath (Join-Path $destino 'versao.txt') -Raw).Trim()) -ne $cfg.versao) { throw 'versao.txt do pacote divergente' }
-Passo "atualização 0.0.0 -> $($cfg.versao) na mesma pasta, dados preservados"
+$configAtual = Get-Content -LiteralPath (Join-Path $destino '_atualizador\atualizacao.json') -Raw | ConvertFrom-Json
+if ($configAtual.versao -ne $cfg.versao) { throw 'Configuração do atualizador atual incorreta' }
+$hashExe = (Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash
+Passo "atualização 0.0.0 -> $($cfg.versao) na mesma pasta, dados preservados; versões internas coerentes"
 
 # 3) atualizador
 $tarefa = Tarefa
@@ -132,13 +138,17 @@ Start-Sleep -Seconds 2
 # 5) downgrade recusado
 Rodar-Setup $Anterior '05-downgrade.log' @() $false
 if ((Versao-Registrada) -ne $cfg.versao) { throw 'Downgrade alterou a versão' }
+if ((Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash -ne $hashExe) { throw 'Downgrade alterou o executável' }
+if ((Get-Content -LiteralPath $dadosUsuario -Raw).Trim() -ne 'preservar') { throw 'Downgrade alterou dados' }
 Passo 'downgrade bloqueado'
 
 # 6) reparo (mesma versão, silencioso)
 Remove-Item -LiteralPath $exe -Force
 Rodar-Setup $Instalador '06-reparo.log'
 if (-not (Test-Path $exe)) { throw 'Reparo não restaurou o executável' }
-Passo 'reparo restaurou arquivo removido'
+if ((Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash -ne $hashExe) { throw 'Reparo restaurou executável divergente' }
+if ((Get-Content -LiteralPath $dadosUsuario -Raw).Trim() -ne 'preservar') { throw 'Reparo alterou dados' }
+Passo 'reparo restaurou arquivo removido com SHA256 idêntico'
 
 # 7) desinstalação
 $unins = Get-ChildItem -LiteralPath $destino -Filter 'unins*.exe' | Select-Object -First 1
