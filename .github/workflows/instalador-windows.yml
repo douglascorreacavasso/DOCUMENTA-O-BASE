@@ -18,6 +18,10 @@ on:
         description: Versão (branch/tag) do instalador-universal a usar
         type: string
         default: main
+      sufixo_artefato:
+        description: Sufixo opcional para separar artefatos de exemplos no mesmo workflow
+        type: string
+        default: ''
     outputs:
       versao:
         value: ${{ jobs.construir.outputs.versao }}
@@ -120,12 +124,12 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: evidencias-instalador
+          name: evidencias-instalador${{ inputs.sufixo_artefato }}
           path: _build/evidencias/
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         with:
-          name: instalador-windows
+          name: instalador-windows${{ inputs.sufixo_artefato }}
           path: _build/publicar/
           if-no-files-found: error
 
@@ -138,7 +142,7 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with:
-          name: instalador-windows
+          name: instalador-windows${{ inputs.sufixo_artefato }}
           path: publicar
       - name: Criar Release (nunca sobrescreve)
         env:

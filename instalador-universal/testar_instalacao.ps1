@@ -17,6 +17,8 @@ if ($env:GITHUB_ACTIONS -ne 'true') { throw 'Este teste instala e desinstala pro
 
 $cfg = Get-Content -LiteralPath $Config -Raw -Encoding UTF8 | ConvertFrom-Json
 New-Item -ItemType Directory -Force -Path $Evidencias | Out-Null
+# O desinstalador se relança a partir de outra pasta; caminhos de log relativos podem impedir sua inicialização.
+$Evidencias = (Resolve-Path -LiteralPath $Evidencias).Path
 $chave = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\$($cfg.app_id)_is1"
 if (Test-Path $chave) { throw 'Já existe instalação deste programa no runner; teste abortado.' }
 $destino = Join-Path $env:RUNNER_TEMP ("instalado-" + $cfg.pasta)
@@ -24,10 +26,17 @@ $dadosUsuario = $null
 $relatorio = New-Object System.Collections.Generic.List[string]
 function Passo([string]$Texto) { $relatorio.Add("OK  $Texto"); Write-Host "OK  $Texto" }
 
-function Rodar-Setup([string]$Exe, [string]$Log, [string[]]$Extra = @(), [bool]$Sucesso = $true) {
-    $argumentos = @('/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/SP-', ('/LOG="' + (Join-Path $Evidencias $Log) + '"')) + $Extra
-    $p = Start-Process -FilePath $Exe -ArgumentList $argumentos -Wait -PassThru
-    if ($Sucesso -and $p.ExitCode -ne 0) { throw "$Log falhou com código $($p.ExitCode)" }
+function Rodar-Setup([string]$Exe, [string]$Log, [string[]]$Extra = @(), [bool]$Sucesso = $true, [switch]$Desinstalacao) {
+    $Exe = (Resolve-Path -LiteralPath $Exe).Path
+    $logCompleto = Join-Path $Evidencias $Log
+    $argumentos = @('/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', ('/LOG="' + $logCompleto + '"'))
+    if (-not $Desinstalacao) { $argumentos += '/SP-' }
+    $argumentos += $Extra
+    $p = Start-Process -FilePath $Exe -ArgumentList $argumentos -WorkingDirectory $Evidencias -Wait -PassThru
+    if ($Sucesso -and $p.ExitCode -ne 0) {
+        if (Test-Path -LiteralPath $logCompleto) { Get-Content -LiteralPath $logCompleto -Tail 35 | Write-Host }
+        throw "$Log falhou com código $($p.ExitCode)"
+    }
     if (-not $Sucesso -and $p.ExitCode -eq 0) { throw "$Log deveria ter sido recusado" }
 }
 function Versao-Registrada { (Get-ItemProperty -LiteralPath $chave).DisplayVersion }
@@ -52,8 +61,15 @@ Passo "atualização 0.0.0 -> $($cfg.versao) na mesma pasta, dados preservados"
 # 3) atualizador
 if (-not (Tarefa)) { throw 'Tarefa agendada de atualização não foi criada' }
 $atualizador = Join-Path $destino '_atualizador\atualizador.ps1'
-$saida = & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $atualizador -SomenteVerificar
-$codigo = $LASTEXITCODE
+$saida = $null
+$codigo = -1
+for ($tentativa = 1; $tentativa -le 3; $tentativa++) {
+    $saida = & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $atualizador -SomenteVerificar
+    $codigo = $LASTEXITCODE
+    if ($codigo -ne 3 -or ($saida -join ' ') -notmatch '502|503|504|timed out|tempo limite') { break }
+    Write-Warning "Consulta temporariamente indisponível (tentativa $tentativa): $saida"
+    if ($tentativa -lt 3) { Start-Sleep -Seconds (5 * $tentativa) }
+}
 $saida | Set-Content (Join-Path $Evidencias '03-atualizador.json')
 $json = ($saida | Select-Object -Last 1) | ConvertFrom-Json
 if ($json.instalada -and $json.instalada -ne $cfg.versao) { throw "Atualizador leu versão instalada $($json.instalada)" }
@@ -101,7 +117,7 @@ Passo 'reparo restaurou arquivo removido'
 # 7) desinstalação
 $unins = Get-ChildItem -LiteralPath $destino -Filter 'unins*.exe' | Select-Object -First 1
 if (-not $unins) { throw 'Desinstalador ausente' }
-Rodar-Setup $unins.FullName '07-desinstalacao.log'
+Rodar-Setup $unins.FullName '07-desinstalacao.log' -Desinstalacao
 for ($i = 0; $i -lt 30 -and ((Test-Path $exe) -or (Test-Path $chave)); $i++) { Start-Sleep -Seconds 1 }
 if (Test-Path $exe) { throw 'Executável continua após desinstalar' }
 if (Test-Path $chave) { throw 'Registro continua após desinstalar' }

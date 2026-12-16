@@ -24,9 +24,11 @@ jobs:
     uses: ./.github/workflows/instalador-windows.yml
     with:
       pasta_projeto: instalador-universal/exemplo-web
+      sufixo_artefato: '-exemplo-web'
       ref_central: ${{ github.head_ref || github.ref_name }}
   exemplo-python:
     uses: ./.github/workflows/instalador-windows.yml
     with:
       pasta_projeto: instalador-universal/exemplo-python
+      sufixo_artefato: '-exemplo-python'
       ref_central: ${{ github.head_ref || github.ref_name }}
