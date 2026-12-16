@@ -107,3 +107,7 @@ reparo restaura arquivo apagado → desinstala (programa, registro e tarefa remo
 ## Modo pronto e consistência de versões (R5)
 
 O terceiro exemplo central usa um executável .NET Framework compilado pelo próprio projeto, sem PyInstaller, com arquivo auxiliar e teste de abertura. O instalador universal empacota somente a saída do build. Ele não substitui um instalador próprio já distribuído sem auditoria de identidade e migração. A versão 0.0.0 de homologação continua sintética, mas agora tem marcador `versao.txt` e configuração próprios. Os testes comparam também o SHA-256 do executável antes/depois da tentativa de downgrade e do reparo. A prova entre duas Releases oficiais continua independente.
+
+## Dados mutáveis no diretório do programa (R6)
+
+Para programas legados que escrevem ao lado do executável, declare `"dados_preservados": ["dados", "SAIDA"]` no `instalador.json`. São nomes simples de diretórios na raiz do programa instalado. Seus arquivos iniciais só são copiados quando não existem; arquivos modificados e criados pelo usuário não devem ser sobrescritos em upgrade/reparo nem removidos na desinstalação. A bancada testa isso com hashes e colisão de nome de um seed declarado em `teste_fumaca.arquivos_mutaveis`. A migração de instalações antigas que registraram dados como arquivos comuns ainda exige teste específico. Não usar para bibliotecas/código que precisam ser atualizados. Nenhuma alteração automática nos aplicativos.

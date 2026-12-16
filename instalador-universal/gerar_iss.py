@@ -58,10 +58,14 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 Name: "autoatualizar"; Description: "Verificar e instalar atualizações automaticamente (diariamente, só com o programa fechado)"; GroupDescription: "Atualizações:"
 
 [Files]
-Source: "$payload\*"; DestDir: "{app}"; Excludes: "\versao.txt"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "$payload\*"; DestDir: "{app}"; Excludes: "$exclusoes"; Flags: ignoreversion recursesubdirs createallsubdirs
+$arquivos_dados
 Source: "$arquivo_versao"; DestDir: "{app}"; DestName: "versao.txt"; Flags: ignoreversion
 Source: "$central\atualizador.ps1"; DestDir: "{app}\_atualizador"; Flags: ignoreversion
 Source: "$atualizacao_json"; DestDir: "{app}\_atualizador"; DestName: "atualizacao.json"; Flags: ignoreversion
+
+[Dirs]
+$diretorios_dados
 
 [Icons]
 Name: "{autoprograms}\$nome"; Filename: "{app}\$executavel"; WorkingDir: "{app}"
@@ -170,7 +174,26 @@ def gerar(projeto, payload, repo, saida, iss, versao=None):
     arquivo_versao = iss.with_name(iss.stem + "-versao.txt")
     arquivo_versao.write_text(cfg["versao"] + "\n", encoding="ascii")
     icone = (Path(projeto) / cfg["icone"]).resolve() if cfg["icone"] else None
+    exclusoes = [r"\versao.txt"]
+    arquivos_dados = []
+    diretorios_dados = []
+    for raiz in cfg["dados_preservados"]:
+        origem = payload / raiz
+        if origem.exists() and (not origem.is_dir() or origem.is_symlink()):
+            raise SystemExit(f"Dados preservados não são um diretório regular: {origem}")
+        exclusoes.extend([fr"\{raiz}", fr"\{raiz}\*"])
+        diretorios_dados.append(f'Name: "{{app}}\\{raiz}"; Flags: uninsneveruninstall')
+        if origem.is_dir():
+            arquivos_dados.append(
+                f'Source: "{origem}\\*"; DestDir: "{{app}}\\{raiz}"; '
+                'Flags: onlyifdoesntexist uninsneveruninstall recursesubdirs createallsubdirs skipifsourcedoesntexist'
+            )
+    for fixture in cfg["teste_fumaca"]["arquivos_mutaveis"]:
+        if not (payload / fixture).is_file():
+            raise SystemExit(f"Arquivo mutável de teste ausente no payload: {fixture}")
     texto = MODELO.substitute(
+        exclusoes=",".join(exclusoes), arquivos_dados="\n".join(arquivos_dados),
+        diretorios_dados="\n".join(diretorios_dados),
         versao=cfg["versao"], app_id=cfg["app_id"], nome=cfg["nome"], pasta=cfg["pasta"], repo=repo,
         executavel=cfg["executavel"], saida=str(Path(saida).resolve()),
         base_saida=Path(cfg["instalador"]).stem if not versao else f"anterior-{versao}",
