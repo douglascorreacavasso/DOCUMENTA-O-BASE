@@ -13,7 +13,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
-if ($env:GITHUB_ACTIONS -ne 'true') { throw 'Este teste instala e desinstala programas: só roda no runner do GitHub Actions.' }
+if ($env:GITHUB_ACTIONS -ne 'true' -or $env:RUNNER_ENVIRONMENT -ne 'github-hosted' -or $env:OS -ne 'Windows_NT') { throw 'Este teste instala e desinstala programas: só roda no runner Windows hospedado do GitHub Actions.' }
 
 $cfg = Get-Content -LiteralPath $Config -Raw -Encoding UTF8 | ConvertFrom-Json
 New-Item -ItemType Directory -Force -Path $Evidencias | Out-Null
@@ -69,6 +69,25 @@ if (-not (@($tarefa.Actions | Where-Object { $_.Arguments -like '*-Silencioso*' 
 $tarefa | ConvertTo-Json -Depth 8 | Set-Content (Join-Path $Evidencias '03-tarefa.json')
 Passo 'tarefa diária 12:30 + logon e ação silenciosa verificadas'
 $atualizador = Join-Path $destino '_atualizador\atualizador.ps1'
+# Exercita concorrência real com processos separados: consulta deve informar ocupado,
+# mas o instalador filho precisa conseguir remover/recriar a tarefa mesmo com a trava ativa.
+$travaTeste = New-Object System.Threading.Mutex($false, "Local\Atualizador.$($cfg.app_id)")
+if (-not $travaTeste.WaitOne(0)) { $travaTeste.Dispose(); throw 'Trava de teste já ocupada.' }
+try {
+    $ocupado = & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $atualizador -SomenteVerificar
+    $codigoOcupado = $LASTEXITCODE
+    $estadoOcupado = ($ocupado | Select-Object -Last 1) | ConvertFrom-Json
+    if ($codigoOcupado -ne 4 -or $estadoOcupado.estado -ne 'ocupado') { throw 'Consulta concorrente não informou ocupado.' }
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $atualizador -Remover
+    if ($LASTEXITCODE -ne 0 -or (Tarefa)) { throw 'Remoção da tarefa bloqueada pela trava do atualizador.' }
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $atualizador -Registrar
+    if ($LASTEXITCODE -ne 0 -or -not (Tarefa)) { throw 'Registro da tarefa bloqueado pela trava do atualizador.' }
+    $ocupado | Set-Content (Join-Path $Evidencias '03-concorrencia.json')
+    Passo 'concorrência: consulta ocupada; remoção e registro da tarefa permitidos durante update'
+} finally {
+    $travaTeste.ReleaseMutex()
+    $travaTeste.Dispose()
+}
 $saida = $null
 $codigo = -1
 for ($tentativa = 1; $tentativa -le 3; $tentativa++) {

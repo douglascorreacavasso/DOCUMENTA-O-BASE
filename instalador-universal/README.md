@@ -96,3 +96,10 @@ reparo restaura arquivo apagado → desinstala (programa, registro e tarefa remo
 | `atualizador.ps1` | atualização automática e manual, tarefa agendada |
 | `testar_instalacao.ps1` | homologação no runner Windows |
 | `exemplo-web/`, `exemplo-python/` | projetos de teste do autoteste |
+
+## Segurança e concorrência (R4)
+
+- A versão da Release deve ser estável, com três componentes numéricos; admite-se o sufixo histórico `-windows`. Versões alpha/beta/RC não são tratadas como versões finais.
+- O download exige asset único, URL oficial exata, tamanho anunciado e uma única linha de SHA-256 correspondente ao nome do instalador. O registro Windows e a existência do executável são conferidos após a atualização.
+- Registro e remoção da tarefa não dependem da trava do atualizador, para permitir a chamada pelo instalador filho. Consultas concorrentes respondem `estado: ocupado` com código 4.
+- A bancada Windows testa as funções reais de versão, origem e hash e a concorrência entre processos. Isso não substitui a prova entre Releases oficiais nem assinatura digital.
