@@ -98,6 +98,7 @@ $Evidencias = (Resolve-Path -LiteralPath $Evidencias).Path
 $relatorio = New-Object System.Collections.Generic.List[string]
 $download = Join-Path $env:RUNNER_TEMP ('new-api-releases-'+[guid]::NewGuid().ToString('N'))
 $instalacaoIniciada = $false
+$arquivoDados = Join-Path $destino 'dados-prova-atualizacao.txt'
 try {
     $a = Obter-Release $Anterior (Join-Path $download $Anterior)
     $b = Obter-Release $Atual (Join-Path $download $Atual)
@@ -108,7 +109,6 @@ try {
     Rodar-Setup $a.Setup (Join-Path $Evidencias '01-instalar-anterior.log')
     $registro = Confirmar-Versao $Anterior
     if ($registro.InstallLocation.TrimEnd('\') -ne $destino.TrimEnd('\')) { throw 'Pasta de instalação inesperada.' }
-    $arquivoDados = Join-Path $destino 'dados-prova-atualizacao.txt'
     Set-Content -LiteralPath $arquivoDados -Value 'dados-do-usuario-preservar' -Encoding ascii
     if (-not (Tarefa)) { throw 'Tarefa agendada não registrada pela versão anterior.' }
     $atualizador = Join-Path $destino '_atualizador\atualizador.ps1'
