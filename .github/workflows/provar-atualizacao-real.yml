@@ -1,0 +1,68 @@
+name: Provar atualização real por Releases
+on:
+  pull_request:
+    paths:
+      - 'instalador-universal/testar_release_real.ps1'
+      - '.github/workflows/provar-atualizacao-real.yml'
+  workflow_dispatch:
+    inputs:
+      anterior:
+        description: Versão anterior oficial do New-API
+        required: true
+        default: '1.0.0'
+        type: string
+      atual:
+        description: Versão nova oficial do New-API
+        required: true
+        default: '1.0.1'
+        type: string
+  workflow_call:
+    inputs:
+      anterior:
+        required: true
+        type: string
+      atual:
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  autoteste:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: douglascorreacavasso/DOCUMENTA-O-BASE
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || 'main' }}
+      - name: Validar sintaxe Windows PowerShell 5.1 e integridade
+        shell: powershell
+        run: |
+          $t=$null; $e=$null
+          $p=(Resolve-Path instalador-universal/testar_release_real.ps1).Path
+          [System.Management.Automation.Language.Parser]::ParseFile($p,[ref]$t,[ref]$e)|Out-Null
+          if($e.Count){throw ($e|Out-String)}
+          & $p -Autoteste
+  prova-real:
+    if: github.event_name != 'pull_request'
+    needs: autoteste
+    runs-on: windows-2022
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: douglascorreacavasso/DOCUMENTA-O-BASE
+          ref: main
+      - name: Provar atualização instalada por Release
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSAO_ANTERIOR: ${{ inputs.anterior }}
+          VERSAO_ATUAL: ${{ inputs.atual }}
+        run: |
+          ./instalador-universal/testar_release_real.ps1 -Anterior $env:VERSAO_ANTERIOR -Atual $env:VERSAO_ATUAL
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidencia-atualizacao-real-new-api
+          path: evidencias-release-real/
+          if-no-files-found: warn
