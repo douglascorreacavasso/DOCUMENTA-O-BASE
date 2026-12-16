@@ -10,11 +10,11 @@ foreach($nome in @('Converter-Versao','Validar-Asset','Validar-SHA256')){
     if($n.Count -ne 1){throw "Função ausente/duplicada: $nome"}
     . ([scriptblock]::Create($n[0].Extent.Text))
 }
-function Rejeitar([scriptblock]$Acao,[string]$Nome){
+function Rejeitar([scriptblock]$Acao,[string]$Rotulo){
     $rejeitado=$false
     try { & $Acao | Out-Null } catch {$rejeitado=$true}
-    if(!$rejeitado){throw "Entrada indevida aceita: $Nome"}
-    Write-Host "OK rejeitado: $Nome"
+    if(!$rejeitado){throw "Entrada indevida aceita: $Rotulo"}
+    Write-Host "OK rejeitado: $Rotulo"
 }
 if((Converter-Versao 'v2.4.24-windows') -ne [version]'2.4.24' -or (Converter-Versao '1.0.1') -ne [version]'1.0.1'){throw 'Versões estáveis válidas recusadas'}
 foreach($v in @('v2.0.0-alpha.8','v2.0.0-rc.1','1.2','1.2.3.4','01.2.3','1.2.3+build','10000.2.3')){
