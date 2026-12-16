@@ -90,6 +90,8 @@ function Remover-Tarefa {
 
 function Consultar-Release {
     $cabecalho = @{ 'User-Agent' = "atualizador-$($cfg.app_id)"; 'Accept' = 'application/vnd.github+json' }
+    # Token efêmero do runner: somente na prova de consulta em CI. Nunca é gravado nem usado no PC do usuário.
+    if ($SomenteVerificar -and $env:GITHUB_ACTIONS -eq 'true' -and $env:GH_TOKEN) { $cabecalho['Authorization'] = "Bearer $env:GH_TOKEN" }
     try {
         return Invoke-RestMethod -Uri "https://api.github.com/repos/$($cfg.repo)/releases/latest" -Headers $cabecalho -TimeoutSec 30
     } catch {
@@ -159,6 +161,12 @@ function Atualizar {
         $obtido = (Get-FileHash -LiteralPath $setup -Algorithm SHA256).Hash.ToLowerInvariant()
         if (-not $esperado -or $esperado -ne $obtido) { throw "SHA-256 divergente (esperado $esperado, obtido $obtido). Nada foi instalado." }
 
+        # O programa pode ter sido reaberto enquanto o download estava em andamento.
+        if (@(Programa-Aberto).Count -gt 0) {
+            Escrever-Log 'Cancelado: programa reaberto durante o download.'
+            Perguntar 'O programa foi reaberto. Feche-o para tentar atualizar novamente.' 'Warning' | Out-Null
+            return 0
+        }
         $logSetup = Join-Path $pastaDados ("setup-{0}.log" -f $disponivel)
         $argumentos = @('/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/SP-', ('/LOG="{0}"' -f $logSetup))
         $argumentos += '/NOCLOSEAPPLICATIONS'

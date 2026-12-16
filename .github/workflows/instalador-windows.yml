@@ -100,6 +100,8 @@ jobs:
           if ($bytes[0] -ne 0x4D -or $bytes[1] -ne 0x5A) { throw 'Instalador não é um executável Windows' }
 
       - name: Homologar (anterior -> atual, atualizador, fumaça, downgrade, reparo, desinstalação)
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: >
           ./_central/instalador-universal/testar_instalacao.ps1
           -Instalador "_build/instalador/${{ steps.cfg.outputs.instalador }}"

@@ -59,23 +59,30 @@ if (((Get-Content -LiteralPath (Join-Path $destino 'versao.txt') -Raw).Trim()) -
 Passo "atualização 0.0.0 -> $($cfg.versao) na mesma pasta, dados preservados"
 
 # 3) atualizador
-if (-not (Tarefa)) { throw 'Tarefa agendada de atualização não foi criada' }
+$tarefa = Tarefa
+if (-not $tarefa) { throw 'Tarefa agendada de atualização não foi criada' }
+$tipos = @($tarefa.Triggers | ForEach-Object { $_.CimClass.CimClassName })
+if ('MSFT_TaskDailyTrigger' -notin $tipos -or 'MSFT_TaskLogonTrigger' -notin $tipos) { throw "Gatilhos incorretos: $tipos" }
+$diario = @($tarefa.Triggers | Where-Object { $_.CimClass.CimClassName -eq 'MSFT_TaskDailyTrigger' })[0]
+if ([datetime]::Parse([string]$diario.StartBoundary).ToString('HH:mm') -ne '12:30' -or $diario.DaysInterval -ne 1) { throw 'Tarefa não está configurada diariamente às 12:30' }
+if (-not (@($tarefa.Actions | Where-Object { $_.Arguments -like '*-Silencioso*' -and $_.Arguments -like '*atualizador.ps1*' }).Count)) { throw 'Ação silenciosa da tarefa ausente' }
+$tarefa | ConvertTo-Json -Depth 8 | Set-Content (Join-Path $Evidencias '03-tarefa.json')
+Passo 'tarefa diária 12:30 + logon e ação silenciosa verificadas'
 $atualizador = Join-Path $destino '_atualizador\atualizador.ps1'
 $saida = $null
 $codigo = -1
 for ($tentativa = 1; $tentativa -le 3; $tentativa++) {
     $saida = & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $atualizador -SomenteVerificar
     $codigo = $LASTEXITCODE
-    if ($codigo -ne 3 -or ($saida -join ' ') -notmatch '502|503|504|timed out|tempo limite') { break }
+    if ($codigo -ne 3 -or ($saida -join ' ') -notmatch '403|429|rate limit|502|503|504|timed out|tempo limite') { break }
     Write-Warning "Consulta temporariamente indisponível (tentativa $tentativa): $saida"
     if ($tentativa -lt 3) { Start-Sleep -Seconds (5 * $tentativa) }
 }
 $saida | Set-Content (Join-Path $Evidencias '03-atualizador.json')
 $json = ($saida | Select-Object -Last 1) | ConvertFrom-Json
-if ($json.instalada -and $json.instalada -ne $cfg.versao) { throw "Atualizador leu versão instalada $($json.instalada)" }
-if ($codigo -eq 0 -and $json.estado -in @('ok', 'sem_release')) { Passo "atualizador respondeu ($($json.estado); publicada: $($json.disponivel))" }
-elseif ($codigo -eq 3 -and $json.erro -match '403|rate limit|429') { Passo 'atualizador respondeu (API do GitHub com limite de taxa no runner; tratado sem falha)' }
-else { throw "Atualizador falhou ($codigo): $saida" }
+if ($codigo -ne 0 -or $json.estado -notin @('ok','sem_release')) { throw "Atualizador falhou ($codigo): $saida" }
+if ($json.instalada -ne $cfg.versao) { throw "Atualizador leu versão instalada $($json.instalada)" }
+Passo "atualizador respondeu ($($json.estado); publicada: $($json.disponivel))"
 
 # 4) fumaça: o programa abre e não morre com erro
 $arg = [string]$cfg.teste_fumaca.argumentos
@@ -129,3 +136,5 @@ $hash = (Get-FileHash -LiteralPath $Instalador -Algorithm SHA256).Hash.ToLowerIn
 $relatorio.Insert(0, "PASS: $($cfg.nome) $($cfg.versao)  sha256=$hash")
 $relatorio | Set-Content -LiteralPath (Join-Path $Evidencias 'resultado.txt') -Encoding UTF8
 Get-Content (Join-Path $Evidencias 'resultado.txt')
+# O wrapper do Actions não deve herdar o código de um processo nativo anterior após homologação integral.
+exit 0
