@@ -1,58 +1,84 @@
 {
-  "revision": "1.1",
+  "revision": "1.3",
   "status": "design",
   "apps": [
     {
-      "repository": "Pesquisador-de-Marketing",
-      "app": "Pesquisador de Marketing",
-      "app_id": "Marketron.pesquisador-marketing",
+      "repository": "Marketron",
+      "app": "Marketron",
+      "app_id": "marketron",
+      "role": "gerente",
       "identity": {
-        "symbol": "lupa com três nós conectados, representando descoberta e padrões",
-        "primary": "#22D3EE",
-        "secondary": "#A5F3FC",
-        "svg": "identidade/pesquisador-marketing/icone.svg",
-        "png": "identidade/pesquisador-marketing/logo.png",
-        "ico": "identidade/pesquisador-marketing/app.ico"
-      }
+        "color": "identidade oficial existente",
+        "source": "https://github.com/douglascorreacavasso/Marketron/blob/main/identidade_visual/marketron.ico",
+        "raster": "oficial existente"
+      },
+      "screens": "TELAS-marketron.md",
+      "learning_status": "contrato comum planejado; não homologado"
     },
     {
-      "repository": "Criador-de-Conteudo-de-Marketing",
-      "app": "Criador de Conteúdo de Marketing",
-      "app_id": "Marketron.criador-marketing",
+      "repository": "Pesquisador-de-Marketing",
+      "app": "Pesquisador de Marketing",
+      "app_id": "pesquisador-marketing",
+      "role": "especialista",
       "identity": {
-        "symbol": "quadro de imagem, lápis e brilho, representando composição criativa",
-        "primary": "#C084FC",
-        "secondary": "#F0ABFC",
-        "svg": "identidade/criador-marketing/icone.svg",
-        "png": "identidade/criador-marketing/logo.png",
-        "ico": "identidade/criador-marketing/app.ico"
-      }
+        "color": "#22D3EE",
+        "source": "identidade/pesquisador-marketing/icone.svg",
+        "raster": "PNG/ICO publicados"
+      },
+      "screens": "TELAS-pesquisador-marketing.md",
+      "learning_status": "contrato comum planejado; não homologado"
+    },
+    {
+      "repository": "Criador-de-Conte-do-de-Marketing",
+      "app": "Criador de Conteúdo de Marketing",
+      "app_id": "criador-marketing",
+      "role": "especialista",
+      "identity": {
+        "color": "#C084FC",
+        "source": "identidade/criador-marketing/icone.svg",
+        "raster": "PNG/ICO publicados"
+      },
+      "screens": "TELAS-criador-marketing.md",
+      "learning_status": "contrato comum planejado; não homologado"
     },
     {
       "repository": "Publicador-de-Marketing",
       "app": "Publicador de Marketing",
-      "app_id": "Marketron.publicador-marketing",
+      "app_id": "publicador-marketing",
+      "role": "especialista",
       "identity": {
-        "symbol": "plano de envio com três destinos, representando distribuição controlada",
-        "primary": "#34D399",
-        "secondary": "#A7F3D0",
-        "svg": "identidade/publicador-marketing/icone.svg",
-        "png": "identidade/publicador-marketing/logo.png",
-        "ico": "identidade/publicador-marketing/app.ico"
-      }
+        "color": "#34D399",
+        "source": "identidade/publicador-marketing/icone.svg",
+        "raster": "PNG/ICO publicados"
+      },
+      "screens": "TELAS-publicador-marketing.md",
+      "learning_status": "contrato comum planejado; não homologado"
     },
     {
       "repository": "Analista-de-Marketing",
       "app": "Analista de Marketing",
-      "app_id": "Marketron.analista-marketing",
+      "app_id": "analista-marketing",
+      "role": "especialista",
       "identity": {
-        "symbol": "gráfico de barras e curva de evolução, representando evidências e aprendizado",
-        "primary": "#FBBF24",
-        "secondary": "#FDE68A",
-        "svg": "identidade/analista-marketing/icone.svg",
-        "png": "identidade/analista-marketing/logo.png",
-        "ico": "identidade/analista-marketing/app.ico"
-      }
+        "color": "#FBBF24",
+        "source": "identidade/analista-marketing/icone.svg",
+        "raster": "PNG/ICO publicados"
+      },
+      "screens": "TELAS-analista-marketing.md",
+      "learning_status": "contrato comum planejado; não homologado"
+    },
+    {
+      "repository": "FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico",
+      "app": "FOTON Studio",
+      "app_id": "foton-studio",
+      "role": "auxiliar_transversal",
+      "identity": {
+        "color": "#22D3EE + #FBBF24 + #C084FC",
+        "source": "identidade/foton-studio/icone.svg",
+        "raster": "gerador e CI"
+      },
+      "screens": "TELAS-foton-studio.md",
+      "learning_status": "grafo inicial funcional"
     }
   ]
 }

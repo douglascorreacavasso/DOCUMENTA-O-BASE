@@ -39,3 +39,12 @@ Cada especialista: especificação, código, telas funcionais, banco, manual, mo
 
 ## Revisão V1.2 — FOTON e rede adaptativa interna
 [FOTON Studio](05-FOTON-STUDIO-ARQUITETURA.md) é ferramenta auxiliar transversal, com repositório independente criado e fundação V0.1 publicada em douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico@7e39731. Não constitui quinto especialista de marketing; os quatro especialistas e o gerente permanecem. FOTON fornece receitas e artefatos não destrutivos para o Criador e outras aplicações, quando o contrato estiver implementado. O núcleo do Neural foi localizado no LAB_Arch-Neural-v15; a fundação FOTON usa reimplementação especializada de nós/arestas/experiências em SQLite. Integração direta do motor Neural original ainda pendente. A rede não aparece na UI. Repositórios dos quatro existentes: Pesquisador-de-Marketing, Criador-de-Conte-do-de-Marketing, Publicador-de-Marketing, Analista-de-Marketing. Documentos V1.2 explicitam posicionamento de controles. Sem remover motores do Marketron, sem declarar 100%.
+
+## V1.3 — seis aplicações e aprendizado especializado
+Marketron + quatro especialistas + FOTON. [Rede interna e Nerael](REDE-ESPECIALIZADA-NERAEL-V1.3.md), [padrão visual](PADRAO-VISUAL-E-ICONES-V1.3.md), [manifesto](REPOSITORIOS.json), [contrato JSON proposto](contratos/skill-experience-pack-v1.schema.json). Mapas de telas:
+- [Marketron](TELAS-marketron.md)
+- [Pesquisador de Marketing](TELAS-pesquisador-marketing.md)
+- [Criador de Conteúdo de Marketing](TELAS-criador-marketing.md)
+- [Publicador de Marketing](TELAS-publicador-marketing.md)
+- [Analista de Marketing](TELAS-analista-marketing.md)
+- [FOTON Studio](TELAS-foton-studio.md)

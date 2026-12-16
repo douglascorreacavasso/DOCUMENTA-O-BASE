@@ -1,0 +1,14 @@
+# Padrão visual, ícones e interação — revisão V1.3
+16/12/2026. Documento de design, não captura de tela executada. Todas as seis aplicações conservam identidade própria. Grade desktop alvo: 1440×900, largura mínima a validar 1000 px; barra superior 64 px, lateral 240 px recolhível, painel central flexível, propriedades 300 px recolhíveis e rodapé 36 px; para editores, timeline inferior redimensionável. Nenhum elemento pode sobrepor texto ou controles; em janela pequena, painéis recolhem ou ganham rolagem. Tabulação e foco visível, atalhos comuns Ctrl+O/S/Z, confirmação para operações destrutivas, feedback imediato de erro e progresso/cancelamento cooperativo para operações longas. A barra superior mostra ícone e nome, não grafo. Menu de ajuda, tutorial apenas primeira execução e Modo Aula acessível novamente. Estados de botões: habilitado quando pré-requisitos atendidos, desabilitado com motivo, ocupado durante tarefa, erro recuperável, sucesso somente após confirmação. Sem botões fictícios. Cores não são a única indicação de estado. Experiências em background não devem travar UI; sem tela de nós/arestas.
+## Identidades e instalação
+| Programa | Paleta | Ícone e fonte |
+|---|---|---|
+| Marketron | identidade oficial existente | [ICO oficial](https://github.com/douglascorreacavasso/Marketron/blob/main/identidade_visual/marketron.ico) |
+| Pesquisador de Marketing | #22D3EE | [SVG](identidade/pesquisador-marketing/icone.svg) |
+| Criador de Conteúdo de Marketing | #C084FC | [SVG](identidade/criador-marketing/icone.svg) |
+| Publicador de Marketing | #34D399 | [SVG](identidade/publicador-marketing/icone.svg) |
+| Analista de Marketing | #FBBF24 | [SVG](identidade/analista-marketing/icone.svg) |
+| FOTON Studio | #22D3EE + #FBBF24 + #C084FC | [SVG](identidade/foton-studio/icone.svg) |
+Os quatro especialistas já têm SVG, PNG 256 e ICO multirresolução no repositório individual; FOTON tem SVG e gerador PNG/ICO testado, arquivos raster produzidos no CI; Marketron mantém identidade oficial. Não substituir símbolos existentes sem aprovação. Executável e instalador devem incorporar ICO, janela e barra de tarefas devem usar o mesmo símbolo, AppUserModelID exclusivo, splash usa PNG e nome da aplicação. Conferir ícone em 16,24,32,48,64,128,256 px, atalhos, desinstalador e cache de ícones após atualização. Não declarar homologação visual antes de capturas reais e teste em Windows limpo.
+## Aceite visual
+Para cada tela: abrir com dados vazios, dados fictícios e dados válidos; verificar 100%, 125%, 150% DPI, janela mínima, maximizada, teclado, rolagem, diálogos, falhas, cancelamento, recuperação e preservação de dados. Capturas reais antes/depois em documentos/capturas; mockups rotulados. Instalação limpa, atualização sem perda de memória, rollback e reset deliberado com confirmação. 
