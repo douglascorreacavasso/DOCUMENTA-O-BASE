@@ -81,3 +81,20 @@ Solução verificável, restrições atendidas, objetivo recalculado, referênci
 - Testes executados nesta rodada: 39 testes formais (38 aprovados, 1 ignorado por OR-Tools ausente), incluindo 30 instâncias aleatórias em um teste. Navegação 22/22, 12 bancadas com execução de modelos/cenários, importação, exportação e rejeição de JSON inválido aprovadas. Exemplo de seis peças: uma chapa, ocupação 46,47%, referência também uma chapa, resultado validado. Capturas reais Linux/Xvfb; navegador passou apenas por verificação sintática JavaScript. Windows e GPU pendentes.
 - Código, capturas, documentação detalhada, hash e evidências consolidados no ZIP local ATLAS_0.4.0_Pacote_Local.zip. O repositório próprio não foi criado: a conexão disponível permite escrever arquivos em repositórios existentes, mas não criar repositórios. A publicação desta documentação central foi realizada separadamente, sem substituir outros documentos.
 - Próximas prioridades: otimização espacial 3D, certificação OR-Tools e integração evolutiva, instalador Windows e certificação PTSA.
+
+## Atualização — ATLAS 0.5.0, rodadas 05–09 (parciais), 17/12/2026
+
+A versão local preserva o código 0.4.0, a identidade visual, 22 bancadas e evidências históricas. Foram acrescentados seis contratos JSON 1.0, totalizando 13 tipos de problemas:
+
+| Contrato | Implementação e limite |
+|---|---|
+| packing3d | Caixas ortogonais, até 60 peças, rotações, folga, contenção e colisões; heurística geométrica, sem gravidade/apoio/malhas |
+| diversity | Arquivo de diversidade inspirado em MAP-Elites, benchmark quadrático, até 10 mil avaliações, semente e cobertura; não é pyribs/pymoo integrado |
+| cvrp | Frota homogênea, capacidade, demanda, depósito e rotas euclidianas; best-fit e 2-opt, até 150 clientes; sem mapas viários, tráfego ou janelas de tempo |
+| queue_sim | Simulação FIFO determinística, até 1.000 trabalhos e 20 cenários; espera e makespan; sem SimPy ou incerteza |
+| compute_alloc | Alocação MILP de lote simultâneo por capacidade CPU/RAM/VRAM, elegibilidade e custo fixo; até 80 tarefas e 20 máquinas, sem telemetria |
+| energy_dispatch | Despacho temporal MILP de rede, solar e bateria, limites, tarifas, eficiências e reserva final; até 96 períodos; sem previsão ou medição |
+
+Validação separada de restrições e objetivos, preservação do TSP legado, exemplos e acesso por CLI/API local. Evidências executadas: 65 testes formais (64 aprovados, 1 ignorado por OR-Tools ausente), 1.250 casos em baterias de estresse (750 legados/reexecutados, 400 novos dos quatro primeiros motores e 100 novos de recursos/energia comparados a oráculos), sem falhas. 22 capturas reais do desktop Linux/Xvfb, 14 bancadas com modelos executados, importação/exportação e TSP legado aprovados. Seis novos contratos exercitados pela API local. Exemplos sintéticos: 3D 1 volume e ocupação 39,46%; diversidade 64/64 células, custo 9 → 0,0361; CVRP 81,019 → 77,523; FIFO 22,33 → 1 unidade média de espera; recursos custo ótimo do modelo 8; energia 25 → 16,148 unidades monetárias. Não extrapolar para produção. Pacote local ATLAS_0.5.0_Pacote_Local.zip, documentação docs/RODADA_05.md, evidências evidence/v05 e SHA-256.
+
+Pendências: memória adaptativa/projetos nomeados, conectores reais do ecossistema, benchmarks públicos MIPLIB/PSPLIB, dependências externas opcionais não integradas, modelos físicos 3D, telemetria, teste de navegador, Windows/GPU, compilação do instalador e validação de atualização/rollback/PTSA. Repositório próprio ainda não encontrado na busca desta rodada; código permanece local. Esta atualização documental não equivale a publicação ou certificação final do programa.
