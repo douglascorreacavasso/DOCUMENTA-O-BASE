@@ -57,3 +57,6 @@ Marketron + quatro especialistas + FOTON. [Rede interna e Nerael](REDE-ESPECIALI
 
 ## Rodada V0.5 — bancadas especializadas
 [Relatório de implementação](RODADA-BANCADAS-V0.5-2026-12-17.md). Formulário de pesquisa, laboratório A/B e mesa de camadas raster entregues em código; circuito do gerente atualizado para as novas revisões. Sem substituir as exigências restantes.
+
+## Rodada visual 17/12/2026
+[Capturas reais, auditoria e revisão](RODADA-AUDITORIA-VISUAL-2026-12-17.md). Seis interfaces executadas em Linux virtual, revisão funcional do layout, comparação CIS e experiências registradas em 13 repositórios participantes. Sem homologação visual Windows ou treinamento neural.
