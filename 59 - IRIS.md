@@ -1,0 +1,52 @@
+# 59 — ÍRIS Studio — Motor de Segmentação e Atenção Visual
+
+**Idealização e direção: Douglas Corrêa Cavasso.** Registro de 17/12/2026. Prioridade altíssima. Versão candidata local V0.4.0, continuidade do ZIP V0.3.0. Repositório independente pretendido: `IRIS` (a consulta direta retornou 404 e a busca de repositórios instalados não retornou correspondência; criação ainda não disponível pelo conector). Não confundir ficha documental publicada com código publicado ou produto homologado.
+
+## 1. Objetivo e escopo
+Motor compartilhável de segmentação, atenção, acompanhamento e isolamento de regiões em imagens, vídeos e câmeras autorizadas. ÍRIS entrega máscaras, contornos, IDs temporais, relações geométricas e evidências a OTA (percepção espacial), OCROTA (mimetismo), VOTRA (profundidade), CIS (artefatos), CAIN/CAIN Autotelic (percepção), PLAYER/Studio Games (cenários), MIMESIS (reconstrução), ORIGAMI (silhuetas), XODÓ (partes), MRC (padrões), MNEMOS (memória) e CERBERUS (validação). Não substituir os motores existentes. Biblioteca independente com futura integração versionada ao OTA. Processamento local por padrão; sem captura automática, upload de mídia ou telemetria.
+
+## 2. Identidade e interface
+Nome ÍRIS Studio; slogan Perceber. Separar. Acompanhar. Ícone original de olho tecnológico segmentado, existente em SVG, PNG e ICO no pacote local. Paleta: violeta #A78BFA, azul #6FA8FF, ciano #65E9DF, fundo #090E1A, painéis #111A2B/#151F33, texto #E9EDF8, alerta #F1BD76. Mimetismo funcional de CVAT (workspace), X-AnyLabeling (prompts e modelos), napari (camadas), sem copiar marcas ou código de interfaces. Menu lateral, original/resultado, inspetor, regiões, parâmetros, seleção por caixa e pontos, logs e indicadores. Interface local em navegador, Tk e CLI anteriores preservados. Windows como alvo, Linux como ambiente de testes.
+
+## 3. Bancadas
+| Nº | Bancada | Estado candidato |
+|---:|---|---|
+| 01 | Central de percepção | Base CPU |
+| 02 | Imagens | Base CPU; adaptador SAM não homologado |
+| 03 | Vídeos | Prévia limitada, fluxo óptico experimental |
+| 04 | Câmeras | Planejada |
+| 05 | Atenção | Contraste local |
+| 06 | Contornos | Base CPU |
+| 07 | Máscaras | Base CPU |
+| 08 | Oclusões | Planejada |
+| 09 | Transparências | Alfa binário, não matting |
+| 10 | Profundidade | Planejada |
+| 11 | Movimento | Dois quadros |
+| 12 | Iluminação | CLAHE |
+| 13 | Segmentação hierárquica | Grafo de contenção geométrica candidato V0.4 |
+| 14 | Reconhecimento visual | Planejado |
+| 15 | Segmentação textual | Planejada |
+| 16 | Comparativa | GrabCut/Otsu |
+| 17 | Treinamento | Planejado |
+| 18 | Lote | Até 20 imagens |
+| 19 | Banco de experiências | Metadados locais, até 100 |
+| 20 | Memória visual | Planejada |
+| 21 | Mimetismo | Refinamento morfológico |
+| 22 | Validação | IoU/Dice com referência |
+| 23 | Integrações | Planejada |
+| 24 | Desempenho | Latência CPU |
+| 25 | Modo aula | Demonstração básica |
+
+## 4. Fluxo e contratos
+Entrada autorizada → decodificação RGB em pixels originais → roteador explícito OpenCV ou SAM → máscaras e contornos → atenção/rastreamento → relações de contenção → fusão de profundidade e memória (futuras) → validação → exportação PNG/RGBA/JSON → consumidores por SDK/API local. Contrato Region: máscara booleana H×W, object_id, engine, score opcional, área, bbox XYXY e visibilidade. Hierarquia: menor máscara-pai de área estritamente superior que contém pelo menos 95% da filha; raízes explícitas, sem ciclos, não equivale a partes semânticas. Limite 64 regiões no grafo. Preservar origem, versão, unidade e confiança de cada resultado. Sem fallback neural silencioso. Servidor apenas loopback; não expor na rede. Vídeo local até 20 MB, prévia padrão 24 quadros, até 48 pela API, 2,1 MP por quadro. Sem reidentificação comprovada.
+
+## 5. Pesquisa e incorporação
+Candidatos GitHub: [CVAT](https://github.com/cvat-ai/cvat), [X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling), [napari](https://github.com/napari/napari), [Labelme](https://github.com/wkentaro/labelme), [SAM 2.1](https://github.com/facebookresearch/sam2), [SAM 3](https://github.com/facebookresearch/sam3), [Grounded SAM 2](https://github.com/IDEA-Research/Grounded-SAM-2), [Grounding DINO](https://github.com/IDEA-Research/GroundingDINO), [Cutie](https://github.com/hkchengrex/Cutie), [XMem](https://github.com/hkchengrex/XMem), [CoTracker](https://github.com/facebookresearch/co-tracker), [DINOv2](https://github.com/facebookresearch/dinov2), [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2), [PyMatting](https://github.com/pymatting/pymatting), [ViTMatte](https://github.com/hustvl/ViTMatte), [micro-sam](https://github.com/computational-cell-analytics/micro-sam), [OpenCV](https://github.com/opencv/opencv), [scikit-image](https://github.com/scikit-image/scikit-image), [Datumaro](https://github.com/open-edge-platform/datumaro), [ONNX Runtime](https://github.com/microsoft/onnxruntime).
+Fontes externas: [ilastik](https://www.ilastik.org/documentation/), [Fiji/ImageJ](https://imagej.net/imaging/segmentation), [GIMP](https://docs.gimp.org/3.0/en/gimp-tool-foreground-select.html), [3D Slicer](https://slicer.org/), [Meta SAM2](https://ai.meta.com/blog/segment-anything-2/), [Hugging Face](https://huggingface.co/), [Cutie](https://hkchengrex.com/Cutie/), [OpenCV](https://docs.opencv.org/), [OpenVINO](https://docs.openvino.ai/), [TensorRT](https://docs.nvidia.com/deeplearning/tensorrt/), [DAVIS](https://davischallenge.org/), LVOS e SA-V.
+Estratégia: OpenCV já funcional; SAM 2.1 principal neural (tiny/small/base_plus/large), SAM 3/Grounding DINO para conceitos, Cutie/XMem para vídeo, CoTracker para pontos, DINOv2 para memória, PyMatting/ViTMatte para alfa contínuo, OTA/VOTRA para profundidade com escala explícita. ONNX/OpenVINO/TensorRT somente após comparação de equivalência. CVAT/ilastik para dados e correção humana. Candidatos não são integrações realizadas; revisar licença de código, pesos e datasets separadamente, fixar versões e hashes, SBOM, avisos e GPL/licenças próprias antes de distribuir. Sem incorporar código externo de interface nesta fase.
+
+## 6. Evidência e validação
+Regressão local reproduzida V0.3: 45/45 pytest. Candidato V0.4: 52/52 pytest, incluindo 7 testes novos de hierarquia; sintaxe JS verificada. Testes Linux CPU e fixtures sintéticas, não comprovação neural, Windows, GPU ou precisão real. Capturas de interface realizadas por Chromium com ponte de testes para Python; não equivalem a homologação ponta a ponta de distribuição. SAM 2.1 possui adaptador, mas pesos reais e CUDA ainda não validados. V0.4 não integra recuperação após oclusões, matting contínuo, memória ou profundidade. 12 mil casos planejados, não executados. Medir IoU, Dice, contornos, estabilidade temporal, perda/recuperação de IDs, latência, VRAM/RAM. Comparar baseline e candidato em conjuntos separados de treino/validação. Aplicar [Protocolo Universal](PROTOCOLO.md) e [PTSA](PTSA_PROTOCOLO_V1.0.md); registrar hipóteses e provas, regressões, revisão independente, checkpoints e rollback.
+
+## 7. Distribuição e continuidade
+Estrutura local: iris/ (núcleo, runtime, vídeo, hierarquia, IO, CLI, Tk, Studio), studio/ (HTML/CSS/JS), assets/, documentos/, evidencias/, tests/, scripts/, index.html. Código próprio sem licença de distribuição definida; pesos externos não incluídos. Preparar um instalador Windows único, detecção de instalação, atualização, backup e rollback; index de apresentação/download apenas quando release existir. Perfis GPU 12 GB/RAM 32 GB: começar com small, um modelo residente; testar VRAM e latência, sem promessas. Repositório independente e publicação do código ainda pendentes. Ordem: validar SAM real → matting e rastreamento multiobjeto/oclusão → câmera autorizada → profundidade e contratos OTA → conceitos e memória → treino → testes de estresse e instalador. Não declarar versão final antes de homologação.
