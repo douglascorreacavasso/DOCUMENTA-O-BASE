@@ -107,3 +107,13 @@ Python 3.10+, `python -m cinetica.workbench` ou `iniciar-studio.bat`. Interface 
 Aplicar Protocolo Universal e [PTSA](PTSA_PROTOCOLO_V1.0.md), ainda não certificados. Este Markdown é a ficha técnica inicial e não substitui documentação Word ilustrada nem o pacote local.
 
 Pacote local V0.5 finalizado com SHA-256 por arquivo, integridade ZIP verificada e index raiz de apresentação desktop (sem link de instalador inexistente).
+
+
+## Rodada 06 — V0.6.0 (17/12/2026)
+Base V0.5 preservada. Novo auditor angular de painéis triangulares rígidos em eixo único contra faces fixas. Triagem por caixas delimitadoras e projeções; folga inflada pelo limite de interpolação r*delta²/8. Identifica pares e intervalos candidatos e sugere ângulo anterior ao primeiro candidato; exclusões explícitas impedem autorização de avanço. Rejeita faces inválidas, degeneradas, duplicadas e vértices compartilhados fora do eixo. Não avalia contatos internos a cada grupo, condição inicial completa, vinco físico, deformação ou resposta de contato. Contato no próprio vinco pode bloquear o movimento. Não é CCD exato nem certificação de segurança.
+
+API local fold_demo/fold_audit, CLI python -m cinetica.folds examples/fold-audit.json, importação JSON na aba Validação. Identidade e 11 abas preservadas. Banco runs-v06.sqlite separado. Exemplo sintético: 30° e -90° sem candidato na triagem; pedido 180° encontra possível contato e sugere 84,375°. Não corresponde às dobras reais do barco. 
+
+Regressão reexecutada: baseline 51 testes (50 aprovados, 1 ignorado); V0.6 63 testes (62 aprovados, 1 ignorado por MuJoCo indisponível). 12 testes novos, incluindo 500 verificações sintéticas do limite de interpolação e 11 posições de obstáculo. 34 verificações UI e 11 capturas Chromium Linux com ponte HTTP de teste. ZIP local com 150 arquivos, verificado por SHA-256 e teste ZIP. Nova tentativa de instalação MuJoCo sem distribuição disponível. Sem homologação de motores externos, Windows/GPU ou programas consumidores.
+
+Preparação de distribuição: controlador Tk launch_studio.py e receitas específicas do Studio (PyInstaller/Inno Setup), com ícone e ativos locais. Não compiladas no Windows; não há instalador executável homologado. Repositório próprio novamente consultado e retornou 404; conexão atual não oferece criação de repositórios. Código permanece no ZIP local. Próximos critérios: tratamento de vincos e auto-contato, testes de malhas reais ORIGAMI 20/21 e máscaras, IPC/C-IPC, integração comprovada dos demais motores, contrato de consumidores, CI e homologação Windows, publicação própria e PTSA. Nenhuma alteração nos programas consumidores.
