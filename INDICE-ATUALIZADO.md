@@ -91,3 +91,6 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 ## Registro provisório de novas iniciativas — 17/12/2026
 
 - [GÊNESIS — Motor de Evolução Criativa](projetos-em-planejamento/GENESIS.md) — V0.5 experimental local; repositório próprio não localizado; criação e publicação de código pendentes. Registro sem numeração definitiva para preservar o inventário existente.
+
+## Complemento — CERBERUS
+- [CERBERUS — Motor Universal de Validação](atualizacoes/2026-12-17/CERBERUS.md) — [rodada local 0.4.0](atualizacoes/2026-12-17/CERBERUS-0.4.0.md); ficha publicada, repositório próprio pendente. Entrada aditiva, sem renumerar.
