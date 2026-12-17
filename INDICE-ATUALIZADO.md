@@ -116,3 +116,7 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 | Nº | Projeto | Ficha técnica | Estado |
 |---:|---|---|---|
 | 60 | [ARGOS — Investigador e Testador de Mundos Virtuais](https://github.com/douglascorreacavasso/ARGOS-Investigador-e-Testador-de-Mundos-Virtuais) | [Documento 60](60%20-%20ARGOS.md) | Protótipo local v0.4; publicação documental inicial, código integral e homologação pendentes. |
+
+
+## Complemento — ÍRIS (17/12/2026)
+- [ÍRIS — Motor de Segmentação e Atenção Visual](IRIS.md) — ficha técnica V0.4.0, 57/57 testes locais, SDK perceptivo candidato; repositório próprio e publicação do código ainda pendentes. Registro aditivo, sem renumerar o acervo.
