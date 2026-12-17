@@ -103,3 +103,31 @@ Critérios: conectividade, estabilidade numérica, conservação quando aplicáv
 - Bloqueios: navegação HTTPS virtual de teste bloqueada por ERR_BLOCKED_BY_ADMINISTRATOR; IndexedDB, Electron/Windows não homologados. npm view artistoo falhou EAI_AGAIN (DNS); nenhum motor externo original integrado. Busca na conta novamente sem repositório MORFOGÊNESE; conector não oferece criação. Código continua no pacote local, não publicado no GitHub.
 
 **Fila de finalização:** corrigir lesões localizadas com treino recorrente e controles comparativos; homeostase e nutrientes; integração auditada dos motores originais; física e colisões 3D, paralelismo/GPU; simbiose e mimetismo; persistência e interoperabilidade, modo aula; licença, testes independentes, instalação Windows única com atualização/reparo/rollback; auditoria PROTOCOLO UNIVERSAL/PTSA e publicação real. Decisão provisória: manter CPU e implementação própria até disponibilidade de dependências; não declarar conclusão ou homologação.
+
+
+## 10. V0.7 — Rodada 1/5 (17/12/2026)
+Candidato local incremental, base V0.6 conferida por SHA-256, preservada. 49/49 testes de baseline reexecutados, 61/61 testes Node atuais (12 novos), 13/13 abas em Chromium com HTML incorporado, zero erros JavaScript. Identidade BIO-LUMEN e 20 bancadas preservadas. Duas novas abas: Física 3D e Reparo híbrido.
+
+### Física e colisões
+Motor próprio CPU `app/physics3d.js`: esferas homogêneas de massa m e inércia 2/5 mr², estado XYZ, velocidades angulares, quaternions, gravidade constante, integração balística em Δt=1/120 s, piso com instante de impacto. Grid espacial com célula do maior diâmetro, busca de 27 células, impulso normal e correção de sobreposição. Checkpoint determinístico. Corpos esféricos são substitutos simplificados, ainda não vinculados à ecologia nem articulados. Sem CCD entre esferas, atrito tangencial, torque de contato ou física de malhas. Projeção ortográfica de estados simulados.
+- 2.400 passos, 20 s, 210,6 J iniciais: desvio máximo 9,1825e-10 J em voo livre; 8,0433e-12 J com piso elástico; erro de norma quaternion 2,22e-16. Colisão isolada elástica conservou energia/momento a 1e-12. Não extrapolar para cenas coletivas inelásticas.
+- CPU Linux AMD EPYC 9V74, Node 22.16.0; 60 passos de aquecimento +240 medidos por N (sem renderização).
+
+| N | Média ms/passo | P95 ms | Pares candidatos médios / totais possíveis | Contatos em 240 passos |
+|---:|---:|---:|---:|---:|
+|100|0,723|1,448|247 / 4.950|514|
+|500|2,842|6,410|2.523 / 124.750|7.593|
+|1000|6,340|11,592|6.449 / 499.500|22.632|
+
+Todos os estados finitos; sobreposição final máxima de 0,000951 m em N=1000. Testes compararam pares sobrepostos com brute force. Densidade alta e corpos muito rápidos ainda limitam resposta discreta.
+
+### Regeneração neural
+Preservado V0.6. Nova rede híbrida 7→10→1 (91 pesos) com prior ajustado somente à observação danificada, catálogo de 4 famílias. 72 casos, dano 0,4, um passo: localizado, IoU 77,47%→100%, conexão proxy 77,60%→100%, tempo 2,29→4,70 ms; disperso, IoU 87,06%→99,99%, conexão 86,16%→100%, tempo 2,61→5,37 ms. **O prior isolado obteve 100% IoU nos 72 casos e a rede híbrida não o superou; piorou um caso disperso.** O ganho vem sobretudo do catálogo conhecido, não de generalização neural.
+Rede multiescala sem prior 106→20→1 (2.161 pesos), 80 mil SGD versus 40 mil na V0.6, reparo residual conservador por remoção (limiar exploratório fixado 0,97). 48 novos casos de lesão localizada: IoU danificado 75,46%, V0.6 73,83%, candidata 75,90%; 40/48 melhoras sobre V0.6, 15/48 sobre controle; conexão 69,21%→69,26%; inferência média 1,94→8,12 ms, treino 84→549 ms. Ganho modesto; não substitui a versão anterior. Conexão é fração do alvo em componente conectado 4-vizinhos, não função biológica/mecânica comprovada.
+
+### Persistência
+Implementada migração IndexedDB v1→v2, envelope library/2 preservando payload world/1 e PRNG, SHA-256 canônico, verificação de corrupção e CAS transacional. Lógica testada com adaptador simulado; ida e volta real JSON na interface em sessão, hash idêntico `831763b46de185d5d4a160abf8fe302ac73765fd914ba459b0fab373fbfe0ff3`, retomada tick 20→21. Hash do mundo de benchmark idêntico antes/depois `4781186646eacde0e7bfced8cfc0a7e7492ec0c97ec40901cbc1baaa4f5b5e67`. **IndexedDB real NÃO homologado**: script tests/persistence-v07.py parou em ERR_BLOCKED_BY_ADMINISTRATOR no acesso HTTP 127.0.0.1; file:// igualmente bloqueado. Falta executar migração, reload, reinício e corrupção em origem real com perfil persistente.
+
+### Entrega, bloqueios e pendências
+Pacote local `MORFOGENESE-V0.7-LOCAL.zip`, SHA-256 `f7f9e8ecbfc1eefe994fdde81f304d41d0644e331b195f59213b1e7e48746a4d`, integridade conferida e unzip -t aprovado. Relatório docs/RELATORIO-V07.md, benchmarks docs/benchmark-v07.json e docs/benchmark-neural-wide-v07.json, capturas docs/capturas/12-fisica-3d.png e 13-reparo-hibrido.png, prancha docs/prancha-abas-v07.png, fluxograma, CHANGELOG e instruções docs/PUBLICACAO-V07.md. Código ainda não publicado. Consulta ao repositório `douglascorreacavasso/MORFOGENESE-Vida-Artificial` retorna 404; autor criará repositório vazio. Raiz index/README/CHANGELOG/projeto.json/package.json, app/ motores e UI, assets/ ícones, desktop/ Electron, docs/ documentação/evidências, tests/ testes. Privado recomendado enquanto licença indefinida.
+Rede: npm view artistoo falhou EAI_AGAIN no DNS registry.npmjs.org. Nenhum motor científico externo instalado ou integrado. Pendências: física de corpos compostos/articulados, CCD/atrito/torque, regeneração sem prior e fora de catálogo, homeostase, simbiose, GPU/paralelismo, adaptadores auditados, interoperabilidade. PROTOCOLO UNIVERSAL: licença, avisos, dependências fixadas, modo aula, acessibilidade, links/idiomas, CI, evidência Windows e distribuição. PTSA: baseline e testes registrados, faltam registro de ciclos individualizados, revisão independente, investigação adversarial ampla e branch/PR de publicação; não contabilizar passos ou SGD como ciclos. Instalador único: receita Electron/NSIS não compilada; dependências/lockfile, EXE, instalação limpa, persistência real, atualização/reparo/rollback, ícone/assinatura, release/hash e validação Windows pendentes. Não homologado.
