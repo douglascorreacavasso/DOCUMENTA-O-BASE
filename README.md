@@ -34,6 +34,10 @@ O commit histórico [8567ad2](https://github.com/douglascorreacavasso/DOCUMENTA-
 
 **Limites da entrega atual:** fichas e complementos foram publicados em Markdown, sem sobrescrever os Word existentes. Incorporação aos Word, novas capturas reais e atualização do documento mestre binário ainda pendentes. Não há homologação nova de programas nesta rodada. Preservar fontes, histórico e dados privados.
 
+## Projetos em registro de planejamento e desenvolvimento — 17/12/2026
+
+- [ONÍRIA — Motor de Imaginação Preditiva](ONIRIA.md) — arquitetura, catálogo de tecnologias, fluxograma e evolução experimental V0.5; repositório próprio ainda não confirmado/criado, sem release homologado.
+
 ## Registro histórico do README anterior
 
 O texto abaixo permanece como registro da situação na revisão anterior; não representa o estado atual do acervo numerado.
