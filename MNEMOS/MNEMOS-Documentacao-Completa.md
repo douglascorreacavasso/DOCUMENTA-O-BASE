@@ -4,7 +4,7 @@ Autor do projeto: Douglas Corrêa Cavasso. Atualização: 17/12/2026.
 
 Repositório oficial: https://github.com/douglascorreacavasso/MNEMOS-Motor-de-Aprendizado-Cont-nuo
 
-Documento consolidado de arquitetura, pesquisa, integração e histórico técnico. Os trechos históricos sobre desenvolvimento privado descrevem o estado na época de cada rodada. A documentação foi publicada; a sincronização integral do código e o instalador Windows permanecem pendentes.
+Documento consolidado de arquitetura, pesquisa, integração e histórico técnico. Os trechos históricos sobre desenvolvimento privado descrevem o estado na época de cada rodada. A documentação, o núcleo Python e o Studio local de 14 bancadas foram publicados no repositório oficial na rodada 05. A sincronização de todos os artefatos binários, a validação integral no Windows e o instalador permanecem pendentes.
 
 
 ---
@@ -271,3 +271,22 @@ Alguns possuem também repositório GitHub, mas a origem/documentação/download
 - Próxima prioridade: obter River e testar ADWIN; retenção neural com Avalanche, testes cegos, quarentena e validação de transferência no receptor. Integrar serviços pesados somente mediante validação de licenças e dependências.
 
 Experimento capturado: 700 registros sintéticos, mais 100 observações deliberadamente alteradas (50 rótulos corretos e 50 invertidos). Não generalizar os resultados. Nenhuma publicação externa.
+
+
+---
+
+# Rodada 05 — Quarentena e recuperação normalizada
+
+- Quarentena manual: registros suspeitos ficam em tabela separada e não entram no treino até aprovação explícita; rejeição é registrada; IDs reservados e escopo validado. Não é detecção automática nem autenticação multiusuário. Uma aprovação não garante correção do rótulo e não compartilha o registro.
+- Busca normalizada: distância RMS por intervalo do passaporte, exata em memória; sem FAISS e sem embeddings. Escopo e contrato obrigatórios. Busca antiga preservada.
+- Studio local: nova aba Quarentena cognitiva (14 abas no código), botão de busca normalizada, correção da mensagem de importação atômica. API local com novas ações. Sem nova captura visual nesta rodada.
+- Testes do pacote local: 18 aprovados, 2 ignorados por ausência de River. API de quarentena testada. Instalador Windows ainda não compilado, PTSA integral não certificado.
+- Próximo: River/ADWIN, avaliação cega de transferência positiva, detecção automática de experiências suspeitas, Avalanche e instalador.
+
+
+## Publicação no GitHub
+
+- Repositório existente reaproveitado, sem duplicação.
+- Núcleo, SDK, interface, API local, ícone SVG e fluxograma publicados.
+- Commit do Studio: https://github.com/douglascorreacavasso/MNEMOS-Motor-de-Aprendizado-Cont-nuo/commit/afed2b1f3448fee3ff3838ae1050ede55d1bfb8e
+- Os testes locais da versão 0.5.0 não constituem execução da CI remota. O instalador EXE/MSI, River/ADWIN, validação em Windows e integrações neurais continuam pendentes.
