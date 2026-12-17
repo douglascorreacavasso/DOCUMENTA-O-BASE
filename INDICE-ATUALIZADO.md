@@ -84,3 +84,6 @@ Nesta rodada: 3 fichas novas em Markdown (nº 54, 55 e 56), 21 complementos nume
 | 58 | [TRAZ DE VOLTA — TOM (TRAZ O MORTO)](https://github.com/douglascorreacavasso/TRAZ-O-MORTO-Recupera-o-Inteligente-de-Dados) | [Documento 58](58%20-%20TRAZ-DE-VOLTA.md) | Fundação alpha candidata em PR #1; sem homologação, Word e instalador pendentes. |
 
 O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é aditiva.
+
+## Complemento de especialista — 17/12/2026
+- [Analista de Marketing — arquitetura ampliada e continuidade](atualizacoes/2026-12-17/Analista-de-Marketing.md) — especialista independente do ecossistema Marketron, repositório existente; comparação de criativos candidata, homologação pendente. Entrada aditiva sem renumerar o acervo histórico.
