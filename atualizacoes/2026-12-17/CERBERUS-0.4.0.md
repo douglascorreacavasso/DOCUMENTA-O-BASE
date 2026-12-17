@@ -1,0 +1,5 @@
+# CERBERUS 0.4.0 candidata — continuidade local
+
+[Arquitetura e ficha técnica](CERBERUS.md).
+
+17/12/2026: baseline reexecutado em Linux a partir do ZIP 0.3.0: 33 aprovados, 1 ignorado. Novo módulo `cerberus/ptsa.py` verifica G0–G6, referências de evidências confinadas à raiz e SHA-256, limita leitura a 32 MiB, exige revisor declarado e mantém N/A não autorizado como pendência. Mesmo todos os hashes corretos não autenticam execução ou revisão: resultado inconclusivo, nunca autoriza release. Falha declarada reprova. CLI: `python -m cerberus.ptsa /pasta/evidencias examples/ptsa-gates.json`. Após alteração: 40 testes aprovados, 1 ignorado (sete novos testes); exemplo vazio retorna código 2. Interface anterior preservada, não retestada visualmente. Sandbox, executor externo, Windows, instalador e publicação do código continuam pendentes. ZIP local verificado, SHA-256 c72ae2ec725ec585617c236834d5aeb31d9b5f15f829b9aaea48eb81da015335. Código e evidências permanecem locais. Esta ficha não é homologação nem release.
