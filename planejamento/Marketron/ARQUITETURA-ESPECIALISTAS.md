@@ -54,3 +54,6 @@ Marketron + quatro especialistas + FOTON. [Rede interna e Nerael](REDE-ESPECIALI
 
 ## Rodada V0.4 — interface e circuito
 [Relatório de implementação](RODADA-INTERFACES-V0.4-2026-12-16.md). A central do gerente e as janelas dos especialistas suportam o fluxo assistido por arquivos. FOTON incorpora mesa de validação em três painéis. CI integrado corrigido para UTF-8 Windows; homologação gráfica e instaladores permanecem pendentes.
+
+## Rodada V0.5 — bancadas especializadas
+[Relatório de implementação](RODADA-BANCADAS-V0.5-2026-12-17.md). Formulário de pesquisa, laboratório A/B e mesa de camadas raster entregues em código; circuito do gerente atualizado para as novas revisões. Sem substituir as exigências restantes.
