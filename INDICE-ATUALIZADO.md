@@ -76,3 +76,11 @@ Nesta rodada: 3 fichas novas em Markdown (nº 54, 55 e 56), 21 complementos nume
 
 ## Nova revisão transversal — 15/12/2026
 [Relatório consolidado](atualizacoes/2026-12-15/revisao-integral/README.md): 57 registros individuais; 53 snapshots públicos e quatro repositórios privados com detalhes omitidos. O histórico do dia anterior foi preservado; as fichas são complementos dos Word, não substituições binárias.
+
+## Atualização incremental — 17/12/2026
+
+| Nº | Projeto | Ficha técnica | Estado |
+|---:|---|---|---|
+| 58 | [TRAZ DE VOLTA — TOM (TRAZ O MORTO)](https://github.com/douglascorreacavasso/TRAZ-O-MORTO-Recupera-o-Inteligente-de-Dados) | [Documento 58](58%20-%20TRAZ-DE-VOLTA.md) | Fundação alpha candidata em PR #1; sem homologação, Word e instalador pendentes. |
+
+O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é aditiva.
