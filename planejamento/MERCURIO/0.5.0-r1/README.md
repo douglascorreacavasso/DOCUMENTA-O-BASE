@@ -13,3 +13,5 @@ Dedup: limiar 0,8, TP=6, FP=2, FN=20, TN=4068, precisão 75%, recall 23,08%, F1 
 Próximo: validar bibliotecas nativas com ambiente de instalação e pesos autorizados, calibrar com divisão independente e testar coleta autorizada. Não publicar credenciais, bancos privados, modelos sem licença ou dados pessoais.
 
 Complemento: núcleo SQLite, motores locais, coleta HTTPS, benchmark e entrada CLI preservados também nesta pasta. Com os módulos publicados, a execução CLI com subcomando explícito não depende da interface. A interface web/Tkinter, os recursos gráficos e os testes completos permanecem no pacote local.
+
+Correção de revisão: cinco níveis não nulos no comparador Jaro-Winkler (exato, três limiares e else); contexto TLS BrowserLike no caminho Scrapy. Ambos os caminhos nativos continuam sem homologação. A pasta não contém a interface completa nem os recursos binários. Pacote local completo 139 arquivos, SHA-256 773df9a755bd63b814637f9ffa5910c9353bb0434ab214f30cf8fd453a5fbd5b.

@@ -30,7 +30,7 @@ def link(offers, backend='auto', threshold=.80):
             # Explicit illustrative priors, NOT learned from the evaluation labels.
             def exact(field):
                 return cl.ExactMatch(field).configure(m_probabilities=[.85,.15],u_probabilities=[.02,.98])
-            comparisons=[cl.JaroWinklerAtThresholds('title',[.95,.85,.65]).configure(m_probabilities=[.50,.30,.15,.05],u_probabilities=[.005,.025,.17,.8]),exact('brand'),exact('model'),exact('gtin')]
+            comparisons=[cl.JaroWinklerAtThresholds('title',[.95,.85,.65]).configure(m_probabilities=[.30,.20,.30,.15,.05],u_probabilities=[.001,.004,.025,.17,.8]),exact('brand'),exact('model'),exact('gtin')]
             settings=SettingsCreator(link_type='link_only',comparisons=comparisons,blocking_rules_to_generate_predictions=['1=1'],probability_two_random_records_match=.01)
             l=Linker([pd.DataFrame(v) for v in groups.values()],settings,DuckDBAPI(),input_table_aliases=[f's{i}' for i in range(len(groups))])
             df=l.inference.predict(threshold_match_probability=0).as_pandas_dataframe()

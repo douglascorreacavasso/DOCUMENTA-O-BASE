@@ -45,7 +45,7 @@ def crawl(db,data,backend='auto'):
                     try: results.append({'url':response.url,**snapshot_import(s,response.url,response.text,False)})
                     except ValueError as exc: results.append({'url':response.url,'error':str(exc)})
                     finally: s.close()
-            settings={'ROBOTSTXT_OBEY':True,'USER_AGENT':agent,'ROBOTSTXT_USER_AGENT':'MercurioResearch','DOWNLOAD_DELAY':delay,'RANDOMIZE_DOWNLOAD_DELAY':False,'CONCURRENT_REQUESTS':1,'CONCURRENT_REQUESTS_PER_DOMAIN':1,'REDIRECT_ENABLED':False,'METAREFRESH_ENABLED':False,'RETRY_ENABLED':False,'COOKIES_ENABLED':False,'HTTPPROXY_ENABLED':False,'DOWNLOAD_TIMEOUT':20,'DOWNLOAD_MAXSIZE':8*1024*1024,'TELNETCONSOLE_ENABLED':False,'CLOSESPIDER_PAGECOUNT':len(urls)+len(set(u[1] for u in urls))}
+            settings={'ROBOTSTXT_OBEY':True,'USER_AGENT':agent,'ROBOTSTXT_USER_AGENT':'MercurioResearch','DOWNLOAD_DELAY':delay,'RANDOMIZE_DOWNLOAD_DELAY':False,'CONCURRENT_REQUESTS':1,'CONCURRENT_REQUESTS_PER_DOMAIN':1,'REDIRECT_ENABLED':False,'METAREFRESH_ENABLED':False,'RETRY_ENABLED':False,'COOKIES_ENABLED':False,'HTTPPROXY_ENABLED':False,'DOWNLOADER_CLIENTCONTEXTFACTORY':'scrapy.core.downloader.contextfactory.BrowserLikeContextFactory','DOWNLOAD_TIMEOUT':20,'DOWNLOAD_MAXSIZE':8*1024*1024,'TELNETCONSOLE_ENABLED':False,'CLOSESPIDER_PAGECOUNT':len(urls)+len(set(u[1] for u in urls))}
             process=CrawlerProcess(settings); process.crawl(Offers); process.start()
             return {'engine':'Scrapy','requested':len(urls),'results':results,'unreported':len(urls)-len(results)}
     # Existing pinned HTTPS transport has its own robots preflight and fixed agent.
