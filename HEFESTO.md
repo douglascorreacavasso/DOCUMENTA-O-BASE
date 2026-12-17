@@ -1,6 +1,6 @@
 # HEFESTO — Motor de Engenharia Generativa
 
-**Idealizador: Douglas Corrêa Cavasso. Registro técnico: 17/12/2026. Versão candidata local: 0.5 alpha. Prioridade: altíssima.**
+**Idealizador: Douglas Corrêa Cavasso. Registro técnico: 17/12/2026. Versão candidata local: 0.6 alpha. Prioridade: altíssima.**
 
 ## Estado da publicação
 A busca na conta do autor não retornou HEFESTO e a consulta direta a `douglascorreacavasso/HEFESTO-Engenharia-Generativa` retornou HTTP 404. Nome reservado no planejamento, não repositório confirmado. O conector disponível permite publicar arquivos em repositórios existentes, mas não criar repositório; não foi possível confirmar se a restrição anterior do GitHub continua. Código e pacote local das versões anteriores preservados. Este documento registra a iniciativa no DOCUMENTA-O-BASE, não substitui o repositório próprio ou a homologação.
@@ -60,3 +60,35 @@ Caso de referência 400×45 mm, espessura 35 mm, carga 19,62 N, E=2000 MPa, ν=0
 Verificação interna CAD/HEX8 do O00056: CAD válido, 1 sólido, volume 88457,142857 mm³, massa 112,340571 g. Flecha grossa/média/fina 4,127472 / 4,482726 / 4,587576 mm; tensão equivalente máxima na fina 3,537368 MPa. Diferença média–fina 2,29% na flecha e 2,89% na tensão máxima; fina–analítica 0,19% em flecha. Sem comparação com solver externo ou validação física.
 Evidências locais: 39/39 testes automatizados em Linux (32 anteriores e 7 novos), smoke GUI, 14 capturas 1600×1000, relatório CAD/FEM, exportações STEP/STL/VTU/INP e densidades JSON/CSV. 148 arquivos no manifesto SHA-256 (excluindo o próprio manifesto). Pacote HEFESTO_0.5_alpha_local.zip, documentação interna docs/08_RODADA_05_TOPOLOGIA.md. GUI ainda síncrona durante cálculos.
 Busca pelo repositório próprio novamente sem resultados. Somente a documentação está publicada aqui; código e evidências permanecem no pacote local. Pendentes: execução externa FreeCAD/CalculiX/FEMbyGEN/Gmsh, topologia 3D e reconstrução CAD, montagens e colisões, engenharia reversa, fabricação FullControl/CNC, aprendizado, homologação Windows, instalador e revisão integral PTSA/PROTOCOLO UNIVERSAL. Não declarar conclusão.
+
+
+## Rodada 06 — 0.6 alpha (17/12/2026)
+**Gate parcial, não liberar Rodada 07.** Pacote local HEFESTO_0.6_alpha_local.zip, versões 0.4/0.5 preservadas. 47/47 testes locais Linux (39 regressões + 8 novos); 14 bancadas e janela de validação capturadas em execução (15 imagens). Não há teste Windows limpo nem homologação física.
+
+### Validação canônica efetivamente executada
+Tolerância estrita <5%, erro absoluto relativo à referência. Viga H002 tubular L=400 mm, 35×45 mm, parede 2 mm, E=2000 MPa, ν=0,30, força distribuída 19,62 N. Malha fina 6912 HEX8, 9360 nós.
+| Caso / métrica | HEFESTO | Referência analítica | Erro % |
+|---|---:|---:|---:|
+| Viga, flecha ponderada mm | 2,426798 | 2,385356 | 1,7373 |
+| Viga, média absoluta σxx nas fibras externas centrais MPa | 0,948257 | 0,953188 | 0,5173 |
+| Barra, alongamento mm | 0,500000 | 0,500000 | <1e-9 |
+| Barra, tensão axial máxima MPa | 10,000000 | 10,000000 | <1e-9 |
+| Barra, contração lateral mm | 0,007500 | 0,007500 | <1e-9 |
+| Furo Kirsch, tensão tangencial na coroa MPa | 30,650405 | 30,000000 | 2,1680 |
+
+Viga grossa: flecha 2,234653 mm, erro 6,3178%; tensão média central erro 7,8343% (reprovada). Média 2,381229 mm, erros 0,1730% e 1,8773%; fina conforme tabela. Refinamento resolve os dois indicadores deste caso; possível shear locking em HEX8 totalmente integrado. Não confundir σxx de flexão no meio da viga com von Mises máximo no engaste. Barra/furo exercitam os mesmos kernels de elasticidade, forma e deformação, com montagem auxiliar de benchmark; não são suporte geral a malhas arbitrárias na GUI. Kirsch: deformação plana (uz=0), quarto de anel R/a=10, tração analítica de Kirsch na fronteira externa, tensão remota 10 MPa, malhas 288/1344/4608 elementos com erros 4,8778/3,2904/2,1680%; não é placa retangular finita de bordas uniformemente tracionadas.
+
+### CalculiX / FreeCAD
+| Caso H002 | HEFESTO | CalculiX | Erro |
+|---|---:|---|---|
+| Flecha ponderada mm | 2,426798 | Não executado | N/D |
+| Máximo von Mises nos pontos de Gauss MPa | 2,137196 | Não executado | N/D |
+
+Executáveis ausentes e instalação/download bloqueados por falha de resolução DNS. Nenhum resultado externo fabricado. Foram implementados e empacotados: STEP/INP (C3D8, mesmos vínculos e cargas nodais), hashes SHA-256, forças, macro FreeCAD com validade/volume/dimensões/versão/FCStd, conector subprocess ccx com timeout, parser DAT que exige passo final e todos os pontos de Gauss e nós, comparação percentual e JSON/CSV, script PowerShell de instalação e instruções. Parser testado por fixture sintética, não confundir com execução externa. FreeCAD é verificação de interoperabilidade (compartilha OCCT), não segundo solver. CalculiX comparação com mesma malha, não verificação de discretização independente. Comandos no pacote: `python tools/validate_round06.py --output validacoes --ccx CAMINHO_DO_CCX` ou `--existing PASTA_DA_RODADA --ccx CAMINHO_DO_CCX`. Download oficial https://www.dhondt.de/ e FreeCAD `winget install --exact --id FreeCAD.FreeCAD`. Windows não testado.
+
+### SIMP 2D e decisão
+Compliance analítica maciça 15,449072 N·mm. Q4 48×8: 15,330205 (0,7694%); 80×12: 15,479131 (0,1946%); 120×20: 15,530141 (0,5247%). Compliance otimizada a 45%: 51,949975 / 36,924707 / 30,965592 N·mm, variação média–fina 16,14% em relação à média. Raio do filtro varia com tamanho de elemento; não é estudo de convergência física controlado. Falta sensibilidade por diferenças finitas, filtro de comprimento físico fixo, referência SIMP independente e reanálise binarizada. FEM 3D e SIMP 2D continuam experimentais. Rodada 07 não iniciada por instrução explícita.
+
+### Estado 01–16
+01–02 concluídas no escopo alpha; 03 experimental, verificação canônica parcial; 04 implementada alpha; 05 busca visual implementada/SIMP experimental; 06 parcial (externos pendentes); 07 bloqueada; 08 montagens e colisões pendente; 09 engenharia reversa pendente (inspeção STEP parcial existente); 10 fabricação pendente; 11 integrações pendentes; 12 aprendizado pendente; 13 CERBERUS/estresse pendente (regressão local feita); 14 PTSA pendente; 15 instalador Windows pendente; 16 publicação e validação final pendentes.
+Estrutura local pronta para criação manual de HEFESTO-Engenharia-Generativa: index raiz, README, assets, hefesto, docs, tests, tools, evidências, .gitignore e workflow de CI Linux/Windows proposto (não executado no GitHub). Documentos docs/09_RODADA_06_VALIDACAO.md e docs/10_STATUS_E_PUBLICACAO.md. Somente esta ficha está publicada; nenhuma criação de repositório próprio nem envio de código-fonte nesta rodada.
