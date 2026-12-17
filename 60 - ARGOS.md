@@ -43,3 +43,6 @@ PLAYER (jogabilidade e colisão), Studio Games (malhas, texturas e física), XOD
 5. Gate independente [PTSA](PTSA_PROTOCOLO_V1.0.md) e [Protocolo Universal](PROTOCOLO.md), homologação e atualização documental.
  
 **Limites:** sem instalador Windows compilado/homologado, sem integração real com jogos-alvo ou aprovação integral PTSA. Ficha técnica Markdown corrente; documento mestre Word e edição binária individual pendentes. Nenhuma renumeração de registros anteriores.
+
+## Complemento de publicação — 17/12/2026
+Núcleo v0.4 publicado no [commit d75976b](https://github.com/douglascorreacavasso/ARGOS-Investigador-e-Testador-de-Mundos-Virtuais/commit/d75976b7c9854fee0f7f4ec351b60757174ff894): dez arquivos Python, contrato de observação, exemplo executável, testes e portal index. Verificação 11/11 blobs Git idênticos às fontes e ao novo arquivo de testes locais; 7/7 testes novos aprovados em execução local, além dos 49 testes da versão completa preservada. [Evidência](https://github.com/douglascorreacavasso/ARGOS-Investigador-e-Testador-de-Mundos-Virtuais/blob/main/evidence/publicacao/testes-nucleo.txt). Interface integral e binários permanecem no pacote local, não publicados. Não é CI remota nem release homologada.
