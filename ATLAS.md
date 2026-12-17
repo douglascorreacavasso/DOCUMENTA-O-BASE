@@ -98,3 +98,33 @@ A versão local preserva o código 0.4.0, a identidade visual, 22 bancadas e evi
 Validação separada de restrições e objetivos, preservação do TSP legado, exemplos e acesso por CLI/API local. Evidências executadas: 65 testes formais (64 aprovados, 1 ignorado por OR-Tools ausente), 1.250 casos em baterias de estresse (750 legados/reexecutados, 400 novos dos quatro primeiros motores e 100 novos de recursos/energia comparados a oráculos), sem falhas. 22 capturas reais do desktop Linux/Xvfb, 14 bancadas com modelos executados, importação/exportação e TSP legado aprovados. Seis novos contratos exercitados pela API local. Exemplos sintéticos: 3D 1 volume e ocupação 39,46%; diversidade 64/64 células, custo 9 → 0,0361; CVRP 81,019 → 77,523; FIFO 22,33 → 1 unidade média de espera; recursos custo ótimo do modelo 8; energia 25 → 16,148 unidades monetárias. Não extrapolar para produção. Pacote local ATLAS_0.5.0_Pacote_Local.zip, documentação docs/RODADA_05.md, evidências evidence/v05 e SHA-256.
 
 Pendências: memória adaptativa/projetos nomeados, conectores reais do ecossistema, benchmarks públicos MIPLIB/PSPLIB, dependências externas opcionais não integradas, modelos físicos 3D, telemetria, teste de navegador, Windows/GPU, compilação do instalador e validação de atualização/rollback/PTSA. Repositório próprio ainda não encontrado na busca desta rodada; código permanece local. Esta atualização documental não equivale a publicação ou certificação final do programa.
+
+## Atualização — ATLAS 0.6.0, rodada 1/5 (17/12/2026)
+
+Base 0.5.0 preservada; 14 tipos de problema, 22 bancadas. Novidades: distância TSPLIB EUC_2D, portfolio NN+2opt, contrato continuous de funções clássicas, memória SQLite opt-in, ponte Infinity local e início de instalador/update.
+
+### Benchmarks executados (CPU Linux)
+| Problema | Melhor conhecido | ATLAS | Gap | ATLAS ms | Baseline SciPy |
+|---|---:|---:|---:|---:|---:|
+| TSPLIB eil51 | 426 | 431 | 1,174% | 29,932 | 614 |
+| TSPLIB berlin52 | 7542 | 7711 | 2,241% | 32,507 | 10402 |
+| TSPLIB st70 | 675 | 690 | 2,222% | 58,418 | 874 |
+| Sphere D5 | 0 | 1,16e-16 | n/a | 10,291 | 1,56e-7 |
+| Rosenbrock D5 | 0 | 2,24e-11 | n/a | 58,258 | 0,285 |
+| Rastrigin D5 | 0 | 2,98488 | n/a | 57,271 | 5,65731 |
+| Ackley D5 | 0 | 1,58e-8 | n/a | 65,346 | 0,0036816 |
+
+TSPLIB95: instâncias públicas reais, ótimos publicados em https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/TSP-BEST.html ; 8 partidas, custo inteiro. Baseline combinatório MST preorder SciPy (heurística simples), não OR-Tools. Contínua: funções clássicas não deslocadas, medianas 5 sementes, teto 2000 avaliações, baseline differential_evolution SciPy. Gap relativo indefinido quando ótimo zero; erro absoluto = valor obtido. COCO/BBOB oficial e OR-Tools não instaláveis no ambiente; não são certificados. Piloto e dados brutos preservados.
+
+### Memória e A/B
+Perfis gravados dos 14 tipos com validação, escolha ativa e warm start em rotas e contínua apenas. 15 rotas perturbadas após treino congelado: 8 vitórias, 7 empates, 0 derrotas; ganho médio relativo 1,07179%, mediana de latência 20,213 → 40,237 ms. Controle igualando 8 partidas: 5 vitórias, 9 empates, 1 derrota; ganho médio 0,28244%. Contínua: 12 pares com sementes de teste, 7 melhores, 2 empates, 3 piores, mesmas funções (não generalização). Persistência SQLite, fallback sem memória quando DB indisponível. Demais 12 tipos: histórico, seleção ativa pendente.
+
+### Integração real
+Cliente CLI Arquiteto Infinity publicado em [integrations/infinity_atlas.py](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/blob/main/integrations/infinity_atlas.py), [commit 86532e6](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/86532e647929523ae9432ff88bc24083cbc81540). Blob remoto cee031a0167eea6250c9dff2878347f9822475e5 idêntico ao cliente local. Cliente em processo separado chamou API HTTP real de loopback; exemplo sintético de 4 tarefas, 3 agentes, makespan 12, OPTIMAL por HiGHS, checagem adicional pelo cliente. Rejeição de token incorreto testada. Não altera agendador principal nem executa modelos IA. CERBERUS não localizado.
+
+### Regressão, instalador e artefatos
+80 testes registrados: 79 aprovados, 1 ignorado (CP-SAT ausente), 0 falhas. 1.250 casos de estresse anteriores reexecutados sem falhas; navegação/capturas desktop Linux 22/22, 14 bancadas com modelos executados, alternativa contínua e warm start comprovados. Autoteste fonte do entrypoint exit 0. Receita PyInstaller/Inno Setup com pré-teste e backup; protótipo manual de troca atômica e rollback testado em filesystem Linux com check injetado. Não compilado em Windows; atualização automática, manifesto autenticado, GPU, navegador (apenas sintaxe JS), PTSA e Protocolo Universal pendentes.
+
+Pacote local ATLAS_0.6.0_Pacote_Local.zip (298 arquivos): SHA-256 `117ae2391566e67f6853a8417cedc7bfe0fcd1bff332663d4e94b2905ee92295`. Bundle Git local ATLAS_0.6.0_Historico.bundle, commit de desenvolvimento `3d5570ffbb1d5b3f8e74f7516e7a3dc7e95f0e2c`, snapshot 0.5.0 `1a71e79ad1bae112219d9f099386b8fdbcd11355`, tag v0.6.0. SHA-256 do bundle `3186de4a2bd84f9a3485d2545f54c2419e34afd6c81934ee120a73c82fdb7282`. Bundle contém commits locais, não publicação do app. Repositório ATLAS-Otimizacao-Universal ainda não localizado; operação de criar repositório não disponível no conector. Criar vazio, branch main, sem README/licença inicial, importar bundle conforme docs/PUBLICAR.md.
+
+Pendências: BBOB/CEC oficiais, MIPLIB/PSPLIB/OR-Library, ampliar benchmarks e A/B cegos; adaptação ativa aos 12 tipos restantes; conexões com agendador Infinity e demais programas; bibliotecas externas opcionais e licenças; Windows/GPU, instalador único, atualização/rollback real e certificação. Não é release final.
