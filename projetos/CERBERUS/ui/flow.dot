@@ -1,0 +1,18 @@
+digraph CERBERUS {
+graph [bgcolor="#0b1018",pad=0.35,nodesep=0.45,ranksep=0.45,fontname="DejaVu Sans",fontcolor="#f0c16e",label="CERBERUS  |  FLUXO UNIVERSAL DE VALIDAÇÃO",labelloc=t,fontsize=24];
+node [shape=box,style="rounded,filled",fillcolor="#152232",color="#456078",fontcolor="#e8f0fa",fontname="DejaVu Sans",fontsize=12,margin="0.18,0.13"];
+edge [color="#7c94ad",fontcolor="#a9bfd3",fontname="DejaVu Sans",fontsize=10,arrowsize=.7];
+input [label="01  IMPORTAR PROJETO\nPasta local • versão • escopo autorizado",color="#f0c16e"];
+policy [label="02  DEFINIR PLANO\nPTSA versionado • critérios • baseline • orçamento"];
+isolation [label="03  PREPARAR AMBIENTE\nInventário estático / sandbox para execução futura"];
+v [label="VIGILÂNCIA\nFuncional • API • UI • segurança",color="#fb777e"];
+r [label="RESISTÊNCIA\nEstresse • desempenho • duração",color="#f0c16e"];
+i [label="INTEGRIDADE\nRegressão • instalação • persistência",color="#65d8e9"];
+normal [label="04  NORMALIZAR EVIDÊNCIAS\nOrigem • logs • versão • duração • estado • SHA-256"];
+gate [shape=diamond,label="05  GATE\nObrigatórios\ncomprovados?",color="#f0c16e"];
+fail [label="REPROVADO\nFalha impeditiva",color="#fb777e"];
+unknown [label="INCONCLUSIVO\nEvidência ausente / erro",color="#f0c16e"];
+pass [label="APROVADO / RESSALVAS\nSomente com evidência suficiente",color="#68d6a3"];
+repro [label="06  MEMÓRIA DE DEFEITOS\nReprodução • correção • regressão permanente"];
+report [label="07  RELATÓRIO LOCAL\nEvidências • decisão • limitações • sem publicação",color="#65d8e9"];
+input->policy->isolation; isolation->{v r i}; {rank=same;v;r;i}; {v r i}->normal; normal->gate; gate->fail[label="falhou"];gate->unknown[label="não comprovado"];gate->pass[label="comprovado"];{rank=same;fail;unknown;pass}; fail->repro; unknown->repro; repro->policy [label="nova rodada",constraint=false,style=dashed]; {fail unknown pass}->report; }
