@@ -122,3 +122,25 @@ Código local preservado sobre v0.4; as 24 bancadas e a identidade visual perman
 - Testes nesta revisão: 26/26 JavaScript, 29/29 grupos/casos unittest Python (9 novos grupos/casos), três rotinas UI aprovadas incluindo 24 bancadas e novos painéis, zero erros JS observados. A navegação direta Chromium continua bloqueada; ponte de teste leva as requisições ao servidor HTTP real. Conteúdo das exportações verificado, não download em disco pelo navegador. Persistência FEM e instalador Windows não homologados.
 
 Entrega local: MATERIA-v0.5-codigo-local.zip; docs/09-malhas-interface-volume.md; evidencias/regressao-v05.txt; capturas malha-importada-ui.png, fem3d-ui.png e malhas/JSON correspondentes. Arquivo ZIP local verificado. A nova consulta do repositório MATERIA-Laboratorio-de-Materiais retornou 404; código não publicado. Esta revisão no OBase não equivale à publicação do programa. Próximas prioridades: geometria complexa, Gmsh/Meshio e importação volumétrica; mecânica 3D; comparação CalculiX/SfePy; SOFA, VOLCO/FullControl/PoreSpy; persistência, seis bancadas sem solver, contratos de integração, instalador Windows e homologação PTSA. Não declarar produto finalizado.
+
+
+## 12. Rodada 1/5 — MATERIA v0.6 (17/12/2026)
+
+Base ZIP v0.5 verificada por SHA-256 e preservada. Pacote candidato local v0.6. Implementado solver mecânico volumétrico TET4 isotrópico linear com matriz constitutiva de Lamé, cargas distribuídas por área, condições de tração/compressão com rolete/pinos e flexão com engaste. Interface de resistência apresenta campos calculados, projeção rotacionável e ampliação visual, além de exportação. Sem plasticidade, contato ou certificação.
+
+| Caso | Tetraedros | Referência (mm) | MATERIA (mm) | Erro relativo |
+|---|---:|---:|---:|---:|
+| Cubo comprimido 20 mm, E=3 GPa, ν=0,3, F=-100 N | 384 | -0,001666666667 | -0,001666666667 | 1,30e-14% |
+| Viga 100×10×10 mm, E=3 GPa, ν=0,3, F=0,5 N | 30720 | 0,066666666667 | 0,062455636420 | 6,316545% |
+
+A referência da viga é Euler–Bernoulli, aproximada para o contínuo 3D. Erro decresceu de 49,237% para 20,673%, 10,610% e 6,317% com 480/3840/12960/30720 TET4. Meta proposta ≤2% ainda não atingida. Cubo: tensão axial -0,25 MPa, reação +100 N. Nenhuma validação física.
+
+Adaptador opcional Gmsh API Python para STEP/STL com TET4 criado; instalação falhou nesta execução, logo não testado com Gmsh. Fallback real para VTU tetraédrico e STL convexo, não para STEP ou STL côncavo. Geometria em degrau não convexa reimportada por VTU: 135 nós, 360 tetraedros, 60.000 mm³, qualidade média/mínima 0,755953 (escala razão média 0–1), fluxo 0,06094713 W e balanço −2,42e−15 W. Faces extremas X planas obrigatórias para os modelos desta rodada, um volume conectado. Não há importação arbitrária irrestrita, detecção global de interseções ou importação gráfica 3D. A CLI de geometria e o relatório de qualidade estão prontos.
+
+CalculiX: decks C3D4 do cubo e viga, mesmas malhas, restrições, material e cargas; script de execução/leitura preparado, ccx indisponível, SfePy indisponível. Tabela externa sem valores. Instalação Windows sugerida via conda install -c conda-forge calculix; python engine/compare_ccx.py --out comparacao. Não considerar comparação externa realizada.
+
+Arquivo FEM: todos os resultados da API salvos em diretórios UUID no disco local, JSON + VTU + metadados + manifesto SHA-256; gravação temporária e renomeação, verificação antes de reabrir. Interface bancada 22 e CLI de listagem/verificação. Sete tipos de resultado reabertos sem perda, alterações nos três arquivos rejeitadas, reabertura em novo processo e via UI. Não é assinatura digital; não há migração de resultados legados. CLIs anteriores mantêm exportação individual.
+
+Regressões: 26/26 JavaScript, 29/29 grupos Python antigos; UI FEM 2D e térmica/importação 3D passaram. Rotina geral original sofreu timeout de recaptura; mesmas verificações funcionais sem recapturar telas passaram (24 bancadas, 15 modelos, 6 configurações, zero erros JS). Nova bateria 9/9, UI mecânica e reabertura aprovada via ponte HTTP real. Capturas reais da UI e visualizações calculadas disponíveis no pacote local MATERIA-v0.6-codigo-local.zip, documentação docs/10-rodada-01-v06.md e evidências v06. ZIP íntegro e SHA-256 verificado. Instalador Windows, navegação HTTP direta, validação experimental e homologação integral pendentes.
+
+Próxima rodada: prioridade para materiais deformáveis/SOFA, fabricação VOLCO/FullControl e porosidade, mantendo pendências críticas de Gmsh/CalculiX e erro de flexão. Repositório próprio consultado e retornou 404; código não publicado. OBase registra evidências, não é repositório do código.
