@@ -1,5 +1,5 @@
 # CERBERUS | Motor Universal de Validação
-**Versão de desenvolvimento 0.5.0 candidata • código local não publicado.**
+**Versão de desenvolvimento 0.6.0 candidata • publicação em branch dedicado, homologação pendente.**
 
 Protótipo funcional de inventário, sintaxe, comparação de arquivos, gate conservador, memória de falhas, relatórios e autotestes. As 26 bancadas são catalogadas com estado real; as planejadas não executam testes. Não substitui PTSA.
 
@@ -37,3 +37,7 @@ Preserva a interface e motores 0.3.0. Adiciona verificador documental G0–G6 do
 
 ## Evolução 0.5.0 candidata
 Quatro verificadores adicionais integrados ao Studio e detecção conservadora de cruzamentos 3D. Consulte `docs/EVOLUCAO-V05.md` para escopo, exemplos e evidências. Abra `python -m cerberus.studio`. `index.html` é apenas vitrine. Nenhum instalador homologado; documentação central publicada separadamente.
+
+## Evolução 0.6.0 — Rodada 1/5
+
+Executor Linux isolado para scripts Python autorizados, memória automática de regressões SQLite e campanha VOTRA/FrameClock. Comandos e escopos em [EVOLUCAO-V06](docs/EVOLUCAO-V06.md). Resultados locais: 67 testes passaram, 3 ignorados; 55 anteriores preservados; 26 bancadas verificadas na baseline e na candidata. O novo executor é CLI, não execução automática ao importar um projeto. A primeira CI com Hypothesis ficou bloqueada pelo ambiente de namespaces; verificar logs de CI para resultados seguintes. Os parágrafos de versões anteriores preservam seus estados históricos.

@@ -13,7 +13,10 @@
   "tests": "tests/",
   "installer_recipe": "windows/",
   "installer_available": false,
-  "repository_published": false,
+  "repository_published": "candidate-branch",
   "runner": "python -m cerberus.execution",
-  "runner_platform": "Linux x86_64 with namespaces and Debian-style system Python"
+  "runner_platform": "Linux x86_64 with namespaces and Debian-style system Python",
+  "repository": "douglascorreacavasso/DOCUMENTA-O-BASE",
+  "repository_path": "projetos/CERBERUS",
+  "branch": "cerberus/rodada-1-v060"
 }
