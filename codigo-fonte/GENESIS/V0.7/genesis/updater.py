@@ -88,3 +88,17 @@ def check(root,config):
         body=r.read(65537)
     if len(body)>65536:raise ValueError('Manifesto excessivo')
     return install(root,json.loads(body),config['public_key'])
+
+
+def launch(root,run=None,health=probe):
+    """Preflight and one rollback attempt after an unsuccessful process exit."""
+    root=Path(root)
+    if run is None:run=lambda exe:subprocess.call([str(exe)],cwd=root)
+    p=read_pointer(root);v=p['active'];exe=executable(root,v)
+    if not health(exe):
+        exe=executable(root,rollback(root,health));return run(exe)
+    try:code=run(exe)
+    except OSError:code=1
+    if code!=0 and p.get('previous'):
+        return run(executable(root,rollback(root,health)))
+    return code
