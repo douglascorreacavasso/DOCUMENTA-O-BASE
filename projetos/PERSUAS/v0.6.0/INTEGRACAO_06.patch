@@ -1,0 +1,72 @@
+--- a/persuas/__init__.py
++++ b/persuas/__init__.py
+@@ -1 +1 @@
+-__version__ = '0.5.0'
++__version__ = '0.6.0'
+--- a/persuas/core.py
++++ b/persuas/core.py
+@@ -40,2 +40,4 @@
+             db.executemany('INSERT INTO facts VALUES(?,?,?,?,?,?,?,?,?,?)',[(bid,*r) for r in rows])
++            from .round06 import online_replay
++            online_replay(db)
+     except sqlite3.IntegrityError as e: raise ValueError('Sobreposição com dados existentes: importação inteira revertida') from e
+@@ -71,3 +73,3 @@
+ def export(db,path):
+-    data=dict(version='0.5.0',generated=now(),currency='BRL',batches=[dict(r) for r in db.execute('SELECT * FROM batches')],total=summary(db),channels=summary(db,'channel'),campaigns=summary(db,'campaign'),days=summary(db,'day'),variants=summary(db,'variant'),notes=[dict(r) for r in db.execute('SELECT * FROM notes')],analyses=[dict(r) for r in db.execute('SELECT * FROM analyses')],warning='ROAS atribuído, não incremental; análises dependem da qualidade e origem dos dados.')
++    data=dict(version='0.6.0',generated=now(),currency='BRL',batches=[dict(r) for r in db.execute('SELECT * FROM batches')],total=summary(db),channels=summary(db,'channel'),campaigns=summary(db,'campaign'),days=summary(db,'day'),variants=summary(db,'variant'),notes=[dict(r) for r in db.execute('SELECT * FROM notes')],analyses=[dict(r) for r in db.execute('SELECT * FROM analyses')],warning='ROAS atribuído, não incremental; análises dependem da qualidade e origem dos dados.')
+     Path(path).write_text(json.dumps(data,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
+--- a/persuas/advanced.py
++++ b/persuas/advanced.py
+@@ -68,6 +68,8 @@
+         aid=f'analysis:{r[0]}'; g.add_node(aid,kind='analysis',label=f'{r[1]} #{r[0]}')
+-        if r[1]=='creative_link':
+-            d=json.loads(r[2]); s=d['scope']; creative='sha256:'+d['attributes']['sha256']; key='scope:'+json.dumps(s,sort_keys=True,ensure_ascii=False)
+-            g.add_node(creative,kind='creative',label=creative[:19]);g.add_node(key,kind='scope',label=' / '.join(s[k] for k in ('campaign','channel','variant')))
+-            g.add_edge(creative,aid,relation='material declarado');g.add_edge(aid,key,relation='recorte observado')
++        if r[1] in ('creative_link','creative_comparison'):
++            d=json.loads(r[2]); items=[d] if r[1]=='creative_link' else [d['a'],d['b']]
++            for item in items:
++                s=item['scope']; creative='sha256:'+item['attributes']['sha256']; key='scope:'+json.dumps(s,sort_keys=True,ensure_ascii=False)
++                g.add_node(creative,kind='creative',label=creative[:19]);g.add_node(key,kind='scope',label=' / '.join(s[k] for k in ('campaign','channel','variant')))
++                g.add_edge(creative,aid,relation='material declarado');g.add_edge(aid,key,relation='recorte observado')
+     if g.number_of_nodes()>10000: raise ValueError('Grafo excede 10.000 nós; use base menor.')
+--- a/persuas/ui3.py
++++ b/persuas/ui3.py
+@@ -1 +1,2 @@
++from . import round06
+ import tkinter as tk
+@@ -143,2 +144,10 @@
+         self.button('Selecionar arquivo e analisar',run)
++    def compare_creative_dialog(self):
++        win=tk.Toplevel(self.root);win.title('Comparar criativos');win.geometry('620x440');fr=ttk.Frame(win,padding=15);fr.pack(fill='both',expand=True);entries=[]
++        for name,default in [('Campanha','Demonstração'),('Canal','Pesquisa'),('Variante A','A'),('Variante B','B'),('Início','2026-01-01'),('Fim','2026-01-14')]:
++            ttk.Label(fr,text=name).pack(anchor='w');e=ttk.Entry(fr);e.insert(0,default);e.pack(fill='x');entries.append(e)
++        def run():
++            a=filedialog.askopenfilename(parent=win);b=filedialog.askopenfilename(parent=win) if a else ''
++            if a and b:self.result('creative_comparison',round06.compare_creatives(self.db,*[e.get() for e in entries],a,b))
++        ttk.Button(fr,text='Selecionar imagem A e B e registrar',command=lambda:self.safe(run)).pack(pady=10)
+     def choose_result(self,kind,fn):
+@@ -207,2 +216,4 @@
+             self.button('Selecionar imagem e registrar vínculo',lambda:self.choose_result('creative_link',lambda p:creative.link(self.db,*[x.get() for x in e],p)))
++            self.section('Comparação de dois criativos no mesmo período')
++            self.button('Comparar imagens A/B observadas',lambda:self.compare_creative_dialog())
+             self.record_plan('Ficha de composição',['ID criativo','Posição produto','Região do texto','Hipótese','Métrica'])
+@@ -222,3 +233,7 @@
+             self.button('Avaliar família e registrar',lambda:self.result('ab_holm',experiments.batch_ab(batch.get('1.0','end-1c'),attest.get())))
++            self.section('A/B bayesiano + frequentista — contrato GrowthBook')
++            self.button('Executar exemplo sintético A/B com guardrails',lambda:self.result('ab_bayesian',round06.ab_report(round06.ab_example())))
++            self.button('Importar agregado A/B JSON',lambda:self.choose_result('ab_bayesian',lambda p:round06.ab_report(__import__('json').loads(__import__('pathlib').Path(p).read_text(encoding='utf-8')))))
+         elif i==13:
++            self.button('Executar exemplo causal (DoWhy opcional)',lambda:self.result('causal_demo',round06.causal_example()))
+             self.form('Diferenças em diferenças (E2, descritivo)',[('Campanha','Demonstração'),('Canal','Pesquisa'),('Variante tratada','B'),('Variante controle','A'),('Início','2026-01-01'),('Intervenção declarada','2026-01-29'),('Fim','2026-02-25')],lambda *a:advanced.did(self.db,*a),'Calcular contraste observacional')
+@@ -238,3 +253,5 @@
+         elif i==20:
+-            self.section('Avaliação incremental local','EWMA: validação e teste cronológicos separados, sem River nesta versão.')
++            self.section('Modelo online persistido — River opcional')
++            self.button('Reavaliar histórico e registrar erro progressivo',lambda:self.result('online_progressive',round06.online_status(self.db)))
++            self.section('Avaliação incremental local','EWMA histórico: validação e teste cronológicos separados. Modelo online adicional acima.')
+             self.filter_panel();self.button('Avaliar aprendizagem incremental',lambda:self.result('incremental',advanced.incremental(self.db,self.scope)))
+@@ -245,2 +262,3 @@
+             self.button('Construir grafo e visualizar',self.graph_view)
++            self.button('Auditar integridade do grafo',lambda:self.result('graph_audit',round06.graph_audit(advanced.graph(self.db))))
+             self.record_plan('Relação candidata de conhecimento',['Origem','Relação','Destino','ID de evidência','Nível E0–E6'])
