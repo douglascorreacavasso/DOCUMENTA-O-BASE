@@ -1,0 +1,31 @@
+name: CERBERUS v0.6 property campaign
+on:
+  push:
+    branches: [cerberus/rodada-1-v060]
+    paths:
+      - 'projetos/CERBERUS/**'
+      - '.github/workflows/cerberus-v060-candidate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  property-campaign:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: projetos/CERBERUS
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned property-testing engine
+        run: python -m pip install 'hypothesis==6.151.8' 'pytest>=8,<10'
+      - name: Real VOTRA property campaign (requires sandbox)
+        run: python -m cerberus.votra_campaign examples/ecosystem/votra_timebase.py --db /tmp/cerberus-ci.sqlite3 --count 24
+      - name: Sandbox and regression tests
+        if: always()
+        run: python -m pytest -q -rs tests/test_execution.py
