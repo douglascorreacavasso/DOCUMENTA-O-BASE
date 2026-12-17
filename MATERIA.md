@@ -110,3 +110,15 @@ Pacote local: MATERIA-v0.4, preservando v0.3. Extrair, abrir ABRIR_MATERIA.html 
 
 ## 10. Situação de publicação
 Documento de projeto registrado no OBase por solicitação expressa do autor. Código do MATERIA ainda local: API de consulta ao repositório pretendido devolveu 404 e o conector atual não disponibiliza criação de repositórios. Nenhuma tentativa de criação foi aceita nem rejeitada pelo GitHub nesta rodada; portanto não é possível concluir se a limitação de criação anterior permanece ativa. Não declarar entrega final.
+
+
+## 11. Revisão incremental v0.5 — 17/12/2026
+
+Código local preservado sobre v0.4; as 24 bancadas e a identidade visual permanecem. Novas funcionalidades implementadas na bancada Temperatura:
+- Importação gráfica MSH 2.2 ASCII (XY, mm): seleção de arquivo, inspeção de nós, triângulos e grupos físicos; escolha de fronteiras quente/fria; execução real do solver térmico, campo de temperatura e fluxo X/Y, exportação JSON/VTU. Limite de 4 MB; sem Gmsh/Meshio instalados.
+- FEM volumétrico 3D: sólido retangular subdividido em tetraedros lineares, montagem esparsa NumPy/SciPy, temperaturas prescritas nas faces X, outras adiabáticas, exportação VTK de todo volume. Projeção interativa da superfície com rotação e inclinação. Limite de 1800 blocos e 24 divisões por eixo. Sem mecânica 3D, importação 3D arbitrária ou validação física.
+- API localhost com lista fechada de campos, Host/Origin e tamanho limitados, no máximo dois cálculos concorrentes. Arquivo MSH enviado como conteúdo, não como caminho de arquivo.
+- Referência 3D: 100 × 30 × 20 mm, 220 nós, 720 tetraedros, 328 faces externas, k=0,2 W/(m·K), 80/20 °C; fluxo 0,072 W igual ao analítico dentro de erro numérico; balanço cerca de −3,84e−15 W. Referência importada 2D: 5 nós, 4 triângulos, 0,018 W.
+- Testes nesta revisão: 26/26 JavaScript, 29/29 grupos/casos unittest Python (9 novos grupos/casos), três rotinas UI aprovadas incluindo 24 bancadas e novos painéis, zero erros JS observados. A navegação direta Chromium continua bloqueada; ponte de teste leva as requisições ao servidor HTTP real. Conteúdo das exportações verificado, não download em disco pelo navegador. Persistência FEM e instalador Windows não homologados.
+
+Entrega local: MATERIA-v0.5-codigo-local.zip; docs/09-malhas-interface-volume.md; evidencias/regressao-v05.txt; capturas malha-importada-ui.png, fem3d-ui.png e malhas/JSON correspondentes. Arquivo ZIP local verificado. A nova consulta do repositório MATERIA-Laboratorio-de-Materiais retornou 404; código não publicado. Esta revisão no OBase não equivale à publicação do programa. Próximas prioridades: geometria complexa, Gmsh/Meshio e importação volumétrica; mecânica 3D; comparação CalculiX/SfePy; SOFA, VOLCO/FullControl/PoreSpy; persistência, seis bancadas sem solver, contratos de integração, instalador Windows e homologação PTSA. Não declarar produto finalizado.
