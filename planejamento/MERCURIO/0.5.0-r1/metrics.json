@@ -1,0 +1,42 @@
+{
+  "dataset": "Abt-Buy public historical price-complete selected sample",
+  "records": 128,
+  "pairs": 4096,
+  "positives": 26,
+  "backend": "fallback only",
+  "dedup": {
+    "threshold": 0.8,
+    "tp": 6,
+    "fp": 2,
+    "fn": 20,
+    "tn": 4068,
+    "precision": 0.75,
+    "recall": 0.23076923076923078,
+    "f1": 0.35294117647058826
+  },
+  "text": {
+    "queries": 26,
+    "top1": 18,
+    "top5": 23,
+    "mrr": 0.7865842490842491
+  },
+  "image": {
+    "dataset": "scikit-image sample photos; resized recompressed copies",
+    "queries": 5,
+    "top1": 5,
+    "not_product_identity": true
+  },
+  "unit": {
+    "passed": 63,
+    "skipped": 2
+  },
+  "api": {
+    "regression_groups": 29,
+    "public_groups": 4
+  },
+  "dataset_sources": [
+    "https://github.com/BenjaminLepic/er-benchmark/tree/main/data/abt-buy",
+    "https://pubs.dbs.uni-leipzig.de/index.php/research/projects/benchmark-datasets-for-entity-resolution"
+  ],
+  "native_validated": false
+}

@@ -1,0 +1,5 @@
+Scrapy>=2.13,<3
+splink>=4,<5
+pandas>=2,<3
+faiss-cpu>=1.9,<2
+open_clip_torch>=2.26,<4
