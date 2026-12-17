@@ -1,6 +1,6 @@
 # HEFESTO — Motor de Engenharia Generativa
 
-**Idealizador: Douglas Corrêa Cavasso. Registro técnico: 17/12/2026. Versão candidata local: 0.4 alpha. Prioridade: altíssima.**
+**Idealizador: Douglas Corrêa Cavasso. Registro técnico: 17/12/2026. Versão candidata local: 0.5 alpha. Prioridade: altíssima.**
 
 ## Estado da publicação
 A busca na conta do autor não retornou HEFESTO e a consulta direta a `douglascorreacavasso/HEFESTO-Engenharia-Generativa` retornou HTTP 404. Nome reservado no planejamento, não repositório confirmado. O conector disponível permite publicar arquivos em repositórios existentes, mas não criar repositório; não foi possível confirmar se a restrição anterior do GitHub continua. Código e pacote local das versões anteriores preservados. Este documento registra a iniciativa no DOCUMENTA-O-BASE, não substitui o repositório próprio ou a homologação.
@@ -52,3 +52,11 @@ Critérios: validade geométrica, equilíbrio e resíduos, convergência e compa
 
 ## Documentos e preservação
 Pacote local 0.3 contém README, docs 01–06 (arquitetura, pesquisa, validação, matriz de integração, interface e contratos, FEM), fluxograma DOT/PNG/SVG, 14 capturas reais, testes, exemplos e código. A versão 0.4 mantém esse histórico e adiciona o motor de busca, testes e evidência. A publicação do pacote completo no futuro repositório próprio permanece pendente. Este registro usa Markdown sem numeração definitiva para evitar colisão com outras iniciativas em cadastro simultâneo. Normas: [PROTOCOLO](PROTOCOLO.md) e [PTSA](PTSA_PROTOCOLO_V1.0.md).
+
+
+## Rodada 05 — 0.5 alpha (17/12/2026)
+Continuidade do pacote local 0.4, preservado. Busca dimensional incorporada à bancada evolutiva: amostras, Pareto, seleção, CAD e exportação. Laboratório biomimético: painel CAD original preservado, novo solver próprio SIMP 2D Q4 de tensão plana, filtro de densidade, critérios de otimalidade, E mínimo relativo 1e-6, penalização 3, faixas laterais sólidas, fração configurável 25–90%, JSON/CSV. Referência metodológica: Andreassen et al. (2011), DOI 10.1007/s00158-010-0594-7; https://www.topopt.mek.dtu.dk/apps-and-software/efficient-topology-optimization-in-matlab . Não é incorporação de código DTU nem benchmark independente. CLI: `python -m hefesto --topology 0.45 --output minhas_rodadas`.
+Caso de referência 400×45 mm, espessura 35 mm, carga 19,62 N, E=2000 MPa, ν=0,30 ilustrativos: 640 elementos Q4, 40 iterações, fração média 45%; compliance inicial 184,143780 N·mm, final 41,911249 N·mm (redução 77,24% frente à inicialização de mesma fração), maciço 15,430913 N·mm; reação 19,62 N, resíduo relativo 8,92e-12. Campo de densidades relaxadas, não CAD fabricável; sem restrições de tensão ou certificação.
+Verificação interna CAD/HEX8 do O00056: CAD válido, 1 sólido, volume 88457,142857 mm³, massa 112,340571 g. Flecha grossa/média/fina 4,127472 / 4,482726 / 4,587576 mm; tensão equivalente máxima na fina 3,537368 MPa. Diferença média–fina 2,29% na flecha e 2,89% na tensão máxima; fina–analítica 0,19% em flecha. Sem comparação com solver externo ou validação física.
+Evidências locais: 39/39 testes automatizados em Linux (32 anteriores e 7 novos), smoke GUI, 14 capturas 1600×1000, relatório CAD/FEM, exportações STEP/STL/VTU/INP e densidades JSON/CSV. 148 arquivos no manifesto SHA-256 (excluindo o próprio manifesto). Pacote HEFESTO_0.5_alpha_local.zip, documentação interna docs/08_RODADA_05_TOPOLOGIA.md. GUI ainda síncrona durante cálculos.
+Busca pelo repositório próprio novamente sem resultados. Somente a documentação está publicada aqui; código e evidências permanecem no pacote local. Pendentes: execução externa FreeCAD/CalculiX/FEMbyGEN/Gmsh, topologia 3D e reconstrução CAD, montagens e colisões, engenharia reversa, fabricação FullControl/CNC, aprendizado, homologação Windows, instalador e revisão integral PTSA/PROTOCOLO UNIVERSAL. Não declarar conclusão.
