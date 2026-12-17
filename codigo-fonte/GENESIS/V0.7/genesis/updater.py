@@ -41,7 +41,10 @@ def executable(root,v):
     version(v);return Path(root)/'versions'/v/'GENESIS.exe'
 
 def probe(exe):
-    return subprocess.run([str(exe),'--self-test'],timeout=60,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0
+    try:
+        return subprocess.run([str(exe),'--self-test'],timeout=60,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0
+    except (OSError,subprocess.TimeoutExpired):
+        return False
 
 def download(url,output):
     with urlopen(url,timeout=20) as r,open(output,'wb') as f:
