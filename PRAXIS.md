@@ -82,3 +82,16 @@ OTA/OCROTA/VOTRA/ÍRIS percepção; MRC padrões; MNEMOS memória; ONÍRIA previ
 
 ## Execução local
 Extrair pacote, Python 3.11+, executar ABRIR_PRAXIS.bat ou `python run.py`; navegador local em http://127.0.0.1:8765/. Laboratório físico 3D: simular, validar contato, reproduzir e exportar. `python -m unittest discover -s tests -p "test*.py" -v`. MuJoCo opcional ainda não homologado. Não há instalador Windows nem hardware conectado. Os testes comprovam apenas os casos testados no motor experimental, não desempenho físico real ou aprendizado neural.
+
+
+## Rodada V0.5.0 — planejamento, demonstração e memória espacial
+
+**17/12/2026 — candidato local, não homologado.** Baseline V0.4: 37 testes unitários reexecutados e aprovados. Preservado pacote anterior. Núcleo experimental agora compara rota direta e até seis desvios laterais mantendo altura, força, massa e atrito especificados. Pré-valida posição inicial; verifica a carga entre amostras por segmento; os elos ainda são verificados discretamente a 240 Hz. Seleciona apenas trajetórias bem-sucedidas pela heurística de comprimento, duração simulada e erro final. Busca limitada: não provar inexistência de rota nem colisões contínuas de elos.
+
+**Memória e demonstração:** SQLite registra melhor rota por impressão digital de cena e parâmetros; reaproveitamento sempre revalidado pelo simulador. Importa JSON de até oito pontos XYZ (metros), recusa demonstrações inválidas ou malsucedidas sem substituir habilidade aceita, exporta rota e episódio. Interface do laboratório 3D recebeu comparação, aprendizado/salvamento, revalidação, importação e exportação de rotas. Isso constitui busca por tentativa e erro e memória de rotas, não treinamento neural/LeRobot/RL. As 16 bancadas e identidade visual anteriores foram mantidas; nem todas funcionais.
+
+**Evidências locais:** 51/51 unitários (37 regressão, 14 novos); 24 cenas sintéticas comparadas, 168 candidatos avaliados, rota direta 12/24, busca 24/24, 12 recuperações, 0 regressões no conjunto. 9 verificações de Handler real em memória e 5 de interface Chromium com ponte offline para o Handler, zero exceções JS observadas. Navegação HTTP local direta bloqueada no ambiente, portanto não homologada. Sintaxe JS aprovada. Captura real da interface por essa ponte, não imagem conceitual. Tentativa de instalar MuJoCo falhou por ausência de distribuição acessível.
+
+**Entrega:** pacote local PRAXIS_0.5.0_LOCAL.zip, SHA-256 `026c1039c4d2a1921fb2d5e870c47ee4a68a6893db315ddb37a9ef888dc6d0fd`, 82 arquivos. Inclui relatório docs/RODADA_V05.md, evidências, código, testes, manifesto de hashes e index de apresentação desktop na raiz. O pacote não foi enviado ao GitHub. Busca pelo repositório independente continuou sem resultados; conector não oferece criação de repositório. Não há release ou instalador Windows.
+
+**Pendências:** simulador profissional de contatos/torque, MoveIt 2, cuRobo, LeRobot, ManiSkill e demais integrações, imitação por vídeo/sensores, generalização e transferência entre corpos, materiais flexíveis, experimentos efetivamente paralelos, completar bancadas, teste independente, homologação Windows e distribuição. Não conectar hardware real. PTSA aplicado nesta rodada aos testes e regressão; homologação integral pendente.
