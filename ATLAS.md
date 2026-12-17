@@ -74,3 +74,10 @@ Relatório anterior registra 30 testes formais aprovados e 1 ignorado (CP-SAT in
 
 ## Critérios de aprovação
 Solução verificável, restrições atendidas, objetivo recalculado, referência comparável, limites de tempo, rastreabilidade e ausência de regressão. Testar casos inválidos, inviáveis, extremos e determinismo. Não classificar interface estruturada como solver funcional nem heurística como ótimo global. Preservar versões anteriores, documentação, capturas reais e hashes dos artefatos.
+
+## Atualização — Rodada 04, versão local 0.4.0 (17/12/2026)
+- Bancada 06 Materiais: solver de polígonos simples côncavos/convexos, Shapely 2.1.2/GEOS, duas ordens de busca em grade limitada, rotações 0/90/180/270, folga entre peças. A bancada 02 retangular permanece disponível.
+- Contrato JSON: kind nesting2d, width, height, gap, parts com id, vertices e angles opcionais. Validação em passagem separada reconstrói as geometrias, verifica contenção, colisão dos interiores, distância mínima e IDs; utiliza a mesma biblioteca geométrica. Limites: 30 peças, 100 vértices por peça, sem furos, folga de borda, DXF/SVG ou rotações livres. Resultado heurístico FEASIBLE, não ótimo certificado.
+- Testes executados nesta rodada: 39 testes formais (38 aprovados, 1 ignorado por OR-Tools ausente), incluindo 30 instâncias aleatórias em um teste. Navegação 22/22, 12 bancadas com execução de modelos/cenários, importação, exportação e rejeição de JSON inválido aprovadas. Exemplo de seis peças: uma chapa, ocupação 46,47%, referência também uma chapa, resultado validado. Capturas reais Linux/Xvfb; navegador passou apenas por verificação sintática JavaScript. Windows e GPU pendentes.
+- Código, capturas, documentação detalhada, hash e evidências consolidados no ZIP local ATLAS_0.4.0_Pacote_Local.zip. O repositório próprio não foi criado: a conexão disponível permite escrever arquivos em repositórios existentes, mas não criar repositórios. A publicação desta documentação central foi realizada separadamente, sem substituir outros documentos.
+- Próximas prioridades: otimização espacial 3D, certificação OR-Tools e integração evolutiva, instalador Windows e certificação PTSA.
