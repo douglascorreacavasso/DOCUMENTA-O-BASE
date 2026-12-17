@@ -109,3 +109,10 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 
 ## Registro de iniciativa — 17/12/2026
 - [ÂNIMA — Motor de Comportamento e Animação](ANIMA-Motor-de-Comportamento-e-Animacao.md) — V0.4 experimental local; repositório de produto ainda não localizado; numeração definitiva pendente. Ficha publicada sem alterar os documentos históricos.
+
+
+## Inclusão ARGOS — 17/12/2026
+
+| Nº | Projeto | Ficha técnica | Estado |
+|---:|---|---|---|
+| 60 | [ARGOS — Investigador e Testador de Mundos Virtuais](https://github.com/douglascorreacavasso/ARGOS-Investigador-e-Testador-de-Mundos-Virtuais) | [Documento 60](60%20-%20ARGOS.md) | Protótipo local v0.4; publicação documental inicial, código integral e homologação pendentes. |
