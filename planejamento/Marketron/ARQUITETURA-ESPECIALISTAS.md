@@ -48,3 +48,6 @@ Marketron + quatro especialistas + FOTON. [Rede interna e Nerael](REDE-ESPECIALI
 - [Publicador de Marketing](TELAS-publicador-marketing.md)
 - [Analista de Marketing](TELAS-analista-marketing.md)
 - [FOTON Studio](TELAS-foton-studio.md)
+
+## Rodada V0.3 — serviços e contratos
+[Relatório de implementação e evidências](RODADA-SERVICOS-V0.3-2026-12-16.md). Primeiros fluxos de ResearchPack, CreativePack, PublicationJob local e AnalysisReport publicados; FOTON valida receita congelada em pares separados. Workflow integrado no Marketron, com versões fixas. Não substituir requisitos do desenho V1.3 por este recorte funcional.
