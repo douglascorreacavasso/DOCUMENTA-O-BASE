@@ -43,3 +43,6 @@ A alpha.2 foi aprovada na CI Windows/Linux (run 50053083347). Nova candidata `fd
 
 ## Rodada 04 — 0.1.0-alpha.4
 Alpha.3 CI aprovada Windows/Linux (run 50090106298; 11 testes e smoke). Candidata `d98625a22f78f77d6b4b34423fcbeed28a7e9304` no PR #1: exFAT raiz, bitmap, checksum de boot e de conjunto, stream contíguo, nome Unicode; rejeição de inconsistências, sem reconstrução fragmentada. Quatro novos testes exFAT e fluxo Qt sintético de abrir/varrer/aprofundar/recuperar/conferir bytes, com três capturas previstas por ambiente. Falhas bloqueiam ações até nova análise. CI nova pendente; sem instalador, sem integração de motores externos e sem homologação física. Tema Necromante preservado.
+
+## Rodada 05 — incremento experimental TSK
+Alpha.4 aprovada Windows/Linux, fluxo gráfico e capturas (50114019003). Adaptador CLI fls/icat publicado (3cfa0b1), testes simulados (f3f29f6). Somente imagens regulares, destino separado confirmado pelo operador, exportação .bin sem sobrescrita e SHA-256. Sem homologação do motor real, integração gráfica ou instalador. Versão alpha.4 mantida.
