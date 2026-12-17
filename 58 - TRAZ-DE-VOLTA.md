@@ -34,3 +34,6 @@ MRC/MCRF: padrões binários e microestruturas; Fábricas de Regras/Receitas/Fó
 Critérios: zero escrita não autorizada, hash original quando disponível, falsos positivos, ganho exclusivo, velocidade, consumo, cancelamento, retomada, instalação limpa. Testes sintéticos, CI Windows/Linux, teste físico independente e comparação Recuva/PhotoRec. Nenhuma conclusão presumida.
 Protocolo universal e PTSA no DOCUMENTA-O-BASE. Página index é vitrine desktop, não app web. Licença própria pendente; não distribuir componentes de terceiros sem revisão.
 
+
+## Rodada 02 — 0.1.0-alpha.2
+Commit candidato `f2eebb7e08dcda94d675debfaaf7ea12306f6c08` no PR #1. CI anterior: Windows aprovado, Linux núcleo aprovado (3 testes), interface falhou por falta de libEGL.so.1. Nova CI em execução no momento do registro. Incluídos FAT16/FAT32 na raiz do volume, recuperação candidata de clusters livres contíguos (todas as cópias FAT), nome curto parcial, deduplicação e varredura profunda contextual PNG/JPEG. Novos testes sintéticos FAT16, FAT32, clusters ocupados, divergência entre FATs e formato desconhecido. Sem suporte NTFS/exFAT, subpastas, nomes longos ou partições nesta rodada; sem integração externa ou instalador. Ajuste de translucidez Qt, blur nativo pendente. Não homologado para discos físicos.
