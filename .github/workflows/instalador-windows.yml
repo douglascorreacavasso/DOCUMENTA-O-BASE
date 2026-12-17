@@ -113,6 +113,16 @@ jobs:
           -Config _build/config.json
           -Evidencias _build/evidencias
 
+      - name: Prova complementar do atualizador instalado (HTTP simulado, setup real)
+        if: github.repository == 'douglascorreacavasso/DOCUMENTA-O-BASE' && inputs.pasta_projeto == 'instalador-universal/exemplo-pronto'
+        shell: powershell
+        run: >
+          ./_central/instalador-universal/testar_atualizacao_local.ps1
+          -Anterior "_build/instalador/anterior-0.0.0.exe"
+          -Atual "_build/instalador/${{ steps.cfg.outputs.instalador }}"
+          -Config _build/config.json
+          -Evidencias _build/evidencias/prova-local
+
       - name: SHA256 e manifesto
         run: |
           $nome = '${{ steps.cfg.outputs.instalador }}'
