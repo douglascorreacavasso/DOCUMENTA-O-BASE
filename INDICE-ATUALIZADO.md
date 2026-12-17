@@ -115,7 +115,7 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 
 | Nº | Projeto | Ficha técnica | Estado |
 |---:|---|---|---|
-| 60 | [ARGOS — Investigador e Testador de Mundos Virtuais](https://github.com/douglascorreacavasso/ARGOS-Investigador-e-Testador-de-Mundos-Virtuais) | [Documento 60](60%20-%20ARGOS.md) | Protótipo local v0.4; publicação documental inicial, código integral e homologação pendentes. |
+| 60 | [ARGOS — Investigador e Testador de Mundos Virtuais](https://github.com/douglascorreacavasso/ARGOS-Investigador-e-Testador-de-Mundos-Virtuais) | [Documento 60](60%20-%20ARGOS.md) | Núcleo v0.4 publicado; 7/7 novos testes locais, GUI integral e homologação pendentes. |
 
 
 ## Complemento — ÍRIS (17/12/2026)
