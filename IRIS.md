@@ -146,3 +146,7 @@ Implementações e validações locais:
 Evidências: baseline 57/57 testes, candidato 76/76 (19 novos); 100 cenas sintéticas simples com 200 máscaras, retenção dos dois IDs 100/100 e perda de um ID 100/100, IoU 1,0 nesse cenário simplificado. Não representa benchmark real. 25 abas navegadas e 27 capturas do frontend real Chromium com ponte Python para servidor HTTP real (navegação loopback direta bloqueada); zero erros JS observados. Fluxos de salvar/consultar referência e iniciar/parar API exercitados. 18 bancadas CPU básicas, 3 ferramentas locais, 4 estruturas pendentes. Relatório detalhado em `documentos/RODADA_V05.md` e evidências no pacote local. Não afirmar 100% funcional.
 
 Bloqueadores restantes: criação/publicação do repositório, execução CI Windows e SAM, câmera física, reconhecimento especializado, segmentação textual por conceitos, treino neural, matting, vídeo neural, integração efetiva dos consumidores, corpus independente, GPU/RAM/VRAM, instalação/atualização entre versões/rollback e licenças. Nenhuma alteração nos consumidores nesta rodada.
+
+
+## V0.6.0 — alfa contínuo experimental
+Baseline 76/76; candidato 81/81 testes locais. Módulo iris.matting com trimap 0/128/255, interpolação geométrica OpenCV, RGBA e adaptador opcional PyMatting não executado. Limite 1 MP. Não comprova transparência física. SAM2 indisponível localmente; interface, consumidores e instalador não alterados. ZIP candidato SHA256 d2ff4f81d86a871e24481c720dbcb43612c720631261d73365cdc1acbfbe1c66. Homologação pendente.
