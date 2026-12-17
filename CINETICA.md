@@ -87,7 +87,7 @@ V0.1: solver de esferas. V0.2: vínculos XPBD experimentais, cinco cenários, GU
 
 V0.5: triagem de dois painéis triangulares móveis. Projeções dos vértices nos extremos de cada intervalo limitam a trajetória linear inteira em eixos fixos. Subdivisão temporal retorna intervalos candidatos quando não demonstra separação. Folga = meia soma de espessuras + margem. Estados possible_contact e screened_clear. Diagnóstico conservador aproximado, não prova formal em ponto flutuante, não confirmação de colisão, não resolução física, não CCD completo de malhas. Falsos positivos possíveis. Acrescentados API e controle da aba Validação. Nenhuma correção dos passos 20/21 do barco demonstrada.
 
-Testes efetivamente reexecutados nesta sessão: baseline 42 coletados, 41 aprovados, 1 ignorado; V0.5 51 coletados, 50 aprovados, 1 ignorado (MuJoCo). Nove novos testes incluindo 100 cruzamentos e 100 desvios sintéticos em testes parametrizados. Sintaxe JS verificada. Sem nova captura/UI homologada nesta rodada; capturas anteriores permanecem históricas. Não contar casos como ciclos PTSA. Sem homologação Windows/GPU/consumidores.
+Testes efetivamente reexecutados nesta sessão: baseline 42 coletados, 41 aprovados, 1 ignorado; V0.5 51 coletados, 50 aprovados, 1 ignorado (MuJoCo). Nove novos testes incluindo 100 cruzamentos e 100 desvios sintéticos em testes parametrizados. Sintaxe JS verificada. 32 verificações UI aprovadas e 11 abas capturadas na V0.5, Chromium Linux com ativos reais inline e ponte de teste para API HTTP loopback. Não é homologação Windows; capturas anteriores preservadas. Não contar casos como ciclos PTSA. Sem homologação Windows/GPU/consumidores.
 
 ## Integrações previstas
 ORIGAMI: IPC/C-IPC/SWOMPS, espessura, vincos, auto-contato; testar barco 20/21 e máscaras reais. ROBOFICINA: MuJoCo/Drake/SOFA. Mesa3D: Jolt/IPC. PLAYER: Jolt/Rapier/Box2D. Studio Games: Jolt/Chrono/fluidos. XODÓ: MuJoCo/Chrono, locomoção e esteiras. MATERIA: propriedades; HEFESTO: estruturas; ÂNIMA: animação; PRÁXIS: controle; ONÍRIA: previsão; MNEMOS: memória; CERBERUS: validação; VOTRA: observação; CAIN Autotelic e MORFOGÊNESE: experimentação. Nenhuma integração operacional com consumidores nesta rodada.
@@ -105,3 +105,5 @@ Python 3.10+, `python -m cinetica.workbench` ou `iniciar-studio.bat`. Interface 
 7. Capturas reais, documentação Word cumulativa, instalador, release após homologação.
 
 Aplicar Protocolo Universal e [PTSA](PTSA_PROTOCOLO_V1.0.md), ainda não certificados. Este Markdown é a ficha técnica inicial e não substitui documentação Word ilustrada nem o pacote local.
+
+Pacote local V0.5 finalizado com SHA-256 por arquivo, integridade ZIP verificada e index raiz de apresentação desktop (sem link de instalador inexistente).
