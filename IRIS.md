@@ -130,3 +130,19 @@ Requer Python 3.10+ (CI proposta 3.11), Tk para aplicação desktop anterior. In
 Metas propostas a calibrar: IoU mediana >=0,85 no conjunto simples, J&F >=0,75 em referência temporal, zero quebra de contratos/overwrite e regressão avaliada por condição. Teste cego separado por cena/vídeo. Registrar fonte/licença, seed, commit, ambiente, entradas, saídas, hashes, falhas, correções e evidência conforme [Protocolo Universal](PROTOCOLO.md) e [PTSA](PTSA_PROTOCOLO_V1.0.md). Numeração definitiva e Word mestre a consolidar, não alterar o acervo anterior.
 
 **Conclusão:** documentação técnica corrente; desenvolvimento V0.4.0 local comprovado. Repositório de software próprio e sua publicação permanecem pendentes por falta de operação de criação na conexão. Não houve alteração de OTA/OCROTA/VOTRA nesta rodada.
+
+
+## 10. Continuidade V0.5.0 — 17/12/2026
+Pacote candidato local `IRIS_v0.5.0_candidato.zip` (26.263.664 bytes, SHA-256 `1098216225206608cd402517ca0317ca7e7708513120278e765cdc87d2bddf11`). Base V0.4 preservada. Novo código não publicado no repositório independente: consulta direta por IRIS e IRIS-Motor-de-Segmentacao-e-Atencao-Visual novamente 404; ferramenta de criação de repositórios não disponível na conexão.
+
+Implementações e validações locais:
+- Associação temporal de máscaras observadas por OpenCV, IoU e margem de melhor correspondência mútua, perda explícita de ID sem reidentificação, prévia de clipes; motor anterior preservado. Mesa de oclusões informa perda, não prova oclusão.
+- Hierarquia geométrica por contenção de máscaras importadas; estatísticas de mapas externos PNG 8/16 bits por máscara, escala métrica somente declarada, sem calibração verificada.
+- Memória de referências revisadas SQLite com 55 descritores LAB/Hu, hash, deduplicação, rejeição de conflito, persistência e consulta; sem treino neural ou upload.
+- Central gráfica de integração local: inicia/para API real em 127.0.0.1:18744, token aleatório de sessão, exportação de contrato sem credencial. SDK anterior preservado. Studio de usuário único, não expor à rede.
+- Receita de instalador único EXE via PyInstaller/Inno Setup e workflow Windows de instalação, reinstalação da mesma versão, execução e desinstalação; ainda não executado. Smoke da fonte Linux CPU/Tk/Xvfb e RPC aprovado. Nenhum binário Windows produzido.
+- Receita de smoke SAM 2.1 real, opcional e manual, código oficial fixado em `2b90b9f5ceec907a1c18123530e92e794ad901a4` e pesos Tiny oficiais; ainda não executada, sem SAM2 instalado ou CUDA disponível no ambiente local.
+
+Evidências: baseline 57/57 testes, candidato 76/76 (19 novos); 100 cenas sintéticas simples com 200 máscaras, retenção dos dois IDs 100/100 e perda de um ID 100/100, IoU 1,0 nesse cenário simplificado. Não representa benchmark real. 25 abas navegadas e 27 capturas do frontend real Chromium com ponte Python para servidor HTTP real (navegação loopback direta bloqueada); zero erros JS observados. Fluxos de salvar/consultar referência e iniciar/parar API exercitados. 18 bancadas CPU básicas, 3 ferramentas locais, 4 estruturas pendentes. Relatório detalhado em `documentos/RODADA_V05.md` e evidências no pacote local. Não afirmar 100% funcional.
+
+Bloqueadores restantes: criação/publicação do repositório, execução CI Windows e SAM, câmera física, reconhecimento especializado, segmentação textual por conceitos, treino neural, matting, vídeo neural, integração efetiva dos consumidores, corpus independente, GPU/RAM/VRAM, instalação/atualização entre versões/rollback e licenças. Nenhuma alteração nos consumidores nesta rodada.
