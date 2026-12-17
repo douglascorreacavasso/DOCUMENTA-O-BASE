@@ -60,3 +60,7 @@ Marketron + quatro especialistas + FOTON. [Rede interna e Nerael](REDE-ESPECIALI
 
 ## Rodada visual 17/12/2026
 [Capturas reais, auditoria e revisão](RODADA-AUDITORIA-VISUAL-2026-12-17.md). Seis interfaces executadas em Linux virtual, revisão funcional do layout, comparação CIS e experiências registradas em 13 repositórios participantes. Sem homologação visual Windows ou treinamento neural.
+
+
+## Revisão V4 — 17/12/2026: arquitetura combinada antes da implementação
+[Arquitetura combinada dos seis programas e matriz de operações/motores](ARQUITETURA-COMBINADA-V4-20261217.md). A reprovação visual e funcional dos cinco especialistas e a aprovação do Marketron foram incorporadas ao escopo: pesquisa do produto com mídias e postagens completas autorizadas, criação multimídia, preparo de publicação/CMP/New-API, laboratório analítico e editor profissional FOTON com mimetismo por região e lote. O documento V4 prevalece nas responsabilidades esclarecidas pelo autor e complementa o histórico sem apagá-lo. Preserva os 21 motores do gerente e estabelece seleção por capacidade, dependência/licença, contratos, aprendizado especializado, aceitação PTSA e homologação. Estado: arquitetura proposta; nenhum motor externo recém-integrado ou homologado nesta rodada.
