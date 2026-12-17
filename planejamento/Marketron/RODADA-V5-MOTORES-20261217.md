@@ -31,3 +31,13 @@ README de cada branch contém comandos, limites e link à arquitetura. CI Linux/
 A triagem consulta fontes dos projetos, não audita todas as 83 referências, versões exatas e transitivas. Não representa autorização jurídica de redistribuição.
 ## Próxima decisão técnica
 Após CI, revisar falhas e resultados; comparar provas com baseline, medir desempenho e validar materiais representativos. Integrar à interface apenas após testes de contrato e QA. Prioridades: descoberta de post real autorizada, canvas e timeline editáveis, contrato CMP e transporte oficial, dashboard/ingestão e camada raster profissional com G'MIC/GEGL. Modo aula isolado; não publicar/gastar sem autorização. Protocolo Universal e PTSA permanecem normativos.
+## Verificação posterior da CI
+Foram consultadas as execuções dos commits de teste e observadas cinco conclusões success:
+- [Pesquisador](https://github.com/douglascorreacavasso/Pesquisador-de-Marketing/actions/runs/50076782154)
+- [Criador](https://github.com/douglascorreacavasso/Criador-de-Conte-do-de-Marketing/actions/runs/50076789883)
+- [Publicador](https://github.com/douglascorreacavasso/Publicador-de-Marketing/actions/runs/50076573182)
+- [Analista](https://github.com/douglascorreacavasso/Analista-de-Marketing/actions/runs/50076797988)
+- [FOTON](https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/actions/runs/50076807242)
+Estas conclusões confirmam a CI das provas individuais, não a interface, a instalação ou serviços externos.
+## Prova cruzada V5
+Marketron em [branch separada de ensaio](https://github.com/douglascorreacavasso/Marketron/tree/revisao/prova-integrada-v5-20261217), commit 86c815ba41254bd4f018390d45b190d5cc52bcd5: ferramentas/prova_integrada_v5.py e workflow prova-integrada-v5.yml. As cinco revisões são fixadas por SHA. Fluxo sintético offline: HTML autorizado → referência de postagem → briefing construído pelo ensaio → FOTON cor → arte + vídeo → manifesto de mídias → rascunho e replay da fila → análise de métricas sintéticas independentes. Artefatos esperados: PNGs, MP4 e relatório JSON. Não testa integração pela interface do gerente nem publicação. [Execução CI](https://github.com/douglascorreacavasso/Marketron/actions/runs/50077378849) ainda em andamento na consulta. Nenhuma alteração no Marketron main nesta rodada.
