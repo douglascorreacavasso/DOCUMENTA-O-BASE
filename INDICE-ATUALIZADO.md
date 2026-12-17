@@ -87,3 +87,7 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 
 ## Complemento de especialista — 17/12/2026
 - [Analista de Marketing — arquitetura ampliada e continuidade](atualizacoes/2026-12-17/Analista-de-Marketing.md) — especialista independente do ecossistema Marketron, repositório existente; comparação de criativos candidata, homologação pendente. Entrada aditiva sem renumerar o acervo histórico.
+
+## Registro provisório de novas iniciativas — 17/12/2026
+
+- [GÊNESIS — Motor de Evolução Criativa](projetos-em-planejamento/GENESIS.md) — V0.5 experimental local; repositório próprio não localizado; criação e publicação de código pendentes. Registro sem numeração definitiva para preservar o inventário existente.
