@@ -105,7 +105,7 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 |---:|---|---|---|
 | 59 | ÍRIS Studio — Motor de Segmentação e Atenção Visual | [Documento 59](59%20-%20IRIS.md) | Candidato local V0.4.0; criação do repositório independente e homologação pendentes. |
 
-- [MIMESIS Studio — Motor de Reconstrução Visual e Geométrica](projetos-em-planejamento/MIMESIS.md) — 0.4.0-alpha local, fusão RGB-D candidata; repositório próprio não localizado, publicação do código e homologação pendentes. Registro provisório sem renumeração.
+- [MIMESIS Studio — Motor de Reconstrução Visual e Geométrica](projetos-em-planejamento/MIMESIS.md) — 0.5.0-alpha local, superfícies TSDF e comparação geométrica candidatas; repositório próprio não localizado, publicação do código e homologação pendentes. Registro provisório sem renumeração.
 
 ## Registro de iniciativa — 17/12/2026
 - [ÂNIMA — Motor de Comportamento e Animação](ANIMA-Motor-de-Comportamento-e-Animacao.md) — V0.4 experimental local; repositório de produto ainda não localizado; numeração definitiva pendente. Ficha publicada sem alterar os documentos históricos.
