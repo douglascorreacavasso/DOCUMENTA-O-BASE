@@ -51,3 +51,6 @@ Marketron + quatro especialistas + FOTON. [Rede interna e Nerael](REDE-ESPECIALI
 
 ## Rodada V0.3 — serviços e contratos
 [Relatório de implementação e evidências](RODADA-SERVICOS-V0.3-2026-12-16.md). Primeiros fluxos de ResearchPack, CreativePack, PublicationJob local e AnalysisReport publicados; FOTON valida receita congelada em pares separados. Workflow integrado no Marketron, com versões fixas. Não substituir requisitos do desenho V1.3 por este recorte funcional.
+
+## Rodada V0.4 — interface e circuito
+[Relatório de implementação](RODADA-INTERFACES-V0.4-2026-12-16.md). A central do gerente e as janelas dos especialistas suportam o fluxo assistido por arquivos. FOTON incorpora mesa de validação em três painéis. CI integrado corrigido para UTF-8 Windows; homologação gráfica e instaladores permanecem pendentes.
