@@ -97,3 +97,10 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 
 ## Inclusão aditiva — HEUREKA (17/12/2026)
 - [HEUREKA — Motor de Descoberta Científica](HEUREKA-Motor-de-Descoberta-Cientifica.md) — fundação alpha candidata, numeração a consolidar, sem homologação.
+
+
+## ÍRIS Studio — registro incremental de 17/12/2026
+
+| Nº | Projeto | Ficha técnica | Estado |
+|---:|---|---|---|
+| 59 | ÍRIS Studio — Motor de Segmentação e Atenção Visual | [Documento 59](59%20-%20IRIS.md) | Candidato local V0.4.0; criação do repositório independente e homologação pendentes. |
