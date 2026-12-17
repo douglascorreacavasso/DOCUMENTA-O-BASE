@@ -70,3 +70,7 @@ Pacote local `Documentacao-2026-numerada.zip`: 156 documentos Word (53 projetos 
 ## Projetos em preparação — 17/12/2026
 
 - [ÁGORA — Simulador de Mercados Artificiais](projetos-em-preparacao/AGORA.md) — ficha técnica consolidada; protótipo local 0.4.0-alpha, repositório próprio ainda não localizado, homologação pendente.
+
+
+## Inclusão incremental — 17/12/2026
+- [60 — ARGOS](60%20-%20ARGOS.md) — núcleo v0.4 publicado, testes locais conferidos; GUI integral e homologação pendentes.
