@@ -103,7 +103,7 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 
 | Nº | Projeto | Ficha técnica | Estado |
 |---:|---|---|---|
-| 59 | ÍRIS Studio — Motor de Segmentação e Atenção Visual | [Documento 59](59%20-%20IRIS.md) | Candidato local V0.4.0; criação do repositório independente e homologação pendentes. |
+| 59 | ÍRIS Studio — Motor de Segmentação e Atenção Visual | [Documento 59](59%20-%20IRIS.md) | Candidato local V0.5.0; 80 testes CPU aprovados; criação do repositório independente e homologação pendentes. |
 
 - [MIMESIS Studio — Motor de Reconstrução Visual e Geométrica](projetos-em-planejamento/MIMESIS.md) — 0.5.0-alpha local, superfícies TSDF e comparação geométrica candidatas; repositório próprio não localizado, publicação do código e homologação pendentes. Registro provisório sem renumeração.
 
