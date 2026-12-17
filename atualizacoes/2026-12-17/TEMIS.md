@@ -1,4 +1,6 @@
 # TÊMIS — Motor Universal de Avaliação de Riscos
+
+**Atualização:** [Evolução 0.5.0 — cinco motores de domínio, SKEPTIC e evidências](TEMIS-0.5.0.md). O texto abaixo preserva o estado histórico 0.4.0.
 **Autor e direção:** Douglas Corrêa Cavasso | **Revisão técnica:** 17/12/2026 | **Versão local:** 0.4.0 (protótipo).
 **Repositório independente previsto:** TEMIS-Avaliacao-de-Riscos. Consulta direta retornou 404; pesquisa por nome não encontrou resultado. A conexão GitHub atual permite editar repositórios existentes, mas não oferece criação de repositório. Este registro não é publicação do programa nem homologação.
 
