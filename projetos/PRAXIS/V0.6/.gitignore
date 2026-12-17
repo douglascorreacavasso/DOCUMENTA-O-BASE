@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv*/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+.env
+*.lock.local
+*-lock-local.txt
+build/
+dist/
