@@ -23,12 +23,20 @@ def backend(name='auto'):
 
 def simulate(genomes, device='auto', steps=600, dt=.005, gravity=9.81, friction=.8, trace=False):
     """Four unit point masses, evolved width/height and six driven springs, Coulomb friction."""
+    selected=backend(device)
+    try:
+        return _simulate(genomes, selected, steps, dt, gravity, friction, trace)
+    except (RuntimeError,OSError) as exc:
+        if selected[1]!='cuda':raise
+        return _simulate(genomes, (np,'cpu','Falha CUDA; NumPy CPU: '+str(exc)[:200]), steps, dt, gravity, friction, trace)
+
+def _simulate(genomes, selected, steps, dt, gravity, friction, trace):
     g=np.asarray(genomes,dtype=np.float64)
     if g.ndim!=2 or g.shape[1]!=DIM or not 1<=len(g)<=4096 or not np.isfinite(g).all() or (abs(g)>1).any():
         raise ValueError('Genomas inválidos')
     if not 1<=steps<=2400 or not 0<dt<=.005 or not 0<=gravity<=20 or not 0<=friction<=2:
         raise ValueError('Parâmetros físicos inválidos')
-    xp,dev,note=backend(device); is_torch=xp is not np
+    xp,dev,note=selected; is_torch=xp is not np
     def arr(x):return xp.as_tensor(x,dtype=xp.float64,device=dev) if is_torch else np.asarray(x,dtype=np.float64)
     def cpu(x):return x.detach().cpu().numpy() if is_torch else x
     def total(x,axis):return x.sum(dim=axis) if is_torch else x.sum(axis=axis)
