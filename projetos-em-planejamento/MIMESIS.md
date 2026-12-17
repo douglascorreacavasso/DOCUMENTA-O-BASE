@@ -1,5 +1,5 @@
 # MIMESIS Studio — Motor de Reconstrução Visual e Geométrica
-**Idealização e direção:** Douglas Corrêa Cavasso. **Revisão:** 17/12/2026. **Estado:** 0.4.0-alpha local, candidato não publicado em repositório próprio, sem homologação final. Nome reservado: `MIMESIS-Reconstrucao-Visual`. Busca e consulta direta não localizaram o repositório (404); o conector não dispõe de criação de repositórios. Não se conclui que o bloqueio da conta continue vigente.
+**Idealização e direção:** Douglas Corrêa Cavasso. **Revisão:** 17/12/2026. **Estado:** 0.5.0-alpha local, candidato não publicado em repositório próprio, sem homologação final. Nome reservado: `MIMESIS-Reconstrucao-Visual`. Busca e consulta direta não localizaram o repositório (404); o conector não dispõe de criação de repositórios. Não se conclui que o bloqueio da conta continue vigente.
 
 ## Objetivo e diferenciação
 Transformar referências fotográficas, vídeos, silhuetas, profundidade calibrada e malhas existentes em candidatos de geometria, superfícies e materiais utilizáveis. Separar evidência observada de hipótese: uma foto não determina escala física, verso ou material verdadeiro. Motor compartilhável independente com interface desktop local; Windows x64 como alvo, CPU e GPU futura (perfis para 12 GB VRAM e 32 GB RAM); Linux como ambiente experimental.
@@ -79,3 +79,15 @@ Python/Tk, NumPy, OpenCV, SciPy, Trimesh, scikit-image, Pillow; FFmpeg opcional.
 6. Persistência, cancelamento, checkpoints, memória comparativa e interoperabilidade com consumidores.
 7. Windows x64/GPU, RAM/VRAM, estresse, instalador único com atualização/reparo/rollback, index de vitrine, histórico, capturas reais e releases após aprovação.
 Métricas: IoU, Chamfer, cobertura, reprojeção, SSIM/PSNR/LPIPS quando adequados, erro dimensional, faces degeneradas, auto-interseções, reimportação, tempo e recursos. Aplicar [Protocolo Universal](../PROTOCOLO.md) e [PTSA](../PTSA_PROTOCOLO_V1.0.md): baseline, reprodução, correção, regressão, auditoria e rollback. Versão 0.3 preservada. Registro central aditivo sem número definitivo até conciliar inventário. Word mestre, código, instalador, capturas e repositório próprio pendentes; nenhuma publicação do programa é alegada.
+
+## Evolução 0.5.0-alpha — 17/12/2026
+Candidato local, código ainda não publicado. Baseline 0.4 reexecutada: 35/35 testes. Novo motor CPU TSDF projetivo de banda estreita (NumPy/scikit-image/Trimesh): RGB-D calibrado, poses rígidas, rejeição de máscaras desconhecidas e descontinuidades, suporte por vista, marching cubes com descarte conservador de faces em células sem suporte. Exporta PLY/OBJ/GLB, NPY de suporte e manifesto. Novo motor de avaliação SciPy cKDTree: amostragem por área, distâncias bidirecionais aproximadas, tolerância declarada, sem alinhamento automático. Dois comandos na interface, dez abas e ícone preservados. 45/45 testes automatizados Linux; dez abas capturadas e dois botões acionados com seletores/diálogos simulados, processamento e exportação reais.
+
+| Experimento sintético | Resultado |
+|---|---|
+| Plano, 3 vistas | 2.460 vértices, 4.720 faces, 4.880 descartadas por falta de suporte, zero degeneradas, malha aberta |
+| Esfera, raio 0,4 m, 1/4/8/10 vistas | 2.964/7.470/12.000/14.848 faces, todas abertas |
+| Esfera, 10 vistas, voxel 20 mm | Erro radial médio 0,601 mm nos vértices; P95 2,163 mm |
+| Comparação com icosfera de referência | 50 mil amostras por malha, média simétrica 3,316 mm; 100% das amostras em ambas direções dentro de 20 mm |
+
+A esfera usa profundidades analíticas sem ruído e poses conhecidas; não comprova precisão de scanner, malha fechada nem reconstrução real 360°. Distâncias amostradas não são distâncias exatas ponto-triângulo; a contagem de faces não mede fidelidade. Erro radial aumentou com mais vistas. Open3D, COLMAP e Meshroom/AliceVision reais indisponíveis. Persistem: RGB-D real, fotogrametria densa, PBR/NVDiffRec/MaterialX, UV/retopologia/LOD, persistência, cancelamento, integração ponta a ponta, GPU/Windows e instalador. Regressão não equivale a homologação integral. Relatório e código da 0.5, capturas e evidências estão no pacote local; rollback pelo ZIP 0.4. A criação do repositório próprio continua indisponível pelo conector; busca não localizou MIMESIS nesta revisão.
