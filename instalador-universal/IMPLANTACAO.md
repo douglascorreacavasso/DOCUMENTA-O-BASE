@@ -78,3 +78,7 @@ R4 homologado em ambos exemplos centrais, incluindo concorrência real e valida�
 ## Rodada R5/R6 — resultados e triagem completa do índice
 
 Os quatro pilotos R4 retornaram PASS nos respectivos CIs, ainda sem Release oficial. R5 homologou os modos web, python e pronto, incluindo consistência de versão e hash de reparo. A R6 (PR #8) passou nos três modos, incluindo preservação de três arquivos por SHA-256 no upgrade, downgrade, reparo e desinstalação. [CI R6](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions/runs/49927234046). A inspeção inicial das árvores e READMEs dos 29 repositórios restantes foi registrada; essa triagem não prova elegibilidade nem funcionamento. Os 57 itens do índice têm registro, mas não se presume que todos sejam programas desktop. Nenhum produto adicional foi alterado antes da fase 2.
+
+## Aceite dos pilotos e prova complementar
+
+[ACEITE-PILOTOS.md](ACEITE-PILOTOS.md) registra os hashes recalculados dos quatro candidatos, a leitura de resultado.txt dos CIs R4 e o PASS da prova complementar com HTTP simulado. PR #10 mesclado. A autorização de publicação dos produtos e a prova entre Releases oficiais continuam pendentes.
