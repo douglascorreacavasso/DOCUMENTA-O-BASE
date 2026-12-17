@@ -120,3 +120,6 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 
 ## Complemento — ÍRIS (17/12/2026)
 - [ÍRIS — Motor de Segmentação e Atenção Visual](IRIS.md) — ficha técnica V0.4.0, 57/57 testes locais, SDK perceptivo candidato; repositório próprio e publicação do código ainda pendentes. Registro aditivo, sem renumerar o acervo.
+
+## Complemento de 17/12/2026
+- [37 — ORFEU · Mesa SMR / ASMR](atualizacoes/2026-12-17/37%20-%20ORFEU%20-%20Mesa%20SMR%20ASMR.md) — bancada V1 candidata; preserva o registro anterior.

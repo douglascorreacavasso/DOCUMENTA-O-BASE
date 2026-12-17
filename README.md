@@ -1,5 +1,7 @@
 # DOCUMENTAÇÃO BASE — Portfólio Douglas Corrêa Cavasso
 
+**17/12/2026 — [37 · ORFEU: nova Mesa SMR / ASMR](atualizacoes/2026-12-17/37%20-%20ORFEU%20-%20Mesa%20SMR%20ASMR.md)** — especificação, V1 publicada e roadmap; homologação pendente.
+
 ## Atualização documental — 15/12/2026 (posterior ao catálogo R10)
 
 **[Nova revisão dos 57 projetos](atualizacoes/2026-12-15/revisao-integral/README.md)** — 53 HEADs públicos, quatro registros privados sem divulgação de conteúdo, 1987 mensagens de commits observadas após complemento de paginação, fichas individuais ligadas ao índice.
