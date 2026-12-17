@@ -94,3 +94,6 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 
 ## Complemento — CERBERUS
 - [CERBERUS — Motor Universal de Validação](atualizacoes/2026-12-17/CERBERUS.md) — [rodada local 0.4.0](atualizacoes/2026-12-17/CERBERUS-0.4.0.md); ficha publicada, repositório próprio pendente. Entrada aditiva, sem renumerar.
+
+## Inclusão aditiva — HEUREKA (17/12/2026)
+- [HEUREKA — Motor de Descoberta Científica](HEUREKA-Motor-de-Descoberta-Cientifica.md) — fundação alpha candidata, numeração a consolidar, sem homologação.
