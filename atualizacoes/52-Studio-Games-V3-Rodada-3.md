@@ -18,3 +18,6 @@ Complemento ao documento histórico `52 - Studio-Games.docx`, preservado sem alt
 
 ## Limitações e continuidade
 Não há certificação de IA de combate, física rígida inserida nas rampas ou sombras 2D físicas. A instalação foi validada no CI Windows, não no PC de Douglas. Autoatualização, assinatura, publicação durável fora de artefatos temporários e teste macOS/Linux nativo continuam pendentes. Não declarar Studio Games integralmente finalizado antes de fechar essas etapas.
+
+## Publicação durável confirmada
+[Release Windows v0.4.1](https://github.com/douglascorreacavasso/Studio-Games/releases/tag/v0.4.1) — EXE direto de 103.280.139 bytes, SHA-256 3b22db6cfdd341d5e368d80c26b5a3ca6a178de90203061505393030a1cf1b1a. [Homologação integrada](https://github.com/douglascorreacavasso/Studio-Games/actions/runs/50376907183) e [validação/publicação](https://github.com/douglascorreacavasso/Studio-Games/actions/runs/50377217009) aprovadas. [Captura real instalada](https://github.com/douglascorreacavasso/Studio-Games/releases/download/v0.4.1/studio-installed.png). O index foi atualizado para o EXE direto. Permanecem pendentes atualização automática, assinatura do binário e teste independente do usuário.
