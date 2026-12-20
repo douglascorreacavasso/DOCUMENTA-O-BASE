@@ -21,3 +21,10 @@ Repositório: https://github.com/douglascorreacavasso/ORFEU
 
 ## Limites
 A versão estável 15A foi preservada, sem forçar alteração de main. O EXE não é ainda homologado: compilação, instalação e upgrade Windows efetivos precisam terminar. Motores neurais opcionais e pesos não estão incluídos no candidato EXE. A migração copia apenas dados reconhecidos, sem excluir ou substituir a origem. A atualização automática via Release depende dos artefatos oficiais, inclusive SHA256.txt. Este registro complementa, sem substituir, o documento oficial original.
+
+## Fechamento da rodada 15B
+- Windows, Linux e macOS: 82/82 testes em cada sistema (246 execuções), instalações limpas aprovadas.
+- Auditoria visual final aprovada: https://github.com/douglascorreacavasso/ORFEU/actions/runs/50562665285/artifacts/17339228911
+- ZIP homologado 15B: https://github.com/douglascorreacavasso/ORFEU/actions/runs/50562665226/artifacts/17339871463
+- Main avançada por fast-forward para `16ec4ab3ad79f88b018a56cb13542410c7664994`; histórico 15A preservado. O registro anterior de main preservada se referia ao momento antes da homologação.
+- Candidato EXE 15C: PyInstaller concluído, Inno Setup ainda em execução. Não promovido.
