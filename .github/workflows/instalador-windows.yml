@@ -43,6 +43,8 @@ jobs:
       instalador: ${{ steps.cfg.outputs.instalador }}
       nome: ${{ steps.cfg.outputs.nome }}
     steps:
+      - name: Permitir caminhos longos no Windows (repos com pastas fundas)
+        run: git config --system core.longpaths true
       - uses: actions/checkout@v4
         with:
           path: projeto
