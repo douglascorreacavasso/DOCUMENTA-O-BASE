@@ -46,3 +46,7 @@ Alpha.3 CI aprovada Windows/Linux (run 50090106298; 11 testes e smoke). Candidat
 
 ## Rodada 05 — incremento experimental TSK
 Alpha.4 aprovada Windows/Linux, fluxo gráfico e capturas (50114019003). Adaptador CLI fls/icat publicado (3cfa0b1), testes simulados (f3f29f6). Somente imagens regulares, destino separado confirmado pelo operador, exportação .bin sem sobrescrita e SHA-256. Sem homologação do motor real, integração gráfica ou instalador. Versão alpha.4 mantida.
+
+
+## Rodada 05 — 0.1.0-alpha.5 candidata (19/12/2026)
+Commit candidato `4119ee93b7dc5b31064cdec5a889bd56d4e97f8c`, branch `dev/fundacao-01`, PR #1 preservado; main não alterada. Integração Qt do TSK após varredura nativa, resultados de inode e hash, extração em .bin exclusiva com revalidação de hash e identidade da imagem, cancelamento e orçamento de análise. Somente imagem de volume regular. Não é sandbox nem atesta identidade original. Regresso local anterior 17/17, ampliado 23/23; Qt nativo e Qt TSK com comandos simulados aprovados. [Captura real Qt com TSK simulado](evidencias/TRAZ-DE-VOLTA/alpha5-tsk-interface-mock.png). CI [push 50563493050](https://github.com/douglascorreacavasso/TRAZ-O-MORTO-Recupera-o-Inteligente-de-Dados/actions/runs/50563493050) disparada, teste Linux com mkfs.vfat/mcopy/mdel/fls/icat e verificação de SHA-256; teste Windows de orquestração simulada. Sem resultado final remoto no registro inicial, sem instalador, sem mídia física, sem PhotoRec/TestDisk ou motores próprios adicionais. Base para rollback: 80b3973ed45636b257d6db490e323ebc88a3f9a1.
