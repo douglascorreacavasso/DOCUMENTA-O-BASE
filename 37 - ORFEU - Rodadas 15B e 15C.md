@@ -28,3 +28,11 @@ A versão estável 15A foi preservada, sem forçar alteração de main. O EXE n�
 - ZIP homologado 15B: https://github.com/douglascorreacavasso/ORFEU/actions/runs/50562665226/artifacts/17339871463
 - Main avançada por fast-forward para `16ec4ab3ad79f88b018a56cb13542410c7664994`; histórico 15A preservado. O registro anterior de main preservada se referia ao momento antes da homologação.
 - Candidato EXE 15C: PyInstaller concluído, Inno Setup ainda em execução. Não promovido.
+
+## Fechamento da rodada 15C
+- Candidato EXE 1.0.16 compilado, instalado e executado no Windows CI. Testes de instalação limpa, smoke em binário compilado, upgrade sintético 1.0.15 → 1.0.16, bloqueio de downgrade e SHA-256 do SQLite preservado após upgrade e uninstall aprovados.
+- EXE real (112.574.202 bytes) em https://github.com/douglascorreacavasso/ORFEU/actions/runs/50562669932/artifacts/17340470271 . SHA-256 verificado também no download independente: `782ed6321734f963889f918ade912cb16a5afc79afc1776cc5f723f4034fe159`.
+- Logs: https://github.com/douglascorreacavasso/ORFEU/actions/runs/50562669932/artifacts/17339827144
+- Main integrada por merge de árvore idêntica à revisão CI `c688327b6a893c8a9d9e69e99309ec7bfa0d8d25` e histórico anterior, commit `ae3ccc37d66d70f7e9f20592f1d330387c8d5f49`.
+- ZIP 15B instalado novamente em Linux limpo, SHA-256 `dd414fc645924a5f424c86d64839ea2e7572f4c86e196e7a47c2223670c6dff2`, 155/155 testes aprovados.
+- O EXE está homologado para a bateria automatizada; não foi instalado no computador de Douglas. Não foi publicada Release de atualização automática; upgrade histórico real, teste em Windows independente, GUI nativa e motores neurais pesados permanecem em aberto. A atualização via atalho da central deve receber Release oficial e checksum no formato SHA256.txt antes de uso em produção.
