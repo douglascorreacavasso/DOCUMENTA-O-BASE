@@ -21,3 +21,11 @@ Não há certificação de IA de combate, física rígida inserida nas rampas ou
 
 ## Publicação durável confirmada
 [Release Windows v0.4.1](https://github.com/douglascorreacavasso/Studio-Games/releases/tag/v0.4.1) — EXE direto de 103.280.139 bytes, SHA-256 3b22db6cfdd341d5e368d80c26b5a3ca6a178de90203061505393030a1cf1b1a. [Homologação integrada](https://github.com/douglascorreacavasso/Studio-Games/actions/runs/50376907183) e [validação/publicação](https://github.com/douglascorreacavasso/Studio-Games/actions/runs/50377217009) aprovadas. [Captura real instalada](https://github.com/douglascorreacavasso/Studio-Games/releases/download/v0.4.1/studio-installed.png). O index foi atualizado para o EXE direto. Permanecem pendentes atualização automática, assinatura do binário e teste independente do usuário.
+
+
+## Rodada 4 — recuperação e atualização verificável
+Em 20/12/2026 foi publicada a [release Studio Games v0.4.2](https://github.com/douglascorreacavasso/Studio-Games/releases/tag/v0.4.2), EXE Windows x64 de 103.284.741 bytes e SHA-256 `fef713221506bc926d7b7c384f43a43107286d8b542b8ba3832aba924e8f0e4f`.
+
+Implementado: recuperação de projetos 2D/3D com SHA-256, cópias válidas recentes, detecção de corrupção e restauração confirmada; verificação de nova versão, download em arquivo parcial, verificação de tamanho/hash e instalação manual. Não há execução automática nem assinatura Authenticode.
+
+Resultados reais: 351/351 testes; prova de navegador restaurou RPG e workspace 3D após recarregar, sem erros; CI Windows instalou 0.4.1, preservou marcador de usuário, atualizou para 0.4.2, verificou recuperação, reparo e desinstalação. [Evidências da recuperação](https://github.com/douglascorreacavasso/Studio-Games/actions/runs/50631752845/artifacts/17368057641) e [publicação verificada](https://github.com/douglascorreacavasso/Studio-Games/actions/runs/50631980974).
