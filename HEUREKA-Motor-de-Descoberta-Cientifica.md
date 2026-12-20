@@ -37,3 +37,12 @@ Núcleo Python inicial para comparar previsões em dados reservados, registrar e
 ## Fonte
 https://github.com/douglascorreacavasso/HEUREKA-Motor-de-Descoberta-Cient-fica/pull/1
 Ficha aditiva, numeração a consolidar. Word mestre pendente.
+
+
+## Atualização 20/12/2026 — Rodadas 04 a 07
+**Versão candidata 0.7.0-alpha.1**, código publicado apenas em dev/heureka-alpha: https://github.com/douglascorreacavasso/HEUREKA-Motor-de-Descoberta-Cient-fica/commit/0286d3d00113ecb0ce911fac91de44818122dff0 . Preservadas a branch main e a identidade V0.2 recuperada.
+- PySR 2.7.3 / Julia 1.13.5, PySINDy 2.1.0 e DoWhy 0.14 executados diretamente; testes sintéticos aprovados. Motor efetivo, versão, fallback e limitações registrados.
+- 24/24 bancadas vinculadas a operações iniciais do backend; 24/24 operações GUI aprovadas em Chromium, exportação JSON e SQLite. Não equivale à conclusão de todos os 28 motores.
+- Testes locais finais: 40/40, sem skips. Benchmark real de manchas solares 1700–2008, 78 pontos de teste: RMSE 22,847 contra 31,782 de persistência (um passo), não prova causalidade. Testes de ruído, efeito nulo, confundimento e 100.000 pontos realizados.
+- Linux x64 compilado e autocheck aprovado. Backup e restauração em cópia nova com SHA-256 idêntico. Workflow Windows EXE Inno Setup preparado; runner R05 falhou por WinError 32 de SQLite, causa corrigida com fechamento explícito; confirmação Windows da revisão pendente.
+- Protocolo Universal/PTSA: **não homologado**. Ainda pendem instalador Windows efetivamente validado e publicado, atualizador automático, empacotamento dos três motores externos, auditoria independente, contratos com programas vizinhos, revisão de licenças, Word mestre, validação macOS e critérios restantes. Registros técnicos e logs na branch de desenvolvimento, docs/RODADA-04.md até docs/RODADA-07.md. A publicação do código candidato não autoriza release definitiva.
