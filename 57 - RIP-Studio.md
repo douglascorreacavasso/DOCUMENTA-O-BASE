@@ -1,5 +1,11 @@
 # 57 — RIP Studio | arquitetura unificada
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/43%20-%20RIP%20-%20R%C3%A9plica%20de%20Imagem%20de%20Programas/D43-I00%20-%20ICONE%20oficial%20-%20RIP%20-%20R%C3%A9plica%20de%20Imagem%20de%20Programas.png" width="56" align="left"> Ícone oficial: documento 2026 — recorte do logo image86.png.  
+> Tela principal: [D43-I01 - TELA prototipo - tela_01_inicio - Início - Programas observa](imagens-dos-programas/43%20-%20RIP%20-%20R%C3%A9plica%20de%20Imagem%20de%20Programas/D43-I01%20-%20TELA%20prototipo%20-%20tela_01_inicio%20-%20In%C3%ADcio%20-%20Programas%20observados%20-%20Lista%20os%204%20programas.jpg)  
+> Pasta de imagens: [43 - RIP - Réplica de Imagem de Programas](imagens-dos-programas/43%20-%20RIP%20-%20R%C3%A9plica%20de%20Imagem%20de%20Programas/LEIA-ME.md) · 17 imagens.
+
+
 **Autor:** Douglas Corrêa Cavasso · **Versão observada:** 0.1.0-alpha.1 · **Revisão documental:** 15/12/2026.
 
 [Repositório independente](https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada) · [Commit de fundação](https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/commit/f70ed188431c83fc6ad5a8ffb2f6198accc20260) · [RIP original nº 43](https://github.com/douglascorreacavasso/RIP---replica-imagem-programas).

@@ -1,5 +1,13 @@
 # 59 — ÍRIS Studio — Motor de Segmentação e Atenção Visual
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/59%20-%20%C3%8DRIS/D59-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20%C3%8DRIS.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [59 - ÍRIS](imagens-dos-programas/59%20-%20%C3%8DRIS/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (olho tecnológico segmentado) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
+
 **Idealização e direção: Douglas Corrêa Cavasso.** Registro de 17/12/2026. Prioridade altíssima. Versão candidata local V0.4.0, continuidade do ZIP V0.3.0. Repositório independente pretendido: `IRIS` (a consulta direta retornou 404 e a busca de repositórios instalados não retornou correspondência; criação ainda não disponível pelo conector). Não confundir ficha documental publicada com código publicado ou produto homologado.
 
 ## 1. Objetivo e escopo

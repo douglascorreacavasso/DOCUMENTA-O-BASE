@@ -1,4 +1,10 @@
 # Criador de Conteúdo de Marketing — arquitetura ampliada V2.1
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../../imagens-dos-programas/INV16%20-%20Criador%20de%20Conte%C3%BAdo%20de%20Marketing/INV16-I00%20-%20ICONE%20oficial%20-%20Criador%20de%20Conte%C3%BAdo%20de%20Marketing.png" width="56" align="left"> Ícone oficial: ícone já existente no repositório do programa.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV16 - Criador de Conteúdo de Marketing](../../imagens-dos-programas/INV16%20-%20Criador%20de%20Conte%C3%BAdo%20de%20Marketing/LEIA-ME.md) · 0 imagens.
+
 Autor: Douglas Corrêa Cavasso. Revisão: 17/12/2026. Estado: desenvolvimento experimental, não homologado.
 Repositório oficial: https://github.com/douglascorreacavasso/Criador-de-Conte-do-de-Marketing
 Branch de desenvolvimento: https://github.com/douglascorreacavasso/Criador-de-Conte-do-de-Marketing/tree/desenvolvimento/estudio-v2-1-20261217

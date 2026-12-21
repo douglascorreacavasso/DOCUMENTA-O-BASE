@@ -1,4 +1,12 @@
 # PRÁXIS — Motor de Manipulação e Aprendizado Motor
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/INV69%20-%20PR%C3%81XIS/INV69-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20PR%C3%81XIS.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV69 - PRÁXIS](imagens-dos-programas/INV69%20-%20PR%C3%81XIS/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (pinça mecânica envolvendo esfera luminosa) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
 **Autor e idealizador:** Douglas Corrêa Cavasso. **Revisão:** 17/12/2026 — V0.4.0 candidata local. **Prioridade:** altíssima.
 **Repositório pretendido:** `douglascorreacavasso/PRAXIS-Manipulacao-e-Aprendizado-Motor`. Busca e consulta direta retornaram ausência/404. O conector não oferece criação de repositórios; código ainda não publicado. Numeração definitiva reservada para revisão do índice.
 

@@ -1,4 +1,12 @@
 # GÊNESIS — Motor de Evolução Criativa
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../imagens-dos-programas/INV64%20-%20G%C3%8ANESIS/INV64-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20G%C3%8ANESIS.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV64 - GÊNESIS](../imagens-dos-programas/INV64%20-%20G%C3%8ANESIS/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (semente e árvore ramificada) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
 **Ficha técnica de fundação e continuidade — 17/12/2026 — V0.5.0 experimental local**
 
 Autor/titular: Douglas Corrêa Cavasso. Prioridade: altíssima. Repositório independente pretendido: `GENESIS-Motor-de-Evolucao-Criativa`. Consulta autenticada retornou 404 para este nome e GENESIS; a conexão não oferece criação de repositórios. Publicação do código-fonte próprio ainda não realizada. Esta ficha é documentação pública do planejamento e da evolução local, não homologação nem afirmação de existência de repositório.

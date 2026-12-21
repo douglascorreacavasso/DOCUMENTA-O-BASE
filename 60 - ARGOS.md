@@ -1,5 +1,11 @@
 # 60 — ARGOS — Investigador e Testador de Mundos Virtuais
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/60%20-%20ARGOS/D60-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20ARGOS.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [60 - ARGOS](imagens-dos-programas/60%20-%20ARGOS/LEIA-ME.md) · 0 imagens.
+
+
 **Idealização e direção:** Douglas Corrêa Cavasso. **Data:** 17/12/2026. **Prioridade:** altíssima. **Modalidade:** desktop local (Windows alvo; Linux utilizado em testes). **Repositório:** [ARGOS](https://github.com/douglascorreacavasso/ARGOS-Investigador-e-Testador-de-Mundos-Virtuais).
 
 ## Objetivo

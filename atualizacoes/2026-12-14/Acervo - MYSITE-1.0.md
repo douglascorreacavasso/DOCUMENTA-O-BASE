@@ -1,5 +1,11 @@
 # Acervo - MYSITE-1.0 — V5.1 — portal e ascensão
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../../imagens-dos-programas/INV33%20-%20MYSITE/INV33-I00%20-%20ICONE%20oficial%20-%20MYSITE.png" width="56" align="left"> Ícone oficial: documento 2026 — Mapa Git, image796.png.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV33 - MYSITE](../../imagens-dos-programas/INV33%20-%20MYSITE/LEIA-ME.md) · 1 imagens.
+
+
 Revisão técnica de 14/12/2026 · Douglas Corrêa Cavasso.
 Complemento ao acervo Word existente; preserva integralmente a edição anterior. [Código oficial](https://github.com/douglascorreacavasso/MYSITE-1.0).
 

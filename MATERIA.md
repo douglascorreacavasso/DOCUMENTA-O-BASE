@@ -1,5 +1,13 @@
 # MATERIA — Laboratório de Física dos Materiais
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/INV78%20-%20MATERIA/INV78-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20MATERIA.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV78 - MATERIA](imagens-dos-programas/INV78%20-%20MATERIA/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (cubo em cobre com camadas de deposição e estrutura molecular ciano) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
+
 **Autor e idealizador: Douglas Corrêa Cavasso.**  
 **Revisão:** 17/12/2026 — v0.4, desenvolvimento local; registro documental no DOCUMENTA-O-BASE.  
 **Repositório de destino:** `MATERIA-Laboratorio-de-Materiais` (na conta douglascorreacavasso). Consulta direta retornou 404; a conexão atual não oferece operação de criação de repositório. Não há publicação do código, tag, release ou instalador confirmado. Este documento não afirma que o repositório de destino existe.

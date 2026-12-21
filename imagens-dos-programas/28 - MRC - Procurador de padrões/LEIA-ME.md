@@ -1,0 +1,41 @@
+# 28 - MRC - Procurador de padrões
+
+**Programa:** MRC — Procurador de padrões · **Nº no inventário:** 31  
+**Documento vinculado:** [28 - MRC.docx](../../28%20-%20MRC.docx)  
+**Fonte das imagens:** Documentação dos projetos 2026.docx (documento mestre) — imagens originais, sem reedição. Conferência de 21/12/2026.
+
+## Ícone
+
+![](D28-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20MRC%20-%20Procurador%20de%20padr%C3%B5es.png)  
+`D28-I00 - ICONE oficial (novo, 21-12-2026) - MRC - Procurador de padrões.png` — criado 21/12/2026 — não havia ícone no documento nem no repositório
+
+Pacote Windows: `D28-I00 - ICONE - MRC - Procurador de padrões.ico` (16 a 256 px).
+
+## Tela principal
+
+![](D28-I01%20-%20TELA%20prototipo%20-%20tela_01_inicio%20-%20In%C3%ADcio%20painel%20do%20estudo%20-%20Resume%20o%20estudo%20ativo%20Mega.jpg)
+
+`D28-I01 - TELA prototipo - tela_01_inicio - Início painel do estudo - Resume o estudo ativo Mega.jpg`
+
+## Todas as imagens (ordem do documento)
+
+| Nº | Tipo | Legenda no documento | Arquivo | Seção de origem |
+|---:|---|---|---|---|
+| 1 | TELA prototipo | tela_01_inicio.html — Início (painel do estudo): Resume o estudo ativo (Mega-Sena, 3.034 concursos): arquivos lidos 685/685, valores indexad | [D28-I01 - TELA prototipo - tela_01_inici…](D28-I01%20-%20TELA%20prototipo%20-%20tela_01_inicio%20-%20In%C3%ADcio%20painel%20do%20estudo%20-%20Resume%20o%20estudo%20ativo%20Mega.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image2.jpg) |
+| 2 | TELA prototipo | tela_02_fontes.html — Fontes (pasta alvo): Pasta alvo em somente leitura e workspace no E:. Inventário por tipo (93 Excel, 33 CSV, 187 TXT,  | [D28-I02 - TELA prototipo - tela_02_fonte…](D28-I02%20-%20TELA%20prototipo%20-%20tela_02_fontes%20-%20Fontes%20pasta%20alvo%20-%20Pasta%20alvo%20em%20somente%20leitura%20e%20w.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image3.jpg) |
+| 3 | TELA prototipo | tela_03_investigar.html — Investigar (mesa de investigação): Roda a busca livre e a guiada ao mesmo tempo, com divisão fixa do esforço (livr | [D28-I03 - TELA prototipo - tela_03_inves…](D28-I03%20-%20TELA%20prototipo%20-%20tela_03_investigar%20-%20Investigar%20mesa%20de%20investiga%C3%A7%C3%A3o%20-%20Roda%20a%20busca%20li.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image4.jpg) |
+| 4 | TELA prototipo | tela_04_pistas.html — Pistas (investigação guiada): Lista as pistas do doug com estado. Exemplo aberto: padrão que o Claude afirmou e depois | [D28-I04 - TELA prototipo - tela_04_pista…](D28-I04%20-%20TELA%20prototipo%20-%20tela_04_pistas%20-%20Pistas%20investiga%C3%A7%C3%A3o%20guiada%20-%20Lista%20as%20pistas%20do%20doug.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image5.jpg) |
+| 5 | TELA prototipo | tela_05_fantasmas.html — Fantasmas (variáveis que fecham as contas): Usa o exemplo do doug A+B+X: mostra onde a conta não fecha, a hipótese  | [D28-I05 - TELA prototipo - tela_05_fanta…](D28-I05%20-%20TELA%20prototipo%20-%20tela_05_fantasmas%20-%20Fantasmas%20vari%C3%A1veis%20que%20fecham%20as%20contas%20-%20Usa%20o%20e.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image6.jpg) |
+| 6 | TELA prototipo | tela_06_biblioteca.html — Biblioteca de padrões: 22.316 padrões com fonte, cálculo, efeito, q (BH) e estado (suportado, hipótese, observado, | [D28-I06 - TELA prototipo - tela_06_bibli…](D28-I06%20-%20TELA%20prototipo%20-%20tela_06_biblioteca%20-%20Biblioteca%20de%20padr%C3%B5es%20-%2022.316%20padr%C3%B5es%20com%20fonte.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image7.jpg) |
+| 7 | TELA prototipo | tela_07_padrao_detalhe.html — Padrão P-0412 (resultado em detalhe): Tela de resultado: explicação simples (serve para o prêmio, não para ace | [D28-I07 - TELA prototipo - tela_07_padra…](D28-I07%20-%20TELA%20prototipo%20-%20tela_07_padrao_detalhe%20-%20Padr%C3%A3o%20P-0412%20resultado%20em%20detalhe%20-%20Tela%20de.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image8.jpg) |
+| 8 | TELA prototipo | tela_08_prova_do_acaso.html — Prova do acaso (sorteio justo?): Veredito grande 'NÃO DIFERE DO ACASO' com 14 baterias (frequência χ², blocos, | [D28-I08 - TELA prototipo - tela_08_prova…](D28-I08%20-%20TELA%20prototipo%20-%20tela_08_prova_do_acaso%20-%20Prova%20do%20acaso%20sorteio%20justo%20-%20Veredito%20grand.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image9.jpg) |
+| 9 | TELA prototipo | tela_09_teste_contra_ia.html — Teste contra IA (Fable 5.2): Protocolo em 5 passos para um caso valer: plantar padrão numa cópia no E: com ga | [D28-I09 - TELA prototipo - tela_09_teste…](D28-I09%20-%20TELA%20prototipo%20-%20tela_09_teste_contra_ia%20-%20Teste%20contra%20IA%20Fable%205.2%20-%20Protocolo%20em%205%20p.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image10.jpg) |
+| 10 | TELA prototipo | tela_10_relatorio.html — Relatório e anotações: Caderno por rodada em folha clara: veredito, o que resistiu com a conta, fantasma da rodada, | [D28-I10 - TELA prototipo - tela_10_relat…](D28-I10%20-%20TELA%20prototipo%20-%20tela_10_relatorio%20-%20Relat%C3%B3rio%20e%20anota%C3%A7%C3%B5es%20-%20Caderno%20por%20rodada%20em%20folh.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image11.jpg) |
+| 11 | TELA prototipo | tela_11_grafo.html — Grafo de aprendizado (formato do Nerael): Vizinhança de um padrão no grafo (padrão, grupo, hipótese, variável, pista, t | [D28-I11 - TELA prototipo - tela_11_grafo…](D28-I11%20-%20TELA%20prototipo%20-%20tela_11_grafo%20-%20Grafo%20de%20aprendizado%20formato%20do%20Nerael%20-%20Vizinhan%C3%A7a%20de.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image12.jpg) |
+| 12 | TELA prototipo | tela_12_configuracoes.html — Configurações: Onde gravar (workspace no E:, C: recusado, origem só leitura, ponto de retomada), leitura e memó | [D28-I12 - TELA prototipo - tela_12_confi…](D28-I12%20-%20TELA%20prototipo%20-%20tela_12_configuracoes%20-%20Configura%C3%A7%C3%B5es%20-%20Onde%20gravar%20workspace%20no%20E%20-%20C.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image13.jpg) |
+| 13 | TELA prototipo | tela_13_ajuda.html — Modo instrução (balões, como no CIS): Reproduz a mesa de investigação com véu escuro e 9 balões explicando abas, ferram | [D28-I13 - TELA prototipo - tela_13_ajuda…](D28-I13%20-%20TELA%20prototipo%20-%20tela_13_ajuda%20-%20Modo%20instru%C3%A7%C3%A3o%20bal%C3%B5es%20como%20no%20CIS%20-%20Reproduz%20a%20mesa%20de.jpg) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image14.jpg) |
+| 14 | TELA | Foto real (15/11/2026): janela atual do MCR-META V3 (python -m mcrmeta.gui). Simples: escolher pastas, limites e três botões. | [D28-I14 - TELA - Foto real 15-11-2026 - …](D28-I14%20-%20TELA%20-%20Foto%20real%2015-11-2026%20-%20janela%20atual%20do%20MCR-META%20V3%20python%20-m%20mcrmeta.g.png) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image15.png) |
+| 15 | DIAGRAMA | Estrutura lógica medida no código (ingest.py, discover.py, signals.py, meta.py, report.py) e no teste de hoje. | [D28-I15 - DIAGRAMA - Estrutura lógica me…](D28-I15%20-%20DIAGRAMA%20-%20Estrutura%20l%C3%B3gica%20medida%20no%20c%C3%B3digo%20ingest.py%20discover.py%20signals.py%20met.png) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image16.png) |
+| 16 | DIAGRAMA | Gráfico feito com os dados e os achados reais da execução RUN_20261115T180335Z (4 segundos de análise, CPU). | [D28-I16 - DIAGRAMA - Gráfico feito com o…](D28-I16%20-%20DIAGRAMA%20-%20Gr%C3%A1fico%20feito%20com%20os%20dados%20e%20os%20achados%20reais%20da%20execu%C3%A7%C3%A3o%20RUN_20261115.png) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image17.png) |
+| 17 | MOCKUP | Mockup proposto pelo Claude: "MCR · Laboratório de Padrões". Os números são os do teste de hoje. | [D28-I17 - MOCKUP - Mockup proposto pelo …](D28-I17%20-%20MOCKUP%20-%20Mockup%20proposto%20pelo%20Claude%20-%20MCR%20-%20Laborat%C3%B3rio%20de%20Padr%C3%B5es.%20Os%20n%C3%BAmeros.png) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image18.png) |
+| 18 | DIAGRAMA | Estrutura planejada: um programa só, com Modo A (livre) e Modo B (guiado) ao mesmo tempo. | [D28-I18 - DIAGRAMA - Estrutura planejada…](D28-I18%20-%20DIAGRAMA%20-%20Estrutura%20planejada%20-%20um%20programa%20s%C3%B3%20com%20Modo%20A%20livre%20e%20Modo%20B%20guiado.png) | 15 – padro de dados massivos (FOCO PRINCIPAL) (image19.png) |

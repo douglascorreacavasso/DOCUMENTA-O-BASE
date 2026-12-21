@@ -1,0 +1,42 @@
+# 17 - CCS - Cria Chat Studio
+
+**Programa:** CCS — Cria Chat Studio · **Nº no inventário:** 12  
+**Documento vinculado:** [17 - CCS---CRIA-CHAT-STUDIO-V12.3.docx](../../17%20-%20CCS---CRIA-CHAT-STUDIO-V12.3.docx)  
+**Fonte das imagens:** Documentação dos projetos 2026.docx (documento mestre) — imagens originais, sem reedição. Conferência de 21/12/2026.
+
+## Ícone
+
+![](D17-I00%20-%20ICONE%20oficial%20-%20CCS%20-%20Cria%20Chat%20Studio.png)  
+`D17-I00 - ICONE oficial - CCS - Cria Chat Studio.png` — documento 2026 — recorte do logo image341.png
+
+Pacote Windows: `D17-I00 - ICONE - CCS - Cria Chat Studio.ico` (16 a 256 px).
+
+## Tela principal
+
+![](D17-I01%20-%20TELA%20prototipo%20-%20tela_01_inicio%20-%20In%C3%ADcio%20-%20Painel%20dos%206%20clientes%20de%20exemplo%20com%20fase%20ca.jpg)
+
+`D17-I01 - TELA prototipo - tela_01_inicio - Início - Painel dos 6 clientes de exemplo com fase ca.jpg`
+
+## Todas as imagens (ordem do documento)
+
+| Nº | Tipo | Legenda no documento | Arquivo | Seção de origem |
+|---:|---|---|---|---|
+| 1 | TELA prototipo | tela_01_inicio.html — Início: Painel dos 6 clientes de exemplo, com fase, canais, versão instalada e próximo passo. Tem os avisos (bot parad | [D17-I01 - TELA prototipo - tela_01_inici…](D17-I01%20-%20TELA%20prototipo%20-%20tela_01_inicio%20-%20In%C3%ADcio%20-%20Painel%20dos%206%20clientes%20de%20exemplo%20com%20fase%20ca.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image326.jpg) |
+| 2 | TELA prototipo | tela_02_formulario.html — Formulário do cliente: Formulário em 7 passos com exemplos já preenchidos pelo modelo, que o cliente só confirma o | [D17-I02 - TELA prototipo - tela_02_formu…](D17-I02%20-%20TELA%20prototipo%20-%20tela_02_formulario%20-%20Formul%C3%A1rio%20do%20cliente%20-%20Formul%C3%A1rio%20em%207%20passos%20co.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image327.jpg) |
+| 3 | TELA prototipo | tela_03_conferir_dados.html — Conferir dados colados: Mostra o cardápio colado do WhatsApp ou PDF ao lado da tabela que o leitor montou (ite | [D17-I03 - TELA prototipo - tela_03_confe…](D17-I03%20-%20TELA%20prototipo%20-%20tela_03_conferir_dados%20-%20Conferir%20dados%20colados%20-%20Mostra%20o%20card%C3%A1pio%20co.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image328.jpg) |
+| 4 | TELA prototipo | tela_04_fluxo.html — Fluxo: Editor visual com 18 nós. As cores separam o que veio do formulário (verde), o que foi editado à mão (lilás, nun | [D17-I04 - TELA prototipo - tela_04_fluxo…](D17-I04%20-%20TELA%20prototipo%20-%20tela_04_fluxo%20-%20Fluxo%20-%20Editor%20visual%20com%2018%20n%C3%B3s.%20As%20cores%20separam%20o%20q.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image329.jpg) |
+| 5 | TELA prototipo | tela_05_simular.html — Simular conversa: Celular simulado num visualizador leve próprio (31 MB, sem Typebot nem Docker). O cliente simulado  | [D17-I05 - TELA prototipo - tela_05_simul…](D17-I05%20-%20TELA%20prototipo%20-%20tela_05_simular%20-%20Simular%20conversa%20-%20Celular%20simulado%20num%20visualizador.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image330.jpg) |
+| 6 | TELA prototipo | tela_06_treino.html — Treino e cenários: Separa os cenários deste cliente (pasta própria) da biblioteca geral do ramo. Promover um cenário m | [D17-I06 - TELA prototipo - tela_06_trein…](D17-I06%20-%20TELA%20prototipo%20-%20tela_06_treino%20-%20Treino%20e%20cen%C3%A1rios%20-%20Separa%20os%20cen%C3%A1rios%20deste%20cliente.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image331.jpg) |
+| 7 | TELA prototipo | tela_07_provas.html — Provas: Bateria de 50 conversas de prova escritas à parte, que nunca entram no treino, comparando a rodada 6 com a 7.  | [D17-I07 - TELA prototipo - tela_07_prova…](D17-I07%20-%20TELA%20prototipo%20-%20tela_07_provas%20-%20Provas%20-%20Bateria%20de%2050%20conversas%20de%20prova%20escritas%20%C3%A0.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image332.jpg) |
+| 8 | TELA prototipo | tela_08_exportar.html — Exportar: 12 formatos: widget próprio para site com versão fixa, plugin WordPress, WhatsApp Cloud API (servidor com  | [D17-I08 - TELA prototipo - tela_08_expor…](D17-I08%20-%20TELA%20prototipo%20-%20tela_08_exportar%20-%20Exportar%20-%2012%20formatos%20-%20widget%20pr%C3%B3prio%20para%20site%20c.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image333.jpg) |
+| 9 | TELA prototipo | tela_09_pacote_pronto.html — Pacote pronto (resultado): Lista os arquivos gerados, com tamanho e conferência de cada um (sem 'latest', nenhu | [D17-I09 - TELA prototipo - tela_09_pacot…](D17-I09%20-%20TELA%20prototipo%20-%20tela_09_pacote_pronto%20-%20Pacote%20pronto%20resultado%20-%20Lista%20os%20arquivos%20ge.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image334.jpg) |
+| 10 | TELA prototipo | tela_10_orcamento.html — Orçamento: Planilha com base ajustável e três partes separadas (desenvolvimento R$ 2.950, mensalidade R$ 238, tarif | [D17-I10 - TELA prototipo - tela_10_orcam…](D17-I10%20-%20TELA%20prototipo%20-%20tela_10_orcamento%20-%20Or%C3%A7amento%20-%20Planilha%20com%20base%20ajust%C3%A1vel%20e%20tr%C3%AAs%20par.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image335.jpg) |
+| 11 | TELA prototipo | tela_11_instalados.html — Bots instalados: Mostra cada bot instalado com versão congelada, hospedagem, sinal de vida a cada 3 min, versão da | [D17-I11 - TELA prototipo - tela_11_insta…](D17-I11%20-%20TELA%20prototipo%20-%20tela_11_instalados%20-%20Bots%20instalados%20-%20Mostra%20cada%20bot%20instalado%20com%20v.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image336.jpg) |
+| 12 | TELA prototipo | tela_12_manual.html — Manual do cliente: Manual de 14 páginas gerado do fluxo e dos destinos, com sumário, prints, o passo a passo da Meta ( | [D17-I12 - TELA prototipo - tela_12_manua…](D17-I12%20-%20TELA%20prototipo%20-%20tela_12_manual%20-%20Manual%20do%20cliente%20-%20Manual%20de%2014%20p%C3%A1ginas%20gerado%20do%20fl.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image337.jpg) |
+| 13 | TELA prototipo | tela_13_grafo.html — Grafo de aprendizado: Mapa do arquivo E:\NERAEL_GEP\cria_chatbot.gep.sqlite no contrato GEP V1, com procedimentos, pala | [D17-I13 - TELA prototipo - tela_13_grafo…](D17-I13%20-%20TELA%20prototipo%20-%20tela_13_grafo%20-%20Grafo%20de%20aprendizado%20-%20Mapa%20do%20arquivo%20E%20-NERAEL_GEPcr.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image338.jpg) |
+| 14 | TELA prototipo | tela_14_configuracoes.html — Configurações: Base de preços editável com faixa de alerta por modelo, sem a faixa 'com IA', e os 12 casos conf | [D17-I14 - TELA prototipo - tela_14_confi…](D17-I14%20-%20TELA%20prototipo%20-%20tela_14_configuracoes%20-%20Configura%C3%A7%C3%B5es%20-%20Base%20de%20pre%C3%A7os%20edit%C3%A1vel%20com%20fa.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image339.jpg) |
+| 15 | TELA prototipo | tela_15_ajuda.html — Ajuda e modo instrução: Balões amarelos (modo instrução ligado com F1, como no CIS) sobre as ferramentas, abas, cliente | [D17-I15 - TELA prototipo - tela_15_ajuda…](D17-I15%20-%20TELA%20prototipo%20-%20tela_15_ajuda%20-%20Ajuda%20e%20modo%20instru%C3%A7%C3%A3o%20-%20Bal%C3%B5es%20amarelos%20modo%20instru%C3%A7%C3%A3.jpg) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image340.jpg) |
+| 16 | LOGO | Logo proposto: Cria Chatbot. | [D17-I16 - LOGO - Logo proposto - Cria Ch…](D17-I16%20-%20LOGO%20-%20Logo%20proposto%20-%20Cria%20Chatbot.png) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image341.png) |
+| 17 | MOCKUP | Mockup proposto pelo Claude (tela, ícones e cores próprios). Formulário do cliente, fluxo, simulação no celular, orçamento e instalação; ass | [D17-I17 - MOCKUP - Mockup proposto pelo …](D17-I17%20-%20MOCKUP%20-%20Mockup%20proposto%20pelo%20Claude%20tela%20%C3%ADcones%20e%20cores%20pr%C3%B3prios.%20Formul%C3%A1rio%20d.png) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image342.png) |
+| 18 | DIAGRAMA | Arquitetura completa proposta (um programa só, com o grafo de aprendizado por baixo). | [D17-I18 - DIAGRAMA - Arquitetura complet…](D17-I18%20-%20DIAGRAMA%20-%20Arquitetura%20completa%20proposta%20um%20programa%20s%C3%B3%20com%20o%20grafo%20de%20aprendizad.png) | 26 – CRIA CHAT BOOT ESPECIALIADO (novo) (image343.png) |
+| 19 | TELA | Tela 1 de CCS - Cria Chat Studio: TELAS_V2\png\tela_01_inicio.png | [D17-I19 - TELA - Tela 1 de CCS - Cria Ch…](D17-I19%20-%20TELA%20-%20Tela%201%20de%20CCS%20-%20Cria%20Chat%20Studio%20-%20TELAS_V2pngtela_01_inicio.png) | Mapa Git e consolidação no E: (image772.png) |

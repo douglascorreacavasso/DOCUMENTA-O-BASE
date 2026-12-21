@@ -1,4 +1,10 @@
 # 54 — Arquiteto Infinity · documentação técnica individual
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/54%20-%20Arquiteto%20Infinity/D54-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20Arquiteto%20Infinity.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [54 - Arquiteto Infinity](imagens-dos-programas/54%20-%20Arquiteto%20Infinity/LEIA-ME.md) · 0 imagens.
+
 **Idealização:** Douglas Corrêa Cavasso | **Revisão:** 14/12/2026 | **Versão observada:** 0.15.0 MVP
 [Repositório oficial](https://github.com/douglascorreacavasso/-Arquiteto-Infinity) · [Documento mestre do projeto](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/blob/main/docs/documento-mestre.md)
 
