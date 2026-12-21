@@ -1,4 +1,12 @@
 # CINÉTICA Studio — Motor Universal de Movimento e Física
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/INV63%20-%20CIN%C3%89TICA/INV63-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20CIN%C3%89TICA.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV63 - CINÉTICA](imagens-dos-programas/INV63%20-%20CIN%C3%89TICA/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (esfera metálica com órbitas luminosas) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
 **Autor e idealizador:** Douglas Corrêa Cavasso  
 **Data:** 17/12/2026 | **Prioridade:** Altíssima | **Versão experimental local:** 0.5.0  
 **Repositório próprio previsto:** `douglascorreacavasso/CINETICA-Motor-Universal-de-Fisica`. Busca sem resultado e consulta direta 404. A conexão atual não oferece criação de repositórios; esta ficha não equivale à publicação do código.

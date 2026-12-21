@@ -1,5 +1,11 @@
 # 58 — TRAZ DE VOLTA (TOM / TRAZ O MORTO)
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/58%20-%20TRAZ%20O%20MORTO/D58-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20TRAZ%20O%20MORTO.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [58 - TRAZ O MORTO](imagens-dos-programas/58%20-%20TRAZ%20O%20MORTO/LEIA-ME.md) · 0 imagens.
+
+
 **Autor e idealizador: Douglas Corrêa Cavasso.**
 
 Registro documental de 17/12/2026. Nome de apresentação provisório adotado conforme última orientação. Repositório existente preservado: https://github.com/douglascorreacavasso/TRAZ-O-MORTO-Recupera-o-Inteligente-de-Dados

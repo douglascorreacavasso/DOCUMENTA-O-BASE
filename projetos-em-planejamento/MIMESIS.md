@@ -1,4 +1,12 @@
 # MIMESIS Studio — Motor de Reconstrução Visual e Geométrica
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../imagens-dos-programas/INV83%20-%20MIMESIS/INV83-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20MIMESIS.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV83 - MIMESIS](../imagens-dos-programas/INV83%20-%20MIMESIS/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (esfera dividida entre aparência e malha com órbita de observação) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
 **Idealização e direção:** Douglas Corrêa Cavasso. **Revisão:** 17/12/2026. **Estado:** 0.6.0-alpha local, candidato não publicado em repositório próprio, sem homologação final. Nome reservado: `MIMESIS-Reconstrucao-Visual`. Busca e consulta direta não localizaram o repositório (404); o conector não dispõe de criação de repositórios. Não se conclui que o bloqueio da conta continue vigente.
 
 ## Objetivo e diferenciação

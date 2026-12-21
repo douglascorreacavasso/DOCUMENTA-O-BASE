@@ -1,4 +1,12 @@
 # ROBOFICINA — Oficina digital de robótica e eletrônica
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/35%20-%20ROBOFICINA/D35-I00%20-%20ICONE%20oficial%20-%20ROBOFICINA.png" width="56" align="left"> Ícone oficial: ícone já existente no repositório do programa.  
+> Tela principal: [D35-I01 - TELA - Print - item 1 EMO Go Home - fotos do original à esqu](imagens-dos-programas/35%20-%20ROBOFICINA/D35-I01%20-%20TELA%20-%20Print%20-%20item%201%20EMO%20Go%20Home%20-%20fotos%20do%20original%20%C3%A0%20esquerda%20o%203D%20gir%C3%A1vel.png)  
+> Pasta de imagens: [35 - ROBOFICINA](imagens-dos-programas/35%20-%20ROBOFICINA/LEIA-ME.md) · 12 imagens.
+>
+> Nota: As 9 telas do Jogo das Esferas que estavam na seção da ROBOFICINA no documento 2026 foram movidas para a pasta 14.
+
 **Ficha técnica 35 | Plano de finalização V1 | 17/12/2026**  
 Idealização e desenvolvimento: Douglas Corrêa Cavasso.  
 Repositório oficial: https://github.com/douglascorreacavasso/ROBOFICINA  

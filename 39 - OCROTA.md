@@ -1,4 +1,10 @@
 # 39 — OCROTA — Visão óptica, geometria 3D e OCR espacial
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/39%20-%20OCROTA/D39-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20OCROTA.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [39 - OCROTA](imagens-dos-programas/39%20-%20OCROTA/LEIA-ME.md) · 0 imagens.
+
 **Idealização e desenvolvimento:** Douglas Corrêa Cavasso · **Revisão técnica:** 15/12/2026 · **Estado:** evoluções 1–32; instalador Windows 0.1.1 candidato anterior; desenvolvimento PTSA de contornos e integração opcional.
 [Repositório oficial](https://github.com/douglascorreacavasso/OCROTA) · [Word histórico](39%20-%20OCROTA.docx) · [Revisão anterior](atualizacoes/2026-12-14/39%20-%20OCROTA.md).
 Documento técnico individual corrente em Markdown. O Word anterior continua intacto; seus bytes e layout não foram atualizados.

@@ -1,5 +1,11 @@
 # MNEMOS — Motor de Aprendizado Contínuo
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../imagens-dos-programas/INV30%20-%20MNEMOS/INV30-I00%20-%20ICONE%20oficial%20-%20MNEMOS.png" width="56" align="left"> Ícone oficial: ícone já existente no repositório do programa.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV30 - MNEMOS](../imagens-dos-programas/INV30%20-%20MNEMOS/LEIA-ME.md) · 0 imagens.
+
+
 Autor do projeto: Douglas Corrêa Cavasso. Atualização: 17/12/2026.
 
 Repositório oficial: https://github.com/douglascorreacavasso/MNEMOS-Motor-de-Aprendizado-Cont-nuo

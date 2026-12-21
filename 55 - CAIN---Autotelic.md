@@ -1,4 +1,10 @@
 # 55 — CAIN Autotelic · documentação técnica individual
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/55%20-%20CAIN%20Autotelic/D55-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20CAIN%20Autotelic.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [55 - CAIN Autotelic](imagens-dos-programas/55%20-%20CAIN%20Autotelic/LEIA-ME.md) · 0 imagens.
+
 **Idealização:** Douglas Corrêa Cavasso | **Revisão:** 14/12/2026 | **Versão observada:** 0.1.0
 [Repositório oficial](https://github.com/douglascorreacavasso/CAIN---Autotelic) · [CAIN Lab — projeto irmão](https://github.com/douglascorreacavasso/CAIN_Lab)
 

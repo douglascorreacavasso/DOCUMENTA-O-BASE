@@ -1,4 +1,12 @@
 # ONÍRIA — Motor de Imaginação Preditiva
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/INV68%20-%20ON%C3%8DRIA/INV68-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20ON%C3%8DRIA.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV68 - ONÍRIA](imagens-dos-programas/INV68%20-%20ON%C3%8DRIA/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (esfera do presente, anel incompleto e ramificações dos futuros) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
 **Autor e idealizador: Douglas Corrêa Cavasso.**  
 **Identificação conceitual: 1.2. Prioridade: altíssima. Revisão: 17/12/2026.**  
 Repositório próprio pretendido: `ONIRIA-Motor-de-Imaginacao-Preditiva`. Autorização para publicação recebida. A consulta autenticada retornou 404 para esse nome e para ONIRIA; a conexão atual não oferece operação de criação de repositório. Código V0.5 preservado localmente em pacote candidato; não há publicação do código, release ou EXE homologado. Esta ficha é o registro documental no DOCUMENTA-O-BASE, não uma declaração de que o repositório próprio exista.

@@ -1,5 +1,11 @@
 # HEFESTO — Motor de Engenharia Generativa
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/INV77%20-%20HEFESTO/INV77-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20HEFESTO.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV77 - HEFESTO](imagens-dos-programas/INV77%20-%20HEFESTO/LEIA-ME.md) · 0 imagens.
+
+
 **Idealizador: Douglas Corrêa Cavasso. Registro técnico: 17/12/2026. Versão candidata local: 0.6 alpha. Prioridade: altíssima.**
 
 ## Estado da publicação

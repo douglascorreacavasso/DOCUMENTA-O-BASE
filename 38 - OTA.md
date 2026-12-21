@@ -1,4 +1,10 @@
 # 38 — OTA — Observação e percepção visual digital
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/38%20-%20OTA/D38-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20OTA.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Tela principal: [D38-I01 - TELA - Foto real 15-11 - janela do OTA aberta numa cópia no ](imagens-dos-programas/38%20-%20OTA/D38-I01%20-%20TELA%20-%20Foto%20real%2015-11%20-%20janela%20do%20OTA%20aberta%20numa%20c%C3%B3pia%20no%20modo%20de%20teste%20com.png)  
+> Pasta de imagens: [38 - OTA](imagens-dos-programas/38%20-%20OTA/LEIA-ME.md) · 2 imagens.
+
 **Idealização e desenvolvimento:** Douglas Corrêa Cavasso · **Revisão técnica:** 15/12/2026 · **Estado:** núcleo digital histórico; módulos espaciais V14; candidato PTSA de revisão digital e OCR.
 [Repositório](https://github.com/douglascorreacavasso/OTA) · [Word histórico](38%20-%20OTA.docx) · [Revisão V14 anterior](atualizacoes/2026-12-14/38%20-%20OTA.md).
 Este é o documento técnico individual corrente em Markdown. O Word anterior é preservado integralmente; não houve revisão visual nem alteração dos seus bytes.

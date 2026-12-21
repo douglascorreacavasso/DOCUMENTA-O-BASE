@@ -1,4 +1,10 @@
 # ÁGORA — Simulador de Mercados Artificiais
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../imagens-dos-programas/INV82%20-%20%C3%81GORA/INV82-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20%C3%81GORA.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV82 - ÁGORA](../imagens-dos-programas/INV82%20-%20%C3%81GORA/LEIA-ME.md) · 0 imagens.
+
 **Autor e idealização:** Douglas Corrêa Cavasso. **Prioridade:** altíssima. **Data:** 17/12/2026. **Versão local:** 0.4.0-alpha. **Nome de repositório pretendido:** AGORA-Simulador-de-Mercados.
 
 ## Estado e escopo

@@ -1,5 +1,13 @@
 # DÉDALO — Motor de Engenharia Robótica Evolutiva
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/INV66%20-%20MERE%20-%20D%C3%89DALO/INV66-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20MERE%20-%20D%C3%89DALO.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV66 - MERE - DÉDALO](imagens-dos-programas/INV66%20-%20MERE%20-%20D%C3%89DALO/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (D geométrico com hexágono e articulações) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
+
 **Idealizador:** Douglas Corrêa Cavasso. **Registro:** 17/12/2026. **Versão local:** 0.6.0 experimental (ver Rodada 1/5 ao final). **Prioridade:** altíssima.
 **Modalidade:** aplicativo desktop local, inicialmente Windows x64 como alvo; testes atuais em Linux/Xvfb. Python 3.10+ com Tcl/Tk. Entrada operacional atual: `python -m dedalo` ou `ABRIR_DEDALO.bat`. Não há instalador ou release homologado. MERE é o nome anterior, substituído por DÉDALO, sem projeto duplicado.
 **Repositório próprio previsto:** `douglascorreacavasso/DEDALO-Engenharia-Robotica-Evolutiva`. Consulta exata retornou 404 e busca por nome não encontrou repositório acessível. O conector atual não oferece criação de repositório; código local não publicado. Não confundir este registro documental com publicação do programa.

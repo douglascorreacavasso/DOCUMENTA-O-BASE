@@ -1,5 +1,13 @@
 # ATLAS — Motor Universal de Otimização
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/INV76%20-%20ATLAS/INV76-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20ATLAS.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV76 - ATLAS](imagens-dos-programas/INV76%20-%20ATLAS/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (esfera armilar com A dourado e órbitas ciano) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
+
 **Autor:** Douglas Corrêa Cavasso  
 **Prioridade:** Altíssima | **Data:** 17/12/2026 | **Base local:** 0.3.0  
 **Repositório próprio previsto:** douglascorreacavasso/ATLAS-Otimizacao-Universal (ainda não localizado; consulta direta retornou 404). Esta ficha não indica publicação do aplicativo.

@@ -1,4 +1,10 @@
 # ORFEU — Registro de continuidade (Rodada 15A)
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/37%20-%20ORFEU/D37-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20ORFEU.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [37 - ORFEU](imagens-dos-programas/37%20-%20ORFEU/LEIA-ME.md) · 0 imagens.
+
 Data: 18/12/2026. Autor do projeto: Douglas Corrêa Cavasso.
 
 - Rodadas 13B/14: capturas SMR V2 aprovadas [CI](https://github.com/douglascorreacavasso/ORFEU/actions/runs/50123769671); instalação limpa Windows/Linux/macOS e ZIP aprovados [CI](https://github.com/douglascorreacavasso/ORFEU/actions/runs/50123769650).

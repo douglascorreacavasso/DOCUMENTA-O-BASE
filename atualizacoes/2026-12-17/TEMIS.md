@@ -1,5 +1,13 @@
 # TÊMIS — Motor Universal de Avaliação de Riscos
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../../imagens-dos-programas/INV84%20-%20T%C3%8AMIS/INV84-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20T%C3%8AMIS.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV84 - TÊMIS](../../imagens-dos-programas/INV84%20-%20T%C3%8AMIS/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (balança dourada em anel tecnológico) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
+
 **Atualização:** [Evolução 0.5.0 — cinco motores de domínio, SKEPTIC e evidências](TEMIS-0.5.0.md). O texto abaixo preserva o estado histórico 0.4.0.
 **Autor e direção:** Douglas Corrêa Cavasso | **Revisão técnica:** 17/12/2026 | **Versão local:** 0.4.0 (protótipo).
 **Repositório independente previsto:** TEMIS-Avaliacao-de-Riscos. Consulta direta retornou 404; pesquisa por nome não encontrou resultado. A conexão GitHub atual permite editar repositórios existentes, mas não oferece criação de repositório. Este registro não é publicação do programa nem homologação.

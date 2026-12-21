@@ -1,4 +1,12 @@
 # ÂNIMA Studio — Motor de Comportamento e Animação
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/INV80%20-%20%C3%82NIMA/INV80-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20%C3%82NIMA.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV80 - ÂNIMA](imagens-dos-programas/INV80%20-%20%C3%82NIMA/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (figura articulada, núcleo de energia e órbitas violeta/ciano) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
 **Idealização e direção:** Douglas Corrêa Cavasso  
 **Revisão:** 17/12/2026 — 0.4.0 experimental local. **Prioridade:** altíssima.  
 **Repositório de produto pretendido:** ANIMA-Comportamento-e-Animacao. Consultado na conta do autor: não localizado (404). Criação não disponível no conector desta sessão; não há publicação do produto confirmada. Esta ficha pública registra o desenvolvimento, não um release.

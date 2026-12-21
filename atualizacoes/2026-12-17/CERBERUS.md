@@ -1,5 +1,13 @@
 # CERBERUS Studio — Motor Universal de Validação
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../../imagens-dos-programas/INV85%20-%20CERBERUS/INV85-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20CERBERUS.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV85 - CERBERUS](../../imagens-dos-programas/INV85%20-%20CERBERUS/LEIA-ME.md) · 0 imagens.
+>
+> Nota: Ícone provisório: a ficha do motor diz que existe ícone original (escudo com três cabeças geométricas (vermelho, dourado, ciano)) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
+
 **Autor e direção:** Douglas Corrêa Cavasso | **Data:** 17/12/2026 | **Prioridade:** altíssima | **Modalidade:** desktop local, Windows x64 alvo; desenvolvimento Linux. **Versão de referência:** 0.3.0, pacote local candidato, não homologado.
 **Repositório pretendido:** `CERBERUS-Validacao-Universal`. Consulta à conta e ao nome exato em 17/12 não encontrou repositório acessível (404). A conexão atual não oferece operação de criação de repositório. Não afirmar publicação do código ou instalador até verificação.
 

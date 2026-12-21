@@ -1,4 +1,10 @@
 # HEUREKA — Motor de Descoberta Científica
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/INV65%20-%20HEUREKA/INV65-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20HEUREKA.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV65 - HEUREKA](imagens-dos-programas/INV65%20-%20HEUREKA/LEIA-ME.md) · 0 imagens.
+
 Autor: Douglas Corrêa Cavasso. Revisão 17/12/2026. Fundação alpha, não homologada.
 ## Missão
 Transformar observações em hipóteses concorrentes, protocolos, experimentos, refutações e evidências reproduzíveis. Ajuste de equação não comprova causalidade, novidade ou validade universal.

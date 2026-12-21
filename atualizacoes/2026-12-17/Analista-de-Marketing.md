@@ -1,4 +1,10 @@
 # Analista de Marketing — arquitetura ampliada e plano de engenharia
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../../imagens-dos-programas/INV02%20-%20Analista%20de%20Marketing/INV02-I00%20-%20ICONE%20oficial%20-%20Analista%20de%20Marketing.png" width="56" align="left"> Ícone oficial: ícone já existente no repositório do programa.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV02 - Analista de Marketing](../../imagens-dos-programas/INV02%20-%20Analista%20de%20Marketing/LEIA-ME.md) · 0 imagens.
+
 Revisão: 17/12/2026. Autor e direção: Douglas Corrêa Cavasso.
 **Modalidade:** desktop local, Windows prioritário; Python/Tkinter existente; sem IA generativa obrigatória. Versão candidata de continuidade da linha V0.5.0 observada no código; nenhuma nova release homologada. A raiz index.html é vitrine, não aplicativo web. Repositório: https://github.com/douglascorreacavasso/Analista-de-Marketing.
 

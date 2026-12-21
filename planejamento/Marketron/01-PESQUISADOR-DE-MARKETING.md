@@ -1,5 +1,11 @@
 # Pesquisador de Marketing — especificação funcional e técnica V1
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../../imagens-dos-programas/INV44%20-%20Pesquisador%20de%20Marketing/INV44-I00%20-%20ICONE%20oficial%20-%20Pesquisador%20de%20Marketing.png" width="56" align="left"> Ícone oficial: ícone já existente no repositório do programa.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV44 - Pesquisador de Marketing](../../imagens-dos-programas/INV44%20-%20Pesquisador%20de%20Marketing/LEIA-ME.md) · 0 imagens.
+
+
 **Estado:** desenho para desenvolvimento, 16/12/2026. Nome funcional provisório, sem inventar marca. Especialista independente do Marketron, inspirado no Pesquisador geral, com domínio próprio: técnicas, padrões e estratégias de marketing. Fonte histórica: documento 49, seção 45, desenho de 08/12/2026; catálogo R10, Ecossistema B; esclarecimento do autor de 16/12/2026.
 
 ## 1. Missão e limites

@@ -1,5 +1,13 @@
 # DOCUMENTAÇÃO BASE — Portfólio Douglas Corrêa Cavasso
 
+**21/12/2026 — [Inventário v3 com imagens e ícones reais](Inventario_Programas_GitHub_v3_imagens_reais.docx) · [Imagens de todos os programas (índice)](imagens-dos-programas/INDICE-IMAGENS.md) · [Ícones (PNG/ICO + prancha)](icones-dos-programas/PRANCHA-DE-ICONES.png) · [61 — MOTRIZ · Fábrica de Motores](61%20-%20MOTRIZ-Fabrica-de-Motores.md)** — fonte das telas: documento mestre "Documentação dos projetos 2026"; documentos numerados revisados com ícone, tela principal e anexo das telas que faltavam.
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="imagens-dos-programas/INV72%20-%20DOCUMENTA%C3%87%C3%83O%20BASE/INV72-I00%20-%20ICONE%20oficial%20%28novo%2C%2021-12-2026%29%20-%20DOCUMENTA%C3%87%C3%83O%20BASE.png" width="56" align="left"> Ícone oficial: criado 21/12/2026 — não havia ícone no documento nem no repositório.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV72 - DOCUMENTAÇÃO BASE](imagens-dos-programas/INV72%20-%20DOCUMENTA%C3%87%C3%83O%20BASE/LEIA-ME.md) · 0 imagens.
+
+
 **17/12/2026 — [37 · ORFEU: nova Mesa SMR / ASMR](atualizacoes/2026-12-17/37%20-%20ORFEU%20-%20Mesa%20SMR%20ASMR.md)** — especificação, V1 publicada e roadmap; homologação pendente.
 
 ## Atualização documental — 15/12/2026 (posterior ao catálogo R10)

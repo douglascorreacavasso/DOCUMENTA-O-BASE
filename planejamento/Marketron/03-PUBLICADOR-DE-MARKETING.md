@@ -1,5 +1,11 @@
 # Publicador de Marketing — especificação V1
 
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../../imagens-dos-programas/INV47%20-%20Publicador%20de%20Marketing/INV47-I00%20-%20ICONE%20oficial%20-%20Publicador%20de%20Marketing.png" width="56" align="left"> Ícone oficial: ícone já existente no repositório do programa.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV47 - Publicador de Marketing](../../imagens-dos-programas/INV47%20-%20Publicador%20de%20Marketing/LEIA-ME.md) · 0 imagens.
+
+
 **Estado:** desenho para desenvolvimento, 16/12/2026. Nome funcional provisório. Especialista independente de preparação, controle e verificação de distribuição. Reutiliza o CMP como transporte; não replica seu gerenciador de contas/APIs. A responsabilidade de cadastro de estoque e produto permanece no VA.
 
 ## 1. Missão

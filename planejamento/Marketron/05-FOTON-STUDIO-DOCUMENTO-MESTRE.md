@@ -1,4 +1,10 @@
 # FOTON Studio — documento mestre V0.6 (17/12/2026)
+
+> **Revisão de 21/12/2026 — identidade visual e telas reais**  
+> <img src="../../imagens-dos-programas/INV20%20-%20FOTON%20Studio/INV20-I00%20-%20ICONE%20oficial%20-%20FOTON%20Studio.png" width="56" align="left"> Ícone oficial: ícone já existente no repositório do programa.  
+> Não existe tela deste programa no documento mestre 2026 — capturar no PC.  
+> Pasta de imagens: [INV20 - FOTON Studio](../../imagens-dos-programas/INV20%20-%20FOTON%20Studio/LEIA-ME.md) · 0 imagens.
+
 Autor: Douglas Corrêa Cavasso. Aplicativo desktop Windows de edição fotográfica, engenharia óptica, mimetismo e aprendizado de efeitos. Repositório oficial: https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico.
 ## Escopo e estado
 Base publicada: Python 3.10+, Tkinter e Pillow; quatro ajustes, calibração de pares alinhados, grafo SQLite de experiências, validação separada, camadas raster com máscara e composição normal, exportação PNG. V0.6 acrescenta persistência de camadas em projeto próprio. Não é fork do GIMP e não incorpora os motores candidatos. O protótipo HTML V0.2 é uma linha experimental separada; não presumir equivalência nem compatibilidade de formatos. Núcleo clássico offline sem IA generativa obrigatória; modelos opcionais somente após aprovação de licença e recursos.
