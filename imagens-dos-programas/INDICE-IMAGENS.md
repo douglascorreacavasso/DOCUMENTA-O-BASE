@@ -117,3 +117,16 @@ Total: 830 imagens em 86 pastas · 93 ícones.
 - **INV83 - MIMESIS** — Ícone provisório: a ficha do motor diz que existe ícone original (esfera dividida entre aparência e malha com órbita de observação) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
 - **INV84 - TÊMIS** — Ícone provisório: a ficha do motor diz que existe ícone original (balança dourada em anel tecnológico) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
 - **INV85 - CERBERUS** — Ícone provisório: a ficha do motor diz que existe ícone original (escudo com três cabeças geométricas (vermelho, dourado, ciano)) no pacote local, fora do repositório. O ícone desta pasta segue a paleta oficial do motor e deve ser trocado pelo original quando o pacote for copiado para cá.
+
+## Ícones Android (APK) — 21/12/2026
+
+Programas com versão de celular têm, além do ícone de computador, a pasta `<prefixo>-APK - icone Android/` com `res/` pronta para o Android (ícone adaptativo com fundo, frente e monocromático; mipmaps mdpi a xxxhdpi; ícone redondo) e o ícone de 512 px da Play Store. Prancha: [../icones-dos-programas/APK/PRANCHA-ICONES-APK.png](../icones-dos-programas/APK/PRANCHA-ICONES-APK.png).
+
+- [01 - Amor Explosivo](01%20-%20Amor%20Explosivo/D01-APK%20-%20icone%20Android/LEIA-ME.md)
+- [18 - Artezão](18%20-%20Artez%C3%A3o/D18-APK%20-%20icone%20Android/LEIA-ME.md)
+- [20 - ASTRAL](20%20-%20ASTRAL/D20-APK%20-%20icone%20Android/LEIA-ME.md)
+- [INV14 - Clique Divertido](INV14%20-%20Clique%20Divertido/INV14-APK%20-%20icone%20Android/LEIA-ME.md)
+- [14 - NERAEL - Jogo das Esferas](14%20-%20NERAEL%20-%20Jogo%20das%20Esferas/D14-APK%20-%20icone%20Android/LEIA-ME.md)
+- [09 - Super Trunfo Offline](09%20-%20Super%20Trunfo%20Offline/D09-APK%20-%20icone%20Android/LEIA-ME.md)
+- [19 - TARÔ](19%20-%20TAR%C3%94/D19-APK%20-%20icone%20Android/LEIA-ME.md)
+- [INV75 - Teclado Musical](INV75%20-%20Teclado%20Musical/INV75-APK%20-%20icone%20Android/LEIA-ME.md)

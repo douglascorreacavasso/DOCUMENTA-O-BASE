@@ -15,6 +15,12 @@
 
 Pacote Windows: `D14-I00 - ICONE - NERAEL - Jogo das Esferas.ico` (16 a 256 px).
 
+## Ícone Android (APK)
+
+Pacote completo do celular (ícone adaptativo, monocromático, mipmaps e Play Store 512) em [D14-APK - icone Android](D14-APK%20-%20icone%20Android/LEIA-ME.md).
+
+![](D14-APK%20-%20icone%20Android/D14-APK-APK%20-%20previa%20das%20mascaras.png)
+
 ## Tela principal
 
 ![](D14-I10%20-%20TELA%20-%20Tela%20inicial%20-%20c%C3%A9rebro%20com%20os%20detalhes%20de%20volta%20-%20placa_pc_01_inicio.jpg)

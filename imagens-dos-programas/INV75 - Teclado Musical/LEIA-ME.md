@@ -11,6 +11,12 @@
 
 Pacote Windows: `INV75-I00 - ICONE - Teclado Musical.ico` (16 a 256 px).
 
+## Ícone Android (APK)
+
+Pacote completo do celular (ícone adaptativo, monocromático, mipmaps e Play Store 512) em [INV75-APK - icone Android](INV75-APK%20-%20icone%20Android/LEIA-ME.md).
+
+![](INV75-APK%20-%20icone%20Android/INV75-APK-APK%20-%20previa%20das%20mascaras.png)
+
 ## Tela principal
 
 Não há tela deste programa no documento 2026. Capturar a tela real no PC e acrescentar aqui como próxima imagem.

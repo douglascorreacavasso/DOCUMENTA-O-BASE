@@ -13,6 +13,12 @@
 
 Pacote Windows: `D18-I00 - ICONE - Artezão.ico` (16 a 256 px).
 
+## Ícone Android (APK)
+
+Pacote completo do celular (ícone adaptativo, monocromático, mipmaps e Play Store 512) em [D18-APK - icone Android](D18-APK%20-%20icone%20Android/LEIA-ME.md).
+
+![](D18-APK%20-%20icone%20Android/D18-APK-APK%20-%20previa%20das%20mascaras.png)
+
 ## Tela principal
 
 ![](D18-I01%20-%20TELA%20-%20V28%20-%20tela%20inicial%20dos%20ateli%C3%AAs%201440%20900.%20Captura%20obtida%20nesta%20consolid.png)

@@ -15,6 +15,12 @@
 
 Pacote Windows: `D20-I00 - ICONE - ASTRAL.ico` (16 a 256 px).
 
+## Ícone Android (APK)
+
+Pacote completo do celular (ícone adaptativo, monocromático, mipmaps e Play Store 512) em [D20-APK - icone Android](D20-APK%20-%20icone%20Android/LEIA-ME.md).
+
+![](D20-APK%20-%20icone%20Android/D20-APK-APK%20-%20previa%20das%20mascaras.png)
+
 ## Tela principal
 
 ![](D20-I01%20-%20TELA%20prototipo%20-%20tela_01_inicio%20-%20In%C3%ADcio%20-%20Come%C3%A7a%20pela%20pergunta%20-%20compromisso%20e%20objetiv.jpg)

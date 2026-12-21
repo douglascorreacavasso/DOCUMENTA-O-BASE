@@ -15,6 +15,12 @@
 
 Pacote Windows: `D19-I00 - ICONE - TARÔ.ico` (16 a 256 px).
 
+## Ícone Android (APK)
+
+Pacote completo do celular (ícone adaptativo, monocromático, mipmaps e Play Store 512) em [D19-APK - icone Android](D19-APK%20-%20icone%20Android/LEIA-ME.md).
+
+![](D19-APK%20-%20icone%20Android/D19-APK-APK%20-%20previa%20das%20mascaras.png)
+
 ## Tela principal
 
 ![](D19-I01%20-%20TELA%20-%20Abertura%20com%20cartas%20em%20movimento.%20Captura%20existente%20de%2007-12-2026%20vers.jpg)

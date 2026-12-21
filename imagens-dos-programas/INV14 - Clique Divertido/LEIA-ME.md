@@ -11,6 +11,12 @@
 
 Pacote Windows: `INV14-I00 - ICONE - Clique Divertido.ico` (16 a 256 px).
 
+## Ícone Android (APK)
+
+Pacote completo do celular (ícone adaptativo, monocromático, mipmaps e Play Store 512) em [INV14-APK - icone Android](INV14-APK%20-%20icone%20Android/LEIA-ME.md).
+
+![](INV14-APK%20-%20icone%20Android/INV14-APK-APK%20-%20previa%20das%20mascaras.png)
+
 ## Tela principal
 
 ![](INV14-I02%20-%20TELA%20-%20Tela%201%20de%20Clique%20Divertido%20-%20githubpreview.png)

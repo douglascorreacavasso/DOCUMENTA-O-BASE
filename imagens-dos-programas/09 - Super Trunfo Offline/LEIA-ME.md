@@ -11,6 +11,12 @@
 
 Pacote Windows: `D09-I00 - ICONE - Super Trunfo Offline.ico` (16 a 256 px).
 
+## Ícone Android (APK)
+
+Pacote completo do celular (ícone adaptativo, monocromático, mipmaps e Play Store 512) em [D09-APK - icone Android](D09-APK%20-%20icone%20Android/LEIA-ME.md).
+
+![](D09-APK%20-%20icone%20Android/D09-APK-APK%20-%20previa%20das%20mascaras.png)
+
 ## Tela principal
 
 ![](D09-I01%20-%20TELA%20-%20Foto%20real%2015-11%20-%20tela%20inicial%20Jogar%20Regras%20Como%20funciona%20Compartilhar.png)

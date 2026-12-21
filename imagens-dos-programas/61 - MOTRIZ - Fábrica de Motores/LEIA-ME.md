@@ -11,6 +11,10 @@
 
 Pacote Windows: `D61-I00 - ICONE - MOTRIZ - Fábrica de Motores.ico` (16 a 256 px).
 
+## Desenho do projeto
+
+![](D61-I13%20-%20DESENHO%20DO%20PROJETO%20-%20Prancha%20completa%20MOTRIZ.png)
+
 ## Tela principal
 
 ![](D61-I01%20-%20MOCKUP%20-%20tela_01_galpao%20-%20Galp%C3%A3o%20mockup%20proposto%2021-12-2026.png)
