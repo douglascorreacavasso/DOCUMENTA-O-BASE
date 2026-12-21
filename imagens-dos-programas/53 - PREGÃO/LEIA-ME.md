@@ -13,7 +13,9 @@ Pacote Windows: `D53-I00 - ICONE - PREGÃO.ico` (16 a 256 px).
 
 ## Tela principal
 
-Não há tela deste programa no documento 2026. Capturar a tela real no PC e acrescentar aqui como próxima imagem.
+![](D53-I02%20-%20TELA%20-%20Print%202%20In%C3%ADcio%20com%20o%20marcador%20confiante%20demais%20pulsando%20e%20confiante.jpg)
+
+`D53-I02 - TELA - Print 2 Início com o marcador confiante demais pulsando e confiante.jpg`
 
 ## Todas as imagens (ordem do documento)
 

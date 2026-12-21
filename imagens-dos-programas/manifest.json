@@ -8915,7 +8915,18 @@
    }
   ],
   "excluidas": [],
-  "principal": null,
+  "principal": {
+   "arquivo": "D53-I02 - TELA - Print 2 Início com o marcador confiante demais pulsando e confiante.jpg",
+   "tipo": "TELA",
+   "legenda": "Print 2 – Início com o marcador \"confiante demais\" (pulsando) e \"confiante\".",
+   "origem": "image719.jpg",
+   "secao": "42 – PREGÃO (bolsa de valores), parte 2: decisões do doug, nomes novos, fronteiras entre os 5 programas e marcador \"confiante demais\" (07/12/2026)",
+   "tam": [
+    900,
+    562
+   ],
+   "num": 2
+  },
   "ico": "D53-I00 - ICONE - PREGÃO.ico"
  },
  "47": {
