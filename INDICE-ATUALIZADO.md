@@ -123,3 +123,4 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 
 ## Complemento de 17/12/2026
 - [37 — ORFEU · Mesa SMR / ASMR](atualizacoes/2026-12-17/37%20-%20ORFEU%20-%20Mesa%20SMR%20ASMR.md) — bancada V1 candidata; preserva o registro anterior.
+- [14 — nerael-jogo-esferas · ícone do APK, Modo Queda v3 e navegação](atualizacoes/2026-12-21/14%20-%20nerael-jogo-esferas%20-%20icone%20do%20APK.md) — 21/12/2026: ícone do aplicativo = recorte das 3 esferas da tela de carregamento do NERAEL; build automático do APK corrigido; homologação no celular pendente. Entrada aditiva, preserva o Word anterior.
