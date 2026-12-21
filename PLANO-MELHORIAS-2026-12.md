@@ -77,6 +77,6 @@ Cada repo citado recebeu um `STATUS.md` com status oficial + checklist fechado.
 - **Código alterado (com teste):** ORFEU (fim do `E:\` fixo → `ORFEU_TRABALHO_DIR`), XODÓ (`save_xodo.py` export/import versionado), VA (backup com teste de restauração + cópia fora via `VA_BACKUP_EXTRA`), MRCF (`saida_padrao.json` contrato `padroes-v1`).
 - **Já estava pronto (só auditado):** TARÔ (integridade/sorteio testados), NexSQL (escrita bloqueada na conexão).
 - **Não alterado por ter trabalho seu pendente:** MRC (28 arquivos), BIM (7), Metacognição (3).
-- **ALERTA etapa 1:** ÍRIS, CINÉTICA, GÊNESIS, HEUREKA, MERE, MORFOGÊNESE, ONÍRIA, PRÁXIS e TRAZ O MORTO têm só README no GitHub — o código não está em lugar nenhum fora do seu PC.
+- **Motores (varredura de 99 repos, todas as branches/tags/PRs):** HEUREKA e TRAZ O MORTO têm código em branch com PR #1 aberto (falta merge); PRÁXIS (`DOCUMENTA-O-BASE@dev/praxis-v06-source`), GÊNESIS (`DOCUMENTA-O-BASE@main/codigo-fonte`), MERE/DÉDALO (`DOCUMENTA-O-BASE@dev/dedalo-v060`) e ÍRIS (`OTA@dev/iris-v0.6.0`) estão em outro repo; **CINÉTICA, MORFOGÊNESE e ONÍRIA não têm código online** (só doc).
 - **Achados sem mexer:** HEM com 631 WAV (~331 MB) no git; Artezão sem evento `acerto`; MNEMOS sem decisão/confiança/data; PREGÃO/Bolsa sem coletor no repo.
 - **Varredura estática:** 20 repos ativos, 0 arquivos Python/JS quebrados.
