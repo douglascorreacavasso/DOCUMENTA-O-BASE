@@ -265,3 +265,15 @@ Ações: Exportar pacote · Ver impacto
 - Gerar automaticamente a ficha do motor no DOCUMENTA-O-BASE a partir do motor.json.
 - Integração com o Arquiteto Infinity para pedir a uma equipe de IAs a correção de uma falha específica, com a prova já pronta.
 - Modo comparação de motores de terceiros (ex.: MuJoCo × CINÉTICA) usando o mesmo contrato.
+
+## 13. Implementação V0.1.0 — 21/12/2026
+
+**Repositório:** [MOTRIZ-Fabrica-de-Motores](https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores) · commit `29c9086`. Pasta local: `Documents\GitHub\MOTRIZ-Fabrica-de-Motores` · abrir com `ABRIR-MOTRIZ.bat`.
+
+- **14 telas funcionando** (as 11 do desenho + **Modo Automático**, **Grafo de conhecimento** e Configurações). Núcleo Python só com biblioteca padrão, Studio HTML/CSS/JS em 127.0.0.1, SQLite local.
+- **Modo Automático:** descrição em texto e/ou fluxograma desenhado → código (`motor.py`), contrato (`motor.json`), exemplos de regressão, nome, descrição do objetivo, **ícone e paleta** escolhidos pelo grafo de design (significado da cor, símbolo do conceito, contraste ≥ 4,5:1, matiz afastado dos motores existentes) e provas automáticas.
+- **Grafo de conhecimento** que cresce: cada criação liga palavras → conceito; cada ícone reforça cor ↔ conceito; cada prova/treino vira evento; cada extração liga programa → motor → conceito.
+- **Treino** de um motor específico (evolução 1+λ, divisão 70/15/15, alerta de sobreajuste) e **Melhoria** de qualquer motor treinável (3 estratégias, só aplica ganho medido no teste).
+- **Extração real:** 76 pastas de `Documents\GitHub` varridas; **240 motores extraídos de 59 programas**; base exportada em `dados/base_aprendida.json` (263 motores, 1.470 nós e 2.237 ligações no grafo). As pastas dos motores de 17/12 (CINÉTICA, GÊNESIS, HEUREKA, ÍRIS, MERE, MORFOGÊNESE, ONÍRIA, PRÁXIS) só têm `STATUS.md`: o código deles não está nessas pastas, por isso entram como registro.
+- **Testes:** 8 testes de unidade aprovados; teste de ponta a ponta das 14 telas no navegador sem erro de JavaScript; provas dos motores ECO, PRISMA, PULSO e LIMIAR aprovadas; treino do LIMIAR achou o limiar 0,395 (certo: 0,40) e subiu o acerto no teste de 77,8% para 100%, virando a versão ativa 0.1.1.
+- **Limites:** contrato de motor extraído é inferido (revisar na Bancada); adaptador executável só para Python e gerado sob demanda; sem instalador ainda.
