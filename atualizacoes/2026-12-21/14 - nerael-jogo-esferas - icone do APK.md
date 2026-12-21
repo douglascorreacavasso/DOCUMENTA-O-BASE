@@ -45,3 +45,19 @@ Modo Queda a 60 fps com CPU 4× mais lenta, sem erros de JavaScript; fluxo de na
 ## Próxima revisão técnica
 
 Conferir o build da Release (ícone visível na lista de apps, tela de abertura, tela deitada), instalar no celular após desinstalar a versão antiga (assinatura diferente) e registrar capturas reais.
+
+## Regras de combinação corrigidas (21/12/2026, noite)
+
+Pedido do doug: a fila não pode ter limite; o limite é o catálogo de cores; o Evoluir não pode "arredondar" a montagem para um item que existe.
+
+| Antes | Agora |
+|---|---|
+| Fila com 7 espaços (bancada) e 5 (tabuleiro): "a fila está cheia". | **Sem limite.** A fila rola para o lado e sempre sobra um espaço "+"; cada esfera mostra a posição. |
+| FUNDIR com os mesmos pais pegava a cor mais parecida mesmo com proporção bem diferente; sem receita, nascia uma "cor nova". | **Só vale dentro do catálogo de cores:** a fila tem que bater com a receita (pais e proporção; tolerância 0,04) ou ser a mesma cor por força/geometria. Fora disso: **"não é válida"**, com a receita mais perto como dica (ex.: Azul + Branco 1:1 não existe; 11 Azul + 9 Branco = Azul Branco 4, 55/45). |
+| Cores com receita idêntica (as "cópias", ex.: Ocre-Roxo Aberto/Amplo/Difuso, todas 50/50) eram alcançadas por arredondamento. | Separadas pela **ordem da fila** (regra que existia desligada, agora ligada por padrão; pode ser desligada nas Configurações). |
+| EVOLUIR sorteava um item do catálogo da faixa seguinte por hash da fila (ex.: Azul + Branco + Roxo virava um item de "análise de imagem"). | **Ordem exata, sem sorteio.** Item do catálogo só com receita registrada nessa ordem (campo `receita` nos itens das faixas 2+ — hoje nenhum item tem). Senão: **MONTAGEM LIVRE** — o nome junta as palavras das peças na ordem (ex.: "Referência → Expansão → Aplicação") e avisa que pode não ter lógica. Outra ordem = outra montagem; a mesma fila = o mesmo item. |
+
+**Alcance verificado** (motor real + catálogo de 1.000 cores, 992 com receita): com a regra da ordem, 969 saem com fila de até 9 itens; as proporções extremas (95/5, 96/4) saem com 11 a 16 itens — todas alcançáveis. Antes, com o limite de 7, só 672 saíam pela receita exata.
+
+**Pendente / limitação:** as "~4.000 variações de cores" citadas pelo doug não foram encontradas nos arquivos acessíveis; o jogo usa o catálogo de 1.000 cores (fonte declarada: `NERAEL_CATALOGO_VIVO.xlsx`, 21.085 linhas, fora do repositório). As faixas 2+ do catálogo não têm receitas, então hoje todo Evoluir é montagem livre até que receitas sejam registradas.
+
