@@ -1,0 +1,152 @@
+{
+  "train_n": 2400,
+  "train_counts": {
+    "nominal": [
+      42,
+      1564
+    ],
+    "warm": [
+      74,
+      614
+    ],
+    "saturated": [
+      69,
+      222
+    ]
+  },
+  "pooled": 0.07725947521865889,
+  "results": {
+    "future_known_mix": {
+      "n": 1200,
+      "accepted": 1200,
+      "abstained": 0,
+      "brier_expert_accepted": 0.13107275267496907,
+      "brier_pooled_accepted": 0.14970080493671856,
+      "brier_nominal_accepted": 0.1555,
+      "native_nominal_coverage": {
+        "n": 1200,
+        "exceedances": 204,
+        "expected": 60.0,
+        "rate": 0.17,
+        "kupiec_lr": 230.30809876436888,
+        "kupiec_p": 5.10683203603434e-52,
+        "transitions": {
+          "00": 828,
+          "01": 167,
+          "10": 167,
+          "11": 37
+        },
+        "christoffersen_ind_lr": 0.21665277995430188,
+        "christoffersen_ind_p": 0.6416022535820856,
+        "christoffersen_cc_lr": 230.52475154432318,
+        "christoffersen_cc_p": 8.753590600453401e-51,
+        "warning": "p-valores assint\u00f3ticos; amostras pequenas e transi\u00e7\u00f5es raras limitam pot\u00eancia."
+      },
+      "regimes": {
+        "nominal": {
+          "observed": 0.036290322580645164,
+          "estimated": 0.027156549520766772,
+          "n": 248
+        },
+        "warm": {
+          "observed": 0.10126582278481013,
+          "estimated": 0.12113821138211382,
+          "n": 395
+        },
+        "saturated": {
+          "observed": 0.27827648114901254,
+          "estimated": 0.3116591928251121,
+          "n": 557
+        }
+      }
+    },
+    "future_novel_mixture": {
+      "n": 1200,
+      "accepted": 896,
+      "abstained": 304,
+      "brier_expert_accepted": 0.12562827705811164,
+      "brier_pooled_accepted": 0.1512860819046486,
+      "brier_nominal_accepted": 0.1571875,
+      "native_nominal_coverage": {
+        "n": 1200,
+        "exceedances": 212,
+        "expected": 60.0,
+        "rate": 0.17666666666666667,
+        "kupiec_lr": 252.42321904479195,
+        "kupiec_p": 7.694245832688653e-57,
+        "transitions": {
+          "00": 807,
+          "01": 180,
+          "10": 180,
+          "11": 32
+        },
+        "christoffersen_ind_lr": 1.2230401585584332,
+        "christoffersen_ind_p": 0.26876484381825466,
+        "christoffersen_cc_lr": 253.64625920335038,
+        "christoffersen_cc_p": 8.344775095914032e-56,
+        "warning": "p-valores assint\u00f3ticos; amostras pequenas e transi\u00e7\u00f5es raras limitam pot\u00eancia."
+      },
+      "regimes": {
+        "nominal": {
+          "observed": 0.029304029304029304,
+          "estimated": 0.027156549520766772,
+          "n": 273
+        },
+        "warm": {
+          "observed": 0.12962962962962962,
+          "estimated": 0.12113821138211382,
+          "n": 324
+        },
+        "saturated": {
+          "observed": 0.34782608695652173,
+          "estimated": 0.3116591928251121,
+          "n": 299
+        }
+      }
+    },
+    "future_latent_drift": {
+      "n": 1200,
+      "accepted": 1200,
+      "abstained": 0,
+      "brier_expert_accepted": 0.1815857747091963,
+      "brier_pooled_accepted": 0.21311188365391973,
+      "brier_nominal_accepted": 0.223,
+      "native_nominal_coverage": {
+        "n": 1200,
+        "exceedances": 294,
+        "expected": 60.0,
+        "rate": 0.245,
+        "kupiec_lr": 518.1737461623916,
+        "kupiec_p": 1.0564986017515835e-114,
+        "transitions": {
+          "00": 669,
+          "01": 236,
+          "10": 236,
+          "11": 58
+        },
+        "christoffersen_ind_lr": 4.998468791087134,
+        "christoffersen_ind_p": 0.025369753509617638,
+        "christoffersen_cc_lr": 523.1722149534787,
+        "christoffersen_cc_p": 2.4808298585371233e-114,
+        "warning": "p-valores assint\u00f3ticos; amostras pequenas e transi\u00e7\u00f5es raras limitam pot\u00eancia."
+      },
+      "regimes": {
+        "nominal": {
+          "observed": 0.02564102564102564,
+          "estimated": 0.027156549520766772,
+          "n": 390
+        },
+        "warm": {
+          "observed": 0.36009732360097324,
+          "estimated": 0.12113821138211382,
+          "n": 411
+        },
+        "saturated": {
+          "observed": 0.3408521303258145,
+          "estimated": 0.3116591928251121,
+          "n": 399
+        }
+      }
+    }
+  }
+}

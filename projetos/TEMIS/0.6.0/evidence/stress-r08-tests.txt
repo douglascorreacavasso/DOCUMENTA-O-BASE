@@ -1,0 +1,10 @@
+test_frozen_counts_and_probability (test_stress_r08.StressTest.test_frozen_counts_and_probability) ... ok
+test_native_nominal_coverage (test_stress_r08.StressTest.test_native_nominal_coverage) ... ok
+test_time_order_and_validation (test_stress_r08.StressTest.test_time_order_and_validation) ... ok
+test_unknown_and_sparse_abstain (test_stress_r08.StressTest.test_unknown_and_sparse_abstain) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+128 sequências binárias: diagnósticos idênticos às funções originais do Git, sem carregar backtest financeiro.
