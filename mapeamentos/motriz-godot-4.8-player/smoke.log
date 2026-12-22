@@ -1,0 +1,13 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS runtime4.8 commit=6b1d9928daae3867beddb1110a99468b4b09cf34
+PASS PackedScene.pack graph with node ownership
+PASS ResourceSaver roundtrip
+PASS PackedScene instantiate + StandardMaterial3D resource property
+PASS GLTFDocument GLB generated + imported fixture mesh
+PASS Control minimum size (headless layout, not rendering)
+PASS AnimationMixer/AnimationPlayer library contract
+PASS PhysicsDirectSpaceState3D intersects toy box in included collision layer
+PASS PhysicsDirectSpaceState3D excludes other layer
+PASS AudioServer/AudioStreamPlayer setup, no audible output
+TOTAL_FAILURES=0

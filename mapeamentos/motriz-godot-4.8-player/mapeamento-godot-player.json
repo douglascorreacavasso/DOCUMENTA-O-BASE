@@ -1,0 +1,322 @@
+{
+  "schema": "motriz.upstream.catalogo/1",
+  "nome": "Godot 4.8 → PLAYER",
+  "upstream": {
+    "nome": "Godot Engine",
+    "repo": "https://github.com/godotengine/godot",
+    "tag": "4.8-stable",
+    "commit": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "licenca": "MIT no código próprio; dependências e assets sob licenças separadas",
+    "licenca_e_notices": [
+      {
+        "path": "LICENSE.txt",
+        "blob_sha": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe",
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/LICENSE.txt"
+      },
+      {
+        "path": "COPYRIGHT.txt",
+        "blob_sha": "01eae4b19e8f0e57ae39b10d664f3e8b30be3d34",
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/COPYRIGHT.txt"
+      }
+    ]
+  },
+  "tipo": "catalogo_externo_referencial",
+  "licenca_do_mapeamento": "Sem redistribuição de fonte ou binário Godot",
+  "importar_como_executavel": false,
+  "treino_executado": false,
+  "implementacao_player": false,
+  "runtime_validado": {
+    "ambiente": "Godot Linux headless provisionado, não é execução do exe Windows",
+    "commit": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "sha256_binario_local": "282e94c68452b889e85f8ce42bc08ddc3bab8fce0633c567ddd4856c02e1942a",
+    "passou": 10,
+    "falhou": 0,
+    "artefatos": [
+      "smoke.gd",
+      "project.godot",
+      "smoke.log"
+    ]
+  },
+  "componentes": [
+    {
+      "id": "scene-tree",
+      "nome": "hierarquia de cenas",
+      "estado": "testado_fragmento",
+      "contrato": "SceneTree + PackedScene: pack, instantiate, propriedade owner para serialização",
+      "aplicacao_player": "Representar hierarchy/ownership no PLAYER e preservar IDs/pais de nós",
+      "dependencias_limites": "Godot Object/Node e Resource; sem equivalência automática a ECS/Three.js, nomes e transforms devem atravessar adaptador",
+      "extraibilidade": "API ou padrão, sem extrair C++",
+      "evidencia_execucao": "PackedScene.pack e instantiate com um filho serializável; não valida signals, threading, Multiplayer ou projeto completo",
+      "fonte": [
+        {
+          "path": "scene/main/scene_tree.cpp",
+          "blob_sha": "b755ff4296fe98deb2f7c59d06ae73a2af31e0da",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/main/scene_tree.cpp"
+        },
+        {
+          "path": "scene/resources/packed_scene.cpp",
+          "blob_sha": "3668b8f71484f3cc07e801ae7975a9f11bc6f59c",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/packed_scene.cpp"
+        },
+        {
+          "path": "doc/classes/SceneTree.xml",
+          "blob_sha": "f4b0d786ba89791c54b89904ccdd219565b5535b",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/SceneTree.xml"
+        },
+        {
+          "path": "doc/classes/PackedScene.xml",
+          "blob_sha": "70e75099e6a505e912daf39228ad66f1f1254cd8",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/PackedScene.xml"
+        }
+      ],
+      "redistribuir_origem": false,
+      "treinado": false,
+      "executavel_motriz": false
+    },
+    {
+      "id": "render",
+      "nome": "renderização",
+      "estado": "catalogado",
+      "contrato": "RenderingServer e estratégias Forward+ / Compatibility",
+      "aplicacao_player": "Comparar perfil de sombras, materiais e fallback; manter implementação/player WebGL e respeitar capacidades reais",
+      "dependencias_limites": "CPU/GPU, shaders, RenderingDevice, backends; o runtime headless não mede pixels, FPS, PBR ou sombras; não transpor renderizador",
+      "extraibilidade": "Referência arquitetural; extração do backend não recomendada",
+      "evidencia_execucao": null,
+      "fonte": [
+        {
+          "path": "servers/rendering/rendering_server.cpp",
+          "blob_sha": "9883103dfdb91a976acadb3ffbe04eb85d592e40",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/servers/rendering/rendering_server.cpp"
+        },
+        {
+          "path": "servers/rendering/renderer_rd/forward_clustered/render_forward_clustered.cpp",
+          "blob_sha": "028f18de6bcf78d14a03805679875e15436cc616",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/servers/rendering/renderer_rd/forward_clustered/render_forward_clustered.cpp"
+        },
+        {
+          "path": "drivers/gles3/rasterizer_gles3.cpp",
+          "blob_sha": "7f3650b80b4f0bd8f20d0178b71edb329d599f55",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/drivers/gles3/rasterizer_gles3.cpp"
+        },
+        {
+          "path": "doc/classes/RenderingServer.xml",
+          "blob_sha": "f373a64a7a34353a298a4e35e432c01fe7b8fa6c",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/RenderingServer.xml"
+        }
+      ],
+      "redistribuir_origem": false,
+      "treinado": false,
+      "executavel_motriz": false
+    },
+    {
+      "id": "resource-material",
+      "nome": "recursos e material",
+      "estado": "testado_fragmento",
+      "contrato": "ResourceLoader (cache), PackedScene, StandardMaterial3D (metal/rough)",
+      "aplicacao_player": "Definir contrato metal/rough e preservar materiais de cena; comparar espaços de cor e caminhos de textura em casos distintos",
+      "dependencias_limites": "RefCounted/ResourceCache, shader backend, armazenamento; teste não valida iluminação, visual de material ou conversão nativa PLAYER",
+      "extraibilidade": "API ou adaptador de metadados",
+      "evidencia_execucao": "Round-trip Save/Load sem cache e roughness 0,37 preservada",
+      "fonte": [
+        {
+          "path": "scene/resources/material.cpp",
+          "blob_sha": "6e95cbf5bc2e34848ef9925a85286fd4bc80007f",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/material.cpp"
+        },
+        {
+          "path": "core/io/resource_loader.cpp",
+          "blob_sha": "be050c9c78f575a01ebf25e7b14cd2890ffa3d39",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/io/resource_loader.cpp"
+        },
+        {
+          "path": "doc/classes/ResourceLoader.xml",
+          "blob_sha": "f7811a5beed47485ac7e9169bee47ca649566327",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/ResourceLoader.xml"
+        },
+        {
+          "path": "doc/classes/StandardMaterial3D.xml",
+          "blob_sha": "be820b6216a24246068bd6661d45b13ee9a180fe",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/StandardMaterial3D.xml"
+        }
+      ],
+      "redistribuir_origem": false,
+      "treinado": false,
+      "executavel_motriz": false
+    },
+    {
+      "id": "controls",
+      "nome": "layout UI",
+      "estado": "testado_fragmento",
+      "contrato": "Control e seu tamanho mínimo combinado",
+      "aplicacao_player": "Melhorar painéis adaptáveis e docking com contrato separado do renderer",
+      "dependencias_limites": "SceneTree, Control, tema e foco; apenas layout lógico sem acessibilidade, toque ou render web",
+      "extraibilidade": "Padrão lógico; não prometer widget reutilizável",
+      "evidencia_execucao": "Control.get_combined_minimum_size() devolveu 64×32 para fixture",
+      "fonte": [
+        {
+          "path": "scene/gui/control.cpp",
+          "blob_sha": "7d6c31bdfe84bb23fd3509ad77201611860ea68d",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/gui/control.cpp"
+        },
+        {
+          "path": "doc/classes/Control.xml",
+          "blob_sha": "136646b6c1240838a110915ccdd1d0c5a28e4e4c",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/Control.xml"
+        }
+      ],
+      "redistribuir_origem": false,
+      "treinado": false,
+      "executavel_motriz": false
+    },
+    {
+      "id": "editor",
+      "nome": "extensão editor",
+      "estado": "catalogado",
+      "contrato": "EditorPlugin e separação EditorNode/scene",
+      "aplicacao_player": "Plugins internos e validação de assets opt-in, sem misturar runtime e editor",
+      "dependencias_limites": "EditorNode interno depende da build editor, singleton e sistema Godot; UI do editor não é biblioteca, sem execução de plugin desconhecido",
+      "extraibilidade": "Referência arquitetural; não copiar editor",
+      "evidencia_execucao": null,
+      "fonte": [
+        {
+          "path": "editor/editor_node.cpp",
+          "blob_sha": "1b5471573d395b9138093bd1ddf7bd1a5300124e",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/editor_node.cpp"
+        },
+        {
+          "path": "doc/classes/EditorPlugin.xml",
+          "blob_sha": "6ca1aabd767f1ceebe5ea3724bfaf341c0f491bc",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/EditorPlugin.xml"
+        }
+      ],
+      "redistribuir_origem": false,
+      "treinado": false,
+      "executavel_motriz": false
+    },
+    {
+      "id": "animation",
+      "nome": "biblioteca de animação",
+      "estado": "testado_fragmento",
+      "contrato": "AnimationMixer, AnimationPlayer e AnimationLibrary",
+      "aplicacao_player": "Contrato de clipes nomeados e tempo; futura matriz para curvas, loops e retarget no PLAYER",
+      "dependencias_limites": "Recursos de animação, NodePath e skeleton/trilhas; sem equivalência de handedness ou retarget automático",
+      "extraibilidade": "API ou padrão de contrato",
+      "evidencia_execucao": "Registro e recuperação de clipe de 1 s; blending/retarget não testados",
+      "fonte": [
+        {
+          "path": "scene/animation/animation_mixer.cpp",
+          "blob_sha": "2f4fd117f728f4bd3915f4801e11c55ef3b9e095",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/animation/animation_mixer.cpp"
+        },
+        {
+          "path": "doc/classes/AnimationMixer.xml",
+          "blob_sha": "71ef4a64e14c3a7df626b956f0dfae04ef38e673",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/AnimationMixer.xml"
+        }
+      ],
+      "redistribuir_origem": false,
+      "treinado": false,
+      "executavel_motriz": false
+    },
+    {
+      "id": "game-collision",
+      "nome": "colisão de jogo fictício",
+      "estado": "testado_fragmento",
+      "contrato": "PhysicsDirectSpaceState3D: ray query, máscaras e resultado collider",
+      "aplicacao_player": "Verificador opcional de fixture estática em mapas de jogo; comparação com camadas PLAYER",
+      "dependencias_limites": "World3D, etapa de physics frame, corpo e shape em árvore; resultado de raio não é validação de CCD, dinâmica ou de objetos reais. Backend concreto escolhido não foi verificado, não atribuir ao módulo GodotPhysics",
+      "extraibilidade": "Contrato de API, sem portar pipeline físico",
+      "evidencia_execucao": "Caixa estática sintética: acerto na camada 4 e nenhuma ocorrência na camada 2",
+      "fonte": [
+        {
+          "path": "servers/physics_3d/physics_server_3d.cpp",
+          "blob_sha": "85b1a9176be3746be1d245eb7e2555dd6d9305ad",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/servers/physics_3d/physics_server_3d.cpp"
+        },
+        {
+          "path": "modules/godot_physics_3d/godot_physics_server_3d.cpp",
+          "blob_sha": "a8d925f744ea4e4d96263fe19cbf18a2d550209b",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/godot_physics_3d/godot_physics_server_3d.cpp"
+        },
+        {
+          "path": "doc/classes/PhysicsDirectSpaceState3D.xml",
+          "blob_sha": "3ab8acabf9568a9d7180e16e69aa339dc6a32062",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/PhysicsDirectSpaceState3D.xml"
+        }
+      ],
+      "redistribuir_origem": false,
+      "treinado": false,
+      "executavel_motriz": false
+    },
+    {
+      "id": "gltf-assets",
+      "nome": "importação e exportação de assets",
+      "estado": "testado_fragmento",
+      "contrato": "GLTFDocument + GLTFState (glb); ResourceImporterScene e EditorExport",
+      "aplicacao_player": "Ponte GLB interoperável para blocos e cenários fictícios; fixture de ida e volta, separada de instalação",
+      "dependencias_limites": "Módulo glTF, Resource e imagem/textura; extensões/opções exigem inventário; exportar pacote de jogo é diferente de exportar GLB",
+      "extraibilidade": "Adaptador de formato; Estado e docs por referência",
+      "evidencia_execucao": "Bloco gerado → GLB → nó MeshInstance3D; importador editor e export templates não foram executados",
+      "fonte": [
+        {
+          "path": "modules/gltf/gltf_document.cpp",
+          "blob_sha": "97bd5f8cb2aae986a98e845fad173f6f646be2f4",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/gltf/gltf_document.cpp"
+        },
+        {
+          "path": "modules/gltf/doc_classes/GLTFDocument.xml",
+          "blob_sha": "c1ac55c143f081b6784b0a72b4208c1fcdfe7b29",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/gltf/doc_classes/GLTFDocument.xml"
+        },
+        {
+          "path": "editor/import/3d/resource_importer_scene.cpp",
+          "blob_sha": "6f7c6243246f3f6978bf15ef21c921f802701161",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/import/3d/resource_importer_scene.cpp"
+        },
+        {
+          "path": "editor/export/editor_export.cpp",
+          "blob_sha": "02d83601e8cf7b4511705a762ca1cca41f4e96bd",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/export/editor_export.cpp"
+        }
+      ],
+      "redistribuir_origem": false,
+      "treinado": false,
+      "executavel_motriz": false
+    },
+    {
+      "id": "audio",
+      "nome": "áudio de jogo",
+      "estado": "testado_fragmento",
+      "contrato": "AudioServer (buses) + AudioStreamPlayer (resource stream)",
+      "aplicacao_player": "Organizar trilhas, efeitos e zonas do jogo; comparar mixagem com motor já instalado",
+      "dependencias_limites": "Drivers, mixagem e codecs; notices dependem do build; teste headless não mede som, latência, qualidade ou efeitos",
+      "extraibilidade": "API ou desenho lógico de bus, sem transferir codecs",
+      "evidencia_execucao": "Bus Master presente e atribuição de AudioStreamGenerator; nenhum áudio foi tocado",
+      "fonte": [
+        {
+          "path": "servers/audio/audio_server.cpp",
+          "blob_sha": "a7122746851e3d9398da499c867d9d717e7fb81d",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/servers/audio/audio_server.cpp"
+        },
+        {
+          "path": "scene/audio/audio_stream_player.cpp",
+          "blob_sha": "e3a371f4245062b6e420f37bbd1e3902790e7a84",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/audio/audio_stream_player.cpp"
+        },
+        {
+          "path": "doc/classes/AudioServer.xml",
+          "blob_sha": "4de8ccaa889a9fcb1d6f28c8e1d1e24ac7bd59f1",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/AudioServer.xml"
+        },
+        {
+          "path": "doc/classes/AudioStreamPlayer.xml",
+          "blob_sha": "0a2ffdff93eb8be1ac5295b7e0879f0ea9ccbcf7",
+          "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/AudioStreamPlayer.xml"
+        }
+      ],
+      "redistribuir_origem": false,
+      "treinado": false,
+      "executavel_motriz": false
+    }
+  ]
+}
