@@ -75,3 +75,19 @@ Base v0.5.0 preservada. Nova aba 13 Avançado com biblioteca paramétrica (braç
 Contingência: consulta do repo próprio novamente 404. [Código incremental, modelos e documentação em pasta isolada](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/tree/dev/dedalo-v060/projetos-em-preparacao/DEDALO/v0.6.0), commit `12e7625cf3e0083b34147dde2ba5056e369bc9bc`, [PR #15 em rascunho](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/pull/15), não mesclado. ZIP de delta SHA-256 `148beb1f3fe47a865ad416bb6be7ec810e24bdb3c99a390cd812147296cff94a` e 14 arquivos alterados, não cópia integral da base. Pacote integral separado na conversa. Próxima prioridade: mutação do parentesco/número de links, coevolução multi-alvo e CCD na aptidão, memória/checkpoints, integração Revolve2/Evolution Gym e homologação MuJoCo/Menagerie. Física 3D, integração externa, Windows, instalador, auditoria PTSA e revisão independente permanecem pendentes.
 
 Ajuste final de interface da v0.6.0: commit de contingência `c96a80e17a5971fa8f028b2101e7c37d3e939b92`, preservando botão de aplicação dos parâmetros em 1360×850, com as 13 abas em uma linha. Testes repetidos com 41 aprovados/3 omitidos; smoke GUI aprovado. O ZIP de delta no GitHub é da candidata anterior ao ajuste; a pasta `delta/` contém o código corrigido e o README orienta substituir `dedalo/ui.py`. Pacote local integral final v0.6.0: SHA-256 `c3448c6a6966ec3683cb8a952d9b84c20e74f3ef68e53be918af53aef7e0ad71`; 91 arquivos verificados no manifesto interno.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 66
+
+1. Empacotar como plugin do Ateliê de Motores (contrato de entrada/saída, parâmetros, testes). Por quê: pedido direto: um programa de motores, não uma tela por motor
+2. Publicar no GitHub o código que hoje está só no PC/DOCUMENTA-O-BASE. Por quê: o repositório está vazio
+3. Publicar o código local (V0.4/V0.5) no repositório. Por quê: README/ficha dizem que existe localmente
+4. Definir interface e primeira tela. Por quê: sem tela
+5. Integração com MNEMOS e o grafo do Nerael. Por quê: são motores do ecossistema
+
+### Da análise da estrutura do código
+
+1. **Média.** Escolher um nome só: MERE ou DÉDALO. Por quê: O mesmo motor aparece com os dois nomes.

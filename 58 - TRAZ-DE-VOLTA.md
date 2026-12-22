@@ -69,3 +69,20 @@ Incremento de distribuição `7102174889458a2cedc957f3d1c33868e3cefd99`: workflo
 
 ### Resultado final da Rodada 06 — CI de distribuição
 Commit `7102174889458a2cedc957f3d1c33868e3cefd99` confirmado na [CI 50649163282](https://github.com/douglascorreacavasso/TRAZ-O-MORTO-Recupera-o-Inteligente-de-Dados/actions/runs/50649163282): Windows e Linux aprovados novamente; 30 testes cada, Qt e binários reais TSK/CGSecurity no Linux (PNG/JPG idênticos). Imagem FAT preservada. [CI instalador 50649163296](https://github.com/douglascorreacavasso/TRAZ-O-MORTO-Recupera-o-Inteligente-de-Dados/actions/runs/50649163296) **aprovada**: Inno Setup compilou TRAZ-DE-VOLTA-Alpha6-Setup-x64.exe, instalação, smoke de interface instalada, reinstalação da mesma versão com arquivo sentinela preservado, smoke reinstalado e desinstalação sem eliminar arquivo não pertencente ao programa. Artefato 17375497854 (ZIP 38.082.088 bytes), [download](https://github.com/douglascorreacavasso/TRAZ-O-MORTO-Recupera-o-Inteligente-de-Dados/actions/runs/50649163296/artifacts/17375497854), [evidências e hash](https://github.com/douglascorreacavasso/TRAZ-O-MORTO-Recupera-o-Inteligente-de-Dados/actions/runs/50649163296/artifacts/17375272870). Ainda não é release final nem atualização automática ou teste de atualização entre versões distintas, sem instalação manual em computador independente, assinatura de código, homologação dos binários externos Windows ou de discos físicos. Protocolo Universal ainda não integralmente atendido. Próximas prioridades: atualização verificada, ampliar sistemas de arquivos e formatos; integração de motores próprios e recuperação fragmentada e multimídia.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 55
+
+1. Publicar o código local (V0.4/V0.5) no repositório. Por quê: README/ficha dizem que existe localmente
+2. Definir interface e primeira tela. Por quê: sem tela
+3. Testes e instalador
+4. Integração com MNEMOS e o grafo do Nerael. Por quê: são motores do ecossistema
+
+### Da análise da estrutura do código
+
+1. **Alta.** Juntar o PR #1 na branch principal. Por quê: Quem abre o repositório acha que o programa não existe.
+2. **Média.** Acertar o nome: o README diz TRAZ DE VOLTA e você definiu TRAZ O MORTO. Por quê: O repositório, o README e a ficha usam nomes diferentes.
+3. **Média.** Pôr o grafo depois que o código estiver na branch principal. Por quê: Por isso ele ficou de fora agora.

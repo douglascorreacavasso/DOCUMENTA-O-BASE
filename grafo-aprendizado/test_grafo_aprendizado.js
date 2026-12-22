@@ -22,4 +22,7 @@ t('formato MNEMOS', () => { const g = new Grafo('T', { armazenamento: null }); g
 t('ida e volta JSON', () => { const g = new Grafo('T', { armazenamento: null }); g.registrar('a', 'b', 'c', true); g.registrar('a', 'b', 'd', false);
   const d = JSON.parse(JSON.stringify(g.exportarJson())); const g2 = new Grafo('O', { armazenamento: null });
   assert.equal(g2.importarJson(d), 2); assert.equal(g2.importarJson(d), 0); assert.deepEqual(g2.arestas(), g.arestas()); });
+t('teto de eventos mantém os pesos', () => { const g = new Grafo('T', { armazenamento: null, maxEventos: 3 });
+  for (let i = 0; i < 5; i++) g.registrar('a', 'b', 'c', true, 1, null, 'e' + i);
+  assert.deepEqual(g.exportarMnemos().map(e => e.event_id), ['e2', 'e3', 'e4']); assert.equal(g.arestas()[0].acertos, 5); });
 console.log(ok + ' testes passaram');

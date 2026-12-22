@@ -65,3 +65,23 @@ Na V0.24, a edição de objetivo cria revisão identificável, com contagem de c
 
 ## Atualização observada — v0.25.0 (15/12/2026)
 [Snapshot](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/commit/da6f050d64ebb99ab879dcc19be72963082008d4) · [README fixado](https://github.com/douglascorreacavasso/-Arquiteto-Infinity/blob/da6f050d64ebb99ab879dcc19be72963082008d4/README.md). MVP local textual, SQLite, provedores autorizados, pausa/retomada e exportação de evidências; o README descreve instalador Windows, preservação de dados e testes com provedores simulados. A versão 0.25 não implica homologação de integrações reais ou da distribuição. [Histórico recente](atualizacoes/2026-12-15/revisao-integral/54%20-%20-Arquiteto-Infinity.md).
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 4
+
+1. Decidir: fundir com o BIM, virar casca do AutoContinuar ou seguir como orquestrador. Por quê: pedido direto: o objetivo original já foi atendido por outro programa
+2. Usar o GPT em modo chat pela assinatura (sem API), como pedido. Por quê: hoje integra por API/chaves
+3. Fila de tarefas por repositório com commit automático. Por quê: objetivo declarado
+4. Memória do que cada IA acertou/errou em cada projeto (grafo). Por quê: escolher melhor o modelo
+5. Tema claro. Por quê: só Glass escuro
+6. Capturas de tela atualizadas no README. Por quê: quem chega ao repositório não vê o programa
+7. Acessibilidade: navegação por teclado, contraste e tamanho de fonte ajustável. Por quê: amplia quem consegue usar e evita retrabalho depois
+
+### Da análise da estrutura do código
+
+1. **Alta.** Quebrar engine.py por responsabilidade: provedores, fila, permissões e memória. Por quê: É o ponto único de falha; só _answer tem 156 linhas.
+2. **Média.** Manter uma só pasta local: no PC existem '-Arquiteto-Infinity' e '∞ Arquiteto Infinity', do mesmo repositório. Por quê: Editar numa e enviar pela outra gera conflito.
+3. **Média.** Mostrar na tela os acertos e erros de cada IA que o grafo guarda. Por quê: O dado já é gravado e ajuda a confiar na escolha.

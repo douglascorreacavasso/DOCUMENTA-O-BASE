@@ -28,6 +28,7 @@
     this.armazenamento = opcoes.armazenamento !== undefined ? opcoes.armazenamento
       : (typeof localStorage !== 'undefined' ? localStorage : null);
     this.chave = 'grafo-aprendizado:' + projeto;
+    this.maxEventos = opcoes.maxEventos || 5000; // o histórico tem teto; os pesos das arestas nunca se perdem
     this.dados = { formato: 'grafo-aprendizado', versao: VERSAO, projeto: projeto, tarefa: this.tarefa, arestas: {}, eventos: [], ids: {} };
     this._carregar();
   }
@@ -60,6 +61,7 @@
     var ev = { id: eventoId, origem: origem, acao: acao, destino: destino, sucesso: !!sucesso, peso: peso, criado: q };
     if (contexto !== undefined && contexto !== null) ev.contexto = contexto;
     this.dados.eventos.push(ev); this.dados.ids[eventoId] = 1;
+    while (this.dados.eventos.length > this.maxEventos) delete this.dados.ids[this.dados.eventos.shift().id];
     this._salvar();
     return eventoId;
   };

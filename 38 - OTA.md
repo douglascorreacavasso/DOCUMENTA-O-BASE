@@ -239,3 +239,16 @@ Testes sintéticos: plano e normais, curvatura, microtextura, lacunas/descontinu
 [Commit atual](https://github.com/douglascorreacavasso/OTA/commit/8db528e16fac7c9e787865112fc031dfedb07c2c) na branch `ptsa/visao-20261215`. Motor final_tools: (26) até 36 vistas RGB-D registradas, fusão de nuvem e suporte multivista, superfícies OBJ/MTL independentes em coordenadas mundiais, cobertura angular, hashes e publicação atômica; sem soldagem ou preenchimento de geometria oculta. (27) pacote reference.json/observed.png/manifest.json, limite 4096 vértices e 8192 faces, revisão sem colisão. Consumidores implementados em [PLAYER](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/b88226de95744b571ec78058d7eb7e285c767c6e) e [Studio Games](https://github.com/douglascorreacavasso/Studio-Games/commit/9ed69073c00c3cd6cf7d15f7ea661e373fdb8447), revisão visual separada com SHA-256, não inserção automática na cena/rig. (28) treinamento supervisionado em candidato separado, métricas por classe e grupos de validação disjuntos, sem promoção automática; teste usa dados sintéticos. (29) projeção de Z óptico CPU/CUDA explícita e teste de paridade; CUDA exige PyTorch/GPU externa e não foi executado em hardware real. (30) instalador CPU candidato com smoke de exportação e projeção; teste de bloqueio transitório de JSON, diagnóstico da interface e ajuste Xvfb para VOTRA.
 
 [Integração antes do ajuste de robustez](https://github.com/douglascorreacavasso/OTA/actions/runs/50048393585): aprovada. [Integração atual](https://github.com/douglascorreacavasso/OTA/actions/runs/50049034569) e [instaladores atuais](https://github.com/douglascorreacavasso/OTA/actions/runs/50049034365): homologação final ainda pendente nesta consulta. OCROTA 0.3.10 Windows falhou em smoke-media; retry de escrita e diagnóstico são correção defensiva a validar, não causa confirmada. VOTRA suite geral falhou por ausência de DISPLAY; Xvfb adicionado. Studio Games testes do núcleo aprovados no commit consumidor; PLAYER gate ainda não concluído na consulta. Permanecem testes de sensores/câmeras, GPU real, aprendizagem com amostras verificadas reais, 360° com objetos reais, integração de edição/rig e validação de materiais PBR. As 30 rodadas receberam implementação; não significa 100% das funcionalidades homologadas. Nenhuma promoção da branch estável.
+
+## Melhorias novas (22/12/2026)
+
+Este programa está congelado ou é acervo no plano de 21/12. A lista abaixo fica só como registro.
+
+### Do inventário v2, item 42
+
+1. Instalador e verificação de permissões
+2. Interface de uso (hoje vitrine)
+3. 4 issues abertas
+4. Acessibilidade: navegação por teclado, contraste e tamanho de fonte ajustável. Por quê: amplia quem consegue usar e evita retrabalho depois
+5. Exportar/importar os dados do usuário (backup). Por quê: troca de PC ou reinstalação não pode perder o trabalho
+6. Ficha atualizada no catálogo DOCUMENTA-O-BASE e versão em inglês do README. Por quê: mantém o catálogo como fonte única e abre o projeto para outros públicos

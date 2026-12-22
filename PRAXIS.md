@@ -114,3 +114,19 @@ Extrair pacote, Python 3.11+, executar ABRIR_PRAXIS.bat ou `python run.py`; nave
 - Warm start de cena exata, revalidado e fallback frio. A/B 32 cenas: 30/32 ambos, 68 vs 48 avaliações, 2,493368 vs 2,202790 s; 24 hits. Nas repetidas 24/24 ambos e 15,55% menor tempo; inéditas 6/8 ambos, sem hits. Pré-treinamento separado 8,502964 s. Sem generalização ou aprendizado neural.
 - Adaptadores MuJoCo 3.3.5 (MJCF, contato e teste de queda) e LeRobot 0.7.1 (conversor XYZ de dataset local) documentados para Python 3.12 Windows. Dependências indisponíveis neste ambiente; somente XML e conversão sintética testados. Sem homologação dos motores.
 - Próxima prioridade: objeto livre, contato tangencial e dinâmica acoplada no solver; validar adaptadores e generalização em conjunto separado. MoveIt 2/cuRobo, Windows MSI/EXE e conclusão das bancadas pendentes.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 69
+
+1. Empacotar como plugin do Ateliê de Motores (contrato de entrada/saída, parâmetros, testes). Por quê: pedido direto: um programa de motores, não uma tela por motor
+2. Publicar no GitHub o código que hoje está só no PC/DOCUMENTA-O-BASE. Por quê: o repositório está vazio
+3. Publicar o código local (V0.4/V0.5) no repositório. Por quê: README/ficha dizem que existe localmente
+4. Definir interface e primeira tela. Por quê: sem tela
+5. Integração com MNEMOS e o grafo do Nerael. Por quê: são motores do ecossistema
+
+### Da análise da estrutura do código
+
+1. **Média.** Testar primeiro com a ROBOFICINA. Por quê: É o programa que usaria manipulação de verdade.

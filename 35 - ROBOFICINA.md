@@ -110,3 +110,23 @@ Relatórios em documentos/homologacao: circuitos_20261217.md, criador_20261217.m
 ### Rodada 2/5
 Recuperar núcleo autorizado; validar as 14 abas e 4 oficinas; concluir análise de todos os 167 visores e extrair WALL-E procedural; tratar três peças BMO reprovadas sem trocar originais, validar tolerâncias e movimentos. Testar persistência real e origem estável no XODÓ; aplicar as proteções de colisão à bancada física virtual apenas após recuperar seu núcleo. Revisar histórico com scanner em clone privado, sem reescrita não aprovada.
 
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 49
+
+1. Verificação completa: abrir cada tela, rodar cada simulação, registrar falhas. Por quê: pedido direto
+2. Integração e homologação. Por quê: README
+3. Instalador (não tem)
+4. Separar MATERIAL_BASE de terceiros. Por quê: 3.500 arquivos
+5. Testes (1)
+6. Ligar ao EMOTION (rosto) e Mesa 3D (fabricar)
+7. Grafo de aprendizado ligado ao MNEMOS/Nerael (registrar acertos, erros e decisões do usuário). Por quê: sem memória o programa não melhora com o uso e não alimenta o Nerael
+
+### Da análise da estrutura do código
+
+1. **Alta.** Mover modelagem e STL prontos para fora do Git. Por quê: O repositório tem 2,8 GB; é o maior de todos.
+2. **Média.** Descobrir por que 38 arquivos da pasta não aceitam gravação no seu PC. Por quê: Isso pode impedir a próxima atualização.
+3. **Média.** Tirar os 17 caminhos fixos. Por quê: O núcleo procura arquivos em pastas do seu PC.

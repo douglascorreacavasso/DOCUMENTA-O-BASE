@@ -83,3 +83,19 @@ Release estável oficial: https://github.com/douglascorreacavasso/HEUREKA-Motor-
 - Windows: 184198718 bytes, SHA-256 `957a8d87386dc3d188744c5412ccb97502b8713054c6383c457ad4e08e1fbbdb`.
 - Linux: 40684656 bytes, SHA-256 `0e81a1cd98a8f6bddcb3106c3b01832d13d01f7f7579e447e867b290dcdf1805`.
 - Encerramento do escopo operacional V1: 24 bancadas e 28 operações motoras delimitadas; não equivale à autonomia científica ilimitada. Não homologados: PC independente/manual, macOS, GPU, certificação científica externa, assinatura digital e integração efetiva dos programas vizinhos. Auditoria jurídica de distribuição não concluída. Nenhuma rodada adicional obrigatória para o escopo V1.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 65
+
+1. Empacotar como plugin do Ateliê de Motores (contrato de entrada/saída, parâmetros, testes). Por quê: pedido direto: um programa de motores, não uma tela por motor
+2. Publicar no GitHub o código que hoje está só no PC/DOCUMENTA-O-BASE. Por quê: o repositório está vazio
+3. Publicar o código local (V0.4/V0.5) no repositório. Por quê: README/ficha dizem que existe localmente
+4. Definir interface e primeira tela. Por quê: sem tela
+5. Integração com MNEMOS e o grafo do Nerael. Por quê: são motores do ecossistema
+
+### Da análise da estrutura do código
+
+1. **Alta.** Juntar o PR #1 ou fechar e apontar para o MOTRIZ. Por quê: Duas cópias soltas vão ficar diferentes.

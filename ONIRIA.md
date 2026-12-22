@@ -105,3 +105,19 @@ Python 3.11+ / NumPy; `python -m pip install -r requirements.txt`, `python studi
 ## 9. Rodadas de desenvolvimento e aceite
 1. Preservar versão base e criar repositório próprio quando permitido; documentação e index. 2. Testar editor, geração de mapas inéditos, aprendizagem incremental e drift; não promover resultado de mapa conhecido a generalização. 3. Auditar licenças/pinar dependências, integrar Gymnasium/MiniGrid com smoke tests e benchmarks. 4. DreamerV3 em worker JAX, treino/checkpoint e comparação com baselines sob mesmas tarefas/seeds. 5. TD-MPC2/PETS, calibração conjunta em trajetórias selecionadas. 6. MuJoCo e 3D; separar observação física de simulação. 7. V-JEPA/DINO-WM/DIAMOND e modelos visuais opcionais. 8. Causalidade, comportamento, hipóteses, sonhos e aprendizagem recursiva com validação. 9. Integrações do ecossistema por contratos e permissões. 10. Shell nativo, modo aula, testes de navegação/acessibilidade, capturas reais, stress e regressão. 11. Instalador Windows único com atualização, backup, migração e rollback; testes em máquina limpa, assinatura e release. 12. Homologação PTSA e documentação cumulativa.
 Critérios: preservar versões, comparar contra baseline forte e holdout, cobertura conjunta nominal 90% com avaliação independente e largura aceitável; detectar extrapolação/abster-se; validação separada; desempenho/recursos medidos; zero atuação física não autorizada; não alegar garantia universal. Aplicar [Protocolo Universal](PROTOCOLO.md) e [PTSA](PTSA_PROTOCOLO_V1.0.md). O registro não declara conformidade integral. Nenhuma numeração sequencial nova do portfólio foi presumida.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 68
+
+1. Empacotar como plugin do Ateliê de Motores (contrato de entrada/saída, parâmetros, testes). Por quê: pedido direto: um programa de motores, não uma tela por motor
+2. Publicar no GitHub o código que hoje está só no PC/DOCUMENTA-O-BASE. Por quê: o repositório está vazio
+3. Publicar o código local (V0.4/V0.5) no repositório. Por quê: README/ficha dizem que existe localmente
+4. Definir interface e primeira tela. Por quê: sem tela
+5. Integração com MNEMOS e o grafo do Nerael. Por quê: são motores do ecossistema
+
+### Da análise da estrutura do código
+
+1. **Alta.** Achar o código no seu PC e enviar. Por quê: Consta só como 'pacote local'.

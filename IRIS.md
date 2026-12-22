@@ -158,3 +158,19 @@ Bloqueadores restantes: criação/publicação do repositório, execução CI Wi
 
 ## V0.6.0 — alfa contínuo experimental
 Baseline 76/76; candidato 81/81 testes locais. Módulo iris.matting com trimap 0/128/255, interpolação geométrica OpenCV, RGBA e adaptador opcional PyMatting não executado. Limite 1 MP. Não comprova transparência física. SAM2 indisponível localmente; interface, consumidores e instalador não alterados. ZIP candidato SHA256 d2ff4f81d86a871e24481c720dbcb43612c720631261d73365cdc1acbfbe1c66. Homologação pendente.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 70
+
+1. Empacotar como plugin do Ateliê de Motores (contrato de entrada/saída, parâmetros, testes). Por quê: pedido direto: um programa de motores, não uma tela por motor
+2. Publicar no GitHub o código que hoje está só no PC/DOCUMENTA-O-BASE. Por quê: o repositório está vazio
+3. Criar o repositório no GitHub e publicar o código. Por quê: só existe a pasta no PC
+4. Primeira tela e motor de segmentação
+5. Integração com OTA/VOTRA. Por quê: consumidores da atenção visual
+
+### Da análise da estrutura do código
+
+1. **Média.** Tirar o ÍRIS de dentro do OTA. Por quê: O OTA está congelado; o motor não deveria depender dele.

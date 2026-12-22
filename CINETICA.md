@@ -125,3 +125,19 @@ API local fold_demo/fold_audit, CLI python -m cinetica.folds examples/fold-audit
 Regressão reexecutada: baseline 51 testes (50 aprovados, 1 ignorado); V0.6 63 testes (62 aprovados, 1 ignorado por MuJoCo indisponível). 12 testes novos, incluindo 500 verificações sintéticas do limite de interpolação e 11 posições de obstáculo. 34 verificações UI e 11 capturas Chromium Linux com ponte HTTP de teste. ZIP local com 150 arquivos, verificado por SHA-256 e teste ZIP. Nova tentativa de instalação MuJoCo sem distribuição disponível. Sem homologação de motores externos, Windows/GPU ou programas consumidores.
 
 Preparação de distribuição: controlador Tk launch_studio.py e receitas específicas do Studio (PyInstaller/Inno Setup), com ícone e ativos locais. Não compiladas no Windows; não há instalador executável homologado. Repositório próprio novamente consultado e retornou 404; conexão atual não oferece criação de repositórios. Código permanece no ZIP local. Próximos critérios: tratamento de vincos e auto-contato, testes de malhas reais ORIGAMI 20/21 e máscaras, IPC/C-IPC, integração comprovada dos demais motores, contrato de consumidores, CI e homologação Windows, publicação própria e PTSA. Nenhuma alteração nos programas consumidores.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 63
+
+1. Empacotar como plugin do Ateliê de Motores (contrato de entrada/saída, parâmetros, testes). Por quê: pedido direto: um programa de motores, não uma tela por motor
+2. Publicar no GitHub o código que hoje está só no PC/DOCUMENTA-O-BASE. Por quê: o repositório está vazio
+3. Publicar o código local (V0.4/V0.5) no repositório. Por quê: README/ficha dizem que existe localmente
+4. Definir interface e primeira tela. Por quê: sem tela
+5. Integração com MNEMOS e o grafo do Nerael. Por quê: são motores do ecossistema
+
+### Da análise da estrutura do código
+
+1. **Alta.** Achar o código no seu PC e enviar. Por quê: Consta só como 'pacote local'. Se o disco falhar, perde-se.

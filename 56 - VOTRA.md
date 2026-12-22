@@ -272,3 +272,16 @@ Testes sintéticos: plano e normais, curvatura, microtextura, lacunas/descontinu
 [Commit atual](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/commit/3a38d9d7947bcb949595b05b7f904170c8e0978a) na branch `ptsa/visao-20261215`. Motor final_tools: (26) até 36 vistas RGB-D registradas, fusão de nuvem e suporte multivista, superfícies OBJ/MTL independentes em coordenadas mundiais, cobertura angular, hashes e publicação atômica; sem soldagem ou preenchimento de geometria oculta. (27) pacote reference.json/observed.png/manifest.json, limite 4096 vértices e 8192 faces, revisão sem colisão. Consumidores implementados em [PLAYER](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/b88226de95744b571ec78058d7eb7e285c767c6e) e [Studio Games](https://github.com/douglascorreacavasso/Studio-Games/commit/9ed69073c00c3cd6cf7d15f7ea661e373fdb8447), revisão visual separada com SHA-256, não inserção automática na cena/rig. (28) treinamento supervisionado em candidato separado, métricas por classe e grupos de validação disjuntos, sem promoção automática; teste usa dados sintéticos. (29) projeção de Z óptico CPU/CUDA explícita e teste de paridade; CUDA exige PyTorch/GPU externa e não foi executado em hardware real. (30) instalador CPU candidato com smoke de exportação e projeção; teste de bloqueio transitório de JSON, diagnóstico da interface e ajuste Xvfb para VOTRA.
 
 [Integração antes do ajuste de robustez](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/actions/runs/50048552376): aprovada. [Integração atual](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/actions/runs/50049114654) e [instaladores atuais](https://github.com/douglascorreacavasso/VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes/actions/runs/50049114669): homologação final ainda pendente nesta consulta. OCROTA 0.3.10 Windows falhou em smoke-media; retry de escrita e diagnóstico são correção defensiva a validar, não causa confirmada. VOTRA suite geral falhou por ausência de DISPLAY; Xvfb adicionado. Studio Games testes do núcleo aprovados no commit consumidor; PLAYER gate ainda não concluído na consulta. Permanecem testes de sensores/câmeras, GPU real, aprendizagem com amostras verificadas reais, 360° com objetos reais, integração de edição/rig e validação de materiais PBR. As 30 rodadas receberam implementação; não significa 100% das funcionalidades homologadas. Nenhuma promoção da branch estável.
+
+## Melhorias novas (22/12/2026)
+
+Este programa está congelado ou é acervo no plano de 21/12. A lista abaixo fica só como registro.
+
+### Do inventário v2, item 58
+
+1. Instalador empacotado (hoje scripts)
+2. Interface gráfica
+3. Unificar visão com OTA/OCROTA/SCAN3D
+4. Tema claro/escuro e seletor de temas. Por quê: conforto visual e acessibilidade em uso longo
+5. Capturas de tela atualizadas no README. Por quê: quem chega ao repositório não vê o programa
+6. Homologação final num Windows real. Por quê: o README declara que ainda não foi homologado

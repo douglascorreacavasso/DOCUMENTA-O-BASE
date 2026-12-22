@@ -64,3 +64,23 @@ Núcleo publicado em branch candidata no [commit 065610b](https://github.com/dou
 
 ## Evolução v0.8.0-alpha.1 — 21/12/2026 — rodadas 3/5 e 4/5
 Candidata publicada no [commit 11ed4a6](https://github.com/douglascorreacavasso/ARGOS-Investigador-e-Testador-de-Mundos-Virtuais/commit/11ed4a61d80f4fdaefcfafa4bb30eb8d10f892cc); main e candidatas anteriores preservadas. Recuperação da versão anterior com 207 hashes conferidos. Oito adaptadores de leitura e relatório JSON com hash, utilizando artefatos nativos de PLAYER, Studio Games, XODÓ, ORIGAMI (três máscaras), Mesa3D, ROBOFICINA e observações executadas pelo CAIN_Lab (1.200 observações). CINÉTICA: contrato sintético, sem modelo real. CERBERUS 0.3.0 recuperado: 10 contratos aprovados e 1 inválido rejeitado; gate de execução do consumidor/fornecedor ainda pendente. Achados de malha são revisáveis e não equivalem à falha do aplicativo. Regressão local: 120 anteriores + 12 novos = 132; Chromium 19 bancadas + 15 fluxos, zero erros JS; estresse HTTP 240/240 com 8 trabalhadores, p95 0,2586 s, 30 sessões SQLite e memória válida. EXE NSIS candidato (96.783.847 bytes), runtime Python 3.12.10 x64 embutido, instalação paralela de versões, update por novo EXE e rollback validado por manifesto. Extração 7-Zip e 3.054 hashes íntegros; SHA-256 EXE 1e99454209bd4b83682cc8b174d43afb75063be05426339a32f5964e8924bfb6. Teste efetivo Windows ainda não executado, macOS não homologado; não há assinatura/OTA. Próxima rodada: homologação Windows, E2E nos aplicativos, CERBERUS atual/PTSA e entrega final somente após comprovação. [Relatório e limitações](https://github.com/douglascorreacavasso/ARGOS-Investigador-e-Testador-de-Mundos-Virtuais/blob/11ed4a61d80f4fdaefcfafa4bb30eb8d10f892cc/docs/EVOLUCAO_V08.md). Interface integral, evidências e instalador no acervo privado; documento Word histórico não alterado.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 3
+
+1. Interface gráfica. Por quê: motor sem tela
+2. Instalador
+3. Conectores para PLAYER/Studio Games/XODÓ. Por quê: sem alvo não testa nada
+4. CERBERUS (validador) ainda não existe. Por quê: previsto no README
+5. Tema claro/escuro e seletor de temas. Por quê: conforto visual e acessibilidade em uso longo
+6. Capturas de tela atualizadas no README. Por quê: quem chega ao repositório não vê o programa
+7. Homologação final num Windows real. Por quê: o README declara que ainda não foi homologado
+
+### Da análise da estrutura do código
+
+1. **Alta.** Criar o GitHub Actions rodando o teste a cada envio. Por quê: Não há nenhum workflow; um erro só aparece quando alguém executa.
+2. **Alta.** Fazer o primeiro conector com um jogo simples, como o Amor Explosivo. Por quê: O investigador ainda não tem um mundo real seu para testar.
+3. **Média.** Fixar as 5 bibliotecas de requirements-v03.txt. Por quê: Nenhuma tem versão definida.

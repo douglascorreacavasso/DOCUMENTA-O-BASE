@@ -93,3 +93,22 @@ A documentação atual registra composição recursiva de operações declarativ
 
 ## Atualização observada — V0.1.2 teste 8 (15/12/2026)
 [Snapshot](https://github.com/douglascorreacavasso/CAIN---Autotelic/commit/e045de0f51d0c922c8856d6d24a1f042c69050da) · [README fixado](https://github.com/douglascorreacavasso/CAIN---Autotelic/blob/e045de0f51d0c922c8856d6d24a1f042c69050da/README.md). Testes 5–8: alimentação em lote e recibos, ativação/desativação e rastreio de influência, memória ativa de 48 operações e histórico de até 256, reteste em sandbox, percepção visual comparativa experimental e avaliação de transferência. O README registra 18.000 ciclos específicos para memória; não foram repetidos nesta revisão e não demonstram melhora global. Instalador anterior preservado até CI aprovada. [Histórico recente](atualizacoes/2026-12-15/revisao-integral/55%20-%20CAIN---Autotelic.md).
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 10
+
+1. Concluir as rodadas 4 e 5 e promover a alpha. Por quê: branch candidata até aprovação
+2. Grafo explícito do que foi aprendido entre gerações. Por quê: hoje só nos relatórios
+3. Tela de comparação entre gerações. Por quê: ver evolução sem ler JSON
+4. Tema claro/escuro
+5. Capturas de tela atualizadas no README. Por quê: quem chega ao repositório não vê o programa
+6. Acessibilidade: navegação por teclado, contraste e tamanho de fonte ajustável. Por quê: amplia quem consegue usar e evita retrabalho depois
+
+### Da análise da estrutura do código
+
+1. **Média.** Dividir laboratory.js (963 linhas) por experimento. Por quê: Concentra a maior parte da lógica.
+2. **Média.** Quebrar as linhas muito longas do código. Por quê: São 124 linhas com mais de 300 letras; fica difícil ver o que mudou de uma versão para outra.
+3. **Baixa.** Fixar as versões de requirements.txt e requirements-models.txt. Por quê: Nenhuma das 5 bibliotecas tem versão definida.

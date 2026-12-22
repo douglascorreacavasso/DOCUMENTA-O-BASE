@@ -6,7 +6,8 @@ Módulo único para dar "grafo de aprendizado = Sim" aos programas do portfólio
 - **Arestas:** `estado --ação--> estado`, com peso de **acerto** e de **erro** acumulados.
 - **Persistência local:** SQLite (`grafo_aprendizado.py`) ou JSON em `localStorage`/objeto próprio (`grafo_aprendizado.js`). Os dois formatos de exportação são iguais e um importa o do outro.
 - **Sugestões:** `sugerir(estado)` ordena as ações pelo limite inferior de Wilson. Prefere o que deu certo muitas vezes ao que deu certo uma vez só.
-- **MNEMOS:** `exportar_mnemos()` / `exportarMnemos()` geram eventos `{project, task, schema_id: "grafo-transicao-v1", x, y, event_id, source}`, que é o formato de entrada do `Engine.add/observe` do MNEMOS.
+- **MNEMOS:** `exportar_mnemos()` / `exportarMnemos()` geram eventos `{project, task, schema_id: "grafo-transicao-v1", x, y, event_id, source}`, que o MNEMOS lê com `python -m mnemos importar-grafo arquivo.json`. O `Engine.add/observe` direto recusa esses eventos, porque só aceita números.
+- **Teto no navegador:** a versão JS guarda os últimos 5.000 eventos (`maxEventos`); os pesos das arestas continuam completos.
 - **Idempotente:** o mesmo `evento_id` nunca conta duas vezes, então importar de novo não duplica nada.
 
 ## Python
@@ -17,6 +18,8 @@ g.registrar("tela_inicial", "abrir_imagem", "editor", sucesso=True, contexto={"t
 g.sugerir("tela_inicial")      # [{'acao': 'abrir_imagem', 'destino': 'editor', 'nota': ..., ...}]
 g.exportar_mnemos()
 ```
+
+`uso_do_grafo.py` (opcional, copie junto) liga um ponto de decisão com uma linha e nunca derruba o programa: `UsoDoGrafo(caminho, 'CIS').passo('abrir_imagem', True)`.
 
 ## JavaScript (navegador ou Node)
 ```js
@@ -33,4 +36,4 @@ g.sugerir('menu');
 5. Teste automatizado do repositório: registrar → reabrir → sugerir → exportar MNEMOS.
 
 ## Testes
-`python -m unittest test_grafo_aprendizado` (10 testes) e `node test_grafo_aprendizado.js` (9 testes).
+`python -m unittest test_grafo_aprendizado` (10 testes) e `node test_grafo_aprendizado.js` (10 testes).

@@ -139,3 +139,19 @@ Implementada migração IndexedDB v1→v2, envelope library/2 preservando payloa
 ### Entrega, bloqueios e pendências
 Pacote local `MORFOGENESE-V0.7-LOCAL.zip`, SHA-256 `f7f9e8ecbfc1eefe994fdde81f304d41d0644e331b195f59213b1e7e48746a4d`, integridade conferida e unzip -t aprovado. Relatório docs/RELATORIO-V07.md, benchmarks docs/benchmark-v07.json e docs/benchmark-neural-wide-v07.json, capturas docs/capturas/12-fisica-3d.png e 13-reparo-hibrido.png, prancha docs/prancha-abas-v07.png, fluxograma, CHANGELOG e instruções docs/PUBLICACAO-V07.md. Código ainda não publicado. Consulta ao repositório `douglascorreacavasso/MORFOGENESE-Vida-Artificial` retorna 404; autor criará repositório vazio. Raiz index/README/CHANGELOG/projeto.json/package.json, app/ motores e UI, assets/ ícones, desktop/ Electron, docs/ documentação/evidências, tests/ testes. Privado recomendado enquanto licença indefinida.
 Rede: npm view artistoo falhou EAI_AGAIN no DNS registry.npmjs.org. Nenhum motor científico externo instalado ou integrado. Pendências: física de corpos compostos/articulados, CCD/atrito/torque, regeneração sem prior e fora de catálogo, homeostase, simbiose, GPU/paralelismo, adaptadores auditados, interoperabilidade. PROTOCOLO UNIVERSAL: licença, avisos, dependências fixadas, modo aula, acessibilidade, links/idiomas, CI, evidência Windows e distribuição. PTSA: baseline e testes registrados, faltam registro de ciclos individualizados, revisão independente, investigação adversarial ampla e branch/PR de publicação; não contabilizar passos ou SGD como ciclos. Instalador único: receita Electron/NSIS não compilada; dependências/lockfile, EXE, instalação limpa, persistência real, atualização/reparo/rollback, ícone/assinatura, release/hash e validação Windows pendentes. Não homologado.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 67
+
+1. Empacotar como plugin do Ateliê de Motores (contrato de entrada/saída, parâmetros, testes). Por quê: pedido direto: um programa de motores, não uma tela por motor
+2. Publicar no GitHub o código que hoje está só no PC/DOCUMENTA-O-BASE. Por quê: o repositório está vazio
+3. Publicar o código local (V0.4/V0.5) no repositório. Por quê: README/ficha dizem que existe localmente
+4. Definir interface e primeira tela. Por quê: sem tela
+5. Integração com MNEMOS e o grafo do Nerael. Por quê: são motores do ecossistema
+
+### Da análise da estrutura do código
+
+1. **Alta.** Achar o código no seu PC e enviar. Por quê: Consta só como 'pacote local'.

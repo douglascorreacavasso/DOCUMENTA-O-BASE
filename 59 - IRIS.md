@@ -74,3 +74,19 @@ Foto real: `skimage.data.coffee`, Rachel Michetti, CC0 (https://scikit-image.org
 SAM 2.1 Tiny: curl (6) Could not resolve host: dl.fbaipublicfiles.com; pacote sam2 ausente; PyTorch 2.10.0+cpu, sem CUDA. Caminho padrão `models/sam2.1_hiera_tiny.pt` ao selecionar `IRIS_SAM_VARIANT=tiny`; `scripts/benchmark_sam.py` exporta máscara e latência por quadro com pesos reais, sem fallback. Não houve inferência neural nem métricas SAM. Grounding DINO não implementado. Próxima rodada: Cutie e PyMatting, com teste real e verificação de pesos/licenças; faltam vídeo filmado, oclusão natural, integração com consumidores e Windows/instalador.
 
 Revisão visual posterior no mesmo PR: commit `0e9af15531e237f4c58d2c7091f22c24a159bd4a` corrige inicialização da Mesa de vídeos, rótulo do arquivo, motor exibido, contagem de regiões visíveis, marcações residuais e controles duplicados. 88/88 testes repetidos, captura focal refeita sem erros JS. O commit anterior é preservado no histórico.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 70
+
+1. Empacotar como plugin do Ateliê de Motores (contrato de entrada/saída, parâmetros, testes). Por quê: pedido direto: um programa de motores, não uma tela por motor
+2. Publicar no GitHub o código que hoje está só no PC/DOCUMENTA-O-BASE. Por quê: o repositório está vazio
+3. Criar o repositório no GitHub e publicar o código. Por quê: só existe a pasta no PC
+4. Primeira tela e motor de segmentação
+5. Integração com OTA/VOTRA. Por quê: consumidores da atenção visual
+
+### Da análise da estrutura do código
+
+1. **Média.** Tirar o ÍRIS de dentro do OTA. Por quê: O OTA está congelado; o motor não deveria depender dele.

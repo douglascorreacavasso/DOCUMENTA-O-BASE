@@ -50,3 +50,24 @@ Em ambiente de desenvolvimento autorizado: npm install, npm test, npm start. A r
 
 ## 8. Atualização alpha.2 — 15/12/2026
 [HEAD c7c0e97](https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/commit/c7c0e97e6cdd513d27facd08fcceb7af975bda63) e [README fixado](https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/blob/c7c0e97e6cdd513d27facd08fcceb7af975bda63/README.md): versão corrente declarada **0.1.1-alpha.2**, editor gráfico experimental com ligações, arraste e layout salvo, 21 tipos escalares, exportação JS de DAG, simulação de cenários e memória opcional de totais. Não executa código arbitrário; Electron, extensão, paridade n8n e instalador continuam sem homologação. Academia ainda indica 56 entradas. [Histórico recente](atualizacoes/2026-12-15/revisao-integral/57%20-%20RIP-STUDIO-Planejamento-da-arquitetura-unificada.md). Os dados da seção inicial são históricos da alpha.1; esta coleta não reexecutou testes.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 48
+
+1. Fundir RIP---replica-imagem-programas neste repositório e apagar o duplicado. Por quê: pedido direto
+2. Manual do código: como cada módulo funciona e onde editar. Por quê: pedido direto: o Doug quer editar ele mesmo
+3. Homologar a alpha
+4. Unificar com o CIS. Por quê: propósito parecido
+5. Tema claro/escuro
+6. Grafo de aprendizado ligado ao MNEMOS/Nerael (registrar acertos, erros e decisões do usuário). Por quê: sem memória o programa não melhora com o uso e não alimenta o Nerael
+7. Capturas de tela atualizadas no README. Por quê: quem chega ao repositório não vê o programa
+8. Acessibilidade: navegação por teclado, contraste e tamanho de fonte ajustável. Por quê: amplia quem consegue usar e evita retrabalho depois
+
+### Da análise da estrutura do código
+
+1. **Média.** Exportar o grafo próprio no formato do MNEMOS. Por quê: É a única parte do pedido do grafo que falta aqui.
+2. **Média.** Quebrar as linhas muito longas de src/core. Por quê: Você quer editar o código; 29 linhas passam de 400 letras.
+3. **Baixa.** Apagar o repositório antigo RIP---replica-imagem-programas, se você aprovar. Por quê: Tem só um README e um script; o programa está no RIP Studio.

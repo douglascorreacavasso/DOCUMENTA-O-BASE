@@ -148,7 +148,7 @@ class GrafoAprendizado:
 
     # ---------- exportação ----------
     def exportar_mnemos(self, desde=None):
-        """Eventos no formato de entrada do MNEMOS (Engine.add / observe)."""
+        """Eventos para o MNEMOS: `python -m mnemos importar-grafo arquivo.json` (mnemos/grafo.py)."""
         sql = "SELECT id,origem,acao,destino,sucesso,peso,contexto,criado FROM eventos"
         args = ()
         if desde:

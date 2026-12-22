@@ -277,3 +277,19 @@ Ações: Exportar pacote · Ver impacto
 - **Extração real:** 76 pastas de `Documents\GitHub` varridas; **240 motores extraídos de 59 programas**; base exportada em `dados/base_aprendida.json` (263 motores, 1.470 nós e 2.237 ligações no grafo). As pastas dos motores de 17/12 (CINÉTICA, GÊNESIS, HEUREKA, ÍRIS, MERE, MORFOGÊNESE, ONÍRIA, PRÁXIS) só têm `STATUS.md`: o código deles não está nessas pastas, por isso entram como registro.
 - **Testes:** 8 testes de unidade aprovados; teste de ponta a ponta das 14 telas no navegador sem erro de JavaScript; provas dos motores ECO, PRISMA, PULSO e LIMIAR aprovadas; treino do LIMIAR achou o limiar 0,395 (certo: 0,40) e subiu o acerto no teste de 77,8% para 100%, virando a versão ativa 0.1.1.
 - **Limites:** contrato de motor extraído é inferido (revisar na Bancada); adaptador executável só para Python e gerado sob demanda; sem instalador ainda.
+
+## Melhorias novas (22/12/2026)
+
+Estas listas somam às anteriores desta ficha; nada foi apagado.
+
+### Do inventário v2, item 61
+
+1. Verificar se algo já existente (CAIN, MNEMOS, RIP) serve de base antes de criar do zero. Por quê: evita mais um repositório duplicado
+2. Definir o contrato padrão de motor (entrada, saída, parâmetros, métricas, testes). Por quê: é o que permite plugar todos
+3. Criar repositório, tela, instalador e grafo. Por quê: programa novo
+
+### Da análise da estrutura do código
+
+1. **Alta.** Manter um motor só por função e marcar o que é cópia. Por quê: Parte da pasta motores/ é código copiado dos seus programas. Uma correção no original não chega à cópia.
+2. **Média.** Guardar em cada motor de qual repositório e commit ele veio. Por quê: Permite avisar quando a cópia ficou velha.
+3. **Média.** Pôr o grafo padrão no contrato dos motores. Por quê: É aqui que os motores 63 a 70 vão aprender, como você decidiu.
