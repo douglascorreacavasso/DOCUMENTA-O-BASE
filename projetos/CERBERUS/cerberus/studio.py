@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 from .core import Store, audit, snapshot, load, stress, dump
 from ui.banks import BANKS
 from .validators import validate, VALIDATORS
+from .regression_schedule import run as run_regression
 ROOT=Path(__file__).resolve().parents[1]
 
 def serve(home, port=0, open_browser=True):
@@ -43,6 +44,8 @@ def serve(home, port=0, open_browser=True):
                 with lock:
                     if a=='audit':
                         r=audit(v[0],load(v[1]) if len(v)>1 and v[1] else None,load(v[2]) if len(v)>2 and v[2] else None); r['report_path']=str(store.save(r))
+                    elif a=='regression_schedule':
+                        r=run_regression(d['manifest'],store,d.get('policy','contextual')); r['report_path']=str(store.save(r))
                     elif a in VALIDATORS:
                         r=validate(a,v); r['report_path']=str(store.save(r))
                     elif a=='plan':
