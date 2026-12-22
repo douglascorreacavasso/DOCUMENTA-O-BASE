@@ -1,0 +1,30 @@
+{
+  "schema": "mercurio.identity-rank.v1",
+  "features": [
+    "same_gtin",
+    "same_brand",
+    "same_model",
+    "same_variant",
+    "same_unit",
+    "both_condition",
+    "lexical_jaccard",
+    "sequence_native",
+    "same_measurements",
+    "has_conflict"
+  ],
+  "scope": "synthetic_demo",
+  "weights": [
+    -0.8763952256710839,
+    2.270969380828877,
+    0.8478022652493019,
+    0.8478022652493019,
+    1.0998680505283984,
+    -0.2648077400529731,
+    -0.7882399759909667,
+    1.035763974004172,
+    -1.819747866990903,
+    -0.7882399759909667,
+    0.0
+  ],
+  "threshold": 1.0
+}

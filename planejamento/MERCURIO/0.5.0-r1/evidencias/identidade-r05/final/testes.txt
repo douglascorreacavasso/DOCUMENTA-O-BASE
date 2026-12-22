@@ -1,0 +1,9 @@
+test_cli_demo_readonly_and_invalid (test_identity_rank.IdentityRank.test_cli_demo_readonly_and_invalid) ... ok
+test_hard_conflict_same_gtin_and_explicit_measure (test_identity_rank.IdentityRank.test_hard_conflict_same_gtin_and_explicit_measure) ... ok
+test_legacy_operations_keep_explicit_verdict (test_identity_rank.IdentityRank.test_legacy_operations_keep_explicit_verdict) ... ok
+test_scope_missing_pack_and_near_ties (test_identity_rank.IdentityRank.test_scope_missing_pack_and_near_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.289s
+
+OK

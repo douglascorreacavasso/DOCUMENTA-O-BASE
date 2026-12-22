@@ -1,4 +1,4 @@
-import argparse,json,os
+import argparse,json,os,sqlite3
 from pathlib import Path
 from .core import Store,read_rows,schema_products,margin
 
@@ -14,11 +14,19 @@ def main():
             c.add_argument('url'); c.add_argument('--authorized',action='store_true')
         if name=='search': c.add_argument('query')
         if name=='report': c.add_argument('--output')
-    a=p.parse_args(); Path(a.db).parent.mkdir(parents=True,exist_ok=True)
+    r=sp.add_parser('rank-identity',help='Triagem experimental somente em --demo.')
+    r.add_argument('--source',required=True);r.add_argument('--id',required=True)
+    r.add_argument('--model',required=True);r.add_argument('--limit',type=int,default=20)
+    a=p.parse_args()
+    if a.cmd=='rank-identity' and not a.demo: p.error('Rank experimental exige --demo.')
+    if a.cmd!='rank-identity': Path(a.db).parent.mkdir(parents=True,exist_ok=True)
     if not a.cmd:
         from .ui import run
         return run(a.db)
-    s=Store(a.db)
+    try: s=Store(a.db,readonly=a.cmd=='rank-identity')
+    except sqlite3.Error as exc:
+        if a.cmd!='rank-identity': raise
+        p.exit(2,f'Catálogo de demonstração indisponível: {exc}\n')
     try:
         if a.cmd in ('import','html'):
             rows=read_rows(a.file) if a.cmd=='import' else schema_products(a.file,a.source)
@@ -30,6 +38,10 @@ def main():
                 print(json.dumps(collect(s,a.url,authorized=a.authorized,demo=a.demo),ensure_ascii=False,indent=2))
             except (ValueError, OSError, UnicodeError) as exc:
                 p.exit(2, f'Coleta não concluída: {exc}\n')
+        elif a.cmd=='rank-identity':
+            from .identity_rank import rank_store
+            try: print(json.dumps(rank_store(s,a.source,a.id,a.model,a.limit,demo=a.demo),ensure_ascii=False,indent=2))
+            except (ValueError,OSError,sqlite3.Error) as exc: p.exit(2,f'Triagem não concluída: {exc}\n')
         elif a.cmd=='search': print(json.dumps([o.__dict__ for o in s.search(a.query,a.demo)],ensure_ascii=False,indent=2))
         elif a.cmd=='backup': s.backup(a.file)
         elif a.cmd=='report':

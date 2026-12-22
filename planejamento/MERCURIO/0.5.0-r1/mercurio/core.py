@@ -86,8 +86,13 @@ def match(a,b):
     return {'classification':label,'score_heuristico':score,'similaridade_textual':text,'evidence':evidence,'conflicts':conflicts,'missing':missing,'algorithm':VERSION,'probabilidade_calibrada':False, 'text_evidence': text_evidence(a.title,b.title)}
 
 class Store:
-    def __init__(self,path):
-        self.path=str(path); self.db=sqlite3.connect(self.path); self.db.row_factory=sqlite3.Row
+    def __init__(self,path,*,readonly=False):
+        self.path=str(path)
+        if readonly:
+            self.db=sqlite3.connect(Path(path).resolve().as_uri()+'?mode=ro',uri=True)
+            self.db.row_factory=sqlite3.Row
+            return
+        self.db=sqlite3.connect(self.path); self.db.row_factory=sqlite3.Row
         self.db.execute('PRAGMA journal_mode=WAL'); self.db.execute('PRAGMA foreign_keys=ON')
         version=self.db.execute('PRAGMA user_version').fetchone()[0]
         if version not in (0,1,2): raise ValueError('Versão de banco incompatível')
