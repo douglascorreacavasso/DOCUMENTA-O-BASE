@@ -1,0 +1,38 @@
+{
+  "schema": "motriz-acervo-cobertura/1",
+  "historico": {
+    "docx": 516,
+    "por_origem": {
+      "extraido": 492,
+      "registrado": 19,
+      "codigo_importado": 1,
+      "automatico": 4
+    },
+    "resolvidos_via_versao_arquivada": 60,
+    "publicados_originais": 4,
+    "retidos": 512,
+    "indicios": {
+      "documentos_com_indicios": 81,
+      "caminho": 61,
+      "midia": 19,
+      "contato": 1
+    }
+  },
+  "reemissao": {
+    "docx": 20,
+    "por_origem": {
+      "proprio": 8,
+      "fundido": 12
+    },
+    "executados": 0,
+    "tipo": "emissão nativa minimizada, não Word original histórico",
+    "zip_sha256": "6dff87fb377af97f54539d31d53adc31d4e666be77fd130fe686ebbbc16b72b8",
+    "zip_bytes": 141042
+  },
+  "controle_visual": {
+    "docx": 24,
+    "paginas": 99,
+    "vazias": 0,
+    "palavras_fora_da_folha": 0
+  }
+}

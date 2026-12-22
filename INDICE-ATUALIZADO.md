@@ -131,3 +131,5 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 ## Complemento ao registro 61 — MOTRIZ (22/12/2026)
 
 - [Módulos gerados pelo MOTRIZ: ECO, LIMIAR, PRISMA e PULSO](atualizacoes/2026-12-22/61-MOTRIZ-MOTORES-GERADOS.md) — contratos, versões, origem e provas históricas dos quatro módulos automáticos; sem renumerar o acervo.
+
+- [Acervo de documentos do MOTRIZ](documentacao-motores-motriz/README.md) — Word originais de quatro criações automáticas, reemissões identificadas da v0.4 e cobertura das 516 exportações históricas.
