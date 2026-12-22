@@ -1,0 +1,620 @@
+{
+  "summary": {
+    "preview": {
+      "regret_m": 0.0,
+      "oracle_found": 24,
+      "fallbacks": 0,
+      "full_simulations": 144,
+      "mean_seconds": 0.25888639495831
+    },
+    "learned": {
+      "regret_m": 0.0,
+      "oracle_found": 24,
+      "fallbacks": 0,
+      "full_simulations": 144,
+      "mean_seconds": 0.2650428068333355
+    }
+  },
+  "model_sha256": "68682911cf8caf023019c0f7d3b96efe9931f3546b5fffe6feb216dd634864e6",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "train_batches": 40,
+  "validation_batches": 12,
+  "holdout_batches": 24,
+  "rows": [
+    {
+      "seed": 3000,
+      "muted_springs": [
+        5
+      ],
+      "friction": 0.42,
+      "oracle_m": 1.4299744249815247,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.23265556199999082
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.1718244840000125
+      }
+    },
+    {
+      "seed": 3001,
+      "muted_springs": [
+        0,
+        1
+      ],
+      "friction": 0.42,
+      "oracle_m": 0.43540883373254496,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.32244710399993437
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.2597683120000056
+      }
+    },
+    {
+      "seed": 3002,
+      "muted_springs": [
+        1,
+        5
+      ],
+      "friction": 0.42,
+      "oracle_m": 1.5968167512136926,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.3546891720000076
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.28676973599999656
+      }
+    },
+    {
+      "seed": 3003,
+      "muted_springs": [
+        0,
+        5
+      ],
+      "friction": 0.42,
+      "oracle_m": 0.5765805379867014,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.2373718789999657
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.21091380699999718
+      }
+    },
+    {
+      "seed": 3004,
+      "muted_springs": [
+        5
+      ],
+      "friction": 0.72,
+      "oracle_m": 0.7732873283267713,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.1953240459999961
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.1932475629999999
+      }
+    },
+    {
+      "seed": 3005,
+      "muted_springs": [
+        0,
+        1
+      ],
+      "friction": 0.72,
+      "oracle_m": 1.0738558147027164,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.2851717329999701
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.3560245499999155
+      }
+    },
+    {
+      "seed": 3006,
+      "muted_springs": [
+        1,
+        5
+      ],
+      "friction": 0.72,
+      "oracle_m": 0.8554964721887008,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.2761658349999152
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.39924856699997235
+      }
+    },
+    {
+      "seed": 3007,
+      "muted_springs": [
+        0,
+        5
+      ],
+      "friction": 0.72,
+      "oracle_m": 0.33922617175297604,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.3491570999999567
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.6125875610000548
+      }
+    },
+    {
+      "seed": 3008,
+      "muted_springs": [
+        5
+      ],
+      "friction": 1.17,
+      "oracle_m": 0.8740802241738881,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.3344085469999527
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.3490698010000415
+      }
+    },
+    {
+      "seed": 3009,
+      "muted_springs": [
+        0,
+        1
+      ],
+      "friction": 1.17,
+      "oracle_m": 0.49299060668995753,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.19151361399997313
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.18371496199995363
+      }
+    },
+    {
+      "seed": 3010,
+      "muted_springs": [
+        1,
+        5
+      ],
+      "friction": 1.17,
+      "oracle_m": 0.7452287612964703,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.2293722979999302
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.18370169299998906
+      }
+    },
+    {
+      "seed": 3011,
+      "muted_springs": [
+        0,
+        5
+      ],
+      "friction": 1.17,
+      "oracle_m": 1.0289256721144246,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.2360890479999398
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.31142086399995605
+      }
+    },
+    {
+      "seed": 3012,
+      "muted_springs": [
+        5
+      ],
+      "friction": 0.42,
+      "oracle_m": 1.3550103241993527,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.1891800549999516
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.288792042999944
+      }
+    },
+    {
+      "seed": 3013,
+      "muted_springs": [
+        0,
+        1
+      ],
+      "friction": 0.42,
+      "oracle_m": 0.8498589904391227,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.27091307299997425
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.28634863100000985
+      }
+    },
+    {
+      "seed": 3014,
+      "muted_springs": [
+        1,
+        5
+      ],
+      "friction": 0.42,
+      "oracle_m": 1.1687110900734758,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.21139080900002227
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.21340323599997646
+      }
+    },
+    {
+      "seed": 3015,
+      "muted_springs": [
+        0,
+        5
+      ],
+      "friction": 0.42,
+      "oracle_m": 0.5089216207512501,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.47566338700005417
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.3694931660000975
+      }
+    },
+    {
+      "seed": 3016,
+      "muted_springs": [
+        5
+      ],
+      "friction": 0.72,
+      "oracle_m": 0.7901169175490894,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.272705043999963
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.2760544759998993
+      }
+    },
+    {
+      "seed": 3017,
+      "muted_springs": [
+        0,
+        1
+      ],
+      "friction": 0.72,
+      "oracle_m": 1.4310529191198123,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.3234970999999405
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.22724296600006255
+      }
+    },
+    {
+      "seed": 3018,
+      "muted_springs": [
+        1,
+        5
+      ],
+      "friction": 0.72,
+      "oracle_m": 0.9846731742742302,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.18111579899994013
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.2349548130000585
+      }
+    },
+    {
+      "seed": 3019,
+      "muted_springs": [
+        0,
+        5
+      ],
+      "friction": 0.72,
+      "oracle_m": 0.8438521376632122,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.17108026200003223
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.20930021499998475
+      }
+    },
+    {
+      "seed": 3020,
+      "muted_springs": [
+        5
+      ],
+      "friction": 1.17,
+      "oracle_m": 1.5730295531943597,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.29370708999999806
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.21272761400007312
+      }
+    },
+    {
+      "seed": 3021,
+      "muted_springs": [
+        0,
+        1
+      ],
+      "friction": 1.17,
+      "oracle_m": 0.7657225419413728,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.1666312280000284
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.1548211970000466
+      }
+    },
+    {
+      "seed": 3022,
+      "muted_springs": [
+        1,
+        5
+      ],
+      "friction": 1.17,
+      "oracle_m": 1.1164655836506938,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.19346457999995437
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.17652385299993512
+      }
+    },
+    {
+      "seed": 3023,
+      "muted_springs": [
+        0,
+        5
+      ],
+      "friction": 1.17,
+      "oracle_m": 0.8258408279407399,
+      "preview": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "preview",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.2195591140000488
+      },
+      "learned": {
+        "regret_m": 0.0,
+        "oracle_found": 1,
+        "applied": "learned",
+        "fallback": "",
+        "full_simulations": 6,
+        "seconds": 0.19307325400006903
+      }
+    }
+  ]
+}

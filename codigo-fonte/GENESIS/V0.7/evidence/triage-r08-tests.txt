@@ -1,0 +1,13 @@
+test_anchor_and_exact_recheck (test_triage_r08.TriageTests.test_anchor_and_exact_recheck) ... ok
+test_bad_model_and_out_of_support_fall_back (test_triage_r08.TriageTests.test_bad_model_and_out_of_support_fall_back) ... ok
+test_exact_native_and_preview_finalists (test_triage_r08.TriageTests.test_exact_native_and_preview_finalists) ... ok
+test_invalid_input (test_triage_r08.TriageTests.test_invalid_input) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.934s
+
+OK
+DEAP indisponível: A/B não executado
+{'method': 'own', 'seed': 70, 'evaluations': 16, 'best_m': 0.0559604706659453, 'wall_seconds': 0.024471455000025344, 'backend': 'numpy-cpu', 'replay_evaluations': 1}
+{'method': 'scipy', 'seed': 70, 'evaluations': 16, 'best_m': 0.04684341300180449, 'wall_seconds': 0.6714591840000139, 'backend': 'numpy-cpu', 'replay_evaluations': 1}
+{'own': {'runs': 1, 'evaluations': 16, 'mean_final_m': 0.0559604706659453, 'std_final_m': 0, 'mean_wall_seconds': 0.024471455000025344}, 'scipy': {'runs': 1, 'evaluations': 16, 'mean_final_m': 0.04684341300180449, 'std_final_m': 0, 'mean_wall_seconds': 0.6714591840000139}} {'numpy': {'actual': 'numpy-cpu', 'seconds': 0.019339928000022155, 'fallback': '', 'max_abs_error_vs_numpy': 0.0}, 'torch': {'actual': 'numpy-cpu', 'seconds': 0.016232994999995753, 'fallback': 'PyTorch indisponível; NumPy CPU', 'max_abs_error_vs_numpy': 0.0}, 'cuda': {'actual': 'numpy-cpu', 'seconds': 0.017110012999978608, 'fallback': 'PyTorch indisponível; NumPy CPU', 'max_abs_error_vs_numpy': 0.0}}
