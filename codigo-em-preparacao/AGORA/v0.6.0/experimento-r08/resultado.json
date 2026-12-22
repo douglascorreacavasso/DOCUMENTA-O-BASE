@@ -1,0 +1,1232 @@
+{
+  "schema": "agora-r08-experimento/1",
+  "treino": 90,
+  "holdout": 36,
+  "seedsT": [
+    2100,
+    2213,
+    2326,
+    2439,
+    2552,
+    2665,
+    2778,
+    2891
+  ],
+  "seedP": [
+    12200,
+    12313,
+    12426,
+    12539
+  ],
+  "seedH": [
+    34100,
+    34213,
+    34326,
+    34439,
+    34552,
+    34665,
+    34778,
+    34891,
+    35004,
+    35117,
+    35230,
+    35343
+  ],
+  "auditorias": 1298,
+  "gruposEstimados": 11,
+  "abstencoes": 25,
+  "faixaContidos": 11,
+  "brierNativoPiloto": 0.12268518518518512,
+  "brierCandidatoComFallback": 0.11319753086419751,
+  "positivosReserva": 264,
+  "execucoesSimuladorReserva": 432,
+  "numeroPilotosControle": 144,
+  "numeroPilotosCandidato": 100,
+  "next": {
+    "status": "ensaio-ficticio-sugerido",
+    "index": 0,
+    "prioridade": "incerteza de estimativa"
+  },
+  "memoria": {
+    "episodios": 90,
+    "arestas": 90
+  },
+  "rows": [
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 23,
+        "run": 32,
+        "centralBank": true,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "estimado",
+        "p": 0.6799999999999999,
+        "faixaReplay": [
+          0.21521252682444186,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-75",
+          "anel-7-73",
+          "anel-7-72",
+          "anel-6-58"
+        ],
+        "motivo": null
+      },
+      "observado": 1,
+      "estimativa": 0.6799999999999999
+    },
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 23,
+        "run": 32,
+        "centralBank": true,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 6
+      },
+      "baseline": 0.5,
+      "candidato": {
+        "status": "abster",
+        "p": 0.36,
+        "faixaReplay": [
+          0,
+          0.863158240538479
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-77",
+          "anel-7-73",
+          "anel-6-58",
+          "anel-7-74"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.5,
+      "estimativa": 0.5
+    },
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 58,
+        "run": 17,
+        "centralBank": true,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.6,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-75",
+          "anel-6-58",
+          "anel-6-57",
+          "anel-7-77"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 1,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 58,
+        "run": 17,
+        "centralBank": true,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 6
+      },
+      "baseline": 0.6666666666666666,
+      "candidato": {
+        "status": "abster",
+        "p": 0.38,
+        "faixaReplay": [
+          0,
+          0.863158240538479
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-77",
+          "anel-6-58",
+          "anel-7-79",
+          "anel-6-59"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.5,
+      "estimativa": 0.6666666666666666
+    },
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 88,
+        "run": 82,
+        "centralBank": true,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.6,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-79",
+          "anel-7-78",
+          "anel-6-61",
+          "anel-6-60",
+          "anel-7-80"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 1,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 88,
+        "run": 82,
+        "centralBank": true,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 9
+      },
+      "baseline": 0.5,
+      "candidato": {
+        "status": "abster",
+        "p": 0.38,
+        "faixaReplay": [
+          0,
+          0.863158240538479
+        ],
+        "vizinhos": [
+          "anel-7-79",
+          "anel-7-80",
+          "anel-6-61",
+          "anel-6-62",
+          "anel-5-43"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.75,
+      "estimativa": 0.5
+    },
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 23,
+        "run": 32,
+        "centralBank": false,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.4800000000000001,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-84",
+          "anel-7-82",
+          "anel-7-81",
+          "anel-6-67"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 1,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 23,
+        "run": 32,
+        "centralBank": false,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 2
+      },
+      "baseline": 0.5,
+      "candidato": {
+        "status": "estimado",
+        "p": 0.15999999999999998,
+        "faixaReplay": [
+          0,
+          0.5907301208974108
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-86",
+          "anel-7-82",
+          "anel-6-67",
+          "anel-7-83"
+        ],
+        "motivo": null
+      },
+      "observado": 0.16666666666666666,
+      "estimativa": 0.15999999999999998
+    },
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 58,
+        "run": 17,
+        "centralBank": false,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 11
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.48,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-84",
+          "anel-6-67",
+          "anel-6-66",
+          "anel-7-86"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.9166666666666666,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 58,
+        "run": 17,
+        "centralBank": false,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 2
+      },
+      "baseline": 0.6666666666666666,
+      "candidato": {
+        "status": "estimado",
+        "p": 0.20000000000000004,
+        "faixaReplay": [
+          0,
+          0.5907301208974108
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-86",
+          "anel-6-67",
+          "anel-7-88",
+          "anel-6-68"
+        ],
+        "motivo": null
+      },
+      "observado": 0.16666666666666666,
+      "estimativa": 0.20000000000000004
+    },
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 88,
+        "run": 82,
+        "centralBank": false,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.48,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-88",
+          "anel-7-87",
+          "anel-6-70",
+          "anel-6-69",
+          "anel-7-89"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 1,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 8,
+        "firms": 40,
+        "shock": 88,
+        "run": 82,
+        "centralBank": false,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 6
+      },
+      "baseline": 0.5,
+      "candidato": {
+        "status": "estimado",
+        "p": 0.2,
+        "faixaReplay": [
+          0,
+          0.5907301208974108
+        ],
+        "vizinhos": [
+          "anel-7-88",
+          "anel-7-89",
+          "anel-6-70",
+          "anel-6-71",
+          "anel-5-52"
+        ],
+        "motivo": null
+      },
+      "observado": 0.5,
+      "estimativa": 0.2
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 23,
+        "run": 32,
+        "centralBank": true,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "estimado",
+        "p": 0.6799999999999999,
+        "faixaReplay": [
+          0.21521252682444186,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-75",
+          "anel-7-73",
+          "anel-7-72",
+          "anel-6-58"
+        ],
+        "motivo": null
+      },
+      "observado": 1,
+      "estimativa": 0.6799999999999999
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 23,
+        "run": 32,
+        "centralBank": true,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 3
+      },
+      "baseline": 0.5,
+      "candidato": {
+        "status": "abster",
+        "p": 0.36,
+        "faixaReplay": [
+          0,
+          0.863158240538479
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-77",
+          "anel-7-73",
+          "anel-6-58",
+          "anel-7-74"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.25,
+      "estimativa": 0.5
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 58,
+        "run": 17,
+        "centralBank": true,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.6,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-75",
+          "anel-6-58",
+          "anel-6-57",
+          "anel-7-77"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 1,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 58,
+        "run": 17,
+        "centralBank": true,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 5
+      },
+      "baseline": 0.5,
+      "candidato": {
+        "status": "abster",
+        "p": 0.38,
+        "faixaReplay": [
+          0,
+          0.863158240538479
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-77",
+          "anel-6-58",
+          "anel-7-79",
+          "anel-6-59"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.4166666666666667,
+      "estimativa": 0.5
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 88,
+        "run": 82,
+        "centralBank": true,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.6,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-79",
+          "anel-7-78",
+          "anel-6-61",
+          "anel-6-60",
+          "anel-7-80"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 1,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 88,
+        "run": 82,
+        "centralBank": true,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 3
+      },
+      "baseline": 0.5,
+      "candidato": {
+        "status": "abster",
+        "p": 0.38,
+        "faixaReplay": [
+          0,
+          0.863158240538479
+        ],
+        "vizinhos": [
+          "anel-7-79",
+          "anel-7-80",
+          "anel-6-61",
+          "anel-6-62",
+          "anel-5-43"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.25,
+      "estimativa": 0.5
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 23,
+        "run": 32,
+        "centralBank": false,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 11
+      },
+      "baseline": 0.6666666666666666,
+      "candidato": {
+        "status": "abster",
+        "p": 0.4800000000000001,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-84",
+          "anel-7-82",
+          "anel-7-81",
+          "anel-6-67"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.9166666666666666,
+      "estimativa": 0.6666666666666666
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 23,
+        "run": 32,
+        "centralBank": false,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 0
+      },
+      "baseline": 0.3333333333333333,
+      "candidato": {
+        "status": "estimado",
+        "p": 0.15999999999999998,
+        "faixaReplay": [
+          0,
+          0.5907301208974108
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-86",
+          "anel-7-82",
+          "anel-6-67",
+          "anel-7-83"
+        ],
+        "motivo": null
+      },
+      "observado": 0,
+      "estimativa": 0.15999999999999998
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 58,
+        "run": 17,
+        "centralBank": false,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 11
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.48,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-84",
+          "anel-6-67",
+          "anel-6-66",
+          "anel-7-86"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.9166666666666666,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 58,
+        "run": 17,
+        "centralBank": false,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 1
+      },
+      "baseline": 0.5,
+      "candidato": {
+        "status": "estimado",
+        "p": 0.20000000000000004,
+        "faixaReplay": [
+          0,
+          0.5907301208974108
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-86",
+          "anel-6-67",
+          "anel-7-88",
+          "anel-6-68"
+        ],
+        "motivo": null
+      },
+      "observado": 0.08333333333333333,
+      "estimativa": 0.20000000000000004
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 88,
+        "run": 82,
+        "centralBank": false,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.48,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-88",
+          "anel-7-87",
+          "anel-6-70",
+          "anel-6-69",
+          "anel-7-89"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 1,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 10,
+        "firms": 50,
+        "shock": 88,
+        "run": 82,
+        "centralBank": false,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 3
+      },
+      "baseline": 0.5,
+      "candidato": {
+        "status": "estimado",
+        "p": 0.2,
+        "faixaReplay": [
+          0,
+          0.5907301208974108
+        ],
+        "vizinhos": [
+          "anel-7-88",
+          "anel-7-89",
+          "anel-6-70",
+          "anel-6-71",
+          "anel-5-52"
+        ],
+        "motivo": null
+      },
+      "observado": 0.25,
+      "estimativa": 0.2
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 23,
+        "run": 32,
+        "centralBank": true,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "estimado",
+        "p": 0.6799999999999999,
+        "faixaReplay": [
+          0.21521252682444186,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-75",
+          "anel-7-73",
+          "anel-7-72",
+          "anel-6-58"
+        ],
+        "motivo": null
+      },
+      "observado": 1,
+      "estimativa": 0.6799999999999999
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 23,
+        "run": 32,
+        "centralBank": true,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 1
+      },
+      "baseline": 0.16666666666666666,
+      "candidato": {
+        "status": "abster",
+        "p": 0.36,
+        "faixaReplay": [
+          0,
+          0.863158240538479
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-77",
+          "anel-7-73",
+          "anel-6-58",
+          "anel-7-74"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.08333333333333333,
+      "estimativa": 0.16666666666666666
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 58,
+        "run": 17,
+        "centralBank": true,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.6,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-75",
+          "anel-6-58",
+          "anel-6-57",
+          "anel-7-77"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 1,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 58,
+        "run": 17,
+        "centralBank": true,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 2
+      },
+      "baseline": 0.16666666666666666,
+      "candidato": {
+        "status": "abster",
+        "p": 0.38,
+        "faixaReplay": [
+          0,
+          0.863158240538479
+        ],
+        "vizinhos": [
+          "anel-7-76",
+          "anel-7-77",
+          "anel-6-58",
+          "anel-7-79",
+          "anel-6-59"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.16666666666666666,
+      "estimativa": 0.16666666666666666
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 88,
+        "run": 82,
+        "centralBank": true,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "motivo": "vizinhança de laboratório insuficiente"
+      },
+      "observado": 1,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 88,
+        "run": 82,
+        "centralBank": true,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 3
+      },
+      "baseline": 0.16666666666666666,
+      "candidato": {
+        "status": "abster",
+        "motivo": "vizinhança de laboratório insuficiente"
+      },
+      "observado": 0.25,
+      "estimativa": 0.16666666666666666
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 23,
+        "run": 32,
+        "centralBank": false,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 11
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.4800000000000001,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-84",
+          "anel-7-82",
+          "anel-7-81",
+          "anel-6-67"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.9166666666666666,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 23,
+        "run": 32,
+        "centralBank": false,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 0
+      },
+      "baseline": 0.16666666666666666,
+      "candidato": {
+        "status": "estimado",
+        "p": 0.15999999999999998,
+        "faixaReplay": [
+          0,
+          0.5907301208974108
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-86",
+          "anel-7-82",
+          "anel-6-67",
+          "anel-7-83"
+        ],
+        "motivo": null
+      },
+      "observado": 0,
+      "estimativa": 0.15999999999999998
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 58,
+        "run": 17,
+        "centralBank": false,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 11
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "p": 0.48,
+        "faixaReplay": [
+          0,
+          1
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-84",
+          "anel-6-67",
+          "anel-6-66",
+          "anel-7-86"
+        ],
+        "motivo": "vizinhos incompatíveis entre si"
+      },
+      "observado": 0.9166666666666666,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 58,
+        "run": 17,
+        "centralBank": false,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 0
+      },
+      "baseline": 0.16666666666666666,
+      "candidato": {
+        "status": "estimado",
+        "p": 0.20000000000000004,
+        "faixaReplay": [
+          0,
+          0.5907301208974108
+        ],
+        "vizinhos": [
+          "anel-7-85",
+          "anel-7-86",
+          "anel-6-67",
+          "anel-7-88",
+          "anel-6-68"
+        ],
+        "motivo": null
+      },
+      "observado": 0,
+      "estimativa": 0.20000000000000004
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 88,
+        "run": 82,
+        "centralBank": false,
+        "capital": 600,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 12
+      },
+      "baseline": 0.8333333333333334,
+      "candidato": {
+        "status": "abster",
+        "motivo": "vizinhança de laboratório insuficiente"
+      },
+      "observado": 1,
+      "estimativa": 0.8333333333333334
+    },
+    {
+      "c": {
+        "banks": 12,
+        "firms": 60,
+        "shock": 88,
+        "run": 82,
+        "centralBank": false,
+        "capital": 1300,
+        "exposure": 900
+      },
+      "std": {
+        "n": 12,
+        "k": 1
+      },
+      "baseline": 0.16666666666666666,
+      "candidato": {
+        "status": "abster",
+        "motivo": "vizinhança de laboratório insuficiente"
+      },
+      "observado": 0.08333333333333333,
+      "estimativa": 0.16666666666666666
+    }
+  ]
+}

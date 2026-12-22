@@ -1,0 +1,2 @@
+PASS Node 24.24.0 Linux: 90 treino, 36 reserva, 1.298 auditorias nativas.
+PASS opt-in, sementes repetidas, topologia não suportada, deduplicação, holdout congelado e comparação pareada.
