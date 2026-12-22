@@ -1,0 +1,12 @@
+{
+  "n": 320,
+  "labels_changed": 126,
+  "brier": {
+    "neural_congelado": 0.3136102473769071,
+    "regra_anterior": 0.3417725,
+    "estatistico_anterior": 0.29647492404346265,
+    "regra_nova_predeclarada": 0.009999999999999998
+  },
+  "refit_on_changed_rule": false,
+  "promotion": false
+}

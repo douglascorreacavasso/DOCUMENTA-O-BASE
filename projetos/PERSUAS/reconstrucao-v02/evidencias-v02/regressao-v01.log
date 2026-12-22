@@ -1,0 +1,14 @@
+test_ab_e_grafo (__main__.Regressao.test_ab_e_grafo) ... ok
+test_entrada_cli (__main__.Regressao.test_entrada_cli) ... ok
+test_exportacao_reutiliza_nao_sobrescreve (__main__.Regressao.test_exportacao_reutiliza_nao_sobrescreve) ... ok
+test_feedback_humano_controla_calibracao (__main__.Regressao.test_feedback_humano_controla_calibracao) ... ok
+test_html_e_texto (__main__.Regressao.test_html_e_texto) ... ok
+test_importacao_idempotente_e_conflito (__main__.Regressao.test_importacao_idempotente_e_conflito) ... ok
+test_rejeita_dados_individuais (__main__.Regressao.test_rejeita_dados_individuais) ... ok
+test_reserva_sem_retreino (__main__.Regressao.test_reserva_sem_retreino) ... ok
+test_rollback_e_backup (__main__.Regressao.test_rollback_e_backup) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.556s
+
+OK

@@ -1,0 +1,11 @@
+test_cli (__main__.Integracao.test_cli) ... ok
+test_dedup_contagem_unidade (__main__.Integracao.test_dedup_contagem_unidade) ... ok
+test_evidencias_idempotentes (__main__.Integracao.test_evidencias_idempotentes) ... ok
+test_migracao_backup_rollback (__main__.Integracao.test_migracao_backup_rollback) ... ok
+test_pre_registro_rejeita_fora_escopo (__main__.Integracao.test_pre_registro_rejeita_fora_escopo) ... ok
+test_pre_registro_revisao_selo (__main__.Integracao.test_pre_registro_revisao_selo) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.381s
+
+OK

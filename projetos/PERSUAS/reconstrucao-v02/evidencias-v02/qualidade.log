@@ -1,0 +1,12 @@
+test_base_e_subpastas_nao_abertos (prova_qualidade_v02.Auditoria.test_base_e_subpastas_nao_abertos) ... ok
+test_contraste (prova_qualidade_v02.Auditoria.test_contraste) ... ok
+test_controle_sem_falso_positivo (prova_qualidade_v02.Auditoria.test_controle_sem_falso_positivo) ... ok
+test_diagnosticos_objetivos (prova_qualidade_v02.Auditoria.test_diagnosticos_objetivos) ... ok
+test_fixtures_locais_reais (prova_qualidade_v02.Auditoria.test_fixtures_locais_reais) ... ok
+test_limite_e_codificacao (prova_qualidade_v02.Auditoria.test_limite_e_codificacao) ... ok
+test_texto_e_html_sem_comparacao_enganosa (prova_qualidade_v02.Auditoria.test_texto_e_html_sem_comparacao_enganosa) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.035s
+
+OK

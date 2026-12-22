@@ -1,0 +1,17 @@
+{
+  "setup_exitosa": true,
+  "setup_bytes": 11966267,
+  "backend_redistribuido": false,
+  "rollback_qa": true,
+  "scope": "QA isolado Windows, sem perfil/instalação de produção",
+  "referencia_local": null,
+  "fallback": {
+    "perfil_real_usado": false,
+    "python": "3.14.3",
+    "schema": 2,
+    "sqlite": "3.50.4"
+  },
+  "setup_sha256": "0F010F22B6BE33568F783A84648565E60291A62E991BD549B71A5FB14D5C09A8",
+  "gui_do_empacotado_verificada": false,
+  "exe_sha256": "338A0F32E41797298E5EE6A1E4325B542E40F56F35D8703D650A6EF4F7E6A489"
+}

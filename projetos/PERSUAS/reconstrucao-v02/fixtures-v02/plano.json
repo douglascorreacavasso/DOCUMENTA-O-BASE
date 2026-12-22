@@ -1,0 +1,1 @@
+{"schema":"persuas-plano-tecnico/2","plano":"plano-objetos","objetivo":"comparar_acessibilidade","metrica":"referencias_validas","desenho":"sintetico_randomizado","unidade":"documentos","alvo_por_braco":100,"delta_min_pp":2,"analise":"estratificada_sintetica","placebo":true}

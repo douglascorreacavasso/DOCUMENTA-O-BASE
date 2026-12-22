@@ -1,0 +1,20 @@
+{
+  "origem": "sintetica",
+  "periodos": [
+    {
+      "periodo": "referencia",
+      "n": 950,
+      "ok": 480
+    },
+    {
+      "periodo": "amostra_nova",
+      "n": 950,
+      "ok": 651
+    },
+    {
+      "periodo": "repeticao",
+      "n": 950,
+      "ok": 479
+    }
+  ]
+}

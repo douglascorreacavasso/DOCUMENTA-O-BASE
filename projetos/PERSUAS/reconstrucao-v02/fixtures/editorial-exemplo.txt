@@ -1,0 +1,3 @@
+Guia da biblioteca municipal fictícia.
+
+Cargas e embalagens são simuladas.

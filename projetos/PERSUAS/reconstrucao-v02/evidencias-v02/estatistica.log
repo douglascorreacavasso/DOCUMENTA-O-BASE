@@ -1,0 +1,19 @@
+test_aggregate_placebo_cancellation_not_exoneration (__main__.V02.test_aggregate_placebo_cancellation_not_exoneration) ... ok
+test_assignment_srm_with_pooled_balance (__main__.V02.test_assignment_srm_with_pooled_balance) ... ok
+test_declared_unequal_assignment (__main__.V02.test_declared_unequal_assignment) ... ok
+test_deriva (__main__.V02.test_deriva) ... ok
+test_fixtures_entry (__main__.V02.test_fixtures_entry) ... ok
+test_holm_matches_reference_vector (__main__.V02.test_holm_matches_reference_vector) ... ok
+test_nonrandomized (__main__.V02.test_nonrandomized) ... ok
+test_operational_significance (__main__.V02.test_operational_significance) ... ok
+test_placebo_missing_or_unproven (__main__.V02.test_placebo_missing_or_unproven) ... ok
+test_reference_normal_null_and_oriented_swap (__main__.V02.test_reference_normal_null_and_oriented_swap) ... ok
+test_rejects_unsafe_limits (__main__.V02.test_rejects_unsafe_limits) ... ok
+test_significant_effect_and_placebo (__main__.V02.test_significant_effect_and_placebo) ... ok
+test_sparse_zero_events_and_no_nan (__main__.V02.test_sparse_zero_events_and_no_nan) ... ok
+test_validates_payload (__main__.V02.test_validates_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.015s
+
+OK

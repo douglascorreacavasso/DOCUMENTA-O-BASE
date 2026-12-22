@@ -1,0 +1,13 @@
+__pycache__/
+dados-locais/
+__backups/
+work-empacote/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.env
+*.exe
+evidencias-v02/*.png
+mnemos_reference_local.py
+work-empacote-inicial-preservado/

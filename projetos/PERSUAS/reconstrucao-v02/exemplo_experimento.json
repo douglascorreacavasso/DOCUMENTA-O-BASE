@@ -1,0 +1,24 @@
+{
+  "origem": "sintetica",
+  "randomizacao_declarada": true,
+  "estratos": [
+    {
+      "estrato": "controle-1",
+      "a_n": 800,
+      "a_ok": 380,
+      "b_n": 800,
+      "b_ok": 495,
+      "placebo_a_ok": 400,
+      "placebo_b_ok": 400
+    },
+    {
+      "estrato": "controle-2",
+      "a_n": 800,
+      "a_ok": 360,
+      "b_n": 800,
+      "b_ok": 488,
+      "placebo_a_ok": 396,
+      "placebo_b_ok": 395
+    }
+  ]
+}

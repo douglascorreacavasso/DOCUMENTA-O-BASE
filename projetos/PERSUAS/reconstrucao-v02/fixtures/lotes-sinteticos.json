@@ -1,0 +1,258 @@
+[
+  {
+    "schema": "qualidade_editorial/1",
+    "lote": "fixture-01",
+    "fonte": "sintetico",
+    "particao": "treino",
+    "medidas": [
+      {
+        "metrica": "referencias_validas",
+        "variante": "A",
+        "verificados": 22,
+        "conformes": 17
+      },
+      {
+        "metrica": "referencias_validas",
+        "variante": "B",
+        "verificados": 22,
+        "conformes": 19
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "A",
+        "verificados": 22,
+        "conformes": 8
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "B",
+        "verificados": 22,
+        "conformes": 10
+      }
+    ]
+  },
+  {
+    "schema": "qualidade_editorial/1",
+    "lote": "fixture-02",
+    "fonte": "sintetico",
+    "particao": "treino",
+    "medidas": [
+      {
+        "metrica": "referencias_validas",
+        "variante": "A",
+        "verificados": 23,
+        "conformes": 18
+      },
+      {
+        "metrica": "referencias_validas",
+        "variante": "B",
+        "verificados": 23,
+        "conformes": 20
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "A",
+        "verificados": 23,
+        "conformes": 9
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "B",
+        "verificados": 23,
+        "conformes": 11
+      }
+    ]
+  },
+  {
+    "schema": "qualidade_editorial/1",
+    "lote": "fixture-03",
+    "fonte": "sintetico",
+    "particao": "treino",
+    "medidas": [
+      {
+        "metrica": "referencias_validas",
+        "variante": "A",
+        "verificados": 24,
+        "conformes": 19
+      },
+      {
+        "metrica": "referencias_validas",
+        "variante": "B",
+        "verificados": 24,
+        "conformes": 21
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "A",
+        "verificados": 24,
+        "conformes": 10
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "B",
+        "verificados": 24,
+        "conformes": 12
+      }
+    ]
+  },
+  {
+    "schema": "qualidade_editorial/1",
+    "lote": "fixture-04",
+    "fonte": "sintetico",
+    "particao": "treino",
+    "medidas": [
+      {
+        "metrica": "referencias_validas",
+        "variante": "A",
+        "verificados": 22,
+        "conformes": 17
+      },
+      {
+        "metrica": "referencias_validas",
+        "variante": "B",
+        "verificados": 22,
+        "conformes": 19
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "A",
+        "verificados": 22,
+        "conformes": 8
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "B",
+        "verificados": 22,
+        "conformes": 10
+      }
+    ]
+  },
+  {
+    "schema": "qualidade_editorial/1",
+    "lote": "fixture-05",
+    "fonte": "sintetico",
+    "particao": "treino",
+    "medidas": [
+      {
+        "metrica": "referencias_validas",
+        "variante": "A",
+        "verificados": 23,
+        "conformes": 18
+      },
+      {
+        "metrica": "referencias_validas",
+        "variante": "B",
+        "verificados": 23,
+        "conformes": 20
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "A",
+        "verificados": 23,
+        "conformes": 9
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "B",
+        "verificados": 23,
+        "conformes": 11
+      }
+    ]
+  },
+  {
+    "schema": "qualidade_editorial/1",
+    "lote": "fixture-06",
+    "fonte": "sintetico",
+    "particao": "reserva",
+    "medidas": [
+      {
+        "metrica": "referencias_validas",
+        "variante": "A",
+        "verificados": 24,
+        "conformes": 19
+      },
+      {
+        "metrica": "referencias_validas",
+        "variante": "B",
+        "verificados": 24,
+        "conformes": 21
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "A",
+        "verificados": 24,
+        "conformes": 10
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "B",
+        "verificados": 24,
+        "conformes": 12
+      }
+    ]
+  },
+  {
+    "schema": "qualidade_editorial/1",
+    "lote": "fixture-07",
+    "fonte": "sintetico",
+    "particao": "reserva",
+    "medidas": [
+      {
+        "metrica": "referencias_validas",
+        "variante": "A",
+        "verificados": 22,
+        "conformes": 17
+      },
+      {
+        "metrica": "referencias_validas",
+        "variante": "B",
+        "verificados": 22,
+        "conformes": 19
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "A",
+        "verificados": 22,
+        "conformes": 8
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "B",
+        "verificados": 22,
+        "conformes": 10
+      }
+    ]
+  },
+  {
+    "schema": "qualidade_editorial/1",
+    "lote": "fixture-08",
+    "fonte": "sintetico",
+    "particao": "reserva",
+    "medidas": [
+      {
+        "metrica": "referencias_validas",
+        "variante": "A",
+        "verificados": 23,
+        "conformes": 17
+      },
+      {
+        "metrica": "referencias_validas",
+        "variante": "B",
+        "verificados": 23,
+        "conformes": 19
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "A",
+        "verificados": 23,
+        "conformes": 9
+      },
+      {
+        "metrica": "cabecalhos_consistentes",
+        "variante": "B",
+        "verificados": 23,
+        "conformes": 11
+      }
+    ]
+  }
+]

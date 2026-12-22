@@ -1,0 +1,164 @@
+{
+  "experimento": {
+    "estado": "diferenca_detectada",
+    "motivos": [],
+    "alpha": 0.05,
+    "efeito_minimo": 0.02,
+    "srm": {
+      "fracao_esperada_b": 0.5,
+      "global": {
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      "estratos": [
+        {
+          "estrato": "controle-1",
+          "p": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "estrato": "controle-2",
+          "p": 1.0,
+          "p_holm": 1.0
+        }
+      ],
+      "srm_detectado": false
+    },
+    "principal": {
+      "delta": 0.151875,
+      "ic": [
+        0.11745727531996605,
+        0.18557149944464774
+      ],
+      "p": 6.97052709807834e-18,
+      "delta_bruto": 0.15187499999999998,
+      "ic_bruto": [
+        0.11751685945210684,
+        0.18572186336925556
+      ],
+      "inversao_sinal": false,
+      "estratos": [
+        {
+          "delta": 0.14375000000000004,
+          "ic": [
+            0.09510746314618482,
+            0.1914298936307025
+          ],
+          "p": 7.758112545773834e-09,
+          "p_holm": 7.758112545773834e-09,
+          "estrato": "controle-1"
+        },
+        {
+          "delta": 0.15999999999999998,
+          "ic": [
+            0.111294531138406,
+            0.20762818538069105
+          ],
+          "p": 1.4595238694546314e-10,
+          "p_holm": 2.919047738909263e-10,
+          "estrato": "controle-2"
+        }
+      ],
+      "n": 3200,
+      "amostra_insuficiente": false
+    },
+    "placebo": {
+      "delta": -0.0006249999999999867,
+      "ic": [
+        -0.03518711839640026,
+        0.033940104722106845
+      ],
+      "p": 0.9718043162569471,
+      "delta_bruto": -0.0006249999999999867,
+      "ic_bruto": [
+        -0.03522946735314856,
+        0.03398158432964344
+      ],
+      "inversao_sinal": false,
+      "estratos": [
+        {
+          "delta": 0.0,
+          "ic": [
+            -0.048881879084564796,
+            0.048881879084564796
+          ],
+          "p": 1.0,
+          "p_holm": 1.0,
+          "estrato": "controle-1"
+        },
+        {
+          "delta": -0.0012499999999999734,
+          "ic": [
+            -0.05012455380204659,
+            0.0476330006747012
+          ],
+          "p": 0.9601323207906813,
+          "p_holm": 1.0,
+          "estrato": "controle-2"
+        }
+      ],
+      "n": 3200,
+      "amostra_insuficiente": false,
+      "margem": 0.1,
+      "ic_simultaneo_global": [
+        -0.042790650782491765,
+        0.0415450956859802
+      ],
+      "ic_simultaneos_por_estrato": [
+        [
+          -0.059636261386118,
+          0.059636261386118
+        ],
+        [
+          -0.060876208595975694,
+          0.05838878107863635
+        ]
+      ],
+      "estado": "compatibilidade_dentro_da_margem"
+    },
+    "randomizacao_declarada": true,
+    "escopo": "agregado_sintetico",
+    "limites": [
+      "Randomização é metadado, não inferida nem provada por SRM.",
+      "CMH assintótico e diferença padronizada pela mistura observada; nenhuma recomendação operacional.",
+      "Intervalos aproximados Wilson/Newcombe e MOVER; insuficiência ou SRM bloqueiam a conclusão."
+    ]
+  },
+  "deriva": {
+    "estado": "mudanca_detectada",
+    "referencia": "referencia",
+    "comparacoes": [
+      {
+        "periodo": "amostra_nova",
+        "delta": 0.17999999999999994,
+        "ic": [
+          0.13619246035510663,
+          0.22282292942121779
+        ],
+        "p": 1.3231259412048505e-15,
+        "p_holm": 2.646251882409701e-15,
+        "estado": "mudanca_detectada"
+      },
+      {
+        "periodo": "repeticao",
+        "delta": -0.001052631578947416,
+        "ic": [
+          -0.04592163377577933,
+          0.04382236538718229
+        ],
+        "p": 0.9634017457111252,
+        "p_holm": 0.9634017457111252,
+        "estado": "inconclusivo"
+      }
+    ],
+    "n_validas": 2,
+    "alpha": 0.05,
+    "efeito_minimo": 0.02,
+    "escopo": "agregado_sintetico",
+    "limites": [
+      "Assume agregados independentes, definição da medida estável e primeiro período fixo.",
+      "Não concluir ausência de deriva a partir de teste inconclusivo.",
+      "Valores-p Holm; os intervalos individuais são descritivos."
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "engine": "4129a041542d25306bed1f1905f0b5781dfb7869",
+  "hidden": 12,
+  "dynamic": false,
+  "growth": [],
+  "validacao": {
+    "n": 256,
+    "neural": 0.09212375,
+    "regra": 0.16083125,
+    "estatistico": 0.1458246
+  },
+  "reserva": {
+    "n": 320,
+    "neural": 0.10596188,
+    "regra": 0.1342725,
+    "estatistico": 0.12658588
+  },
+  "alternativas_validacao": [
+    {
+      "n": 256,
+      "neural": 0.09212375,
+      "regra": 0.16083125,
+      "estatistico": 0.1458246,
+      "hidden": 12,
+      "dynamic": false
+    },
+    {
+      "n": 256,
+      "neural": 0.10436315,
+      "regra": 0.16083125,
+      "estatistico": 0.1458246,
+      "hidden": 32,
+      "dynamic": true
+    }
+  ],
+  "gate_sintetico_ou_interno": true,
+  "promovido": false,
+  "familias": [
+    "schema-basic-0",
+    "schema-basic-1",
+    "schema-basic-10",
+    "schema-basic-11",
+    "schema-basic-2",
+    "schema-basic-3",
+    "schema-basic-4",
+    "schema-basic-5",
+    "schema-basic-6",
+    "schema-basic-7",
+    "schema-basic-8",
+    "schema-basic-9"
+  ],
+  "estado": "sombra",
+  "treino_n": 768,
+  "held_out_families": [
+    "layout-contract-0",
+    "layout-contract-1",
+    "layout-contract-2",
+    "layout-contract-3",
+    "layout-contract-4"
+  ],
+  "controle_rotulos_embaralhados": 0.22929095,
+  "seeds": [
+    91205,
+    92410,
+    93900
+  ],
+  "weights_sha256": "4405797cbbc6c77a166bf58ba33bee7cb438dc463f5978b087bd1e0b3a59f582",
+  "upstream_commit": "d647f3024962686d57d00c4e1a635a774af4e355"
+}

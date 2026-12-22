@@ -1,0 +1,8 @@
+test_no_backend_tampering_or_named_database (__main__.Proof.test_no_backend_tampering_or_named_database) ... ok
+test_real_reference_and_counterproof (__main__.Proof.test_real_reference_and_counterproof) ... ok
+test_replay_integrity_and_rollback (__main__.Proof.test_replay_integrity_and_rollback) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 10.885s
+
+OK

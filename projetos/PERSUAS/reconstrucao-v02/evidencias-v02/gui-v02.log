@@ -1,0 +1,10 @@
+PASS Pr├®-registro e selo
+PASS Consist├¬ncia
+PASS Cen├írio sint├®tico/placebo
+PASS Qualidade comparada
+CAPTURA PASS PERSUAS-V02-Qualidade.png
+PASS Vari├óncia/deriva
+PASS Hist├│rico e vers├Áes
+PASS Integra├º├Áes e provas (registro, n├úo execu├º├úo)
+CAPTURA PASS PERSUAS-V02-Neural.png
+PASS Neural, revis├úo t├®cnica, treino MLP, absten├º├úo fora do suporte e rollback
