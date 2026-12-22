@@ -1,0 +1,471 @@
+{
+  "contratos_documentados": 52,
+  "formulas_explicitas": 6,
+  "verificacoes_matematicas": 12,
+  "operacoes_c4d_executadas": 0,
+  "catalogo_sha256": "52d49c016d8d299532e92aa9fb5072cb95c7ee0de09e5b4b35efb4024c72ad61",
+  "provas": [
+    {
+      "operacao": "matrix.direction",
+      "caso": "matriz-1",
+      "entrada": {
+        "xyz": [
+          1,
+          2,
+          3
+        ],
+        "colunas_base": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "offset": [
+          10,
+          0,
+          -1
+        ]
+      },
+      "esperado": [
+        1,
+        2,
+        3
+      ],
+      "calculado": [
+        1,
+        2,
+        3
+      ],
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    },
+    {
+      "operacao": "matrix.point",
+      "caso": "matriz-1",
+      "entrada": {
+        "xyz": [
+          1,
+          2,
+          3
+        ],
+        "colunas_base": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "offset": [
+          10,
+          0,
+          -1
+        ]
+      },
+      "esperado": [
+        11,
+        2,
+        2
+      ],
+      "calculado": [
+        11,
+        2,
+        2
+      ],
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    },
+    {
+      "operacao": "matrix.direction",
+      "caso": "matriz-2",
+      "entrada": {
+        "xyz": [
+          5,
+          1,
+          -2
+        ],
+        "colunas_base": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "offset": [
+          3,
+          -4,
+          2
+        ]
+      },
+      "esperado": [
+        -1,
+        5,
+        -2
+      ],
+      "calculado": [
+        -1,
+        5,
+        -2
+      ],
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    },
+    {
+      "operacao": "matrix.point",
+      "caso": "matriz-2",
+      "entrada": {
+        "xyz": [
+          5,
+          1,
+          -2
+        ],
+        "colunas_base": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "offset": [
+          3,
+          -4,
+          2
+        ]
+      },
+      "esperado": [
+        2,
+        1,
+        0
+      ],
+      "calculado": [
+        2,
+        1,
+        0
+      ],
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    },
+    {
+      "operacao": "matrix.direction",
+      "caso": "matriz-3",
+      "entrada": {
+        "xyz": [
+          -2,
+          4,
+          0
+        ],
+        "colunas_base": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "offset": [
+          -6,
+          1,
+          9
+        ]
+      },
+      "esperado": [
+        -4,
+        12,
+        0
+      ],
+      "calculado": [
+        -4,
+        12,
+        0
+      ],
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    },
+    {
+      "operacao": "matrix.point",
+      "caso": "matriz-3",
+      "entrada": {
+        "xyz": [
+          -2,
+          4,
+          0
+        ],
+        "colunas_base": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "offset": [
+          -6,
+          1,
+          9
+        ]
+      },
+      "esperado": [
+        -10,
+        13,
+        9
+      ],
+      "calculado": [
+        -10,
+        13,
+        9
+      ],
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    },
+    {
+      "operacao": "bounds.local",
+      "caso": "caixa-1",
+      "entrada": {
+        "c": [
+          0,
+          1,
+          2
+        ],
+        "r": [
+          1,
+          2,
+          3
+        ]
+      },
+      "esperado": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "calculado": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    },
+    {
+      "operacao": "bounds.local",
+      "caso": "caixa-2",
+      "entrada": {
+        "c": [
+          -4,
+          0,
+          7
+        ],
+        "r": [
+          3,
+          0,
+          2
+        ]
+      },
+      "esperado": [
+        [
+          -7,
+          0,
+          5
+        ],
+        [
+          -1,
+          0,
+          9
+        ],
+        [
+          6,
+          0,
+          4
+        ]
+      ],
+      "calculado": [
+        [
+          -7,
+          0,
+          5
+        ],
+        [
+          -1,
+          0,
+          9
+        ],
+        [
+          6,
+          0,
+          4
+        ]
+      ],
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    },
+    {
+      "operacao": "bounds.local",
+      "caso": "caixa-3",
+      "entrada": {
+        "c": [
+          2,
+          2,
+          2
+        ],
+        "r": [
+          0,
+          0,
+          4
+        ]
+      },
+      "esperado": [
+        [
+          2,
+          2,
+          -2
+        ],
+        [
+          2,
+          2,
+          6
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "calculado": [
+        [
+          2,
+          2,
+          -2
+        ],
+        [
+          2,
+          2,
+          6
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    },
+    {
+      "operacao": "time.frames",
+      "caso": "tempo-1",
+      "entrada": {
+        "f": 15,
+        "fps": 30
+      },
+      "esperado": "1/2",
+      "calculado": "1/2",
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    },
+    {
+      "operacao": "time.frames",
+      "caso": "tempo-2",
+      "entrada": {
+        "f": 1,
+        "fps": 24
+      },
+      "esperado": "1/24",
+      "calculado": "1/24",
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    },
+    {
+      "operacao": "time.frames",
+      "caso": "tempo-3",
+      "entrada": {
+        "f": 75,
+        "fps": 25
+      },
+      "esperado": "3",
+      "calculado": "3",
+      "passou": true,
+      "classe": "referencia_matematica_independente_sem_c4d"
+    }
+  ]
+}
