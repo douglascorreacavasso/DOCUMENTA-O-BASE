@@ -1,5 +1,7 @@
 # DOCUMENTAÇÃO BASE — Portfólio Douglas Corrêa Cavasso
 
+**22/12/2026 — [Portfólio, integrações e homologação](atualizacoes/2026-12-22/PORTFOLIO-INTEGRACOES.md)** — nove rodadas, matriz dos 59 candidatos e contraprovas, ORIGAMI, instaladores QA, PLAYER/Godot, MOTRIZ, HIP/RIP e PERSUAS. Sem promoção automática e sem renumerar o inventário.
+
 **21/12/2026 — [Inventário v3 com imagens e ícones reais](Inventario_Programas_GitHub_v3_imagens_reais.docx) · [Imagens de todos os programas (índice)](imagens-dos-programas/INDICE-IMAGENS.md) · [Ícones (PNG/ICO + prancha)](icones-dos-programas/PRANCHA-DE-ICONES.png) · [61 — MOTRIZ · Fábrica de Motores](61%20-%20MOTRIZ-Fabrica-de-Motores.md)** — fonte das telas: documento mestre "Documentação dos projetos 2026"; documentos numerados revisados com ícone, tela principal e anexo das telas que faltavam.
 
 > **Revisão de 21/12/2026 — identidade visual e telas reais**  

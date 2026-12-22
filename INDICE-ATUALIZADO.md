@@ -1,4 +1,6 @@
 # Índice técnico atualizado — 15/12/2026
+
+> **Complemento de 22/12/2026:** [portfólio e integrações](atualizacoes/2026-12-22/PORTFOLIO-INTEGRACOES.md) · [matriz de homologação](atualizacoes/2026-12-22/PORTFOLIO-INTEGRACOES.md#rodadas-e-homologação) · [pendências e bloqueios](atualizacoes/2026-12-22/PORTFOLIO-INTEGRACOES.md#pendências-e-bloqueios). Este complemento não altera nomes, Word ou números do catálogo.
 **Portfólio de Douglas Corrêa Cavasso — atualização documental posterior ao catálogo R10.**
 
 O inventário anterior registrava 55 iniciativas próprias. VOTRA foi confirmado em repositório independente e promovido de P04 para nº 56, mantendo os números anteriores. IMAGINE, ÓRBITA e HIP permanecem registros de planejamento/identidade. Sete projetos novos em 14/12/2026, conforme o critério histórico; total de repositórios não recontado nesta revisão.
