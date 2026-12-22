@@ -1,0 +1,48 @@
+....E...................................................................E.E......
+======================================================================
+ERROR: test_mesh (test_publication.PublicationTests.test_mesh)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/c763128e599a/homologacao.5tjlLU/argos/tests/test_publication.py", line 27, in test_mesh
+    self.assertEqual(mesh(data)["status"],"failed")
+                     ^^^^^^^^^^
+  File "/workspace/scratch/c763128e599a/homologacao.5tjlLU/argos/argos/mesh_import.py", line 6, in audit
+    import numpy as np, trimesh
+ModuleNotFoundError: No module named 'trimesh'
+
+======================================================================
+ERROR: test_origami (test_v08_interop_release.InteropTests.test_origami)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/c763128e599a/homologacao.5tjlLU/argos/tests/test_v08_interop_release.py", line 30, in test_origami
+    self.assertEqual(self.audit('ORIGAMI',{'mesh':{'V':[[0,0,0],[1,0,0],[0,1,0]],'F':[[0,1,2]]}})['status'],'passed')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/c763128e599a/homologacao.5tjlLU/argos/tests/test_v08_interop_release.py", line 6, in audit
+    def audit(self,target,data):return interop.audit(target,raw(data))
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/c763128e599a/homologacao.5tjlLU/argos/argos/interop.py", line 130, in audit
+    r=fn(d)
+      ^^^^^
+  File "/workspace/scratch/c763128e599a/homologacao.5tjlLU/argos/argos/interop.py", line 97, in origami
+    return mesh_report(m['V'],m['F'],False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/c763128e599a/homologacao.5tjlLU/argos/argos/interop.py", line 88, in mesh_report
+    top=mesh_import.audit(data)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/c763128e599a/homologacao.5tjlLU/argos/argos/mesh_import.py", line 6, in audit
+    import numpy as np, trimesh
+ModuleNotFoundError: No module named 'trimesh'
+
+======================================================================
+ERROR: test_stl (test_v08_interop_release.InteropTests.test_stl)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/c763128e599a/homologacao.5tjlLU/argos/tests/test_v08_interop_release.py", line 32, in test_stl
+    import trimesh
+ModuleNotFoundError: No module named 'trimesh'
+
+----------------------------------------------------------------------
+Ran 81 tests in 3.716s
+
+FAILED (errors=3)
+cold [3, 2, 3, 3, 7, 8, 7, 3, 2, 3, 3, 7] warm [2, 1, 2, 2, 3, 4, 3, 2, 1, 2, 2, 3] medians 3.0 2.0

@@ -1,0 +1,420 @@
+{
+  "schema": "argos-homologacao-amostra/1",
+  "treino": 2,
+  "estatisticas": {
+    "zigue_zague/collision": {
+      "n": 6,
+      "mediana_frio": 2.5,
+      "mediana_guiado": 1.5
+    },
+    "ilha/bounds": {
+      "n": 6,
+      "mediana_frio": 6.0,
+      "mediana_guiado": 51.0
+    },
+    "ilha/score": {
+      "n": 6,
+      "mediana_frio": 1.0,
+      "mediana_guiado": 1.0
+    },
+    "sem_parede/none": {
+      "n": 6,
+      "mediana_frio": null,
+      "mediana_guiado": null
+    }
+  },
+  "casos": {
+    "zigue_zague/collision": [
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 3,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 2,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 2,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 3,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 2,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 2,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 3,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 2,
+          "replay": [
+            "unexpected_transition",
+            "wall_penetration"
+          ]
+        }
+      }
+    ],
+    "ilha/bounds": [
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 6,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 49,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 6,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 51,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 6,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 51,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 6,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 49,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 6,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 51,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 6,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 51,
+          "replay": [
+            "out_of_bounds",
+            "unexpected_transition"
+          ]
+        }
+      }
+    ],
+    "ilha/score": [
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        }
+      },
+      {
+        "baseline": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        },
+        "guided": {
+          "status": "failed",
+          "passo": 1,
+          "replay": [
+            "negative_score"
+          ]
+        }
+      }
+    ],
+    "sem_parede/none": [
+      {
+        "baseline": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        },
+        "guided": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        }
+      },
+      {
+        "baseline": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        },
+        "guided": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        }
+      },
+      {
+        "baseline": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        },
+        "guided": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        }
+      },
+      {
+        "baseline": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        },
+        "guided": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        }
+      },
+      {
+        "baseline": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        },
+        "guided": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        }
+      },
+      {
+        "baseline": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        },
+        "guided": {
+          "status": "inconclusive",
+          "passo": null,
+          "replay": []
+        }
+      }
+    ]
+  }
+}
