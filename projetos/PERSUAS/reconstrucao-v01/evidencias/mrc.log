@@ -1,0 +1,10 @@
+{
+  "regras": 4,
+  "treino": 290,
+  "reserva": 190,
+  "primeiro_indicador_virtual": 0,
+  "q_descoberta": 5.249833155235817e-22,
+  "taxa_reserva": 0.8571428571428571,
+  "taxa_base_reserva": 0.5105263157894737,
+  "escopo": "associa\u00e7\u00e3o sint\u00e9tica, n\u00e3o causal; sem DB MRC."
+}

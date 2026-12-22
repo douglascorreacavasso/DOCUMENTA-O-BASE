@@ -1,0 +1,8 @@
+__pycache__/
+dados-locais/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.env
+evidencias/*.png

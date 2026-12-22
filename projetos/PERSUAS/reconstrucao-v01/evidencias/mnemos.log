@@ -1,0 +1,7 @@
+{
+  "eventos_sinteticos": 180,
+  "n_train": 60,
+  "predicao_baixa": 0,
+  "predicao_alta": 1,
+  "escopo": "backend SGD de refer\u00eancia em SQLite tempor\u00e1rio; n\u00e3o \u00e9 treinamento do PERSUAS real."
+}

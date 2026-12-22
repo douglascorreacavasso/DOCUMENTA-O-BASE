@@ -1,0 +1,41 @@
+{
+  "ab": {
+    "A": {
+      "conformes": 142,
+      "verificados": 183
+    },
+    "B": {
+      "conformes": 158,
+      "verificados": 183
+    },
+    "escopo": "Descritivo. IC aproxima independ\u00eancia entre itens/variantes; n\u00e3o presume causalidade.",
+    "estado": "descritivo",
+    "diferenca_B_menos_A": 0.08743169398907102,
+    "ic95_independente": [
+      0.0084495748641355,
+      0.16561459074335438
+    ],
+    "lotes_pareados": 8,
+    "aviso_agregacao": "IC descritivo ilustrativo; use an\u00e1lise por lote com depend\u00eancia ou heterogeneidade."
+  },
+  "calibracao": {
+    "metodo": "calibra\u00e7\u00e3o Beta-binomial descritiva, n\u00e3o neural; n\u00e3o altera verifica\u00e7\u00e3o",
+    "escore_global": 0.6266375545851528,
+    "probabilidades_experimentais": {
+      "referencias_validas": 0.8217391304347826,
+      "cabecalhos_consistentes": 0.43043478260869567
+    },
+    "abstencoes": [
+      "consistencia_visual",
+      "controles_rotulados",
+      "leitura_tecnica"
+    ],
+    "reserva_lotes": 3,
+    "reserva_itens": 276,
+    "reserva_sem_suporte": 0,
+    "brier_global": 0.2348365133045308,
+    "brier_candidato": 0.1993887838689351,
+    "ativacao": "nenhuma"
+  },
+  "origem": "somente fixtures sinteticas"
+}

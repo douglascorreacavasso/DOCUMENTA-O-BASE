@@ -1,0 +1,7 @@
+PASS Painel montado
+PASS Cadastro agregado + idempotente
+PASS Compara├º├úo A/B
+PASS Revis├úo HTML e texto; sele├º├úo de fixture substitui o di├ílogo
+PASS Grafo de evid├¬ncias
+PASS Calibra├º├úo, reserva e feedback t├®cnico
+PASS Exportar e desfazer; backup reaberto
