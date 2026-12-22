@@ -1,0 +1,1 @@
+PASS Node v24.24.0: GLB -> importação -> retarget -> pose -> scanner real (12 treino + 8 reserva + 2 controles de estresse). PASS abstenção, ausência de apoio, deduplicação, memória congelada na reserva.
