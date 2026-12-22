@@ -1,0 +1,61 @@
+{
+  "schema": "motriz-documentos-originais/1",
+  "origem": "diretorio relativo dados/exportados/documentos e metadados do gerador MOTRIZ em cotejo ao catálogo histórico",
+  "inventario_historico": {
+    "entradas": 516,
+    "automatico": 4,
+    "extraido": 492,
+    "registrado": 19,
+    "codigo_importado": 1
+  },
+  "documentos": [
+    {
+      "nome": "eco-0.1.0.docx",
+      "arquivo": "originais/eco-0.1.0.docx",
+      "versao": "0.1.0",
+      "motor": "ECO",
+      "origem": "automatico",
+      "autor_artefato": "MOTRIZ — Fábrica de Motores",
+      "gerado_utc": "2026-12-21T23:51:25Z",
+      "sha256": "c39e50af542f5d1526c1d451bd96fa11701b54ca06fd4decd5e53904a73aa68f",
+      "bytes": 8418,
+      "publicacao": "original_byte_a_byte"
+    },
+    {
+      "nome": "limiar-0.1.1.docx",
+      "arquivo": "originais/limiar-0.1.1.docx",
+      "versao": "0.1.1",
+      "motor": "LIMIAR",
+      "origem": "automatico",
+      "autor_artefato": "MOTRIZ — Fábrica de Motores",
+      "gerado_utc": "2026-12-21T23:51:26Z",
+      "sha256": "17829b2a5f61fc57d90f71f66d492327f3f4362ee602037c0f235e7a56b338e6",
+      "bytes": 8387,
+      "publicacao": "original_byte_a_byte"
+    },
+    {
+      "nome": "prisma-0.1.0.docx",
+      "arquivo": "originais/prisma-0.1.0.docx",
+      "versao": "0.1.0",
+      "motor": "PRISMA",
+      "origem": "automatico",
+      "autor_artefato": "MOTRIZ — Fábrica de Motores",
+      "gerado_utc": "2026-12-21T23:51:29Z",
+      "sha256": "fb25d9e0b7973ab222304e3586b3ba507330e190c1926fc1071b6c2806444093",
+      "bytes": 7703,
+      "publicacao": "original_byte_a_byte"
+    },
+    {
+      "nome": "pulso-0.1.0.docx",
+      "arquivo": "originais/pulso-0.1.0.docx",
+      "versao": "0.1.0",
+      "motor": "PULSO",
+      "origem": "automatico",
+      "autor_artefato": "MOTRIZ — Fábrica de Motores",
+      "gerado_utc": "2026-12-21T23:51:30Z",
+      "sha256": "6ca58f152bd6d52950e0b684a200b37f67e736a4c035f8929eee4daa584eb90d",
+      "bytes": 8051,
+      "publicacao": "original_byte_a_byte"
+    }
+  ]
+}
