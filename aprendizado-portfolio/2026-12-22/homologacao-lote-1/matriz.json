@@ -197,11 +197,12 @@
           "label": "FOTON",
           "repo": "FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico",
           "commit": "c34672a9be2a49fd0a4e01d29cf7baceeb2d1e5c",
-          "evidence": "32/32. Em 32 sintéticos, MAE 0,02309 → 0,01161; no estresse, heurística 0,03501 contra 0,05368 do candidato. Sem evidência para trocar a heurística no estresse.",
+          "evidence": "32/32. Em 32 sintéticos, MAE 0,02309 → 0,01161; no estresse, heurística 0,03501 contra 0,05368 do candidato. Sem evidência para trocar a heurística no estresse. Contraprova independente: 32/32 regressões Linux com visão opcional exigida; 48 casos sintéticos reservados em 6 famílias, treino congelado. MAE memória vs percentis .03891 vs .03830 nominal e .09834 vs .07701 no estresse; piora >.002 contra não mexer 4/24 nominal e 6/24 estresse, 5/24 e 6/24 abstenções. Três controles neutros pioraram. Sem GUI/Windows, manter heurística, sem promoção.",
           "branches": [
             "experimento/aprendizado-luz-v1"
           ],
-          "status": "M"
+          "status": "M",
+          "revalidacao_sha": "15e3001d774fa1376fbc847cba9ce06a36b3b28a"
         }
       ]
     },
