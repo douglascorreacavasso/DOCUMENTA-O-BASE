@@ -1,0 +1,52 @@
+{
+  "schema": "motriz.op.consumidores.v1",
+  "versao": "op-metadata/1",
+  "revisao_adaptador": "compat-op/4-media",
+  "filas": 2,
+  "recebidos": 38,
+  "novos": 38,
+  "repetidos": 0,
+  "retidos": 38,
+  "excluidos_por_conflito": 0,
+  "retencao_dias": 14,
+  "dedupe_dias": 30,
+  "mrc": {
+    "backend": "padroes_auto._mi",
+    "fonte_sha256": "b086c79d2a556e1d20ed7cac252103d4baf06ee991deb90e7ccd5090ffefe8a6",
+    "coortes": {
+      "recibo_conferido": {
+        "registros": 14,
+        "grupos_opacos": 1,
+        "estado": "abstencao",
+        "motivo": "suporte_estrutural_insuficiente"
+      },
+      "declaracao_sem_recibo_verificado": {
+        "registros": 0,
+        "grupos_opacos": 0,
+        "estado": "abstencao",
+        "motivo": "suporte_estrutural_insuficiente"
+      },
+      "fonte_ou_doc": {
+        "registros": 24,
+        "grupos_opacos": 1,
+        "estado": "abstencao",
+        "motivo": "suporte_estrutural_insuficiente"
+      }
+    },
+    "escopo": "associa\u00e7\u00e3o descritiva f\u00f3rmula-presente \u00d7 mais-de-uma-intera\u00e7\u00e3o, sem infer\u00eancia; grupos correlacionados"
+  },
+  "mnemos": {
+    "ledger_nativo": 38,
+    "eventos_treinaveis": 0,
+    "versoes": 0,
+    "replay": "abstencao_sem_rotulos",
+    "deriva": {
+      "status": "insufficient",
+      "n": 0,
+      "method": "two-window-heuristic"
+    }
+  },
+  "scans": 0,
+  "execucao_de_programas_extraidos": 0,
+  "treinado": false
+}

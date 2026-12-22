@@ -1,0 +1,258 @@
+{
+  "versao_shotcut": "26.1.30",
+  "runtime_mlt": "7.37.0",
+  "gui_executada": false,
+  "script_sha256": "db8d8c96f952f4bef5490abca663f455e163fdd00531b973e23086eb9041963d",
+  "binaries_sha256": {
+    "melt.exe": "2d563b4b14384e4a01041de19ef1d8f98a25458bf586046ebe8d900f3c213b08",
+    "shotcut.exe": "7a4a46eb21b64c26b5780d43bfec1090a271f093a70fb646d4f6994a442e8d01",
+    "ffmpeg.exe": "09948d4cdd0650da6ff5a87577469f2a218dc2615ae379f8f734d24c49de0f73",
+    "ffprobe.exe": "a6618e99bb58869ded3c6f37b53aa1a8d701c3591dbb7b5b317d47369c112be2"
+  },
+  "casos": {
+    "runtime.version": [
+      {
+        "referencia": true,
+        "observado": true,
+        "passou": true
+      }
+    ],
+    "producer.color": [
+      {
+        "referencia": [
+          "vermelho",
+          "vermelho",
+          "vermelho",
+          "vermelho",
+          "vermelho"
+        ],
+        "observado": [
+          "vermelho",
+          "vermelho",
+          "vermelho",
+          "vermelho",
+          "vermelho"
+        ],
+        "passou": true
+      }
+    ],
+    "consumer.avformat_ffv1": [
+      {
+        "referencia": "ffv1",
+        "observado": "ffv1",
+        "passou": true
+      }
+    ],
+    "project.profile": [
+      {
+        "referencia": [
+          64,
+          48,
+          "25/1"
+        ],
+        "observado": [
+          64,
+          48,
+          "25/1"
+        ],
+        "passou": true
+      }
+    ],
+    "playlist.trim": [
+      {
+        "referencia": [
+          3,
+          7,
+          5
+        ],
+        "observado": [
+          3,
+          7,
+          5
+        ],
+        "passou": true
+      },
+      {
+        "referencia": [
+          1,
+          2,
+          2
+        ],
+        "observado": [
+          1,
+          2,
+          2
+        ],
+        "passou": true
+      },
+      {
+        "referencia": [
+          7,
+          15,
+          9
+        ],
+        "observado": [
+          7,
+          15,
+          9
+        ],
+        "passou": true
+      }
+    ],
+    "playlist.append": [
+      {
+        "referencia": [
+          "vermelho",
+          "vermelho",
+          "vermelho",
+          "azul",
+          "azul",
+          "azul",
+          "azul"
+        ],
+        "observado": [
+          "vermelho",
+          "vermelho",
+          "vermelho",
+          "azul",
+          "azul",
+          "azul",
+          "azul"
+        ],
+        "passou": true
+      }
+    ],
+    "playlist.blank": [
+      {
+        "referencia": [
+          "vermelho",
+          "vermelho",
+          "vermelho",
+          "preto",
+          "preto",
+          "preto",
+          "azul",
+          "azul",
+          "azul",
+          "azul"
+        ],
+        "observado": [
+          "vermelho",
+          "vermelho",
+          "vermelho",
+          "misto",
+          "misto",
+          "misto",
+          "azul",
+          "azul",
+          "azul",
+          "azul"
+        ],
+        "passou": false
+      }
+    ],
+    "timeline.track_priority": [
+      {
+        "referencia": [
+          "azul",
+          "azul",
+          "azul",
+          "vermelho",
+          "vermelho",
+          "vermelho"
+        ],
+        "observado": [
+          "azul",
+          "azul",
+          "azul",
+          "vermelho",
+          "vermelho",
+          "vermelho"
+        ],
+        "passou": true
+      }
+    ],
+    "consumer.no_audio": [
+      {
+        "referencia": [
+          "video"
+        ],
+        "observado": [
+          "video"
+        ],
+        "passou": true
+      }
+    ],
+    "producer.tone_pcm": [
+      {
+        "referencia": [
+          9600,
+          true
+        ],
+        "observado": [
+          9600,
+          true
+        ],
+        "passou": true
+      }
+    ],
+    "producer.media_local": [
+      {
+        "referencia": [
+          "vermelho",
+          "azul",
+          "azul"
+        ],
+        "observado": [
+          "vermelho",
+          "azul",
+          "azul"
+        ],
+        "passou": true
+      }
+    ],
+    "consumer.xml_playlist": [
+      {
+        "referencia": 2,
+        "observado": 2,
+        "passou": true
+      }
+    ],
+    "producer.xml_roundtrip": [
+      {
+        "referencia": [
+          "vermelho",
+          "vermelho",
+          "vermelho",
+          "azul",
+          "azul",
+          "azul",
+          "azul"
+        ],
+        "observado": [
+          "vermelho",
+          "vermelho",
+          "vermelho",
+          "azul",
+          "azul",
+          "azul",
+          "azul"
+        ],
+        "passou": true
+      }
+    ],
+    "project.profile_override": [
+      {
+        "referencia": [
+          80,
+          48
+        ],
+        "observado": [
+          80,
+          48
+        ],
+        "passou": true
+      }
+    ]
+  }
+}

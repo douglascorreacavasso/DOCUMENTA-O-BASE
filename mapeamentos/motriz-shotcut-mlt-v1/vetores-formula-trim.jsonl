@@ -1,0 +1,3 @@
+{"entradas":{"fim":7,"inicio":3},"formula":"fim - inicio + 1","observado":5,"operacao":"playlist.trim","origem_prova_sha256":"26d8b7f8bef258d26d3c9bdf4e88d6c4a8df841c0d982fb8312194978b85e9ad","referencia":5,"tolerancia":0}
+{"entradas":{"fim":2,"inicio":1},"formula":"fim - inicio + 1","observado":2,"operacao":"playlist.trim","origem_prova_sha256":"26d8b7f8bef258d26d3c9bdf4e88d6c4a8df841c0d982fb8312194978b85e9ad","referencia":2,"tolerancia":0}
+{"entradas":{"fim":15,"inicio":7},"formula":"fim - inicio + 1","observado":9,"operacao":"playlist.trim","origem_prova_sha256":"26d8b7f8bef258d26d3c9bdf4e88d6c4a8df841c0d982fb8312194978b85e9ad","referencia":9,"tolerancia":0}
