@@ -1,0 +1,8 @@
+config_version=5
+[application]
+config/name="MOTRIZ-Godot-4-8-QA-Operacoes"
+[display]
+window/size/viewport_width=640
+window/size/viewport_height=360
+[rendering]
+renderer/rendering_method="gl_compatibility"

@@ -1,0 +1,5 @@
+.godot/
+fonte-part*.json
+qa-b.glb
+qa-b-persistencia.tscn
+*.tmp

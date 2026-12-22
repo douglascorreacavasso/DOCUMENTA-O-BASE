@@ -1,0 +1,98 @@
+{
+	"casos": {
+		"geometry.aabb-overlap": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"geometry.closest-segment": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"runtime.source-revision": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"scene.add-child": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"scene.duplicate": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"scene.group": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"scene.node-path": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"scene.ownership": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"scene.pack-instance": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"scene.remove-child": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"scene.reorder": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"scene.reparent-preserve-local": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"scene.reparent-preserve-world": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"snap.grid-nearest": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"snap.vector-grid": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"snap.zero-noop": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"transform.affine-inverse": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"transform.compose": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"transform.local-global-roundtrip": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"transform.look-at": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"transform.rotate-axis": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"transform.scale": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"transform.translate-local": {
+			"passou": true,
+			"verificacoes": 1
+		}
+	},
+	"engine": "4.8-stable (official)",
+	"revisao": "6b1d9928daae3867beddb1110a99468b4b09cf34"
+}

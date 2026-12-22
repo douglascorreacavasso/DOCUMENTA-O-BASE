@@ -1,0 +1,3730 @@
+[
+  {
+    "id": "scene.add-child",
+    "grupo": "scene",
+    "api": "Node.add_child",
+    "fonte": {
+      "path": "scene/main/node.cpp",
+      "blob_sha": "e52a1a111234330e65ad2cc046c813049be10e82",
+      "linha": 1711,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/main/node.cpp#L1711"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "pai",
+        "tipo": "Node"
+      },
+      {
+        "nome": "filho",
+        "tipo": "Node"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "arvore",
+        "tipo": "Node"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "scene.node-path",
+      "scene.ownership"
+    ],
+    "guarda": "Filho não pode já pertencer a outro pai; evitar ciclos.",
+    "receita": [
+      "Criar pai e filho",
+      "Anexar com add_child",
+      "Consultar get_parent e contagem"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "scene.node-path",
+    "grupo": "scene",
+    "api": "Node.get_node_or_null",
+    "fonte": {
+      "path": "scene/main/node.cpp",
+      "blob_sha": "e52a1a111234330e65ad2cc046c813049be10e82",
+      "linha": 1922,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/main/node.cpp#L1922"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "base",
+        "tipo": "Node"
+      },
+      {
+        "nome": "caminho",
+        "tipo": "NodePath"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "objeto",
+        "tipo": "Node|null"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "scene.add-child",
+      "scene.reparent-preserve-world"
+    ],
+    "guarda": "Caminho relativo parte da base; renomear ou reparentar pode invalidá-lo.",
+    "receita": [
+      "Criar hierarquia",
+      "Usar caminho relativo",
+      "Verificar identidade ou tratar ausência"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "scene.group",
+    "grupo": "scene",
+    "api": "Node.add_to_group / SceneTree.get_nodes_in_group",
+    "fonte": {
+      "path": "scene/main/node.cpp",
+      "blob_sha": "e52a1a111234330e65ad2cc046c813049be10e82",
+      "linha": 2490,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/main/node.cpp#L2490"
+    },
+    "fontes_complementares": [
+      {
+        "path": "scene/main/node.cpp",
+        "blob_sha": "e52a1a111234330e65ad2cc046c813049be10e82",
+        "linha": 2490,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/main/node.cpp#L2490"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "no",
+        "tipo": "Node"
+      },
+      {
+        "nome": "grupo",
+        "tipo": "StringName"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "membros",
+        "tipo": "Node[]"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "scene.add-child"
+    ],
+    "guarda": "Grupo é identificação no SceneTree, não relação pai/filho.",
+    "receita": [
+      "Anexar nó à árvore",
+      "Adicionar ao grupo",
+      "Consultar lista do grupo"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "scene.reorder",
+    "grupo": "scene",
+    "api": "Node.move_child",
+    "fonte": {
+      "path": "scene/main/node.cpp",
+      "blob_sha": "e52a1a111234330e65ad2cc046c813049be10e82",
+      "linha": 503,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/main/node.cpp#L503"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "pai",
+        "tipo": "Node"
+      },
+      {
+        "nome": "filho",
+        "tipo": "Node"
+      },
+      {
+        "nome": "indice",
+        "tipo": "int"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "ordem",
+        "tipo": "int"
+      }
+    ],
+    "dependencias": [
+      "scene.add-child"
+    ],
+    "interacoes": [
+      "scene.add-child",
+      "scene.node-path"
+    ],
+    "guarda": "Só reordena filhos diretos; não move a posição 3D.",
+    "receita": [
+      "Anexar dois filhos",
+      "Mover o segundo ao índice zero",
+      "Conferir índices"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "scene.ownership",
+    "grupo": "scene",
+    "api": "Node.owner / PackedScene.pack",
+    "fonte": {
+      "path": "scene/main/node.cpp",
+      "blob_sha": "e52a1a111234330e65ad2cc046c813049be10e82",
+      "linha": 2303,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/main/node.cpp#L2303"
+    },
+    "fontes_complementares": [
+      {
+        "path": "scene/resources/packed_scene.cpp",
+        "blob_sha": "3668b8f71484f3cc07e801ae7975a9f11bc6f59c",
+        "linha": 2551,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/packed_scene.cpp#L2551"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "no",
+        "tipo": "Node"
+      },
+      {
+        "nome": "ancestral",
+        "tipo": "Node"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "persistencia",
+        "tipo": "bool"
+      }
+    ],
+    "dependencias": [
+      "scene.add-child"
+    ],
+    "interacoes": [
+      "scene.pack-instance"
+    ],
+    "guarda": "Owner deve ser ancestral válido; filho sem owner pode existir no runtime e não ir ao pack.",
+    "receita": [
+      "Associar owner raiz a um filho",
+      "Deixar adorno sem owner",
+      "Comparar árvore salva com a ativa"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "scene.pack-instance",
+    "grupo": "scene",
+    "api": "PackedScene.pack / instantiate",
+    "fonte": {
+      "path": "scene/resources/packed_scene.cpp",
+      "blob_sha": "3668b8f71484f3cc07e801ae7975a9f11bc6f59c",
+      "linha": 2551,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/packed_scene.cpp#L2551"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "arvore",
+        "tipo": "Node"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "instancia",
+        "tipo": "Node"
+      }
+    ],
+    "dependencias": [
+      "scene.ownership"
+    ],
+    "interacoes": [
+      "scene.ownership",
+      "resource.save-load"
+    ],
+    "guarda": "Instância é outra árvore; compartilhar recursos não equivale a compartilhar nós.",
+    "receita": [
+      "Definir ownership da árvore",
+      "Empacotar",
+      "Instanciar e comparar estrutura"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "scene.reparent-preserve-world",
+    "grupo": "scene",
+    "api": "Node3D.reparent(keep_global_transform=true)",
+    "fonte": {
+      "path": "scene/3d/node_3d.cpp",
+      "blob_sha": "25db43dcce15a36eafea91066a1b27819094f391",
+      "linha": 1022,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/node_3d.cpp#L1022"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "filho",
+        "tipo": "Node3D"
+      },
+      {
+        "nome": "pai_novo",
+        "tipo": "Node3D"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "transformacao_mundo",
+        "tipo": "Transform3D"
+      }
+    ],
+    "dependencias": [
+      "transform.affine-inverse"
+    ],
+    "interacoes": [
+      "transform.affine-inverse",
+      "scene.node-path"
+    ],
+    "guarda": "Respeitar ancestralidade; base do novo pai deve ter inversa para recomputar local.",
+    "receita": [
+      "Salvar o transform mundial",
+      "Mover para novo pai com true",
+      "Comparar mundo e nova posição relativa"
+    ],
+    "formula": {
+      "expressao": "L'=inv(G_pai_novo)*G_anterior",
+      "variaveis": [
+        "local_novo",
+        "global_pai_novo",
+        "global_anterior"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "scene.reparent-preserve-local",
+    "grupo": "scene",
+    "api": "Node3D.reparent(keep_global_transform=false)",
+    "fonte": {
+      "path": "scene/3d/node_3d.cpp",
+      "blob_sha": "25db43dcce15a36eafea91066a1b27819094f391",
+      "linha": 1022,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/node_3d.cpp#L1022"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "filho",
+        "tipo": "Node3D"
+      },
+      {
+        "nome": "pai_novo",
+        "tipo": "Node3D"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "transformacao_local",
+        "tipo": "Transform3D"
+      }
+    ],
+    "dependencias": [
+      "scene.add-child"
+    ],
+    "interacoes": [
+      "scene.reparent-preserve-world",
+      "transform.compose"
+    ],
+    "guarda": "Preservar local não preserva mundo quando pais diferem.",
+    "receita": [
+      "Registrar coordenadas locais",
+      "Mover com false",
+      "Comparar local e mundo"
+    ],
+    "formula": {
+      "expressao": "G'=G_pai_novo*L",
+      "variaveis": [
+        "global_novo",
+        "global_pai_novo",
+        "local"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "scene.duplicate",
+    "grupo": "scene",
+    "api": "Node.duplicate",
+    "fonte": {
+      "path": "scene/main/node.cpp",
+      "blob_sha": "e52a1a111234330e65ad2cc046c813049be10e82",
+      "linha": 2963,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/main/node.cpp#L2963"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "origem",
+        "tipo": "Node"
+      },
+      {
+        "nome": "flags",
+        "tipo": "int"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "copia",
+        "tipo": "Node"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "scene.add-child",
+      "scene.pack-instance"
+    ],
+    "guarda": "Cópia não fica automaticamente anexada; comportamento de recursos e scripts depende dos flags.",
+    "receita": [
+      "Duplicar ramo fictício",
+      "Conferir identidade e descendente",
+      "Liberar ou anexar explicitamente"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "scene.remove-child",
+    "grupo": "scene",
+    "api": "Node.remove_child",
+    "fonte": {
+      "path": "scene/main/node.cpp",
+      "blob_sha": "e52a1a111234330e65ad2cc046c813049be10e82",
+      "linha": 1747,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/main/node.cpp#L1747"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "pai",
+        "tipo": "Node"
+      },
+      {
+        "nome": "filho",
+        "tipo": "Node"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "destacado",
+        "tipo": "Node"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "scene.add-child",
+      "scene.ownership"
+    ],
+    "guarda": "Retirar da árvore não equivale a liberar a memória.",
+    "receita": [
+      "Remover pelo pai",
+      "Conferir pai nulo e objeto válido",
+      "Liberar se não reutilizar"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "transform.translate-local",
+    "grupo": "transform",
+    "api": "Node3D.position / to_global",
+    "fonte": {
+      "path": "scene/3d/node_3d.cpp",
+      "blob_sha": "25db43dcce15a36eafea91066a1b27819094f391",
+      "linha": 706,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/node_3d.cpp#L706"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "pai",
+        "tipo": "Transform3D"
+      },
+      {
+        "nome": "local",
+        "tipo": "Vector3"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "mundo",
+        "tipo": "Vector3"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "transform.compose",
+      "transform.local-global-roundtrip"
+    ],
+    "guarda": "A posição local passa por rotação e escala do pai; somar posições não basta.",
+    "receita": [
+      "Definir pai rotacionado e escalado",
+      "Aplicar deslocamento local",
+      "Medir posição em mundo"
+    ],
+    "formula": {
+      "expressao": "p_w=B_p*p_l+o_p",
+      "variaveis": [
+        "ponto_mundo",
+        "base_pai",
+        "ponto_local",
+        "origem_pai"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "transform.compose",
+    "grupo": "transform",
+    "api": "Transform3D multiplication / Node3D.global_transform",
+    "fonte": {
+      "path": "core/math/transform_3d.cpp",
+      "blob_sha": "a5b825be03fda5b0657d50ded80d1b1a5381f4ee",
+      "linha": 183,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/math/transform_3d.cpp#L183"
+    },
+    "fontes_complementares": [
+      {
+        "path": "scene/3d/node_3d.cpp",
+        "blob_sha": "25db43dcce15a36eafea91066a1b27819094f391",
+        "linha": 640,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/node_3d.cpp#L640"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "pai",
+        "tipo": "Transform3D"
+      },
+      {
+        "nome": "local",
+        "tipo": "Transform3D"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "mundo",
+        "tipo": "Transform3D"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "transform.translate-local",
+      "transform.affine-inverse"
+    ],
+    "guarda": "Ordem pai × local não é comutativa.",
+    "receita": [
+      "Fixar pai e filho",
+      "Compor na ordem correta",
+      "Comparar com global_transform"
+    ],
+    "formula": {
+      "expressao": "B_w=B_p*B_l; o_w=B_p*o_l+o_p",
+      "variaveis": [
+        "base_pai",
+        "base_local",
+        "origem_local",
+        "origem_pai"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "transform.local-global-roundtrip",
+    "grupo": "transform",
+    "api": "Node3D.to_local / to_global",
+    "fonte": {
+      "path": "scene/3d/node_3d.cpp",
+      "blob_sha": "25db43dcce15a36eafea91066a1b27819094f391",
+      "linha": 1262,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/node_3d.cpp#L1262"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "ponto",
+        "tipo": "Vector3"
+      },
+      {
+        "nome": "transform",
+        "tipo": "Transform3D"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "ponto_reconstruido",
+        "tipo": "Vector3"
+      }
+    ],
+    "dependencias": [
+      "transform.affine-inverse"
+    ],
+    "interacoes": [
+      "transform.affine-inverse",
+      "transform.compose"
+    ],
+    "guarda": "Inversa exige base não singular; tolerar arredondamento.",
+    "receita": [
+      "Aplicar conversão local→mundo",
+      "Voltar com to_local",
+      "Comparar com tolerância"
+    ],
+    "formula": {
+      "expressao": "inv(T)*(T*p)=p",
+      "variaveis": [
+        "transform",
+        "ponto"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "transform.rotate-axis",
+    "grupo": "transform",
+    "api": "Node3D.rotate_y",
+    "fonte": {
+      "path": "scene/3d/node_3d.cpp",
+      "blob_sha": "25db43dcce15a36eafea91066a1b27819094f391",
+      "linha": 1166,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/node_3d.cpp#L1166"
+    },
+    "fontes_complementares": [
+      {
+        "path": "core/math/transform_3d.cpp",
+        "blob_sha": "a5b825be03fda5b0657d50ded80d1b1a5381f4ee",
+        "linha": 180,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/math/transform_3d.cpp#L180"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "angulo_rad",
+        "tipo": "float"
+      },
+      {
+        "nome": "vetor",
+        "tipo": "Vector3"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "vetor_rotacionado",
+        "tipo": "Vector3"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "transform.scale",
+      "transform.look-at"
+    ],
+    "guarda": "Ângulo em radianos; não confundir +X→−Z na convenção testada com ângulo em graus.",
+    "receita": [
+      "Definir eixo Y",
+      "Rotacionar π/2",
+      "Comparar vetor X com −Z"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "transform.scale",
+    "grupo": "transform",
+    "api": "Node3D.scale",
+    "fonte": {
+      "path": "scene/3d/node_3d.cpp",
+      "blob_sha": "25db43dcce15a36eafea91066a1b27819094f391",
+      "linha": 811,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/node_3d.cpp#L811"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "fatores",
+        "tipo": "Vector3"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "escala",
+        "tipo": "Vector3"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "transform.affine-inverse",
+      "transform.rotate-axis"
+    ],
+    "guarda": "Prova usa fatores positivos e não valida decomposição de escala negativa/mista.",
+    "receita": [
+      "Escolher fatores positivos por eixo",
+      "Atribuir ao nó",
+      "Ler escala efetiva"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "transform.affine-inverse",
+    "grupo": "transform",
+    "api": "Transform3D.affine_inverse",
+    "fonte": {
+      "path": "core/math/transform_3d.cpp",
+      "blob_sha": "a5b825be03fda5b0657d50ded80d1b1a5381f4ee",
+      "linha": 35,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/math/transform_3d.cpp#L35"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "base",
+        "tipo": "Basis"
+      },
+      {
+        "nome": "origem",
+        "tipo": "Vector3"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "inversa",
+        "tipo": "Transform3D"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "transform.local-global-roundtrip"
+    ],
+    "guarda": "Não usar inverse quando a base inclui escala; afim requer base invertível.",
+    "receita": [
+      "Construir base diagonal positiva",
+      "Aplicar afim ao ponto",
+      "Voltar com affine_inverse"
+    ],
+    "formula": {
+      "expressao": "T^-1=(B^-1,-B^-1*o)",
+      "variaveis": [
+        "base",
+        "origem"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "snap.grid-nearest",
+    "grupo": "snap",
+    "api": "snappedf",
+    "fonte": {
+      "path": "core/math/math_funcs.cpp",
+      "blob_sha": "76d9cd25e06b3a7278743c7b85305e7b76cc9d53",
+      "linha": 121,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/math/math_funcs.cpp#L121"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "valor",
+        "tipo": "float"
+      },
+      {
+        "nome": "passo",
+        "tipo": "float"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "gradeado",
+        "tipo": "float"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "snap.vector-grid",
+      "snap.zero-noop",
+      "editor.snap-settings"
+    ],
+    "guarda": "Escopo: passo positivo; casos negativos de coordenada estão incluídos.",
+    "receita": [
+      "Escolher passo 0,25",
+      "Medir valor positivo e negativo",
+      "Conferir ponto da grade"
+    ],
+    "formula": {
+      "expressao": "s*floor(x/s+0.5)",
+      "variaveis": [
+        "valor",
+        "passo"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "snap.zero-noop",
+    "grupo": "snap",
+    "api": "snappedf(step=0)",
+    "fonte": {
+      "path": "core/math/math_funcs.cpp",
+      "blob_sha": "76d9cd25e06b3a7278743c7b85305e7b76cc9d53",
+      "linha": 121,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/math/math_funcs.cpp#L121"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "valor",
+        "tipo": "float"
+      },
+      {
+        "nome": "passo_zero",
+        "tipo": "float"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "valor_inalterado",
+        "tipo": "float"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "snap.grid-nearest"
+    ],
+    "guarda": "Passo zero evita divisão e retorna valor original.",
+    "receita": [
+      "Desligar passo",
+      "Aplicar ao valor",
+      "Confirmar igualdade"
+    ],
+    "formula": {
+      "expressao": "snap(x,0)=x",
+      "variaveis": [
+        "valor"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "snap.vector-grid",
+    "grupo": "snap",
+    "api": "Vector3.snapped",
+    "fonte": {
+      "path": "core/math/vector3.cpp",
+      "blob_sha": "336cd9ba26e07b945eecb091ead91d2da9d71853",
+      "linha": 48,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/math/vector3.cpp#L48"
+    },
+    "fontes_complementares": [
+      {
+        "path": "core/math/math_funcs.cpp",
+        "blob_sha": "76d9cd25e06b3a7278743c7b85305e7b76cc9d53",
+        "linha": 121,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/math/math_funcs.cpp#L121"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "ponto",
+        "tipo": "Vector3"
+      },
+      {
+        "nome": "passo_xyz",
+        "tipo": "Vector3"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "ponto_gradeado",
+        "tipo": "Vector3"
+      }
+    ],
+    "dependencias": [
+      "snap.grid-nearest"
+    ],
+    "interacoes": [
+      "snap.grid-nearest",
+      "editor.snap-settings"
+    ],
+    "guarda": "Cada eixo usa seu próprio passo; nenhum alinhamento a malha é automático.",
+    "receita": [
+      "Definir três passos",
+      "Aplicar snap a um vetor",
+      "Comparar eixos"
+    ],
+    "formula": {
+      "expressao": "p'_i=snap(p_i,s_i)",
+      "variaveis": [
+        "ponto",
+        "passo_xyz"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "transform.look-at",
+    "grupo": "transform",
+    "api": "Node3D.look_at",
+    "fonte": {
+      "path": "scene/3d/node_3d.cpp",
+      "blob_sha": "25db43dcce15a36eafea91066a1b27819094f391",
+      "linha": 1243,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/node_3d.cpp#L1243"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "alvo",
+        "tipo": "Vector3"
+      },
+      {
+        "nome": "cima",
+        "tipo": "Vector3"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "base_orientada",
+        "tipo": "Basis"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "camera.ray-projection",
+      "editor.align-view"
+    ],
+    "guarda": "Alvo distinto da posição; evitar eixo cima colinear, considerar −Z frontal padrão.",
+    "receita": [
+      "Posicionar nó na cena",
+      "Apontar ao alvo com eixo cima",
+      "Comparar direção −Z"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "geometry.closest-segment",
+    "grupo": "geometry",
+    "api": "Geometry3D.get_closest_point_to_segment",
+    "fonte": {
+      "path": "core/math/geometry_3d.h",
+      "blob_sha": "35225e258d671501481199b045033f4a6e4f3e00",
+      "linha": 333,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/math/geometry_3d.h#L333"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "ponto",
+        "tipo": "Vector3"
+      },
+      {
+        "nome": "inicio",
+        "tipo": "Vector3"
+      },
+      {
+        "nome": "fim",
+        "tipo": "Vector3"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "projecao",
+        "tipo": "Vector3"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "geometry.aabb-overlap",
+      "physics.shape-overlap"
+    ],
+    "guarda": "Saturar a extremidades; para segmento quase degenerado a fonte retorna início.",
+    "receita": [
+      "Definir segmento finito",
+      "Projetar ponto externo",
+      "Confirmar saturação no fim"
+    ],
+    "formula": {
+      "expressao": "a+(b-a)*clamp(dot(p-a,b-a)/dot(b-a,b-a),0,1)",
+      "variaveis": [
+        "ponto",
+        "inicio",
+        "fim"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "geometry.aabb-overlap",
+    "grupo": "geometry",
+    "api": "AABB.intersects",
+    "fonte": {
+      "path": "core/math/aabb.h",
+      "blob_sha": "5aeb8c882006d122b014f3a5cd1aac254ab1e6cd",
+      "linha": 158,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/math/aabb.h#L158"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "caixa_a",
+        "tipo": "AABB"
+      },
+      {
+        "nome": "caixa_b",
+        "tipo": "AABB"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "sobrepoe",
+        "tipo": "bool"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "mesh.local-bounds",
+      "physics.shape-overlap"
+    ],
+    "guarda": "Caixas de dimensão não negativa; mera tangência não passa no teste estrito da fonte.",
+    "receita": [
+      "Criar caixas sobrepostas",
+      "Repetir com caixas separadas",
+      "Comparar booleans"
+    ],
+    "formula": {
+      "expressao": "max(a_min_i,b_min_i)<min(a_max_i,b_max_i) em todos os eixos",
+      "variaveis": [
+        "minimos",
+        "maximos"
+      ],
+      "unidade": "booleano"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "mesh.indexed-surface",
+    "grupo": "mesh",
+    "api": "SurfaceTool.commit / add_index",
+    "fonte": {
+      "path": "scene/resources/surface_tool.cpp",
+      "blob_sha": "609cac4fa41483076ff85cc2b329a470d2b1f68f",
+      "linha": 706,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/surface_tool.cpp#L706"
+    },
+    "fontes_complementares": [
+      {
+        "path": "scene/resources/surface_tool.cpp",
+        "blob_sha": "609cac4fa41483076ff85cc2b329a470d2b1f68f",
+        "linha": 407,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/surface_tool.cpp#L407"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "vertices",
+        "tipo": "Vector3[]"
+      },
+      {
+        "nome": "indices",
+        "tipo": "int[]"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "superficie",
+        "tipo": "ArrayMesh"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "mesh.vertex-uv",
+      "mesh.generate-normals"
+    ],
+    "guarda": "Índices devem referenciar vértices existentes; primitivas triângulo em grupos de três.",
+    "receita": [
+      "Iniciar triângulos",
+      "Adicionar três vértices e três índices",
+      "Commit e conferir buffers"
+    ],
+    "formula": {
+      "expressao": "n_triangulos=n_indices/3 no caso indexado",
+      "variaveis": [
+        "n_indices"
+      ],
+      "unidade": "contagem"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "mesh.vertex-uv",
+    "grupo": "mesh",
+    "api": "SurfaceTool.set_uv",
+    "fonte": {
+      "path": "scene/resources/surface_tool.cpp",
+      "blob_sha": "609cac4fa41483076ff85cc2b329a470d2b1f68f",
+      "linha": 319,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/surface_tool.cpp#L319"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "uv",
+        "tipo": "Vector2"
+      },
+      {
+        "nome": "vertice",
+        "tipo": "Vector3"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "uvs",
+        "tipo": "Vector2[]"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "mesh.indexed-surface",
+      "material.bind-surface"
+    ],
+    "guarda": "Definir UV antes de adicionar o vértice; mantém associação por índice.",
+    "receita": [
+      "Atribuir três UVs canônicos",
+      "Adicionar pontos e commit",
+      "Comparar ARRAY_TEX_UV"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "mesh.generate-normals",
+    "grupo": "mesh",
+    "api": "SurfaceTool.generate_normals",
+    "fonte": {
+      "path": "scene/resources/surface_tool.cpp",
+      "blob_sha": "609cac4fa41483076ff85cc2b329a470d2b1f68f",
+      "linha": 1158,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/surface_tool.cpp#L1158"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "superficie",
+        "tipo": "triangulos"
+      },
+      {
+        "nome": "flip",
+        "tipo": "bool"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "normais",
+        "tipo": "Vector3[]"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "mesh.indexed-surface",
+      "material.pbr-parameters"
+    ],
+    "guarda": "Triângulo não degenerado; teste prova norma e constância, não normal map ou smoothing global.",
+    "receita": [
+      "Montar face plana",
+      "Gerar normais",
+      "Comparar tamanho e direção normalizada"
+    ],
+    "formula": {
+      "expressao": "norm(n)=1 para a face não degenerada testada",
+      "variaveis": [
+        "normal"
+      ],
+      "unidade": "adimensional"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "mesh.local-bounds",
+    "grupo": "mesh",
+    "api": "ArrayMesh.get_aabb / RenderingServer surface data",
+    "fonte": {
+      "path": "servers/rendering/rendering_server.cpp",
+      "blob_sha": "9883103dfdb91a976acadb3ffbe04eb85d592e40",
+      "linha": 451,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/servers/rendering/rendering_server.cpp#L451"
+    },
+    "fontes_complementares": [
+      {
+        "path": "scene/resources/mesh.cpp",
+        "blob_sha": "0b90b09a8d910c92b9134d0ae89ff9db20b95860",
+        "linha": 2043,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/mesh.cpp#L2043"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "vertices",
+        "tipo": "Vector3[]"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "limites",
+        "tipo": "AABB"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "mesh.indexed-surface",
+      "geometry.aabb-overlap"
+    ],
+    "guarda": "Fonte aplica mínimo positivo aos eixos 3D; plano não implica espessura AABB zero. Na fixture, eje Z = 1e-5.",
+    "receita": [
+      "Construir triângulo plano 2×3",
+      "Consultar AABB",
+      "Conferir origem, largura, altura e piso Z"
+    ],
+    "formula": {
+      "expressao": "ext_i=max(max(v_i)-min(v_i),SMALL_i)",
+      "variaveis": [
+        "vertices",
+        "piso_por_eixo"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "texture.pixel-edit",
+    "grupo": "texture",
+    "api": "Image.set_pixel / get_pixel",
+    "fonte": {
+      "path": "core/io/image.cpp",
+      "blob_sha": "7035dd5ae27e2e17012365a83f8af73cb456bfc1",
+      "linha": 3824,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/io/image.cpp#L3824"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "x",
+        "tipo": "int"
+      },
+      {
+        "nome": "y",
+        "tipo": "int"
+      },
+      {
+        "nome": "cor",
+        "tipo": "Color"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "pixel",
+        "tipo": "Color"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "texture.mipmaps",
+      "texture.image-resource"
+    ],
+    "guarda": "Validar limites da imagem e formato editável; não modifica outros pixels.",
+    "receita": [
+      "Criar RGBA8 4×4",
+      "Alterar pixel verde",
+      "Ler o alvo e vizinho"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "texture.mipmaps",
+    "grupo": "texture",
+    "api": "Image.generate_mipmaps",
+    "fonte": {
+      "path": "core/io/image.cpp",
+      "blob_sha": "7035dd5ae27e2e17012365a83f8af73cb456bfc1",
+      "linha": 2265,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/io/image.cpp#L2265"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "imagem",
+        "tipo": "Image"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "niveis",
+        "tipo": "int"
+      }
+    ],
+    "dependencias": [
+      "texture.pixel-edit"
+    ],
+    "interacoes": [
+      "texture.pixel-edit",
+      "texture.image-resource"
+    ],
+    "guarda": "Mips dependem de dimensões e formato; prova usa 4×4 power-of-two, sem filtro visual.",
+    "receita": [
+      "Criar RGBA8 4×4",
+      "Gerar mipmaps",
+      "Conferir níveis 2×2 e 1×1"
+    ],
+    "formula": {
+      "expressao": "para N=2^k quadrado, níveis adicionais=k",
+      "variaveis": [
+        "tamanho"
+      ],
+      "unidade": "niveis"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "texture.image-resource",
+    "grupo": "texture",
+    "api": "ImageTexture.create_from_image",
+    "fonte": {
+      "path": "scene/resources/image_texture.cpp",
+      "blob_sha": "a34ff210fdedb915dc798079b7aff9e57dce74c5",
+      "linha": 57,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/image_texture.cpp#L57"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "imagem",
+        "tipo": "Image"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "textura",
+        "tipo": "ImageTexture"
+      }
+    ],
+    "dependencias": [
+      "texture.pixel-edit"
+    ],
+    "interacoes": [
+      "texture.pixel-edit",
+      "material.pbr-parameters"
+    ],
+    "guarda": "Imagem precisa existir; dimensões foram confirmadas sem render de amostra.",
+    "receita": [
+      "Criar imagem 4×4",
+      "Promover a ImageTexture",
+      "Comparar largura e altura"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "material.pbr-parameters",
+    "grupo": "material",
+    "api": "BaseMaterial3D roughness/metallic/albedo_texture",
+    "fonte": {
+      "path": "scene/resources/material.cpp",
+      "blob_sha": "6e95cbf5bc2e34848ef9925a85286fd4bc80007f",
+      "linha": 2188,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/material.cpp#L2188"
+    },
+    "fontes_complementares": [
+      {
+        "path": "scene/resources/material.cpp",
+        "blob_sha": "6e95cbf5bc2e34848ef9925a85286fd4bc80007f",
+        "linha": 2197,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/material.cpp#L2197"
+      },
+      {
+        "path": "scene/resources/material.cpp",
+        "blob_sha": "6e95cbf5bc2e34848ef9925a85286fd4bc80007f",
+        "linha": 2556,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/material.cpp#L2556"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "aspereza",
+        "tipo": "float"
+      },
+      {
+        "nome": "metalicidade",
+        "tipo": "float"
+      },
+      {
+        "nome": "textura",
+        "tipo": "Texture2D"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "material",
+        "tipo": "StandardMaterial3D"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "texture.image-resource",
+      "material.bind-surface"
+    ],
+    "guarda": "Teste de parâmetros, não sombreamento, cores visuais ou fidelidade PBR.",
+    "receita": [
+      "Atribuir roughness 0,37 e metal 0,60",
+      "Vincular textura fixture",
+      "Ler propriedades"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "material.bind-surface",
+    "grupo": "material",
+    "api": "ArrayMesh.surface_set_material",
+    "fonte": {
+      "path": "scene/resources/mesh.cpp",
+      "blob_sha": "0b90b09a8d910c92b9134d0ae89ff9db20b95860",
+      "linha": 1976,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/mesh.cpp#L1976"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "malha",
+        "tipo": "ArrayMesh"
+      },
+      {
+        "nome": "indice",
+        "tipo": "int"
+      },
+      {
+        "nome": "material",
+        "tipo": "Material"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "material_lido",
+        "tipo": "Material"
+      }
+    ],
+    "dependencias": [
+      "mesh.indexed-surface"
+    ],
+    "interacoes": [
+      "mesh.indexed-surface",
+      "resource.save-load"
+    ],
+    "guarda": "Índice deve existir; vínculo por superfície não equivale a override por instância.",
+    "receita": [
+      "Criar superfície 0",
+      "Atribuir material",
+      "Comparar material retornado"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "resource.save-load",
+    "grupo": "resource",
+    "api": "ResourceSaver.save + ResourceLoader.load",
+    "fonte": {
+      "path": "core/io/resource_loader.cpp",
+      "blob_sha": "be050c9c78f575a01ebf25e7b14cd2890ffa3d39",
+      "linha": 725,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/io/resource_loader.cpp#L725"
+    },
+    "fontes_complementares": [
+      {
+        "path": "core/io/resource_saver.cpp",
+        "blob_sha": "cd53291a49bea7cb5a76e2ece3c49d679c6daa36",
+        "linha": 102,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/io/resource_saver.cpp#L102"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "cena",
+        "tipo": "PackedScene"
+      },
+      {
+        "nome": "caminho",
+        "tipo": "res://fixture"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "cena_reaberta",
+        "tipo": "PackedScene"
+      }
+    ],
+    "dependencias": [
+      "scene.pack-instance"
+    ],
+    "interacoes": [
+      "scene.pack-instance",
+      "material.bind-surface",
+      "gltf.export-glb"
+    ],
+    "guarda": "Este caso ignora cache para comparar os dados gravados; não promete compatibilidade retroativa.",
+    "receita": [
+      "Empacotar malha com material",
+      "Salvar TSCN no QA",
+      "Carregar e conferir roughness"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "gltf.export-glb",
+    "grupo": "assets",
+    "api": "GLTFDocument.append_from_scene / write_to_filesystem",
+    "fonte": {
+      "path": "modules/gltf/gltf_document.cpp",
+      "blob_sha": "97bd5f8cb2aae986a98e845fad173f6f646be2f4",
+      "linha": 7240,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/gltf/gltf_document.cpp#L7240"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "no",
+        "tipo": "Node3D"
+      },
+      {
+        "nome": "destino",
+        "tipo": "glb_local"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "arquivo",
+        "tipo": "GLB"
+      }
+    ],
+    "dependencias": [
+      "mesh.indexed-surface"
+    ],
+    "interacoes": [
+      "mesh.indexed-surface",
+      "gltf.import-glb"
+    ],
+    "guarda": "Exportar assets, não executável/templates. Destino de teste sem fotos nem mesh real.",
+    "receita": [
+      "Criar bloco indexado",
+      "Converter cena a GLTFState",
+      "Escrever GLB e verificar cabeçalho"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "gltf.import-glb",
+    "grupo": "assets",
+    "api": "GLTFDocument.append_from_file / generate_scene",
+    "fonte": {
+      "path": "modules/gltf/gltf_document.cpp",
+      "blob_sha": "97bd5f8cb2aae986a98e845fad173f6f646be2f4",
+      "linha": 7371,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/gltf/gltf_document.cpp#L7371"
+    },
+    "fontes_complementares": [
+      {
+        "path": "modules/gltf/gltf_document.cpp",
+        "blob_sha": "97bd5f8cb2aae986a98e845fad173f6f646be2f4",
+        "linha": 7252,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/gltf/gltf_document.cpp#L7252"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "arquivo",
+        "tipo": "GLB_fixture"
+      },
+      {
+        "nome": "estado",
+        "tipo": "GLTFState"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "arvore",
+        "tipo": "Node"
+      }
+    ],
+    "dependencias": [
+      "gltf.export-glb"
+    ],
+    "interacoes": [
+      "gltf.export-glb",
+      "scene.node-path"
+    ],
+    "guarda": "Prova com GLB criado no mesmo motor; não valida extensões ou paridade de outro engine.",
+    "receita": [
+      "Reabrir GLB local conhecido",
+      "Gerar cena",
+      "Encontrar nó MeshInstance3D"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "camera.set-active",
+    "grupo": "camera",
+    "api": "Camera3D.make_current",
+    "fonte": {
+      "path": "scene/3d/camera_3d.cpp",
+      "blob_sha": "819ecfcec94ddff6f84d204778d14eb95bf967df",
+      "linha": 369,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/camera_3d.cpp#L369"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "camera",
+        "tipo": "Camera3D"
+      },
+      {
+        "nome": "viewport",
+        "tipo": "Viewport"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "camera_ativa",
+        "tipo": "Camera3D"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "camera.ray-projection",
+      "camera.screen-projection"
+    ],
+    "guarda": "Ativação depende do viewport; teste não mede desenho.",
+    "receita": [
+      "Anexar câmera",
+      "Torná-la atual",
+      "Consultar câmera do viewport"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "camera.ray-projection",
+    "grupo": "camera",
+    "api": "Camera3D.project_ray_normal",
+    "fonte": {
+      "path": "scene/3d/camera_3d.cpp",
+      "blob_sha": "819ecfcec94ddff6f84d204778d14eb95bf967df",
+      "linha": 410,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/camera_3d.cpp#L410"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "pixel",
+        "tipo": "Vector2"
+      },
+      {
+        "nome": "camera",
+        "tipo": "Camera3D"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "vetor",
+        "tipo": "Vector3"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "camera.set-active",
+      "physics.ray-hit-layer"
+    ],
+    "guarda": "Câmera na árvore e viewport válido; teste no centro, perspectiva padrão.",
+    "receita": [
+      "Orientar para origem",
+      "Projetar centro do viewport",
+      "Comparar direção com −Z da câmera"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "camera.screen-projection",
+    "grupo": "camera",
+    "api": "Camera3D.unproject_position / is_position_behind",
+    "fonte": {
+      "path": "scene/3d/camera_3d.cpp",
+      "blob_sha": "819ecfcec94ddff6f84d204778d14eb95bf967df",
+      "linha": 548,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/camera_3d.cpp#L548"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "ponto_global",
+        "tipo": "Vector3"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "pixel",
+        "tipo": "Vector2"
+      },
+      {
+        "nome": "atras",
+        "tipo": "bool"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "camera.set-active",
+      "camera.ray-projection"
+    ],
+    "guarda": "Posição de tela não confirma visibilidade/oclusão e exige viewport válido.",
+    "receita": [
+      "Apontar câmera a origem",
+      "Transformar ponto mundial em tela",
+      "Conferir centro e frente"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "camera.orthographic-parallel",
+    "grupo": "camera",
+    "api": "Camera3D.PROJECTION_ORTHOGONAL",
+    "fonte": {
+      "path": "scene/3d/camera_3d.cpp",
+      "blob_sha": "819ecfcec94ddff6f84d204778d14eb95bf967df",
+      "linha": 357,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/camera_3d.cpp#L357"
+    },
+    "fontes_complementares": [
+      {
+        "path": "scene/3d/camera_3d.cpp",
+        "blob_sha": "819ecfcec94ddff6f84d204778d14eb95bf967df",
+        "linha": 410,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/camera_3d.cpp#L410"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "modo",
+        "tipo": "ortho"
+      },
+      {
+        "nome": "tamanho",
+        "tipo": "float"
+      },
+      {
+        "nome": "pixels",
+        "tipo": "Vector2[]"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "direcoes",
+        "tipo": "Vector3[]"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "camera.ray-projection",
+      "editor.align-view"
+    ],
+    "guarda": "Neste modo os raios podem ter origens diferentes, mas direções paralelas.",
+    "receita": [
+      "Alterar para ortográfica",
+      "Escolher dois pixels distintos",
+      "Comparar direções por produto escalar"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "light.omni-parameters",
+    "grupo": "lighting",
+    "api": "OmniLight3D omni_range/light_energy/shadow_enabled",
+    "fonte": {
+      "path": "scene/3d/light_3d.cpp",
+      "blob_sha": "0d38bf55ed3828746bd94e4a1c71364ada2efc53",
+      "linha": 60,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/light_3d.cpp#L60"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "alcance",
+        "tipo": "float"
+      },
+      {
+        "nome": "energia",
+        "tipo": "float"
+      },
+      {
+        "nome": "sombras",
+        "tipo": "bool"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "parametros",
+        "tipo": "OmniLight3D"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "material.pbr-parameters",
+      "editor.inspector-property"
+    ],
+    "guarda": "Teste não mede distância visual, sombra ou intensidade física.",
+    "receita": [
+      "Criar luz local",
+      "Definir raio, energia e sombra",
+      "Ler configurações"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "animation.insert-keys",
+    "grupo": "animation",
+    "api": "Animation.track_insert_key",
+    "fonte": {
+      "path": "scene/resources/animation.cpp",
+      "blob_sha": "8e90c0341df4e3c7bb8d9d6fb2ad7a8fb9f17e05",
+      "linha": 1719,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/animation.cpp#L1719"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "trilha",
+        "tipo": "int"
+      },
+      {
+        "nome": "tempo_s",
+        "tipo": "float"
+      },
+      {
+        "nome": "valor",
+        "tipo": "Variant"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "indice",
+        "tipo": "int"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "animation.linear-interpolation",
+      "animation.key-retime"
+    ],
+    "guarda": "A trilha deve existir e aceitar o tipo; timestamps são em segundos.",
+    "receita": [
+      "Criar trilha de valor",
+      "Inserir dois tempos",
+      "Verificar número e tempo das chaves"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "animation.linear-interpolation",
+    "grupo": "animation",
+    "api": "Animation.value_track_interpolate (linear)",
+    "fonte": {
+      "path": "scene/resources/animation.cpp",
+      "blob_sha": "8e90c0341df4e3c7bb8d9d6fb2ad7a8fb9f17e05",
+      "linha": 2858,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/animation.cpp#L2858"
+    },
+    "fontes_complementares": [
+      {
+        "path": "scene/resources/animation.cpp",
+        "blob_sha": "8e90c0341df4e3c7bb8d9d6fb2ad7a8fb9f17e05",
+        "linha": 1070,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/animation.cpp#L1070"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "tempo_s",
+        "tipo": "float"
+      },
+      {
+        "nome": "chaves",
+        "tipo": "float[]"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "valor",
+        "tipo": "float"
+      }
+    ],
+    "dependencias": [
+      "animation.insert-keys"
+    ],
+    "interacoes": [
+      "animation.insert-keys",
+      "animation.seek-timeline"
+    ],
+    "guarda": "Teste interior sem loop ou curva customizada; não generalizar cubic/ease.",
+    "receita": [
+      "Inserir chaves 0 e 10",
+      "Selecionar linear",
+      "Amostrar t=0,25 segundo"
+    ],
+    "formula": {
+      "expressao": "u=(t-t0)/(t1-t0); y=y0+(y1-y0)*u",
+      "variaveis": [
+        "tempo",
+        "tempo_a",
+        "tempo_b",
+        "valor_a",
+        "valor_b"
+      ],
+      "unidade": "unidade_do_canal"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "animation.nearest-interpolation",
+    "grupo": "animation",
+    "api": "Animation.INTERPOLATION_NEAREST",
+    "fonte": {
+      "path": "scene/resources/animation.cpp",
+      "blob_sha": "8e90c0341df4e3c7bb8d9d6fb2ad7a8fb9f17e05",
+      "linha": 2812,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/animation.cpp#L2812"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "tempo_s",
+        "tipo": "float"
+      },
+      {
+        "nome": "direcao",
+        "tipo": "frente"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "valor_chave",
+        "tipo": "Variant"
+      }
+    ],
+    "dependencias": [
+      "animation.insert-keys"
+    ],
+    "interacoes": [
+      "animation.insert-keys",
+      "animation.linear-interpolation"
+    ],
+    "guarda": "O modo depende da direção; neste caso lê valor da chave inicial entre chaves.",
+    "receita": [
+      "Criar chaves distintas",
+      "Selecionar mode nearest",
+      "Amostrar antes da próxima chave"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "animation.key-retime",
+    "grupo": "animation",
+    "api": "Animation.track_set_key_time",
+    "fonte": {
+      "path": "scene/resources/animation.cpp",
+      "blob_sha": "8e90c0341df4e3c7bb8d9d6fb2ad7a8fb9f17e05",
+      "linha": 2060,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/animation.cpp#L2060"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "trilha",
+        "tipo": "int"
+      },
+      {
+        "nome": "chave",
+        "tipo": "int"
+      },
+      {
+        "nome": "novo_tempo",
+        "tipo": "float"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "tempo_revisado",
+        "tipo": "float"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "animation.linear-interpolation",
+      "editor.timeline-seek"
+    ],
+    "guarda": "Não duplicar tempos em teste; alterar tempo não implica alterar o valor da chave.",
+    "receita": [
+      "Mover última chave de 1,0 para 0,8 s",
+      "Amostrar 0,4 s",
+      "Comparar tempo e valor"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "animation.library",
+    "grupo": "animation",
+    "api": "AnimationMixer.add_animation_library",
+    "fonte": {
+      "path": "scene/animation/animation_mixer.cpp",
+      "blob_sha": "2f4fd117f728f4bd3915f4801e11c55ef3b9e095",
+      "linha": 295,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/animation/animation_mixer.cpp#L295"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "nome",
+        "tipo": "StringName"
+      },
+      {
+        "nome": "biblioteca",
+        "tipo": "AnimationLibrary"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "animacao",
+        "tipo": "Animation"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "animation.seek-timeline",
+      "animation.insert-keys"
+    ],
+    "guarda": "IDs de biblioteca e clipe devem casar; namespace vazio no exemplo.",
+    "receita": [
+      "Registrar clipe na biblioteca",
+      "Associar ao AnimationPlayer",
+      "Consultar por nome"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "animation.seek-timeline",
+    "grupo": "animation",
+    "api": "AnimationPlayer.seek / advance",
+    "fonte": {
+      "path": "scene/animation/animation_player.cpp",
+      "blob_sha": "747f223f131bbd705bb70985bf8647d38ef88971",
+      "linha": 712,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/animation/animation_player.cpp#L712"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "tempo_s",
+        "tipo": "float"
+      },
+      {
+        "nome": "update",
+        "tipo": "bool"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "posicao_s",
+        "tipo": "float"
+      },
+      {
+        "nome": "propriedade",
+        "tipo": "float"
+      }
+    ],
+    "dependencias": [
+      "animation.library"
+    ],
+    "interacoes": [
+      "animation.library",
+      "animation.key-retime",
+      "editor.timeline-seek"
+    ],
+    "guarda": "Player precisa de clipe ativo e NodePath válido; não prova cues ou blend.",
+    "receita": [
+      "Tocar clipe fixture",
+      "Seek com atualização",
+      "Conferir tempo e posição do nó"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "ui.full-rect-anchors",
+    "grupo": "ui",
+    "api": "Control.set_anchors_and_offsets_preset",
+    "fonte": {
+      "path": "scene/gui/control.cpp",
+      "blob_sha": "7d6c31bdfe84bb23fd3509ad77201611860ea68d",
+      "linha": 1486,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/gui/control.cpp#L1486"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "pai",
+        "tipo": "Control"
+      },
+      {
+        "nome": "preset",
+        "tipo": "FULL_RECT"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "retangulo",
+        "tipo": "Rect2"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "ui.minimum-size",
+      "editor.inspector-property"
+    ],
+    "guarda": "Aplica layout relativo ao pai; resultado após processar frames.",
+    "receita": [
+      "Criar painel 240×120",
+      "Aplicar preset cheio ao filho",
+      "Comparar origem/tamanho"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "ui.minimum-size",
+    "grupo": "ui",
+    "api": "Control.get_combined_minimum_size",
+    "fonte": {
+      "path": "scene/gui/control.cpp",
+      "blob_sha": "7d6c31bdfe84bb23fd3509ad77201611860ea68d",
+      "linha": 2242,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/gui/control.cpp#L2242"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "minimo_custom",
+        "tipo": "Vector2"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "minimo_combinado",
+        "tipo": "Vector2"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "ui.hbox-separation",
+      "ui.full-rect-anchors"
+    ],
+    "guarda": "O mínimo deve combinar exigência intrínseca e override; fixture sem exigência adicional.",
+    "receita": [
+      "Definir mínimo 70×24",
+      "Processar layout",
+      "Ler mínimo combinado"
+    ],
+    "formula": {
+      "expressao": "min_i=max(intrinseco_i,custom_i)",
+      "variaveis": [
+        "minimo_intrinseco",
+        "minimo_custom"
+      ],
+      "unidade": "px"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "ui.hbox-separation",
+    "grupo": "ui",
+    "api": "HBoxContainer spacing",
+    "fonte": {
+      "path": "scene/gui/box_container.cpp",
+      "blob_sha": "733fe2ccea55fdd895a4e15b27f2a53c0cac32b3",
+      "linha": 47,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/gui/box_container.cpp#L47"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "filhos",
+        "tipo": "Control[]"
+      },
+      {
+        "nome": "separacao",
+        "tipo": "px"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "layout",
+        "tipo": "Rect2[]"
+      }
+    ],
+    "dependencias": [
+      "ui.minimum-size"
+    ],
+    "interacoes": [
+      "ui.minimum-size",
+      "ui.full-rect-anchors"
+    ],
+    "guarda": "Tema e ordem dos filhos determinam distância; não certifica acessibilidade ou DPI.",
+    "receita": [
+      "Colocar dois Controls em HBox",
+      "Definir separação de 9 px",
+      "Medir intervalo entre caixas"
+    ],
+    "formula": {
+      "expressao": "gap=x_2-(x_1+w_1)",
+      "variaveis": [
+        "x_segundo",
+        "x_primeiro",
+        "largura_primeiro"
+      ],
+      "unidade": "px"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "physics.collision-layer-bit",
+    "grupo": "physics",
+    "api": "CollisionObject3D.get_collision_layer_value",
+    "fonte": {
+      "path": "scene/3d/physics/collision_object_3d.cpp",
+      "blob_sha": "1b5842867fbe8ba6282a4aa55d8a914a3488ea35",
+      "linha": 184,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/physics/collision_object_3d.cpp#L184"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "bitmask",
+        "tipo": "int"
+      },
+      {
+        "nome": "camada_1_based",
+        "tipo": "int"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "ativa",
+        "tipo": "bool"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "physics.ray-hit-layer",
+      "physics.ray-excluded-layer"
+    ],
+    "guarda": "Camada API começa em 1; máscara 4 corresponde à camada 3, não 4.",
+    "receita": [
+      "Configurar corpo virtual com mask 4",
+      "Consultar camadas 3 e 2",
+      "Conferir true/false"
+    ],
+    "formula": {
+      "expressao": "ativa=(mask & (1 << (camada-1))) != 0",
+      "variaveis": [
+        "mask",
+        "camada"
+      ],
+      "unidade": "bitmask/booleano"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "physics.ray-hit-layer",
+    "grupo": "physics",
+    "api": "PhysicsDirectSpaceState3D.intersect_ray",
+    "fonte": {
+      "path": "servers/physics_3d/direct_states/physics_direct_space_state_3d.cpp",
+      "blob_sha": "a1824749cd829f08b745ec0d7ad97e43a29f2a72",
+      "linha": 36,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/servers/physics_3d/direct_states/physics_direct_space_state_3d.cpp#L36"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "inicio",
+        "tipo": "Vector3"
+      },
+      {
+        "nome": "fim",
+        "tipo": "Vector3"
+      },
+      {
+        "nome": "mask",
+        "tipo": "int"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "impacto",
+        "tipo": "Dictionary"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "physics.ray-excluded-layer",
+      "physics.collision-layer-bit"
+    ],
+    "guarda": "Consultar após estágio físico; fixture caixa virtual e sem dinâmica, sem validar backend concreto.",
+    "receita": [
+      "Colocar caixa de jogo",
+      "Esperar atualização",
+      "Cruzar raio pela camada 4 e medir y"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "physics.ray-excluded-layer",
+    "grupo": "physics",
+    "api": "PhysicsDirectSpaceState3D.intersect_ray mask",
+    "fonte": {
+      "path": "servers/physics_3d/direct_states/physics_direct_space_state_3d.cpp",
+      "blob_sha": "a1824749cd829f08b745ec0d7ad97e43a29f2a72",
+      "linha": 36,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/servers/physics_3d/direct_states/physics_direct_space_state_3d.cpp#L36"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "segmento",
+        "tipo": "Vector3[]"
+      },
+      {
+        "nome": "mask",
+        "tipo": "int"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "resultado_vazio",
+        "tipo": "bool"
+      }
+    ],
+    "dependencias": [
+      "physics.collision-layer-bit"
+    ],
+    "interacoes": [
+      "physics.ray-hit-layer",
+      "physics.collision-layer-bit"
+    ],
+    "guarda": "Máscara de consulta filtra camada do corpo, não é ausência de geometria.",
+    "receita": [
+      "Reusar raio comprovado",
+      "Mudar a máscara para 2",
+      "Confirmar ausência de hit"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "physics.shape-overlap",
+    "grupo": "physics",
+    "api": "PhysicsDirectSpaceState3D.intersect_shape",
+    "fonte": {
+      "path": "servers/physics_3d/direct_states/physics_direct_space_state_3d.cpp",
+      "blob_sha": "a1824749cd829f08b745ec0d7ad97e43a29f2a72",
+      "linha": 83,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/servers/physics_3d/direct_states/physics_direct_space_state_3d.cpp#L83"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "forma",
+        "tipo": "SphereShape3D"
+      },
+      {
+        "nome": "mask",
+        "tipo": "int"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "contagem",
+        "tipo": "int"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "geometry.aabb-overlap",
+      "physics.collision-layer-bit"
+    ],
+    "guarda": "Prova sobreposição estática de formas virtuais; não prevê movimento ou CCD.",
+    "receita": [
+      "Criar esfera local de consulta",
+      "Usar camada correta",
+      "Conferir ocorrência na caixa"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "tile.atlas-cell",
+    "grupo": "tile",
+    "api": "TileSetAtlasSource.create_tile",
+    "fonte": {
+      "path": "modules/tilemap/tile_set.cpp",
+      "blob_sha": "1600f737005f49503643f4ada601f7f96bd3ebdc",
+      "linha": 4989,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/tilemap/tile_set.cpp#L4989"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "imagem",
+        "tipo": "ImageTexture"
+      },
+      {
+        "nome": "regiao",
+        "tipo": "Vector2i"
+      },
+      {
+        "nome": "celula_atlas",
+        "tipo": "Vector2i"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "tile",
+        "tipo": "AtlasTile"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "tile.set-cell",
+      "texture.image-resource"
+    ],
+    "guarda": "A região precisa caber na textura; atlas sintético 16×16.",
+    "receita": [
+      "Criar textura branca",
+      "Definir tamanho de região",
+      "Criar tile na coordenada zero"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "tile.set-cell",
+    "grupo": "tile",
+    "api": "TileMapLayer.set_cell",
+    "fonte": {
+      "path": "modules/tilemap/tile_map_layer.cpp",
+      "blob_sha": "ca3a17be222f40edfd381dd827b588b91e1546ea",
+      "linha": 2769,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/tilemap/tile_map_layer.cpp#L2769"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "celula",
+        "tipo": "Vector2i"
+      },
+      {
+        "nome": "source_id",
+        "tipo": "int"
+      },
+      {
+        "nome": "atlas",
+        "tipo": "Vector2i"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "tile_local",
+        "tipo": "TileMapCell"
+      }
+    ],
+    "dependencias": [
+      "tile.atlas-cell"
+    ],
+    "interacoes": [
+      "tile.atlas-cell",
+      "tile.map-local-roundtrip"
+    ],
+    "guarda": "A identidade envolve fonte, atlas e alternativa; não supor que índice único basta.",
+    "receita": [
+      "Anexar TileSet",
+      "Inserir tile em coordenada negativa",
+      "Ler fonte e UV lógico"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "tile.map-local-roundtrip",
+    "grupo": "tile",
+    "api": "TileSet.map_to_local / local_to_map",
+    "fonte": {
+      "path": "modules/tilemap/tile_set.cpp",
+      "blob_sha": "1600f737005f49503643f4ada601f7f96bd3ebdc",
+      "linha": 1544,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/tilemap/tile_set.cpp#L1544"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "celula",
+        "tipo": "Vector2i"
+      },
+      {
+        "nome": "tile_size",
+        "tipo": "Vector2i"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "centro",
+        "tipo": "Vector2"
+      },
+      {
+        "nome": "celula_recuperada",
+        "tipo": "Vector2i"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "tile.set-cell",
+      "editor.tile-paint"
+    ],
+    "guarda": "Fórmula só para grade quadrada ortogonal sem offset/isometria.",
+    "receita": [
+      "Escolher célula (−2,3) com lado 16",
+      "Calcular centro local",
+      "Converter de volta"
+    ],
+    "formula": {
+      "expressao": "centro=(celula+(0.5,0.5))*tile_size",
+      "variaveis": [
+        "celula",
+        "tile_size"
+      ],
+      "unidade": "unidade_de_cena"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "tile.used-rect",
+    "grupo": "tile",
+    "api": "TileMapLayer.get_used_rect",
+    "fonte": {
+      "path": "modules/tilemap/tile_map_layer.cpp",
+      "blob_sha": "ca3a17be222f40edfd381dd827b588b91e1546ea",
+      "linha": 2920,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/tilemap/tile_map_layer.cpp#L2920"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "celulas_usadas",
+        "tipo": "Vector2i[]"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "limites",
+        "tipo": "Rect2i"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "tile.set-cell",
+      "tile.erase-cell"
+    ],
+    "guarda": "Limites incluem todas as células ocupadas, não área preenchida.",
+    "receita": [
+      "Pintar dois cantos dispersos",
+      "Consultar retângulo",
+      "Conferir max−min+1"
+    ],
+    "formula": {
+      "expressao": "ext=max_cel-min_cel+1 por eixo",
+      "variaveis": [
+        "max_cel",
+        "min_cel"
+      ],
+      "unidade": "celula"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "tile.erase-cell",
+    "grupo": "tile",
+    "api": "TileMapLayer.erase_cell",
+    "fonte": {
+      "path": "modules/tilemap/tile_map_layer.cpp",
+      "blob_sha": "ca3a17be222f40edfd381dd827b588b91e1546ea",
+      "linha": 2814,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/tilemap/tile_map_layer.cpp#L2814"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "celula",
+        "tipo": "Vector2i"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "tile_removido",
+        "tipo": "bool"
+      }
+    ],
+    "dependencias": [
+      "tile.set-cell"
+    ],
+    "interacoes": [
+      "tile.set-cell",
+      "tile.used-rect"
+    ],
+    "guarda": "Retira a instância da célula, não a definição do atlas.",
+    "receita": [
+      "Escolher célula existente",
+      "Remover",
+      "Confirmar sentinel e restante da camada"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "audio.add-bus",
+    "grupo": "audio",
+    "api": "AudioServer.add_bus",
+    "fonte": {
+      "path": "servers/audio/audio_server.cpp",
+      "blob_sha": "a7122746851e3d9398da499c867d9d717e7fb81d",
+      "linha": 677,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/servers/audio/audio_server.cpp#L677"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "posicao",
+        "tipo": "int"
+      },
+      {
+        "nome": "nome",
+        "tipo": "StringName"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "indice",
+        "tipo": "int"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "audio.route-bus",
+      "audio.remove-bus"
+    ],
+    "guarda": "Bus persistente só se layout for salvo; prova in-memory.",
+    "receita": [
+      "Anotar contagem",
+      "Adicionar e nomear bus",
+      "Procurar pelo nome"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "audio.gain-db",
+    "grupo": "audio",
+    "api": "AudioServer.set_bus_volume_db / db_to_linear",
+    "fonte": {
+      "path": "core/math/math_funcs.h",
+      "blob_sha": "438521b4d2541d42f40b4bfb1998277b1052e546",
+      "linha": 641,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/core/math/math_funcs.h#L641"
+    },
+    "fontes_complementares": [
+      {
+        "path": "servers/audio/audio_server.cpp",
+        "blob_sha": "a7122746851e3d9398da499c867d9d717e7fb81d",
+        "linha": 822,
+        "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/servers/audio/audio_server.cpp#L822"
+      }
+    ],
+    "entrada": [
+      {
+        "nome": "decibeis",
+        "tipo": "float"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "ganho",
+        "tipo": "float"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "audio.add-bus",
+      "audio.route-bus"
+    ],
+    "guarda": "Ganho linear é amplitude; não mede som ou loudness.",
+    "receita": [
+      "Ajustar −6,0206 dB numa bus",
+      "Consultar dB",
+      "Transformar e comparar com 0,5"
+    ],
+    "formula": {
+      "expressao": "g=10^(dB/20)",
+      "variaveis": [
+        "decibeis"
+      ],
+      "unidade": "amplitude_linear"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "audio.wav-duration",
+    "grupo": "audio",
+    "api": "AudioStreamWAV.get_length",
+    "fonte": {
+      "path": "scene/resources/audio/audio_stream_wav.cpp",
+      "blob_sha": "ec5125deba4d4e8148b058954dbe5b7fab7ac227",
+      "linha": 490,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/resources/audio/audio_stream_wav.cpp#L490"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "bytes_pcm",
+        "tipo": "int"
+      },
+      {
+        "nome": "taxa_hz",
+        "tipo": "int"
+      },
+      {
+        "nome": "canais",
+        "tipo": "int"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "duracao_s",
+        "tipo": "float"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "audio.route-bus"
+    ],
+    "guarda": "Fórmula apenas PCM 16-bit; não extrapolar para formatos comprimidos, loops ou clock real.",
+    "receita": [
+      "Gerar quatro bytes mono nulos em memória",
+      "Escolher 22050 Hz",
+      "Comparar duração lógica"
+    ],
+    "formula": {
+      "expressao": "T=bytes/(2*canais*taxa_hz)",
+      "variaveis": [
+        "bytes",
+        "canais",
+        "taxa_hz"
+      ],
+      "unidade": "s"
+    },
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "audio.route-bus",
+    "grupo": "audio",
+    "api": "AudioStreamPlayer.set_bus",
+    "fonte": {
+      "path": "scene/audio/audio_stream_player.cpp",
+      "blob_sha": "e3a371f4245062b6e420f37bbd1e3902790e7a84",
+      "linha": 145,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/audio/audio_stream_player.cpp#L145"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "player",
+        "tipo": "AudioStreamPlayer"
+      },
+      {
+        "nome": "bus",
+        "tipo": "StringName"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "destino",
+        "tipo": "StringName"
+      }
+    ],
+    "dependencias": [
+      "audio.add-bus"
+    ],
+    "interacoes": [
+      "audio.add-bus",
+      "audio.wav-duration"
+    ],
+    "guarda": "Teste define roteamento mas não inicia reprodução, efeitos ou saída sonora.",
+    "receita": [
+      "Criar stream PCM sintética",
+      "Associar a player",
+      "Selecionar bus de teste e conferir"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "audio.remove-bus",
+    "grupo": "audio",
+    "api": "AudioServer.remove_bus",
+    "fonte": {
+      "path": "servers/audio/audio_server.cpp",
+      "blob_sha": "a7122746851e3d9398da499c867d9d717e7fb81d",
+      "linha": 660,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/servers/audio/audio_server.cpp#L660"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "indice",
+        "tipo": "int"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "removido",
+        "tipo": "bool"
+      }
+    ],
+    "dependencias": [
+      "audio.add-bus"
+    ],
+    "interacoes": [
+      "audio.add-bus",
+      "audio.route-bus"
+    ],
+    "guarda": "Não remover Master; não assume que dependentes preservam nome ou efeitos.",
+    "receita": [
+      "Remover bus temporário",
+      "Conferir contagem original",
+      "Consultar nome ausente"
+    ],
+    "formula": null,
+    "estado": "teste-funcional"
+  },
+  {
+    "id": "editor.add-node",
+    "grupo": "editor",
+    "api": "Scene Dock: Add Child Node",
+    "fonte": {
+      "path": "editor/docks/scene_tree_dock.cpp",
+      "blob_sha": "3d4561700933b02584c2561bcd6a50bb82f53a9f",
+      "linha": 3325,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/docks/scene_tree_dock.cpp#L3325"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "tipo",
+        "tipo": "classe_aceita"
+      },
+      {
+        "nome": "pai",
+        "tipo": "selecao"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "no",
+        "tipo": "ramo_editor"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "scene.add-child",
+      "scene.ownership"
+    ],
+    "guarda": "Catálogo de classe e contexto de cena; ligação com UndoRedo é do editor, não validada por add_child runtime.",
+    "receita": [
+      "Selecionar nó pai",
+      "Abrir Add Child Node",
+      "Escolher tipo e verificar árvore"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.duplicate-node",
+    "grupo": "editor",
+    "api": "Scene Dock: Duplicate",
+    "fonte": {
+      "path": "editor/docks/scene_tree_dock.cpp",
+      "blob_sha": "3d4561700933b02584c2561bcd6a50bb82f53a9f",
+      "linha": 973,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/docks/scene_tree_dock.cpp#L973"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "ramo",
+        "tipo": "selecao"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "copia",
+        "tipo": "ramo_editor"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "scene.duplicate",
+      "scene.node-path"
+    ],
+    "guarda": "Duplicar filhos/referências depende do modo do editor e contexto.",
+    "receita": [
+      "Selecionar um ramo fictício",
+      "Duplicar",
+      "Verificar novo ramo e permitir desfazer"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.reparent-selection",
+    "grupo": "editor",
+    "api": "Scene Dock: Reparent",
+    "fonte": {
+      "path": "editor/docks/scene_tree_dock.cpp",
+      "blob_sha": "3d4561700933b02584c2561bcd6a50bb82f53a9f",
+      "linha": 2514,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/docks/scene_tree_dock.cpp#L2514"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "nos",
+        "tipo": "selecao"
+      },
+      {
+        "nome": "pai_novo",
+        "tipo": "Node"
+      },
+      {
+        "nome": "manter_mundo",
+        "tipo": "bool"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "arvore",
+        "tipo": "estrutura_editor"
+      }
+    ],
+    "dependencias": [
+      "scene.reparent-preserve-world"
+    ],
+    "interacoes": [
+      "scene.reparent-preserve-world",
+      "scene.ownership"
+    ],
+    "guarda": "Verificar parentesco e opção manter o mundo; UndoRedo específico não foi testado.",
+    "receita": [
+      "Selecionar ramo",
+      "Escolher outro pai e flag de transform",
+      "Conferir posição e links"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.move-gizmo",
+    "grupo": "editor",
+    "api": "Viewport 3D: mover por gizmo",
+    "fonte": {
+      "path": "editor/scene/3d/node_3d_editor_viewport.cpp",
+      "blob_sha": "9f66a0f6467652a95ba8ed5261da52a71d1faa3f",
+      "linha": 1808,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/scene/3d/node_3d_editor_viewport.cpp#L1808"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "selecao",
+        "tipo": "Node3D"
+      },
+      {
+        "nome": "eixo",
+        "tipo": "modo"
+      },
+      {
+        "nome": "pivot",
+        "tipo": "modo"
+      },
+      {
+        "nome": "delta",
+        "tipo": "Vector3"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "transform",
+        "tipo": "Transform3D"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "transform.translate-local",
+      "editor.snap-settings"
+    ],
+    "guarda": "Não equivaler movimento do mouse ao valor numérico de Node3D. Eixo e pivô podem mudar mapeamento.",
+    "receita": [
+      "Selecionar bloco",
+      "Ativar gizmo e eixo local/global",
+      "Registrar deslocamento e verificar undo futuro"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.rotate-gizmo",
+    "grupo": "editor",
+    "api": "Viewport 3D: girar por gizmo",
+    "fonte": {
+      "path": "editor/scene/3d/node_3d_editor_viewport.cpp",
+      "blob_sha": "9f66a0f6467652a95ba8ed5261da52a71d1faa3f",
+      "linha": 1647,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/scene/3d/node_3d_editor_viewport.cpp#L1647"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "selecao",
+        "tipo": "Node3D"
+      },
+      {
+        "nome": "eixo",
+        "tipo": "modo"
+      },
+      {
+        "nome": "angulo",
+        "tipo": "input"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "rotacao",
+        "tipo": "Basis"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "transform.rotate-axis",
+      "editor.snap-settings"
+    ],
+    "guarda": "Rotação do gizmo depende de pivô/eixo; prova API não substitui gesto ou multi seleção.",
+    "receita": [
+      "Selecionar bloco",
+      "Ativar rotação por eixo",
+      "Comparar orientação e desfazer em revisão"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.scale-gizmo",
+    "grupo": "editor",
+    "api": "Viewport 3D: escala por gizmo",
+    "fonte": {
+      "path": "editor/scene/3d/node_3d_editor_viewport.cpp",
+      "blob_sha": "9f66a0f6467652a95ba8ed5261da52a71d1faa3f",
+      "linha": 1759,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/scene/3d/node_3d_editor_viewport.cpp#L1759"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "selecao",
+        "tipo": "Node3D"
+      },
+      {
+        "nome": "componentes",
+        "tipo": "input"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "escala",
+        "tipo": "Vector3"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "transform.scale",
+      "transform.affine-inverse"
+    ],
+    "guarda": "Escala uniforme e por eixo são controles distintos; escalas negativas não foram homologadas.",
+    "receita": [
+      "Selecionar geometria",
+      "Escalar um eixo e depois uniformemente",
+      "Comparar base com origem"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.snap-settings",
+    "grupo": "editor",
+    "api": "Editor 3D: configurações de snap",
+    "fonte": {
+      "path": "editor/scene/3d/node_3d_editor_plugin.cpp",
+      "blob_sha": "9e30e8392272753228c940069468b2026a91d590",
+      "linha": 641,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/scene/3d/node_3d_editor_plugin.cpp#L641"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "passo_translacao",
+        "tipo": "float"
+      },
+      {
+        "nome": "passo_rotacao",
+        "tipo": "float"
+      },
+      {
+        "nome": "passo_escala",
+        "tipo": "float"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "preferencias",
+        "tipo": "metadados_editor"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "snap.grid-nearest",
+      "editor.move-gizmo",
+      "editor.rotate-gizmo"
+    ],
+    "guarda": "Snap de grade e snap interativo podem ter modos; não aplicar uma equação de grade de coordenadas a giro/escala sem conferir.",
+    "receita": [
+      "Abrir configurações de snap",
+      "Declarar passos separados",
+      "Ativar e verificar cada modo"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.align-view",
+    "grupo": "editor",
+    "api": "Editor 3D: Align Transform with View",
+    "fonte": {
+      "path": "editor/scene/3d/node_3d_editor_viewport.cpp",
+      "blob_sha": "9f66a0f6467652a95ba8ed5261da52a71d1faa3f",
+      "linha": 2931,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/scene/3d/node_3d_editor_viewport.cpp#L2931"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "selecao",
+        "tipo": "Node3D"
+      },
+      {
+        "nome": "view",
+        "tipo": "camera_editor"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "transform",
+        "tipo": "Transform3D"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "transform.look-at",
+      "camera.orthographic-parallel"
+    ],
+    "guarda": "Alinhar transform à vista é diferente de mirar um ponto com look_at; comportamento GUI não acionado.",
+    "receita": [
+      "Preparar câmera editorial",
+      "Selecionar bloco",
+      "Acionar alinhamento e comparar eixos"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.camera-preview",
+    "grupo": "editor",
+    "api": "Editor 3D: prévia de câmera",
+    "fonte": {
+      "path": "editor/scene/3d/node_3d_editor_viewport.cpp",
+      "blob_sha": "9f66a0f6467652a95ba8ed5261da52a71d1faa3f",
+      "linha": 4893,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/scene/3d/node_3d_editor_viewport.cpp#L4893"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "camera",
+        "tipo": "Camera3D"
+      },
+      {
+        "nome": "ativo",
+        "tipo": "bool"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "preview",
+        "tipo": "viewport_editor"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "camera.set-active",
+      "camera.screen-projection"
+    ],
+    "guarda": "Prévia de câmera do editor é diferente de câmera ativa do jogo e da renderização headless.",
+    "receita": [
+      "Selecionar câmera de fixture",
+      "Habilitar prévia",
+      "Repetir desabilitação e inspecionar composição"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.inspector-property",
+    "grupo": "editor",
+    "api": "Inspector: editar propriedade",
+    "fonte": {
+      "path": "editor/inspector/editor_inspector.cpp",
+      "blob_sha": "f71c4729389847f07bdd8016ba61e5759b50dee7",
+      "linha": 5909,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/inspector/editor_inspector.cpp#L5909"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "propriedade",
+        "tipo": "StringName"
+      },
+      {
+        "nome": "valor",
+        "tipo": "Variant"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "estado",
+        "tipo": "recurso_editor"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "material.pbr-parameters",
+      "light.omni-parameters"
+    ],
+    "guarda": "Field metadata e UndoRedo não foram testados; não inferir validade sem contrato do recurso.",
+    "receita": [
+      "Selecionar material/luz",
+      "Editar propriedade no inspector",
+      "Ler recurso e revisar desfazer"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.mesh-uv2",
+    "grupo": "editor",
+    "api": "MeshInstance3DEditor: unwrap UV2",
+    "fonte": {
+      "path": "editor/scene/3d/mesh_instance_3d_editor_plugin.cpp",
+      "blob_sha": "7fdc14169e404af172fd3ae7149efecf92b10be1",
+      "linha": 543,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/scene/3d/mesh_instance_3d_editor_plugin.cpp#L543"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "malha",
+        "tipo": "ArrayMesh"
+      },
+      {
+        "nome": "transform",
+        "tipo": "Transform3D"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "malha_uv2",
+        "tipo": "ArrayMesh"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "mesh.vertex-uv",
+      "mesh.local-bounds"
+    ],
+    "guarda": "Este é UV2 para lightmap, não UV0. Algoritmo/qualidade/opção de dependência não exercitados.",
+    "receita": [
+      "Duplicar o recurso a converter",
+      "Chamar unwrap UV2",
+      "Validar ilhas e persistência em uma cópia"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.import-scene",
+    "grupo": "editor",
+    "api": "Import Scene / opções amplas",
+    "fonte": {
+      "path": "editor/import/3d/resource_importer_scene.cpp",
+      "blob_sha": "6f7c6243246f3f6978bf15ef21c921f802701161",
+      "linha": 2684,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/import/3d/resource_importer_scene.cpp#L2684"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "asset",
+        "tipo": "GLB_ou_cena"
+      },
+      {
+        "nome": "opcoes",
+        "tipo": "ImportOption[]"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "recurso_importado",
+        "tipo": "PackedScene"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "gltf.import-glb",
+      "scene.ownership"
+    ],
+    "guarda": "Importador editorial inclui opções e metadados; operação runtime GLTFDocument só cobre parte da cadeia.",
+    "receita": [
+      "Escolher GLB fixture",
+      "Revisar opções de importação",
+      "Reimportar e conferir nós/materiais"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.import-texture",
+    "grupo": "editor",
+    "api": "Import Texture / opções por preset",
+    "fonte": {
+      "path": "editor/import/resource_importer_texture.cpp",
+      "blob_sha": "5be83b10a144a62d29e4fa3ea98cf2d5be0fae86",
+      "linha": 265,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/import/resource_importer_texture.cpp#L265"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "arquivo",
+        "tipo": "imagem"
+      },
+      {
+        "nome": "opcoes",
+        "tipo": "ImportOption[]"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "textura",
+        "tipo": "recurso_editor"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "texture.image-resource",
+      "texture.mipmaps"
+    ],
+    "guarda": "Preset de compressão, qualidade e mipmaps não deve ser inferido apenas do teste Image.",
+    "receita": [
+      "Selecionar imagem sintética",
+      "Escolher preset e mipmaps",
+      "Reimportar e comparar dimensões/qualidade"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.keyframe",
+    "grupo": "editor",
+    "api": "Animation panel: inserir chave",
+    "fonte": {
+      "path": "editor/animation/animation_track_editor.cpp",
+      "blob_sha": "f5b1b79b58e9bb63765eff17705f222db72bf891",
+      "linha": 4634,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/animation/animation_track_editor.cpp#L4634"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "propriedade",
+        "tipo": "NodePath"
+      },
+      {
+        "nome": "valor",
+        "tipo": "Variant"
+      },
+      {
+        "nome": "timeline",
+        "tipo": "tempo_s"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "chave",
+        "tipo": "registro_editor"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "animation.insert-keys",
+      "animation.key-retime"
+    ],
+    "guarda": "Gesto de gravação do inspector e edição de trilhas não foram testados na GUI.",
+    "receita": [
+      "Selecionar clipe",
+      "Mover playhead e alterar propriedade",
+      "Inserir keyframe e revisar trilha"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.timeline-seek",
+    "grupo": "editor",
+    "api": "Animation panel: scrubbing / seek",
+    "fonte": {
+      "path": "editor/animation/animation_player_editor_plugin.cpp",
+      "blob_sha": "afdfd13be16997363391a952a35e767f2da54ad3",
+      "linha": 1439,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/animation/animation_player_editor_plugin.cpp#L1439"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "tempo",
+        "tipo": "double"
+      },
+      {
+        "nome": "modo",
+        "tipo": "opcao_editor"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "preview",
+        "tipo": "playhead"
+      }
+    ],
+    "dependencias": [
+      "animation.library"
+    ],
+    "interacoes": [
+      "animation.seek-timeline",
+      "animation.linear-interpolation"
+    ],
+    "guarda": "Seek de editor e reprodução têm controles que não foram exercitados.",
+    "receita": [
+      "Escolher clipe",
+      "Mover cursor a um tempo conhecido",
+      "Conferir animação e posição na timeline"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.tile-paint",
+    "grupo": "editor",
+    "api": "TileMapLayer editor: pincel/linha",
+    "fonte": {
+      "path": "modules/tilemap/editor/tile_map_layer_editor.cpp",
+      "blob_sha": "53ed75c8914f1d655cb39042b24742b50a074ccf",
+      "linha": 667,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/tilemap/editor/tile_map_layer_editor.cpp#L667"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "celula_inicial",
+        "tipo": "Vector2i"
+      },
+      {
+        "nome": "celula_final",
+        "tipo": "Vector2i"
+      },
+      {
+        "nome": "pattern",
+        "tipo": "tile"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "celulas",
+        "tipo": "TileMapPattern"
+      }
+    ],
+    "dependencias": [
+      "tile.atlas-cell"
+    ],
+    "interacoes": [
+      "tile.set-cell",
+      "tile.map-local-roundtrip"
+    ],
+    "guarda": "A rasterização de traço GUI não foi homologada por set_cell individual.",
+    "receita": [
+      "Escolher tile do atlas",
+      "Pintar linha em grade quadrada",
+      "Inspecionar células e undo"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.tile-rectangle",
+    "grupo": "editor",
+    "api": "TileMapLayer editor: retângulo",
+    "fonte": {
+      "path": "modules/tilemap/editor/tile_map_layer_editor.cpp",
+      "blob_sha": "53ed75c8914f1d655cb39042b24742b50a074ccf",
+      "linha": 1116,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/tilemap/editor/tile_map_layer_editor.cpp#L1116"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "inicial",
+        "tipo": "Vector2i"
+      },
+      {
+        "nome": "final",
+        "tipo": "Vector2i"
+      },
+      {
+        "nome": "padrao",
+        "tipo": "tile"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "celulas",
+        "tipo": "regiao"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "editor.tile-paint",
+      "tile.used-rect"
+    ],
+    "guarda": "Fronteiras e aplicação de pattern exigem validação no editor; sem fórmula de ferramenta opaca.",
+    "receita": [
+      "Selecionar retângulo",
+      "Arrastar sobre fixture",
+      "Conferir limites e transação de desfazer"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.tile-fill",
+    "grupo": "editor",
+    "api": "TileMapLayer editor: preenchimento contíguo",
+    "fonte": {
+      "path": "modules/tilemap/editor/tile_map_layer_editor.cpp",
+      "blob_sha": "53ed75c8914f1d655cb39042b24742b50a074ccf",
+      "linha": 684,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/modules/tilemap/editor/tile_map_layer_editor.cpp#L684"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "semente",
+        "tipo": "celula"
+      },
+      {
+        "nome": "modo_contiguo",
+        "tipo": "bool"
+      },
+      {
+        "nome": "tile",
+        "tipo": "padrao"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "celulas",
+        "tipo": "conjunto"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "editor.tile-paint",
+      "tile.set-cell"
+    ],
+    "guarda": "Mesma topologia não supõe mesmo critério de adjacência em hex/isométrico. Nenhum fill executado.",
+    "receita": [
+      "Criar região fechada fictícia",
+      "Escolher preenchimento contíguo",
+      "Conferir fronteira antes de aplicar"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.audio-bus",
+    "grupo": "editor",
+    "api": "Audio panel: adicionar bus",
+    "fonte": {
+      "path": "editor/audio/editor_audio_buses.cpp",
+      "blob_sha": "2ea4c06a146a78f46e795468c7c86a8b87b3a449",
+      "linha": 1339,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/audio/editor_audio_buses.cpp#L1339"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "layout_editor",
+        "tipo": "AudioBusLayout"
+      },
+      {
+        "nome": "nome",
+        "tipo": "StringName"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "bus",
+        "tipo": "entrada_editor"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "audio.route-bus",
+      "audio.add-bus"
+    ],
+    "guarda": "Não se presume que a UI salvou efeitos ou layout. Som não reproduzido.",
+    "receita": [
+      "Abrir painel Audio",
+      "Criar bus de fixture",
+      "Rotear player e revisar layout salvo"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  },
+  {
+    "id": "editor.export-presets",
+    "grupo": "editor",
+    "api": "EditorExport: presets de plataforma",
+    "fonte": {
+      "path": "editor/export/editor_export.cpp",
+      "blob_sha": "02d83601e8cf7b4511705a762ca1cca41f4e96bd",
+      "linha": 123,
+      "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/editor/export/editor_export.cpp#L123"
+    },
+    "fontes_complementares": [],
+    "entrada": [
+      {
+        "nome": "preset",
+        "tipo": "EditorExportPreset"
+      },
+      {
+        "nome": "plataforma",
+        "tipo": "id"
+      }
+    ],
+    "saida": [
+      {
+        "nome": "config",
+        "tipo": "presets"
+      }
+    ],
+    "dependencias": [],
+    "interacoes": [
+      "gltf.export-glb",
+      "editor.import-scene"
+    ],
+    "guarda": "Não equivale a exportar GLB nem a compilar executável; exige templates por plataforma.",
+    "receita": [
+      "Criar preset em projeto descartável",
+      "Escolher plataforma autorizada",
+      "Validar configuração antes de exportar"
+    ],
+    "formula": null,
+    "estado": "fonte-analisada"
+  }
+]

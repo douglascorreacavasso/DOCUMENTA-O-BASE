@@ -1,0 +1,26 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS runtime.source-revision
+PASS scene.add-child
+PASS scene.node-path
+PASS scene.group
+PASS scene.reorder
+PASS scene.ownership
+PASS scene.pack-instance
+PASS scene.reparent-preserve-world
+PASS scene.reparent-preserve-local
+PASS scene.duplicate
+PASS scene.remove-child
+PASS transform.translate-local
+PASS transform.compose
+PASS transform.local-global-roundtrip
+PASS transform.rotate-axis
+PASS transform.scale
+PASS transform.affine-inverse
+PASS snap.grid-nearest
+PASS snap.zero-noop
+PASS snap.vector-grid
+PASS transform.look-at
+PASS geometry.closest-segment
+PASS geometry.aabb-overlap
+LOTE-A TOTAL=23 FALHAS=0

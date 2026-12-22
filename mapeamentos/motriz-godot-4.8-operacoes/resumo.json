@@ -1,0 +1,14 @@
+{
+  "operacoes": 82,
+  "api_headless_funcional": 62,
+  "editor_sem_execucao": 20,
+  "regras": 82,
+  "receitas": 82,
+  "formulas": 23,
+  "verificacoes_windows_inclui_runtime": 63,
+  "upstream": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+  "executavel_sha256": "8c7728414c31641c0ce9411dc0e00f2f06915890d7fbf94e63b6592379ee491c",
+  "eventos_sha256": "e52e279d68a568d764d9c1d365591caa207562c53f079ac510d0690a54f1e334",
+  "recibos_sha256": "66ff5a404a86aaf82fc972df418cde47d23e8994f69d51ec404dc1d123dc2462",
+  "treino_realizado": false
+}

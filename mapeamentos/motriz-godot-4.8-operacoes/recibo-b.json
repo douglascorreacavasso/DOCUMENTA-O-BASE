@@ -1,0 +1,166 @@
+{
+	"casos": {
+		"animation.insert-keys": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"animation.key-retime": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"animation.library": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"animation.linear-interpolation": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"animation.nearest-interpolation": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"animation.seek-timeline": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"audio.add-bus": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"audio.gain-db": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"audio.remove-bus": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"audio.route-bus": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"audio.wav-duration": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"camera.orthographic-parallel": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"camera.ray-projection": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"camera.screen-projection": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"camera.set-active": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"gltf.export-glb": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"gltf.import-glb": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"light.omni-parameters": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"material.bind-surface": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"material.pbr-parameters": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"mesh.generate-normals": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"mesh.indexed-surface": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"mesh.local-bounds": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"mesh.vertex-uv": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"physics.collision-layer-bit": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"physics.ray-excluded-layer": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"physics.ray-hit-layer": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"physics.shape-overlap": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"resource.save-load": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"texture.image-resource": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"texture.mipmaps": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"texture.pixel-edit": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"tile.atlas-cell": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"tile.erase-cell": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"tile.map-local-roundtrip": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"tile.set-cell": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"tile.used-rect": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"ui.full-rect-anchors": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"ui.hbox-separation": {
+			"passou": true,
+			"verificacoes": 1
+		},
+		"ui.minimum-size": {
+			"passou": true,
+			"verificacoes": 1
+		}
+	},
+	"engine": "4.8-stable (official)",
+	"revisao": "6b1d9928daae3867beddb1110a99468b4b09cf34"
+}
