@@ -77,6 +77,13 @@ Cada repo citado recebeu um `STATUS.md` com status oficial + checklist fechado.
 - **Código alterado (com teste):** ORFEU (fim do `E:\` fixo → `ORFEU_TRABALHO_DIR`), XODÓ (`save_xodo.py` export/import versionado), VA (backup com teste de restauração + cópia fora via `VA_BACKUP_EXTRA`), MRCF (`saida_padrao.json` contrato `padroes-v1`).
 - **Já estava pronto (só auditado):** TARÔ (integridade/sorteio testados), NexSQL (escrita bloqueada na conexão).
 - **Não alterado por ter trabalho seu pendente:** MRC (28 arquivos), BIM (7), Metacognição (3).
-- **Motores (varredura de 99 repos, todas as branches/tags/PRs):** HEUREKA e TRAZ O MORTO têm código em branch com PR #1 aberto (falta merge); PRÁXIS (`DOCUMENTA-O-BASE@dev/praxis-v06-source`), GÊNESIS (`DOCUMENTA-O-BASE@main/codigo-fonte`), MERE/DÉDALO (`DOCUMENTA-O-BASE@dev/dedalo-v060`) e ÍRIS (`OTA@dev/iris-v0.6.0`) estão em outro repo; **CINÉTICA, MORFOGÊNESE e ONÍRIA não têm código online** (só doc).
+- **Motores (varredura de 99 repos, todas as branches/tags/PRs):** HEUREKA e TRAZ O MORTO têm código em branch com PR #1 aberto (falta merge); PRÁXIS (`DOCUMENTA-O-BASE@dev/praxis-v06-source`), GÊNESIS (`DOCUMENTA-O-BASE@main/codigo-fonte`), MERE/DÉDALO (`DOCUMENTA-O-BASE@dev/dedalo-v060`) e ÍRIS (`OTA@dev/iris-v0.6.0`) estão em outro repo; **CINÉTICA, MORFOGÊNESE e ONÍRIA não têm código online**: no MOTRIZ estão só registrados ("pacote local"). Os outros motores (HEUREKA 1.0.0, ÍRIS 0.6.0, PRÁXIS 0.6.0, DÉDALO 0.6.0, GÊNESIS 0.7.0, TRAZ O MORTO, MNEMOS, CERBERUS) já têm código no repo MOTRIZ-Fabrica-de-Motores.
 - **Achados sem mexer:** HEM com 631 WAV (~331 MB) no git; Artezão sem evento `acerto`; MNEMOS sem decisão/confiança/data; PREGÃO/Bolsa sem coletor no repo.
 - **Varredura estática:** 20 repos ativos, 0 arquivos Python/JS quebrados.
+
+## Execução 22/12/2026
+
+- **Artezão:** eventos opcionais acerto/erro/padrao no grafo (testado; sem o campo nada muda).
+- **4 Fábricas:** caso dourado com `versao_payload` em cada uma (Receitas 26 casos, Regras 4, Fórmulas 7, Metacognição 1).
+- **HEM:** ferramenta `hem_wav_para_lfs.py` pronta (cuidado com a cota de 1 GB/mês do LFS).
+- **Correções de auditoria:** MNEMOS já tinha decisão/origem/confiança/data (em inglês); o 'erro' do Artezão era log de exceção; Studio XODO não lê o save do bichinho.
