@@ -23,6 +23,14 @@ public class ProtocolTest {
   assertFalse(Protocol.deleteAllowed(true,true,false,true,true,3,sha,4,sha));
   assertFalse(Protocol.deleteAllowed(true,true,false,true,true,3,sha,3,"different"));
  }
+ @Test public void rePairSameTransferUsesCurrentToken()throws Exception {
+  String id="123e4567-e89b-42d3-a456-426614174000",name="arquivo.txt",sha="ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad";
+  String prior="ponte-test-token",current="ponte-test-token-new-after-restart",oldMac=Protocol.receipt(prior,id,name,3,sha),newMac=Protocol.receipt(current,id,name,3,sha);
+  assertNotEquals(oldMac,newMac);
+  assertTrue(Protocol.receiptMatches(current,id,name,3,sha,Protocol.SCHEMA,id,name,3,sha,"committed",newMac));
+  assertFalse(Protocol.receiptMatches(current,id,name,3,sha,Protocol.SCHEMA,id,name,3,sha,"committed",oldMac));
+  assertFalse(Protocol.receiptMatches(current,id,name,3,sha,Protocol.SCHEMA,"123e4567-e89b-42d3-a456-426614174001",name,3,sha,"committed",newMac));
+ }
  @Test public void lan(){assertEquals("https://192.168.1.10:8443",Protocol.endpoint("192.168.1.10","8443"));assertEquals("https://10.0.0.1:123",Protocol.endpoint("10.0.0.1","123"));}
  @Test public void wanReject(){for(String ip:new String[]{"8.8.8.8","127.0.0.1","example.org","192.168.001.1","172.32.0.1","192.168.1.256"})try{Protocol.endpoint(ip,"443");fail(ip);}catch(IllegalArgumentException good){}}
  @Test public void names(){assertTrue(Protocol.validName("foto á.jpg"));for(String name:new String[]{"../escape","CON.txt","NUL","a:b","a\\b","a/b",".","..","x.","x ","a"+(char)0+"b"})assertFalse(name,Protocol.validName(name));}
