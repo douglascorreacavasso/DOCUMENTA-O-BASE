@@ -1,0 +1,55 @@
+name: PONTE Arquivos desktop candidate
+on:
+  workflow_dispatch:
+  push:
+    branches: [candidate/ponte-arquivos-desktop-r1]
+    paths:
+      - 'projetos/PONTE-ARQUIVOS/desktop/**'
+      - '.github/workflows/ponte-arquivos-desktop.yml'
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: projetos/PONTE-ARQUIVOS/desktop
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install CI dependencies only
+        run: python -m pip install cryptography==46.0.5 pyinstaller==6.22.3
+      - name: Real TLS loopback and GUI source test
+        run: |
+          $scratch=Join-Path $env:RUNNER_TEMP 'ponte-scratch'
+          New-Item -ItemType Directory -Path $scratch -Force | Out-Null
+          $env:PONTE_TEST_ROOT=$scratch
+          $env:PYTHONDONTWRITEBYTECODE='1'
+          python -B test_receiver.py 2>&1 | Tee-Object receiver-tests.txt
+          if($LASTEXITCODE -ne 0){exit $LASTEXITCODE}
+          python -B gui.py --smoke-test gui-source.json
+          if($LASTEXITCODE -ne 0){exit $LASTEXITCODE}
+      - name: Build portable Windows executable (onedir, no UPX)
+        run: |
+          python -B make_icon.py ponte.ico
+          python -m PyInstaller --noconfirm --clean --onedir --windowed --noupx --icon ponte.ico --name PONTE-Arquivos gui.py
+          if($LASTEXITCODE -ne 0){exit $LASTEXITCODE}
+          $exe=Join-Path (Get-Location) 'dist/PONTE-Arquivos/PONTE-Arquivos.exe'
+          $receipt=Join-Path (Get-Location) 'gui-frozen.json'
+          $p=Start-Process -FilePath $exe -ArgumentList @('--smoke-test',"`"$receipt`"") -Wait -PassThru -WindowStyle Hidden
+          if($p.ExitCode -ne 0 -or !(Test-Path -LiteralPath $receipt)){throw "Frozen GUI smoke test failed"}
+          Get-FileHash -LiteralPath $exe -Algorithm SHA256 | Select-Object Algorithm,Hash | ConvertTo-Json | Set-Content -Encoding utf8 exe-sha256.json
+      - name: Upload candidate to GitHub Actions
+        uses: actions/upload-artifact@v4
+        with:
+          name: PONTE-Arquivos-Windows-candidate
+          path: |
+            projetos/PONTE-ARQUIVOS/desktop/dist/PONTE-Arquivos/**
+            projetos/PONTE-ARQUIVOS/desktop/receiver-tests.txt
+            projetos/PONTE-ARQUIVOS/desktop/gui-source.json
+            projetos/PONTE-ARQUIVOS/desktop/gui-frozen.json
+            projetos/PONTE-ARQUIVOS/desktop/exe-sha256.json
