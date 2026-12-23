@@ -1,0 +1,273 @@
+{
+  "security": {
+    "no_token": true,
+    "cross_origin": true,
+    "bad_host": true,
+    "path_restricted": true,
+    "ten_bad_requests_no_jobs": true
+  },
+  "receipts": {
+    "A": {
+      "schema": "prisma.render-receipt/1",
+      "id": "40f46a47115f360e98636228",
+      "attempt": 1,
+      "plan_sha256": "67bea63dcc9520cfcf338564a0a829a7270ceb260242bceef92edb141549fae2",
+      "config": {
+        "width": 1280,
+        "height": 720,
+        "fps": 24,
+        "seconds": 1,
+        "fixture": "prism",
+        "crf": 21
+      },
+      "size_bytes": 60795,
+      "sha256": "c9f32228a777a456ce0167b2bec8fea0316a9a1b54f8161eeeebb027299deb5a",
+      "duration_seconds": 1.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "width": 1280,
+      "height": 720,
+      "fps": "24/1",
+      "frames": 24,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pixel_format": "yuv420p",
+      "decode_verified": true,
+      "elapsed_seconds": 1.362327,
+      "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+      "scope": "synthetic CPU only"
+    },
+    "B": {
+      "schema": "prisma.render-receipt/1",
+      "id": "99113fa0d324e69962d0fc23",
+      "attempt": 2,
+      "plan_sha256": "7bb112a8a8ed18adee5319aa5ae1b658cdfae576956b8e90b03bf4bd6ce92785",
+      "config": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30,
+        "seconds": 2,
+        "fixture": "orbit",
+        "crf": 23
+      },
+      "size_bytes": 98431,
+      "sha256": "2108eb7d77656ed4e2ef360ab061c43fda3e43d9f8846a8f98d331d731ca4294",
+      "duration_seconds": 2.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "frames": 60,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pixel_format": "yuv420p",
+      "decode_verified": true,
+      "elapsed_seconds": 2.575046,
+      "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+      "scope": "synthetic CPU only"
+    },
+    "C_retry": {
+      "schema": "prisma.render-receipt/1",
+      "id": "736a6e43d6b8384259034887",
+      "attempt": 2,
+      "plan_sha256": "e909068f234786acf2c9bf9980e4590ac8b91a0f7207f0404341204182b9ec39",
+      "config": {
+        "width": 1280,
+        "height": 720,
+        "fps": 24,
+        "seconds": 1,
+        "fixture": "prism",
+        "crf": 32
+      },
+      "size_bytes": 31983,
+      "sha256": "b73e80cb8caaee815c3bd8bb8ca2dd4c1c1594f898a0e53b3bd1ac701cb87f80",
+      "duration_seconds": 1.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "width": 1280,
+      "height": 720,
+      "fps": "24/1",
+      "frames": 24,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pixel_format": "yuv420p",
+      "decode_verified": true,
+      "elapsed_seconds": 1.960621,
+      "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+      "scope": "synthetic CPU only"
+    }
+  },
+  "tests": {
+    "idempotent_submit_conflict": true,
+    "queued_cancel_retry_same_id": true,
+    "real_ffmpeg_error_retry": true,
+    "running_cancel_fixture_phase": true,
+    "logical_jobs_4_no_duplicates": true,
+    "actual_r1_state_plan": true,
+    "output_integrity_decode": true
+  },
+  "traces": {
+    "A": [
+      [
+        "running",
+        0,
+        1
+      ],
+      [
+        "running",
+        8,
+        1
+      ],
+      [
+        "running",
+        18,
+        1
+      ],
+      [
+        "running",
+        25,
+        1
+      ],
+      [
+        "running",
+        84,
+        1
+      ],
+      [
+        "running",
+        91,
+        1
+      ],
+      [
+        "done",
+        100,
+        1
+      ]
+    ],
+    "B": [
+      [
+        "running",
+        3,
+        2
+      ],
+      [
+        "running",
+        6,
+        2
+      ],
+      [
+        "running",
+        9,
+        2
+      ],
+      [
+        "running",
+        12,
+        2
+      ],
+      [
+        "running",
+        15,
+        2
+      ],
+      [
+        "running",
+        19,
+        2
+      ],
+      [
+        "running",
+        23,
+        2
+      ],
+      [
+        "running",
+        25,
+        2
+      ],
+      [
+        "running",
+        87,
+        2
+      ],
+      [
+        "running",
+        91,
+        2
+      ],
+      [
+        "done",
+        100,
+        2
+      ]
+    ],
+    "C_error": [
+      [
+        "running",
+        0,
+        1
+      ],
+      [
+        "error",
+        0,
+        1
+      ]
+    ],
+    "C_retry": [
+      [
+        "running",
+        1,
+        2
+      ],
+      [
+        "running",
+        10,
+        2
+      ],
+      [
+        "running",
+        15,
+        2
+      ],
+      [
+        "running",
+        19,
+        2
+      ],
+      [
+        "running",
+        25,
+        2
+      ],
+      [
+        "running",
+        84,
+        2
+      ],
+      [
+        "running",
+        91,
+        2
+      ],
+      [
+        "done",
+        100,
+        2
+      ]
+    ],
+    "D": [
+      [
+        "cancelling",
+        0,
+        1
+      ],
+      [
+        "cancelled",
+        0,
+        1
+      ]
+    ]
+  },
+  "error_receipt": "FFmpeg failed: [image2 @ 0x557a548dcb00] Could find no file with path '<workspace>/736a6e43d6b8384259034887/attempt-1/fixture/frame%03d.ppm' and index in the range 0-4 | [in#0 @ 0x557a548dc840] Error opening input: No such file or directory | Error opening input file <workspace>/736a6e43d6b8384259034887/attempt-1/fixture/frame%03d.ppm. | Error opening input files: No such file or directory"
+}

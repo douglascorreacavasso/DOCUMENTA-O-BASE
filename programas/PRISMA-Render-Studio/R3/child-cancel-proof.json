@@ -1,0 +1,7 @@
+{
+  "real_ffmpeg_process": true,
+  "scope": "separate 64x64 lavfi test of same subprocess cancellation handler, not render pipeline",
+  "cancelled": true,
+  "reaped": true,
+  "returncode": 255
+}
