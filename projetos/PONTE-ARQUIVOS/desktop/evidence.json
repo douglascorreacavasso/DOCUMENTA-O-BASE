@@ -1,0 +1,67 @@
+{
+  "schema": "ponte.desktop.proof.v1",
+  "platform": "Windows",
+  "python": "3.14.6",
+  "openssl": "3.5.7",
+  "cryptography": "46.0.5",
+  "tls_loopback": {
+    "tested": 23,
+    "passed": 22,
+    "skipped": 1,
+    "skip_reason": "Windows denied symlink creation; no privilege/security changes",
+    "tests": [
+      "actual_stream_and_retry",
+      "bad_token_and_unknown_id",
+      "changed_file_no_receipt",
+      "code_one_use_and_repair",
+      "collision_and_id_conflict",
+      "concurrent_collision",
+      "crash_after_atomic_move",
+      "crash_receiving_cleanup",
+      "empty_file",
+      "exclusive_journal_lock",
+      "health_and_pin",
+      "interrupted_stream",
+      "invalid_uuid",
+      "max_size_and_transfer_encoding",
+      "no_remote_delete",
+      "no_traversal_reserved_ads",
+      "pair_attempts_and_expiry",
+      "receipt_hmac_fixture",
+      "restart_receipt",
+      "wrong_hash_no_stage",
+      "bind_refuses_public_wildcard",
+      "noncanonical_base64"
+    ],
+    "proof": "Ran 23 tests in 14.647s; OK (skipped=1)"
+  },
+  "junction": {
+    "physical_ntfs": true,
+    "no_reparse": "REJECTED",
+    "Receiver": "REJECTED"
+  },
+  "gui": {
+    "tk": "8.6",
+    "title": "PONTE Arquivos | Receptor Windows",
+    "default_no_listener": true,
+    "explicit_destination": true,
+    "controls": [
+      "IP",
+      "port",
+      "fingerprint",
+      "pairing code",
+      "destination",
+      "progress"
+    ],
+    "rows": 0
+  },
+  "scope": {
+    "fixture_only": true,
+    "local_loopback": true,
+    "physical_android": false,
+    "installed": false,
+    "firewall_changes": false,
+    "source_readback_pending": true,
+    "packaged_exe_pending": true
+  }
+}
