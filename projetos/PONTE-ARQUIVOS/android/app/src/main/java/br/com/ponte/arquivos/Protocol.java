@@ -38,7 +38,7 @@ public final class Protocol {
   /** Dados do QR Code do PC: ponte://parear?v=1&ip=..&porta=..&pin=..&codigo=.. */
   public static final class Link {public final String ip,port,pin,code;Link(String i,String p,String f,String c){ip=i;port=p;pin=f;code=c;}}
   public static Link link(String text){
-    String prefix="ponte://parear?";if(text==null||text.length()>400||!text.startsWith(prefix))throw new IllegalArgumentException("Este QR Code não é do PONTE Arquivos.");
+    String prefix=text!=null&&text.startsWith("ponte-publico://parear?") ? "ponte-publico://parear?" : "ponte://parear?";if(text==null||text.length()>400||!text.startsWith(prefix))throw new IllegalArgumentException("Este QR Code não é do PONTE Arquivos.");
     java.util.HashMap<String,String> q=new java.util.HashMap<>();
     for(String part:text.substring(prefix.length()).split("&")){int e=part.indexOf('=');if(e<1||q.put(part.substring(0,e),part.substring(e+1))!=null)throw new IllegalArgumentException("QR Code inválido.");}
     if(!"1".equals(q.get("v")))throw new IllegalArgumentException("QR Code de outra versão. Atualize os dois programas.");
