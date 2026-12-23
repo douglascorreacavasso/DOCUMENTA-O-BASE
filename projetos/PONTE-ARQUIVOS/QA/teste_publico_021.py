@@ -49,6 +49,15 @@ with tempfile.TemporaryDirectory() as d:
     destino = Path(d) / "destino"; destino.mkdir()
     srv, rec, pin, _ = serve("127.0.0.1", 8444, destino)
     try:
+        adb("install", "-r", sys.argv[1]); adb("shell", "pm", "grant", PACOTE, "android.permission.CAMERA"); adb("shell", "pm", "grant", PACOTE, "android.permission.POST_NOTIFICATIONS"); adb("logcat", "-c")
+        adb("shell", "am", "start", "-W", "-n", f"{PACOTE}/{ACTIVITY}")
+        achar("PC não vinculado"); foto("1-aberto")
+        tocar("Ler QR Code do PC"); achar("Aponte para o QR Code"); foto("2-leitor"); adb("shell", "input", "keyevent", "4"); achar("PC não vinculado")
+        # É isto que a câmera faz ao ler o QR Code do PC.
+        rec.internet = True
+        adb("shell", f"am start -W -a android.intent.action.VIEW -d 'ponte-publico://parear?v=1&ip=10.0.2.2&porta=8444&pin={pin}&codigo={rec.new_code()}'")
+        achar("PC conectado"); achar("PC com internet"); foto("3-vinculado")
+        assert rec.token_hash and rec.last_seen is not None and rec.peer_internet is not None, "o PC não recebeu o sinal do celular"
         # Transfer one archive to emulator shell-owned storage; avoid hundreds of
         # separate FUSE writes while MediaProvider is still initializing.
         archive=Path(d)/"ponte-fixture.tar"
@@ -63,15 +72,6 @@ with tempfile.TemporaryDirectory() as d:
                 if attempt==3: raise
             time.sleep(4)
         else: raise RuntimeError("Fixture incomplete on emulator; app not tested")
-        adb("install", "-r", sys.argv[1]); adb("shell", "pm", "grant", PACOTE, "android.permission.CAMERA"); adb("shell", "pm", "grant", PACOTE, "android.permission.POST_NOTIFICATIONS"); adb("logcat", "-c")
-        adb("shell", "am", "start", "-W", "-n", f"{PACOTE}/{ACTIVITY}")
-        achar("PC não vinculado"); foto("1-aberto")
-        tocar("Ler QR Code do PC"); achar("Aponte para o QR Code"); foto("2-leitor"); adb("shell", "input", "keyevent", "4"); achar("PC não vinculado")
-        # É isto que a câmera faz ao ler o QR Code do PC.
-        rec.internet = True
-        adb("shell", f"am start -W -a android.intent.action.VIEW -d 'ponte-publico://parear?v=1&ip=10.0.2.2&porta=8444&pin={pin}&codigo={rec.new_code()}'")
-        achar("PC conectado"); achar("PC com internet"); foto("3-vinculado")
-        assert rec.token_hash and rec.last_seen is not None and rec.peer_internet is not None, "o PC não recebeu o sinal do celular"
         tocar("Escolher pasta")
         for _ in range(8):
             alvo = tocar("ponte-teste", "Downloads", "Download", "Show roots", exato=True)
