@@ -47,7 +47,9 @@ with tempfile.TemporaryDirectory() as d:
     for i in range(QUANTOS): (origem / f"foto-{i:04d}.bin").write_bytes(os.urandom(2000 + i))
     esperado = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in origem.iterdir()}
     destino = Path(d) / "destino"; destino.mkdir()
-    srv, rec, pin, _ = serve("127.0.0.1", 8444, destino)
+    def throttle(state,*args):
+        if state=="start": time.sleep(.035) # synthetic only, ensures actual in-flight transfer when screen sleeps
+    srv, rec, pin, _ = serve("127.0.0.1", 8444, destino, progress=throttle)
     try:
         adb("install", "-r", sys.argv[1]); adb("shell", "pm", "grant", PACOTE, "android.permission.CAMERA"); adb("shell", "pm", "grant", PACOTE, "android.permission.POST_NOTIFICATIONS"); adb("logcat", "-c")
         adb("shell", "am", "start", "-W", "-n", f"{PACOTE}/{ACTIVITY}")
@@ -84,9 +86,17 @@ with tempfile.TemporaryDirectory() as d:
         foto("6-enviando")
         adb("shell", "input", "keyevent", "3")
         adb("shell", "input", "keyevent", "223")
+        time.sleep(1)
+        power=adb("shell","dumpsys","power").decode(errors="replace")
+        assert "mWakefulness=Asleep" in power or "Display Power: state=OFF" in power, "screen-off not verified"
+        before_sleep=len([p for p in destino.iterdir() if p.is_file()])
+        assert before_sleep<QUANTOS,"fixture finished before screen slept: no background proof"
         deadline = time.time() + 240
         while time.time() < deadline and len([p for p in destino.iterdir() if p.is_file()]) < QUANTOS:
             time.sleep(1)
+        after_sleep=len([p for p in destino.iterdir() if p.is_file()])
+        assert after_sleep==QUANTOS and after_sleep>before_sleep, f"screen off transfer incomplete: {before_sleep} -> {after_sleep}"
+        print(f"Background progress verified: {before_sleep} -> {after_sleep} while screen off.")
         adb("shell", "input", "keyevent", "224")
         adb("shell", "wm", "dismiss-keyguard")
         adb("shell", "settings", "put", "global", "always_finish_activities", "0")
