@@ -1,4 +1,4 @@
-"""PONTE Arquivos — interface Windows (Tk). No service or autorun."""
+"""PONTE Arquivos Público — interface Windows (Tk). No service or autorun."""
 import json
 import os
 import queue
@@ -13,9 +13,9 @@ from receiver import serve,valid_bind
 
 BG="#101923";PANEL="#192936";FG="#eaf3f7";CYAN="#41d3d1";MUTED="#a6b9c5"
 GREEN="#5fe08a";RED="#ff9a8a"
-PORTA=8443;LIMITE_GIB=64;QR_LADO=270
-APK_URL="https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/raw/entrega/ponte-arquivos/projetos/PONTE-ARQUIVOS/instaladores/PONTE-Arquivos.apk"
-PASTA_PADRAO="E:\\PONTE Recebidos" if os.name=="nt" else ""
+PORTA=8444;LIMITE_GIB=64;QR_LADO=270
+APK_URL="https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/candidate/ponte-publica-paralela-0.2.1-20261223/projetos/PONTE-ARQUIVOS/PUBLICO-021.md"
+PASTA_PADRAO="E:\\PONTE Publico Recebidos" if os.name=="nt" else ""
 
 def local_addresses():
     """IPv4 privados deste PC; o primeiro é o da rede em uso."""
@@ -33,7 +33,7 @@ def local_addresses():
     except OSError:pass
     return found+["127.0.0.1"]
 
-def link(ip,port,fingerprint,code):return f"ponte://parear?v=1&ip={ip}&porta={port}&pin={fingerprint}&codigo={code}"
+def link(ip,port,fingerprint,code):return f"ponte-publico://parear?v=1&ip={ip}&porta={port}&pin={fingerprint}&codigo={code}"
 
 def qr_image(root,text,side=QR_LADO):
     rows=[list(r) for r in segno.make(text,error="l",micro=False).matrix_iter(border=4)]
@@ -49,7 +49,7 @@ def has_internet():
     except OSError:return False
 
 def config_path():
-    base=os.environ.get("APPDATA");return Path(base)/"PonteArquivos"/"config.json" if base else None
+    base=os.environ.get("APPDATA");return Path(base)/"PonteArquivosPublico"/"config.json" if base else None
 
 def load_folder():
     try:folder=json.loads(config_path().read_text(encoding="utf-8"))["pasta"]
@@ -72,7 +72,7 @@ class App:
     def __init__(self,root,folder=""):
         self.root=root;self.server=None;self.receiver=None;self.listener=None;self.running=False
         self.events=queue.Queue(maxsize=256);self.closing=False;self.qr=None;self.shown=None;self.active={};self.received=0;self.internet=None;self.quit=threading.Event()
-        root.title("PONTE Arquivos | Receptor Windows");root.geometry("940x740");root.minsize(920,680);root.configure(bg=BG)
+        root.title("PONTE Arquivos Público | Receptor Windows");root.geometry("940x740");root.minsize(920,680);root.configure(bg=BG)
         self.ico=icon(root)
         if getattr(sys,"frozen",False) and os.name=="nt":root.iconbitmap(default=sys.executable)
         else:root.iconphoto(True,self.ico)
@@ -97,11 +97,11 @@ class App:
         frame=ttk.Frame(root,padding=18);frame.pack(fill="both",expand=True)
         ttk.Label(frame,text="PONTE  ARQUIVOS",style="Title.TLabel").pack(anchor="w",pady=(0,12))
         top=ttk.Frame(frame);top.pack(fill="x");top.columnconfigure(2,weight=1)
-        for col,text in ((0,"1. Baixar no celular"),(1,"2. Conectar o celular")):ttk.Label(top,text=text,style="Big.TLabel").grid(row=0,column=col,sticky="w",pady=(0,8))
+        for col,text in ((0,"1. Versão para celular"),(1,"2. Conectar o celular")):ttk.Label(top,text=text,style="Big.TLabel").grid(row=0,column=col,sticky="w",pady=(0,8))
         self.apk_qr=qr_image(root,APK_URL)
         apk=tk.Canvas(top,width=QR_LADO,height=QR_LADO,bg="#ffffff",highlightthickness=0);apk.grid(row=1,column=0,sticky="n",padx=(0,18));apk.create_image(QR_LADO//2,QR_LADO//2,image=self.apk_qr)
         self.canvas=tk.Canvas(top,width=QR_LADO,height=QR_LADO,bg=PANEL,highlightthickness=0);self.canvas.grid(row=1,column=1,sticky="n",padx=(0,22))
-        for col,text in ((0,"Leia com a câmera do celular. Ele baixa e pergunta se quer instalar."),(1,"Leia com a câmera ou com o botão Ler QR Code do aplicativo. Use o mesmo Wi-Fi.")):ttk.Label(top,text=text,style="Muted.TLabel",wraplength=QR_LADO).grid(row=2,column=col,sticky="nw",pady=(6,0))
+        for col,text in ((0,"Leia com a câmera para abrir a página da variante e suas instruções de teste."),(1,"Leia com a câmera ou com o botão Ler QR Code do aplicativo. Use o mesmo Wi-Fi.")):ttk.Label(top,text=text,style="Muted.TLabel",wraplength=QR_LADO).grid(row=2,column=col,sticky="nw",pady=(6,0))
         side=ttk.Frame(top);side.grid(row=0,column=2,rowspan=3,sticky="nsew")
         ttk.Label(side,textvariable=self.status,style="Big.TLabel",wraplength=290).pack(anchor="w",pady=(0,10))
         self.signals={}
@@ -187,7 +187,7 @@ class App:
             if not path.is_dir() or (os.name=="nt" and path.drive.upper()!="E:"):raise ValueError("Escolha uma pasta que exista no disco E:.")
             ip=valid_bind(self.ip.get())
             if ip.startswith("127."):raise ValueError("Este PC não está em uma rede local. Conecte ao Wi-Fi ou ao cabo e abra o programa de novo.")
-        except (ValueError,OSError) as e:messagebox.showerror("PONTE Arquivos",str(e));return
+        except (ValueError,OSError) as e:messagebox.showerror("PONTE Arquivos Público",str(e));return
         self.start_button.configure(state="disabled");self.status.set("Preparando o QR Code…")
         def start():
             try:self.events.put(("started",serve(ip,PORTA,path,LIMITE_GIB*1024**3,self.progress)))
@@ -213,7 +213,7 @@ class App:
                 self.start_button.configure(text="Parar",state="normal",style="TButton")
                 self.browse.configure(state="disabled");self.ip_select.configure(state="disabled");self.new_button.configure(state="normal")
             elif kind=="error":
-                self.status.set("Não foi possível iniciar");self.start_button.configure(state="normal");messagebox.showerror("PONTE Arquivos",value)
+                self.status.set("Não foi possível iniciar");self.start_button.configure(state="normal");messagebox.showerror("PONTE Arquivos Público",value)
             elif kind=="transfer":
                 state,i,name,n,total=value;self.transfer(*value);status={"start":"Recebendo","progress":"Recebendo","done":"Recebido","failed":"Falhou"}[state]
                 text=f"{size_text(n)} de {size_text(total)}" if state in ("start","progress") else size_text(total) if state=="done" else "Original preservado"
@@ -252,6 +252,6 @@ def main():
         args.smoke_test.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding="utf-8");app.close();return
     folder=load_folder();app=App(root,folder)
     threading.Thread(target=app.watch_internet,daemon=True).start()
-    if not app.ip.get().startswith("127."):root.after(300,app.toggle) # O QR Code de conexão aparece sozinho.
+    # Variante paralela: iniciar receptor somente por ação explícita.
     root.mainloop()
 if __name__=="__main__":main()
