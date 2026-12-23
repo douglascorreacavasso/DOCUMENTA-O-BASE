@@ -1,7 +1,7 @@
 name: PONTE Arquivos - prova dos instaladores entregues
 on:
   push:
-    branches: ["entrega/ponte-arquivos-*"]
+    branches: ["entrega/ponte-arquivos"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,7 +23,7 @@ jobs:
           api-level: 34
           arch: x86_64
           target: google_apis
-          script: python3 -B projetos/PONTE-ARQUIVOS/QA/teste_apk_emulador.py projetos/PONTE-ARQUIVOS/instaladores/PONTE-Arquivos-0.1.0.apk
+          script: python3 -B projetos/PONTE-ARQUIVOS/QA/teste_apk_emulador.py projetos/PONTE-ARQUIVOS/instaladores/PONTE-Arquivos.apk
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -37,7 +37,7 @@ jobs:
       - name: Instalar, abrir e desinstalar o instalador entregue
         shell: pwsh
         run: |
-          $exe = Resolve-Path projetos/PONTE-ARQUIVOS/instaladores/PONTE-Arquivos-Setup-0.1.0.exe
+          $exe = Resolve-Path projetos/PONTE-ARQUIVOS/instaladores/PONTE-Arquivos-Setup.exe
           $p = Start-Process $exe -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -Wait -PassThru
           if ($p.ExitCode) { throw "instalador saiu com $($p.ExitCode)" }
           $app = "$env:LOCALAPPDATA\Programs\PonteArquivos"

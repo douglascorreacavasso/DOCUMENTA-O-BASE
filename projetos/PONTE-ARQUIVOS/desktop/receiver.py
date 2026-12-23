@@ -26,7 +26,7 @@ MAX_FILE=4*1024**3
 RESERVE=512*1024**2
 CHUNK=256*1024
 TTL_CODE=300
-TTL_TOKEN=3600
+TTL_TOKEN=12*3600
 RE_HEX=re.compile(r"^[0-9a-f]{64}$")
 RE_B64=re.compile(r"^[A-Za-z0-9_-]+$")
 RE_DIGITS=re.compile(r"^(0|[1-9][0-9]*)$")
@@ -131,6 +131,7 @@ class Receiver:
         self.limit=limit;self.clock=clock;self.progress=progress or (lambda *x:None)
         self.lock=threading.RLock();self.stop=threading.Event();self.token_hash=None;self.expires=0
         self.code=None;self.code_expires=0;self.attempts=0;self.pending={};self.reserve_pending=0
+        self.last_seen=None;self.peer_internet=None;self.internet=None # sinais mostrados nas duas telas
         self.journal=Journal(self.dest,self.check_dest,no_reparse,directory_identity,decode_name,valid_id,sha_file)
         try:self.committed=self.journal.recover()
         except Exception:self.journal.close();raise
@@ -140,7 +141,7 @@ class Receiver:
             return self.code
     def disconnect(self):
         with self.lock:
-            self.token_hash=None;self.expires=0;self.code=None
+            self.token_hash=None;self.expires=0;self.code=None;self.last_seen=None;self.peer_internet=None
     def pair(self,code):
         with self.lock:
             if self.stop.is_set() or self.code is None or self.clock()>=self.code_expires or self.attempts>=5:fail(401,"pairing_unavailable")
@@ -148,13 +149,14 @@ class Receiver:
             if not isinstance(code,str) or len(code)!=8 or not code.isascii() or not code.isdigit() or not hmac.compare_digest(code,self.code):
                 if self.attempts>=5:self.code=None
                 fail(401,"invalid_code")
-            token=secrets.token_urlsafe(32);self.token_hash=hashlib.sha256(token.encode()).digest();self.expires=self.clock()+TTL_TOKEN;self.code=None
+            token=secrets.token_urlsafe(32);self.token_hash=hashlib.sha256(token.encode()).digest();self.expires=self.clock()+TTL_TOKEN;self.code=None;self.last_seen=self.clock();self.peer_internet=None
             return token
     def auth(self,token):
         if not isinstance(token,str) or len(token)>128:fail(401,"unauthorized")
         digest=hashlib.sha256(token.encode()).digest()
         with self.lock:
             if self.stop.is_set() or self.token_hash is None or self.clock()>=self.expires or not hmac.compare_digest(self.token_hash,digest):fail(401,"unauthorized")
+            self.last_seen=self.clock()
         return digest.hex()
     def check_dest(self):
         try:
@@ -289,6 +291,11 @@ class Handler(BaseHTTPRequestHandler):
             except (ValueError,UnicodeError):fail(400,"invalid_json")
             if not isinstance(d,dict) or set(d)!={"code"}:fail(400,"invalid_pair_request")
             return 200,{"schema":SCHEMA,"token":r.pair(d["code"]),"expires_in":TTL_TOKEN}
+        if self.command=="GET" and self.path=="/v1/ping":
+            r.auth(self.token());net=self.header("X-Internet",False)
+            if net not in (None,"0","1"):fail(400,"invalid_headers")
+            r.peer_internet=None if net is None else net=="1"
+            return 200,{"schema":SCHEMA,"status":"linked","internet":r.internet}
         if self.path.startswith("/v1/files/"):
             token=self.token();r.auth(token);i=self.path[len("/v1/files/"):]
             if self.command=="GET":return 200,r.receipt(token,i)

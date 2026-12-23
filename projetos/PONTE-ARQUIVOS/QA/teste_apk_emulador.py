@@ -1,11 +1,12 @@
-"""Prova do APK entregue: instala no emulador, abre e pareia de verdade com o receptor (10.0.2.2)."""
-import re, subprocess, sys, tempfile, time
+"""Prova do APK entregue no emulador: abre o leitor, vincula pelo link do QR Code e copia uma pasta para o receptor real."""
+import hashlib, os, re, subprocess, sys, tempfile, time
 import xml.etree.ElementTree as ET
 from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "desktop"))
 from receiver import serve
 PACOTE = "br.com.ponte.arquivos"
+QUANTOS = 300
 SAIDA = Path("evidencias-apk"); SAIDA.mkdir(exist_ok=True)
 
 def adb(*a):
@@ -15,36 +16,60 @@ def adb(*a):
 
 def foto(nome): (SAIDA / f"{nome}.png").write_bytes(adb("exec-out", "screencap", "-p"))
 
-def achar(texto, espera=30):
+def tela():
+    subprocess.run(["adb", "shell", "uiautomator", "dump", "/sdcard/ui.xml"], capture_output=True)
+    itens = []
+    try:
+        for n in ET.fromstring(adb("exec-out", "cat", "/sdcard/ui.xml")).iter("node"):
+            x1, y1, x2, y2 = map(int, re.findall(r"\d+", n.get("bounds")))
+            for t in (n.get("text", ""), n.get("content-desc", "")):
+                if t: itens.append((t, ((x1 + x2) // 2, (y1 + y2) // 2)))
+    except ET.ParseError: pass
+    return itens
+
+def achar(*textos, espera=40, exato=False):
+    """Primeiro texto da lista que aparecer; a ordem é a preferência."""
     fim = time.time() + espera
     while time.time() < fim:
-        subprocess.run(["adb", "shell", "uiautomator", "dump", "/sdcard/ui.xml"], capture_output=True)
-        try:
-            for n in ET.fromstring(adb("exec-out", "cat", "/sdcard/ui.xml")).iter("node"):
-                if texto.lower() in (n.get("text", "") + "|" + n.get("hint", "")).lower():
-                    x1, y1, x2, y2 = map(int, re.findall(r"\d+", n.get("bounds")))
-                    return (x1 + x2) // 2, (y1 + y2) // 2
-        except ET.ParseError: pass
+        itens = tela()
+        for alvo in textos:
+            for t, p in itens:
+                if (t.lower() == alvo.lower()) if exato else (alvo.lower() in t.lower()): return alvo, p
         time.sleep(1)
-    foto("falha"); raise SystemExit(f"Não achei na tela: {texto}")
+    foto("falha"); raise SystemExit(f"Não achei na tela: {textos}; havia {[t for t, _ in tela()][:40]}")
 
-def tocar(texto): adb("shell", "input", "tap", *map(str, achar(texto))); time.sleep(1)
+def tocar(*textos, **k):
+    alvo, p = achar(*textos, **k); adb("shell", "input", "tap", *map(str, p)); time.sleep(1.5); return alvo
 
-def escrever(dica, valor):
-    tocar(dica); adb("shell", "input", "text", valor); adb("shell", "input", "keyevent", "111"); time.sleep(1)
-
-destino = Path(tempfile.mkdtemp())
-srv, rec, pin, _ = serve("127.0.0.1", 8443, destino)
-try:
-    adb("install", "-r", sys.argv[1])
-    adb("logcat", "-c")
-    adb("shell", "am", "start", "-W", "-n", f"{PACOTE}/.MainActivity")
-    achar("Parear e verificar PC"); foto("1-aberto")
-    escrever("IPv4 privado", "10.0.2.2"); escrever("Porta", "8443"); escrever("Fingerprint", pin)
-    escrever("Código de 8", rec.new_code()); foto("2-preenchido")
-    tocar("Parear e verificar PC"); tocar("Fingerprint confirmado")
-    achar("PC pareado"); foto("3-pareado")
-    assert rec.token_hash, "receptor não registrou o pareamento"
-    assert "FATAL EXCEPTION" not in adb("logcat", "-d", "-s", "AndroidRuntime:E").decode(errors="replace")
-    print("APROVADO: instala, abre e pareia com o receptor")
-finally: srv.close_receiver()
+with tempfile.TemporaryDirectory() as d:
+    origem = Path(d) / "ponte-teste"; origem.mkdir()
+    for i in range(QUANTOS): (origem / f"foto-{i:04d}.bin").write_bytes(os.urandom(2000 + i))
+    esperado = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in origem.iterdir()}
+    destino = Path(d) / "destino"; destino.mkdir()
+    srv, rec, pin, _ = serve("127.0.0.1", 8443, destino)
+    try:
+        adb("shell", "mkdir", "-p", "/sdcard/Download"); adb("push", str(origem), "/sdcard/Download/")
+        adb("install", "-r", sys.argv[1]); adb("shell", "pm", "grant", PACOTE, "android.permission.CAMERA"); adb("logcat", "-c")
+        adb("shell", "am", "start", "-W", "-n", f"{PACOTE}/.MainActivity")
+        achar("PC não vinculado"); foto("1-aberto")
+        tocar("Ler QR Code do PC"); achar("Aponte para o QR Code"); foto("2-leitor"); adb("shell", "input", "keyevent", "4"); achar("PC não vinculado")
+        # É isto que a câmera faz ao ler o QR Code do PC.
+        rec.internet = True
+        adb("shell", f"am start -W -a android.intent.action.VIEW -d 'ponte://parear?v=1&ip=10.0.2.2&porta=8443&pin={pin}&codigo={rec.new_code()}'")
+        achar("PC conectado"); achar("PC com internet"); foto("3-vinculado")
+        assert rec.token_hash and rec.last_seen is not None and rec.peer_internet is not None, "o PC não recebeu o sinal do celular"
+        tocar("Escolher pasta")
+        for _ in range(8):
+            alvo = tocar("ponte-teste", "Downloads", "Download", "Show roots", exato=True)
+            if alvo == "ponte-teste": break
+        tocar("Use this folder"); tocar("Allow", exato=True)
+        achar(f"0 de {QUANTOS} marcado"); foto("4-pasta"); tocar("Marcar todos"); achar(f"Copiar para PC ({QUANTOS})"); foto("5-marcados")
+        tocar("Copiar para PC"); foto("6-enviando"); achar(f"Pronto: {QUANTOS} de {QUANTOS}", espera=180); foto("7-pronto")
+        recebido = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in destino.iterdir() if p.is_file()}
+        assert recebido == esperado, f"{len(recebido)} de {len(esperado)} arquivos iguais"
+        srv.close_receiver(); srv = None
+        achar("PC desligado", "encerrou o vínculo"); foto("8-pc-desligado")
+        assert "FATAL EXCEPTION" not in adb("logcat", "-d", "-s", "AndroidRuntime:E").decode(errors="replace")
+        print(f"APROVADO: leitor abre, QR vincula, {QUANTOS} arquivos copiados idênticos e queda do PC avisada")
+    finally:
+        if srv: srv.close_receiver()

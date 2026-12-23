@@ -36,7 +36,7 @@ class ReceiverTests(unittest.TestCase):
         finally:c.close()
     def pair(self,code):
         status,d=self.request("POST","/v1/pair",json.dumps({"code":code}),{"Content-Type":"application/json"})
-        self.assertEqual(status,200);self.assertEqual(d["expires_in"],3600);return d["token"]
+        self.assertEqual(status,200);self.assertEqual(d["expires_in"],12*3600);return d["token"]
     def headers(self,name,data,token=None,sha=None):
         return {"Authorization":"Bearer "+(self.token if token is None else token),"Content-Type":"application/octet-stream","X-File-Name-B64":b64(name),"X-File-SHA256":sha or digest(data),"Content-Length":str(len(data))}
     def put(self,i,name,data,sha=None,token=None):
@@ -73,7 +73,7 @@ class ReceiverTests(unittest.TestCase):
         for _ in range(5):self.assertEqual(self.request("POST","/v1/pair",json.dumps({"code":bad}),{"Content-Type":"application/json"})[0],401)
         self.assertEqual(self.request("POST","/v1/pair",json.dumps({"code":c}),{"Content-Type":"application/json"})[0],401)
         c=self.r.new_code();self.now=301;self.assertEqual(self.request("POST","/v1/pair",json.dumps({"code":c}),{"Content-Type":"application/json"})[0],401)
-        self.now=3601;self.assertEqual(self.get(fresh())[0],401)
+        self.now=12*3600+1;self.assertEqual(self.get(fresh())[0],401)
     def test_code_one_use_and_repair(self):
         i=fresh();self.assertEqual(self.put(i,"once.txt",b"abc")[0],201)
         self.assertEqual(self.request("POST","/v1/pair",json.dumps({"code":self.code}),{"Content-Type":"application/json"})[0],401)
@@ -138,6 +138,11 @@ class ReceiverTests(unittest.TestCase):
         (self.dest/"altered.txt").write_bytes(b"def");self.assertEqual(self.get(i)[0],409)
     def test_invalid_uuid(self):
         self.assertEqual(self.put("../x","f.txt",b"x")[0],400)
+    def test_ping_signals(self):
+        self.assertEqual(self.request("GET","/v1/ping")[0],401);self.r.internet=True;self.now=50
+        h={"Authorization":"Bearer "+self.token};st,d=self.request("GET","/v1/ping",headers={**h,"X-Internet":"0"})
+        self.assertEqual((st,d["status"],d["internet"]),(200,"linked",True));self.assertIs(self.r.peer_internet,False);self.assertEqual(self.r.last_seen,50)
+        self.assertEqual(self.request("GET","/v1/ping",headers={**h,"X-Internet":"x"})[0],400);self.r.disconnect();self.assertEqual(self.request("GET","/v1/ping",headers=h)[0],401);self.assertIsNone(self.r.last_seen)
     def test_no_remote_delete(self):
         i=fresh();self.assertEqual(self.put(i,"keep.txt",b"x")[0],201);self.assertEqual(self.request("DELETE","/v1/files/"+i,headers={"Authorization":"Bearer "+self.token})[0],404);self.assertEqual((self.dest/"keep.txt").read_bytes(),b"x")
 

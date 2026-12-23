@@ -35,4 +35,15 @@ public final class Protocol {
     return "https://"+ip+":"+portNumber;
   }
   public static boolean validName(String name){return name!=null&&!name.isEmpty()&&name.length()<=240&&!name.equals(".")&&!name.equals("..")&&!name.endsWith(".")&&!name.endsWith(" ")&&!java.util.regex.Pattern.compile("[\\\\/:*?\"<>|\\p{Cntrl}]").matcher(name).find()&&!name.split("\\.",2)[0].matches("(?i)CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9]");}
+  /** Dados do QR Code do PC: ponte://parear?v=1&ip=..&porta=..&pin=..&codigo=.. */
+  public static final class Link {public final String ip,port,pin,code;Link(String i,String p,String f,String c){ip=i;port=p;pin=f;code=c;}}
+  public static Link link(String text){
+    String prefix="ponte://parear?";if(text==null||text.length()>400||!text.startsWith(prefix))throw new IllegalArgumentException("Este QR Code não é do PONTE Arquivos.");
+    java.util.HashMap<String,String> q=new java.util.HashMap<>();
+    for(String part:text.substring(prefix.length()).split("&")){int e=part.indexOf('=');if(e<1||q.put(part.substring(0,e),part.substring(e+1))!=null)throw new IllegalArgumentException("QR Code inválido.");}
+    if(!"1".equals(q.get("v")))throw new IllegalArgumentException("QR Code de outra versão. Atualize os dois programas.");
+    String pin=q.get("pin"),code=q.get("codigo"),port=q.get("porta");
+    if(!isSha(pin)||code==null||!code.matches("[0-9]{8}")||port==null||!port.matches("[0-9]{1,5}"))throw new IllegalArgumentException("QR Code inválido.");
+    endpoint(q.get("ip"),port);return new Link(q.get("ip"),port,pin,code);
+  }
 }

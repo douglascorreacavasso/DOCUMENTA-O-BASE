@@ -53,6 +53,11 @@ final class PinnedClient {
   try(OutputStream o=c.getOutputStream()){o.write(b);} JSONObject j=response(c,200,201);
   String t=j.optString("token");if(!t.matches("[A-Za-z0-9_-]{32,256}"))throw new IOException("Token inválido");token=t;
  }
+ /** Sinal de vida: devolve se o PC tem internet (null se ele ainda não sabe). */
+ Boolean ping(boolean internet)throws Exception {
+  HttpsURLConnection c=open("/v1/ping","GET",true);c.setConnectTimeout(4000);c.setReadTimeout(4000);c.setRequestProperty("X-Internet",internet?"1":"0");
+  JSONObject j=response(c,200);return j.isNull("internet")?null:j.getBoolean("internet");
+ }
  JSONObject getReceipt(String id)throws Exception {
   HttpsURLConnection c=open("/v1/files/"+id,"GET",true);if(c.getResponseCode()==404){c.disconnect();active=null;return null;}return response(c,200);
  }

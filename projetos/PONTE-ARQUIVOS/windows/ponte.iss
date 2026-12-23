@@ -1,6 +1,6 @@
 ﻿; Instalador do PONTE Arquivos (receptor Windows). Sem atualizador, serviço, tarefa agendada ou PowerShell.
 ; Gerado por GERAR_INSTALADOR.bat, que passa Payload e Saida.
-#define Versao "0.1.0"
+#define Versao "0.2.0"
 [Setup]
 AppId=DouglasCavasso.PonteArquivos
 AppName=PONTE Arquivos
@@ -22,7 +22,7 @@ SetupIconFile=ponte.ico
 UninstallDisplayIcon={app}\PONTE-Arquivos.exe
 UninstallDisplayName=PONTE Arquivos
 OutputDir={#Saida}
-OutputBaseFilename=PONTE-Arquivos-Setup-{#Versao}
+OutputBaseFilename=PONTE-Arquivos-Setup
 [Languages]
 Name: "brazilianportuguese"; MessagesFile: "compiler:Languages\BrazilianPortuguese.isl"
 [Tasks]
