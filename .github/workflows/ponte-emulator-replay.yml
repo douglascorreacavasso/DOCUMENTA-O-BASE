@@ -1,0 +1,55 @@
+name: PONTE emulator replay of verified debug APK
+on:
+  push:
+    branches: ["candidate/ponte-background-0.2.1-20261223"]
+    paths: [".github/workflows/ponte-emulator-replay.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  emulator:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: PONTE-0.2.1-debug-not-for-installation
+          path: /tmp/ponte-apk
+          run-id: 51405268253
+          github-token: ${{ github.token }}
+      - name: Verify exact already built APK
+        run: echo 'e77522da9382076393730edf5b1af536fa57304ead8e3a1f13836524f6242e48  /tmp/ponte-apk/app-debug.apk' | sha256sum -c -
+      - name: Start emulator on CI runner only
+        run: |
+          set -eu
+          test -e /dev/kvm
+          sudo chmod a+rw /dev/kvm
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platform-tools' 'emulator' 'system-images;android-35;google_apis;x86_64'
+          export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          echo "$ANDROID_HOME/emulator" >> "$GITHUB_PATH"
+          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd --name ponte-test --package 'system-images;android-35;google_apis;x86_64'
+          nohup "$ANDROID_HOME/emulator/emulator" -avd ponte-test -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect > /tmp/ponte-emulator.log 2>&1 &
+          adb wait-for-device
+          timeout 240 bash -c 'until [[ "$(adb shell getprop sys.boot_completed | tr -d "\r")" == "1" ]]; do sleep 3; done'
+          adb shell input keyevent 82
+      - name: Synthetic background transfer
+        working-directory: projetos/PONTE-ARQUIVOS/QA
+        run: |
+          python -m pip install --disable-pip-version-check cryptography==46.0.5
+          python -B teste_background_021.py /tmp/ponte-apk/app-debug.apk
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ponte-emulator-replay-evidence
+          path: |
+            /tmp/ponte-emulator.log
+            projetos/PONTE-ARQUIVOS/QA/evidencias-apk/
