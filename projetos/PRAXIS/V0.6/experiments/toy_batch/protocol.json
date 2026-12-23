@@ -1,0 +1,13 @@
+{
+ "scope":"fixed virtual toy scene summaries only; original deterministic solver and verifier, no trajectory output or hardware",
+ "source_core_sha256":"d21faa1bcab5f82c065075a3be50109d84003169531563381a94343b95e90113",
+ "dev":{"scenes":["dev_clear","dev_block"],"seed":22001},
+ "holdout":{"scenes":["arch","cross","plain","out","blocked"],"seed":31007},
+ "workload":"per scene three overlapping batches [seed..seed+2],[seed+1..seed+3],[seed..seed+2], with revision 1 cold query for first scene; unique seeds per scene offset 100. Cache reset per run.",
+ "cold_control":{"scene":"plain","seed":88003,"count":4},
+ "repeats":3,
+ "order":["A-B","B-A","A-B"],
+ "gate":{"all_results_identical":true,"all_abstentions_identical":true,"total_candidate_ratio_at_most":0.8,"cold_candidate_ratio_at_most":1.2,"invalidation_miss_and_equal":true,"no_hardware":true},
+ "timing":"wall-clock end-to-end JSON parse/validation, planning, original verification on all positive returns including hits, serialization; no persisted cache",
+ "no_promotion":"cache improves repeated exact requests, not new routes; single-query/new scene must not be advertised as faster"
+}

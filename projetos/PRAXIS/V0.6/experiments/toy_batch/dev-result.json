@@ -1,0 +1,39 @@
+{
+  "split": "dev",
+  "protocol_sha256": "038e5ca1bcc42b0fc1b92319226dcf6b45dcaa89909d6f4b7cb71da9a50e2bd4",
+  "runs": [
+    {
+      "A_s": 0.07251800002995878,
+      "B_s": 0.03576910000992939,
+      "equal": true,
+      "A_cache": {
+        "enabled": false,
+        "hits": 0,
+        "misses": 19,
+        "evictions": 0,
+        "invalidations": 0,
+        "max_entries": 32,
+        "entries": 0
+      },
+      "B_cache": {
+        "enabled": true,
+        "hits": 10,
+        "misses": 9,
+        "evictions": 0,
+        "invalidations": 0,
+        "max_entries": 32,
+        "entries": 9
+      },
+      "last_revision_equal": true,
+      "abstentions": 9
+    }
+  ],
+  "cold_runs": [],
+  "total_A_s": 0.07251800002995878,
+  "total_B_s": 0.03576910000992939,
+  "speedup": 2.027392358483384,
+  "cold_ratio": null,
+  "gate": null,
+  "passed": null,
+  "promoted": false
+}

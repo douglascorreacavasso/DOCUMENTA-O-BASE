@@ -1,0 +1,139 @@
+{
+  "split": "holdout",
+  "protocol_sha256": "038e5ca1bcc42b0fc1b92319226dcf6b45dcaa89909d6f4b7cb71da9a50e2bd4",
+  "runs": [
+    {
+      "A_s": 18.100414099986665,
+      "B_s": 8.761329000000842,
+      "equal": true,
+      "A_cache": {
+        "enabled": false,
+        "hits": 0,
+        "misses": 46,
+        "evictions": 0,
+        "invalidations": 0,
+        "max_entries": 32,
+        "entries": 0
+      },
+      "B_cache": {
+        "enabled": true,
+        "hits": 25,
+        "misses": 21,
+        "evictions": 0,
+        "invalidations": 0,
+        "max_entries": 32,
+        "entries": 21
+      },
+      "last_revision_equal": true,
+      "abstentions": 37
+    },
+    {
+      "A_s": 17.960883199993987,
+      "B_s": 8.574563000001945,
+      "equal": true,
+      "A_cache": {
+        "enabled": false,
+        "hits": 0,
+        "misses": 46,
+        "evictions": 0,
+        "invalidations": 0,
+        "max_entries": 32,
+        "entries": 0
+      },
+      "B_cache": {
+        "enabled": true,
+        "hits": 25,
+        "misses": 21,
+        "evictions": 0,
+        "invalidations": 0,
+        "max_entries": 32,
+        "entries": 21
+      },
+      "last_revision_equal": true,
+      "abstentions": 37
+    },
+    {
+      "A_s": 18.22462719999021,
+      "B_s": 8.817200499994215,
+      "equal": true,
+      "A_cache": {
+        "enabled": false,
+        "hits": 0,
+        "misses": 46,
+        "evictions": 0,
+        "invalidations": 0,
+        "max_entries": 32,
+        "entries": 0
+      },
+      "B_cache": {
+        "enabled": true,
+        "hits": 25,
+        "misses": 21,
+        "evictions": 0,
+        "invalidations": 0,
+        "max_entries": 32,
+        "entries": 21
+      },
+      "last_revision_equal": true,
+      "abstentions": 37
+    }
+  ],
+  "cold_runs": [
+    {
+      "A_s": 0.022265000035986304,
+      "B_s": 0.02301529998658225,
+      "equal": true,
+      "B_cache": {
+        "enabled": true,
+        "hits": 0,
+        "misses": 4,
+        "evictions": 0,
+        "invalidations": 0,
+        "max_entries": 32,
+        "entries": 4
+      }
+    },
+    {
+      "A_s": 0.022463700035586953,
+      "B_s": 0.0225633000372909,
+      "equal": true,
+      "B_cache": {
+        "enabled": true,
+        "hits": 0,
+        "misses": 4,
+        "evictions": 0,
+        "invalidations": 0,
+        "max_entries": 32,
+        "entries": 4
+      }
+    },
+    {
+      "A_s": 0.022539200028404593,
+      "B_s": 0.022985999996308237,
+      "equal": true,
+      "B_cache": {
+        "enabled": true,
+        "hits": 0,
+        "misses": 4,
+        "evictions": 0,
+        "invalidations": 0,
+        "max_entries": 32,
+        "entries": 4
+      }
+    }
+  ],
+  "total_A_s": 54.28592449997086,
+  "total_B_s": 26.153092499997,
+  "speedup": 2.075698103387853,
+  "cold_ratio": 1.0192766522855077,
+  "gate": {
+    "all_results_identical": true,
+    "all_abstentions_identical": true,
+    "total_candidate_ratio_at_most": true,
+    "cold_candidate_ratio_at_most": true,
+    "invalidation_miss_and_equal": true,
+    "no_hardware": true
+  },
+  "passed": true,
+  "promoted": false
+}
