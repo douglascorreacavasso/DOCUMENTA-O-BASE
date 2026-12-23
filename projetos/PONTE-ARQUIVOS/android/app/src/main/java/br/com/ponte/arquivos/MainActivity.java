@@ -47,8 +47,8 @@ public final class MainActivity extends Activity {
   search.addTextChangedListener(new TextWatcher(){public void beforeTextChanged(CharSequence s,int start,int count,int after){}public void onTextChanged(CharSequence s,int a,int before,int count){render();}public void afterTextChanged(Editable e){}});
   LinearLayout actions=row();actions.addView(button("Copiar para PC",v->enqueue(false)),weight());actions.addView(button("Mover para PC",v->enqueue(true)),weight());layout.addView(actions);
   progress=new ProgressBar(this,null,android.R.attr.progressBarStyleHorizontal);progress.setMax(1000);layout.addView(progress);
-  LinearLayout controls=row();controls.addView(button("Cancelar",v->{cancelled=true;if(client!=null)client.cancel();status.setText("Cancelamento solicitado; nenhum original será apagado.");}),weight());controls.addView(button("Repetir pendentes",v->retry()),weight());layout.addView(controls);
-  layout.addView(button("Limpar concluídos / esquecer seleção",v->{if(!busy){jobs.removeIf(j->done(j.state));selected.clear();visible.clear();treeUri=null;folders.clear();save();render();showQueue();}}));
+  LinearLayout controls=row();controls.addView(button("Cancelar",v->{cancelled=true;if(client!=null)client.cancel();status.setText("Cancelamento solicitado; nenhuma nova exclusão será iniciada.");}),weight());controls.addView(button("Repetir pendentes",v->retry()),weight());layout.addView(controls);
+  layout.addView(button("Limpar concluídos / esquecer seleção",v->{if(!busy){jobs.removeIf(j->done(j.state));selected.clear();visible.clear();treeUri=null;folders.clear();if(jobs.isEmpty())forgetGrants();save();render();showQueue();}}));
   queue=label("",13);layout.addView(queue);restore();render();showQueue();
  }
  private LinearLayout row(){LinearLayout l=new LinearLayout(this);l.setOrientation(LinearLayout.HORIZONTAL);return l;}
@@ -64,7 +64,7 @@ public final class MainActivity extends Activity {
  }
  private void pick(boolean tree){if(busy)return;Intent i=new Intent(tree?Intent.ACTION_OPEN_DOCUMENT_TREE:Intent.ACTION_OPEN_DOCUMENT);if(!tree){i.setType("*/*");i.addCategory(Intent.CATEGORY_OPENABLE);i.putExtra(Intent.EXTRA_ALLOW_MULTIPLE,true);}i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION|Intent.FLAG_GRANT_WRITE_URI_PERMISSION|Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION);startActivityForResult(i,tree?TREE:PICK);}
  @Override protected void onActivityResult(int req,int result,Intent data){super.onActivityResult(req,result,data);if(result!=RESULT_OK||data==null||busy)return;int flags=data.getFlags()&(Intent.FLAG_GRANT_READ_URI_PERMISSION|Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
-  if(req==TREE&&data.getData()!=null){treeUri=data.getData();grant(treeUri,flags);folders.clear();folders.push(DocumentsContract.getTreeDocumentId(treeUri));loadFolder();}
+  if(req==TREE&&data.getData()!=null){treeUri=data.getData();grant(treeUri,flags);selected.clear();folders.clear();folders.push(DocumentsContract.getTreeDocumentId(treeUri));loadFolder();}
   else if(req==PICK){treeUri=null;folders.clear();visible.clear();selected.clear();ClipData clip=data.getClipData();if(clip!=null){for(int i=0;i<clip.getItemCount();i++)addPicked(clip.getItemAt(i).getUri(),flags);}else if(data.getData()!=null)addPicked(data.getData(),flags);pathLabel.setText("Arquivos selecionados pelo Android");render();}
  }
  private void grant(Uri u,int flags){try{getContentResolver().takePersistableUriPermission(u,flags);}catch(SecurityException ignored){/* grant might only be transient; retry can require reselection */}}
@@ -100,14 +100,14 @@ public final class MainActivity extends Activity {
       try{receipt=c.upload(j.id,j.name,j.size,j.sha,in,(n,total)->{guard();runOnUiThread(()->progress.setProgress(total==0?1000:(int)(1000d*n/total)));});}catch(Exception e){guard();receipt=c.getReceipt(j.id);if(receipt==null)throw e;}
    }}guard();if(!c.verify(receipt,j.id,j.name,j.size,j.sha)){j.state="Recibo inválido; original preservado";save();return;}
    if(!j.move){j.state="Copiado";save();return;}j.state="Recebido; confirmando original";save();guard();Digest now=digest(j.uri);guard();if(now.size!=j.size||!now.sha.equals(j.sha)){j.state="Recebido; origem alterada! preservada";save();return;}
-   if(!canDelete(j.uri)){j.state="Recebido; provedor não autoriza exclusão";save();return;}guard();
-   try{boolean deleted=DocumentsContract.deleteDocument(getContentResolver(),j.uri);j.state=deleted?"Movido":"Recebido; exclusão falhou, original preservado";}
-   catch(Exception e){j.state="Recebido; exclusão não autorizada. Original preservado.";}save();
+   if(!Protocol.deleteAllowed(j.move,true,cancelled,persistOk,canDelete(j.uri),j.size,j.sha,now.size,now.sha)){j.state="Recebido; exclusão bloqueada, original mantido";save();return;}guard();
+   try{boolean deleted=DocumentsContract.deleteDocument(getContentResolver(),j.uri);j.state=deleted?"Movido":"Recebido; exclusão não confirmada, verifique origem";}
+   catch(Exception e){j.state="Recebido; exclusão não confirmada. Verifique a origem.";}save();
   }catch(Exception e){j.state=cancelled?"Cancelado; original preservado":"Falhou; original preservado. Repetir com mesmo ID.";save();}finally{c.cancel();}
  }
  private boolean canDelete(Uri uri){try(Cursor c=getContentResolver().query(uri,new String[]{DocumentsContract.Document.COLUMN_FLAGS},null,null,null)){return c!=null&&c.moveToFirst()&&(c.getInt(0)&DocumentsContract.Document.FLAG_SUPPORTS_DELETE)!=0;}catch(Exception e){return false;}}
  private synchronized void save(){JSONArray a=new JSONArray();try{for(Job j:jobs)a.put(j.json());persistOk=getSharedPreferences("queue",MODE_PRIVATE).edit().putString("jobs",a.toString()).commit();}catch(Exception ignored){persistOk=false;}runOnUiThread(this::showQueue);}
- private void restore(){try{JSONArray a=new JSONArray(getSharedPreferences("queue",MODE_PRIVATE).getString("jobs","[]"));for(int i=0;i<a.length();i++){Job j=Job.read(a.getJSONObject(i));if(!done(j.state))j.state="Pendente: pareie e repita";jobs.add(j);}}catch(Exception ignored){}}
+ private void forgetGrants(){for(android.content.UriPermission p:getContentResolver().getPersistedUriPermissions()){try{int f=(p.isReadPermission()?Intent.FLAG_GRANT_READ_URI_PERMISSION:0)|(p.isWritePermission()?Intent.FLAG_GRANT_WRITE_URI_PERMISSION:0);getContentResolver().releasePersistableUriPermission(p.getUri(),f);}catch(Exception ignored){}}}\n private void restore(){try{JSONArray a=new JSONArray(getSharedPreferences("queue",MODE_PRIVATE).getString("jobs","[]"));for(int i=0;i<a.length();i++){Job j=Job.read(a.getJSONObject(i));if(!done(j.state))j.state="Pendente: pareie e repita";jobs.add(j);}}catch(Exception ignored){}}
  private void showQueue(){if(queue==null)return;StringBuilder s=new StringBuilder("Fila de transferências\n");for(Job j:jobs)s.append(j.move?"Mover ":"Copiar ").append(j.name).append(" — ").append(j.state).append('\n');queue.setText(s.toString());}
  @Override protected void onDestroy(){cancelled=true;if(client!=null)client.cancel();io.shutdownNow();super.onDestroy();}
 }
