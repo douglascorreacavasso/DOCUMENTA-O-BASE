@@ -32,11 +32,16 @@ jobs:
           release=app/build/outputs/apk/release/app-release-unsigned.apk
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$apk" | grep "package: name='br.com.ponte.arquivos.publico'"
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs "$apk"
+          dexdir=$(mktemp -d)
+          unzip -j "$apk" "classes*.dex" -d "$dexdir"
+          for dex in "$dexdir"/classes*.dex; do "$ANDROID_HOME/build-tools/35.0.0/dexdump" "$dex"; done > "$dexdir/dex-report.txt"
+          grep -E "Class descriptor.*Landroidx/core/content/ContextCompat;" "$dexdir/dex-report.txt"
+          grep -E "Class descriptor.*Landroidx/core/app/ActivityCompat;" "$dexdir/dex-report.txt"
           test -f "$release"
           sha256sum "$apk" "$release" > SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: PONTE-Publico-021-APK-test-and-unsigned-release
+          name: PONTE-Publico-022-R2-APK-test-and-unsigned-release
           path: |
             projetos/PONTE-ARQUIVOS/android/app/build/outputs/apk/debug/app-debug.apk
             projetos/PONTE-ARQUIVOS/android/app/build/outputs/apk/release/app-release-unsigned.apk
@@ -124,7 +129,7 @@ jobs:
           java-version: "17"
       - uses: actions/download-artifact@v4
         with:
-          name: PONTE-Publico-021-APK-test-and-unsigned-release
+          name: PONTE-Publico-022-R2-APK-test-and-unsigned-release
           path: /tmp/ponte-public
       - name: Hosted runner KVM
         run: |
