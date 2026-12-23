@@ -17,6 +17,12 @@ public final class Protocol {
     return hex(m.doFinal(payload.getBytes(StandardCharsets.US_ASCII)));
   }
   public static boolean safeEquals(String a,String b){return a!=null&&b!=null&&MessageDigest.isEqual(a.getBytes(StandardCharsets.US_ASCII),b.getBytes(StandardCharsets.US_ASCII));}
+  public static boolean receiptMatches(String token,String expectedId,String expectedName,long expectedSize,String expectedSha,String schema,String id,String name,long size,String sha,String status,String hmac)throws Exception {
+    return SCHEMA.equals(schema)&&expectedId.equals(id)&&expectedName.equals(name)&&expectedSize==size&&expectedSha.equals(sha)&&"committed".equals(status)&&isSha(hmac)&&safeEquals(receipt(token,expectedId,expectedName,expectedSize,expectedSha),hmac);
+  }
+  public static boolean deleteAllowed(boolean explicitMove,boolean receiptVerified,boolean cancelled,boolean persisted,boolean providerAllows,long expectedSize,String expectedSha,long actualSize,String actualSha){
+    return explicitMove&&receiptVerified&&!cancelled&&persisted&&providerAllows&&expectedSize==actualSize&&isSha(expectedSha)&&safeEquals(expectedSha,actualSha);
+  }
   public static String endpoint(String ip,String port){
     // Only literal RFC1918 IPv4, no DNS resolution/redirect/WAN.
     if(ip==null||!ip.matches("[0-9]{1,3}(\\.[0-9]{1,3}){3}"))throw new IllegalArgumentException("Use IPv4 privado do PC.");
@@ -25,5 +31,5 @@ public final class Protocol {
     int portNumber=Integer.parseInt(port);if(portNumber<1||portNumber>65535)throw new IllegalArgumentException("Porta inválida.");
     return "https://"+ip+":"+portNumber;
   }
-  public static boolean validName(String name){return name!=null&&!name.isEmpty()&&name.length()<=240&&!name.equals(".")&&!name.equals("..")&&!name.endsWith(".")&&!name.endsWith(" ")&&!name.matches(".*[\\\\/:*?\"<>|\\p{Cntrl}].*")&&!name.split("\\.",2)[0].matches("(?i)CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9]");}
+  public static boolean validName(String name){return name!=null&&!name.isEmpty()&&name.length()<=240&&!name.equals(".")&&!name.equals("..")&&!name.endsWith(".")&&!name.endsWith(" ")&&!java.util.regex.Pattern.compile("[\\\\/:*?\"<>|\\p{Cntrl}]").matcher(name).find()&&!name.split("\\.",2)[0].matches("(?i)CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9]");}
 }
