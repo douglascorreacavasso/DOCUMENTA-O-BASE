@@ -1,0 +1,36 @@
+{
+  "desktop": [
+    "fila",
+    "entrada",
+    "presets",
+    "cena",
+    "materiais",
+    "video",
+    "motor",
+    "comparacao",
+    "cache",
+    "integracoes",
+    "merge"
+  ],
+  "mobile": [
+    "fila",
+    "entrada",
+    "presets",
+    "cena",
+    "materiais",
+    "video",
+    "motor",
+    "comparacao",
+    "cache",
+    "integracoes",
+    "merge"
+  ],
+  "checks": {
+    "queue_add_remove": true,
+    "render_disabled": true,
+    "preset_filter_apply": true,
+    "split_interactive": true
+  },
+  "errors": [],
+  "external_requests": []
+}

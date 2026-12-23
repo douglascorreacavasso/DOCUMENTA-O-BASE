@@ -1,0 +1,27 @@
+{
+  "source": "real PRISMA Edge screenshot, downsampled to 720x450, synthetic planted patch; no semantic inference",
+  "engine": "RIP diff and mergeRegions pinned 8b74e8c3",
+  "self_changed": 0,
+  "planted_changed": 800,
+  "box": {
+    "x": 300,
+    "y": 100,
+    "w": 40,
+    "h": 20
+  },
+  "mean_absolute_error": 0.5268487654321021,
+  "added": 1,
+  "duplicate_added": 0,
+  "invalid_dimension_rejected": true,
+  "invalid_region_rejected": true,
+  "cells": [
+    {
+      "x": 41.66666666666667,
+      "y": 22.22222222222222,
+      "w": 5.555555555555555,
+      "h": 4.444444444444445,
+      "text": "Região sugerida",
+      "color": "#227cbd"
+    }
+  ]
+}
