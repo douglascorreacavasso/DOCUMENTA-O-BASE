@@ -1,0 +1,147 @@
+{
+  "schema": "anima.manequim.cpu.consumer.v1",
+  "predeclared": {
+    "holdout_seeds": [
+      61,
+      103
+    ],
+    "baseline": "native clip from true endpoints (favorable)",
+    "rmse_gain_min": 0.7,
+    "max_fk_error_normalized": 0.002,
+    "max_glb_error_normalized": 0.002
+  },
+  "summary": {
+    "train": {
+      "clips": 2,
+      "frames": 34,
+      "baseline_rmse": 0.24437784799971785,
+      "candidate_rmse": 1.4013268080497589e-16,
+      "max_candidate": 3.1401849173675503e-16,
+      "max_glb": 4.1900114024986646e-8
+    },
+    "holdout": {
+      "clips": 4,
+      "frames": 68,
+      "baseline_rmse": 0.24437784799971785,
+      "candidate_rmse": 1.584389964731361e-16,
+      "max_candidate": 3.1401849173675503e-16,
+      "max_glb": 3.030867757671274e-8
+    }
+  },
+  "cases": [
+    {
+      "seed": 17,
+      "split": "train",
+      "joint": "jointA",
+      "frames": 17,
+      "baseline": {
+        "max": 0.41582338163551846,
+        "rmse": 0.28577642920616103
+      },
+      "candidate": {
+        "max": 3.1401849173675503e-16,
+        "rmse": 1.4748450553160795e-16
+      },
+      "glb_max": 4.1900114024986646e-8,
+      "one_track": true
+    },
+    {
+      "seed": 17,
+      "split": "train",
+      "joint": "jointB",
+      "frames": 17,
+      "baseline": {
+        "max": 0.29561882225922126,
+        "rmse": 0.20297926679327463
+      },
+      "candidate": {
+        "max": 3.1031676915590914e-16,
+        "rmse": 1.3278085607834382e-16
+      },
+      "glb_max": 3.4196075940868486e-8,
+      "one_track": true
+    },
+    {
+      "seed": 61,
+      "split": "holdout",
+      "joint": "jointA",
+      "frames": 17,
+      "baseline": {
+        "max": 0.41582338163551846,
+        "rmse": 0.2857764292061611
+      },
+      "candidate": {
+        "max": 3.1401849173675503e-16,
+        "rmse": 2.0150219558990436e-16
+      },
+      "glb_max": 3.030867757671274e-8,
+      "one_track": true
+    },
+    {
+      "seed": 61,
+      "split": "holdout",
+      "joint": "jointB",
+      "frames": 17,
+      "baseline": {
+        "max": 0.29561882225922137,
+        "rmse": 0.20297926679327463
+      },
+      "candidate": {
+        "max": 2.860979249076398e-16,
+        "rmse": 1.1537579735636786e-16
+      },
+      "glb_max": 2.2691991940990963e-8,
+      "one_track": true
+    },
+    {
+      "seed": 103,
+      "split": "holdout",
+      "joint": "jointA",
+      "frames": 17,
+      "baseline": {
+        "max": 0.41582338163551846,
+        "rmse": 0.2857764292061611
+      },
+      "candidate": {
+        "max": 3.1401849173675503e-16,
+        "rmse": 2.0150219558990436e-16
+      },
+      "glb_max": 3.030867757671274e-8,
+      "one_track": true
+    },
+    {
+      "seed": 103,
+      "split": "holdout",
+      "joint": "jointB",
+      "frames": 17,
+      "baseline": {
+        "max": 0.29561882225922137,
+        "rmse": 0.20297926679327463
+      },
+      "candidate": {
+        "max": 2.860979249076398e-16,
+        "rmse": 1.1537579735636786e-16
+      },
+      "glb_max": 2.2691991940990963e-8,
+      "one_track": true
+    }
+  ],
+  "guards": {
+    "missing": true,
+    "length": true,
+    "duplicate_time": true,
+    "unknown_bone": true,
+    "terminal_bone": true,
+    "multi_axis": true,
+    "wrap": true,
+    "original_import_strict": true
+  },
+  "gate": true,
+  "limits": [
+    "virtual markers only",
+    "one local-Z joint at a time, independent clips",
+    "known local XY link; no simultaneous multi-axis or body pose",
+    "synthetic chain, no hardware",
+    "no automatic approval"
+  ]
+}

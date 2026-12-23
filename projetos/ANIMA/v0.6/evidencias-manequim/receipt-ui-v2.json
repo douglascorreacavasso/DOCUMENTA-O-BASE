@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "checks": [
+    "rig original aberto",
+    "abstencao preserva clipe",
+    "importacao real no rig",
+    "timeline mostra Z no passo valido",
+    "exportacoes originais presentes"
+  ],
+  "bone": "peito",
+  "actualTime": 0.4,
+  "previousSmoke": "test at 0.64 invalid for existing 0.05 slider step; corrected test to exact 0.4, no model/UI tuning"
+}

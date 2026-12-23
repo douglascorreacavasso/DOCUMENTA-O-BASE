@@ -1,0 +1,9 @@
+{
+  "ok": false,
+  "error": "timeline mostra Z",
+  "checks": [
+    "rig original aberto",
+    "abstencao preserva clipe",
+    "importacao real no rig"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "anima_pin": "ab36bece2f92ef89ca045ec6db4dc9532b015d77",
+  "anima_original_blob": "44b4e5e747670be895c0f7fa2f952b9db9d39351",
+  "motor": "L2-08 Manequim CPU 0.1.1",
+  "motor_proof": "4a812c8f926bccd33bba046e76da775485e14ab3",
+  "source_sha256": {
+    "motor.py": "0470fe2d03bb62ca5da3ae38ac84914244cfe0949741330b46e51e9a8b5be924",
+    "rastreio3d.py": "e181cee3e08d9efb4089141cec674712ec87cb9271ece0785c4ff8a2e8734f9c",
+    "assignment_cpu.py": "45589b5c4d2cd6eada09fef3db2bf7544a09cc311a52559e2e50d326ae9a571d"
+  },
+  "scope": "virtual single local Z axis per clip"
+}
