@@ -1,5 +1,5 @@
 """Prova do APK entregue no emulador: abre o leitor, vincula pelo link do QR Code e copia uma pasta para o receptor real."""
-import hashlib, os, re, subprocess, sys, tempfile, time
+import hashlib, os, re, subprocess, sys, tempfile, time, tarfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
 AQUI = Path(__file__).resolve().parent
@@ -49,7 +49,20 @@ with tempfile.TemporaryDirectory() as d:
     destino = Path(d) / "destino"; destino.mkdir()
     srv, rec, pin, _ = serve("127.0.0.1", 8444, destino)
     try:
-        adb("shell", "mkdir", "-p", "/sdcard/Download"); adb("push", str(origem), "/sdcard/Download/")
+        # Transfer one archive to emulator shell-owned storage; avoid hundreds of
+        # separate FUSE writes while MediaProvider is still initializing.
+        archive=Path(d)/"ponte-fixture.tar"
+        with tarfile.open(archive,"w") as tar: tar.add(origem, arcname="ponte-teste")
+        adb("push",str(archive),"/data/local/tmp/ponte-qa-fixture.tar")
+        for attempt in range(4):
+            try:
+                adb("shell","mkdir -p /sdcard/Download && tar -xf /data/local/tmp/ponte-qa-fixture.tar -C /sdcard/Download")
+                count=adb("shell","ls -1 /sdcard/Download/ponte-teste | wc -l").decode().strip()
+                if int(count)==QUANTOS: break
+            except (SystemExit,ValueError):
+                if attempt==3: raise
+            time.sleep(4)
+        else: raise RuntimeError("Fixture incomplete on emulator; app not tested")
         adb("install", "-r", sys.argv[1]); adb("shell", "pm", "grant", PACOTE, "android.permission.CAMERA"); adb("shell", "pm", "grant", PACOTE, "android.permission.POST_NOTIFICATIONS"); adb("logcat", "-c")
         adb("shell", "am", "start", "-W", "-n", f"{PACOTE}/{ACTIVITY}")
         achar("PC não vinculado"); foto("1-aberto")
