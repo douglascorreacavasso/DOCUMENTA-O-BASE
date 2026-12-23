@@ -14,7 +14,7 @@ from receiver import serve,valid_bind
 BG="#101923";PANEL="#192936";FG="#eaf3f7";CYAN="#41d3d1";MUTED="#a6b9c5"
 GREEN="#5fe08a";RED="#ff9a8a"
 PORTA=8444;LIMITE_GIB=64;QR_LADO=270
-APK_URL="https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/candidate/ponte-publica-paralela-0.2.1-20261223/projetos/PONTE-ARQUIVOS/PUBLICO-021.md"
+APK_URL="https://raw.githubusercontent.com/douglascorreacavasso/DOCUMENTA-O-BASE/refs/heads/candidate/ponte-publica-paralela-0.2.1-20261223/projetos/PONTE-ARQUIVOS/instaladores-publico/PONTE-Publico-0.2.2-R2-TESTE.apk"
 PASTA_PADRAO="E:\\PONTE Publico Recebidos" if os.name=="nt" else ""
 
 def local_addresses():
@@ -97,11 +97,11 @@ class App:
         frame=ttk.Frame(root,padding=18);frame.pack(fill="both",expand=True)
         ttk.Label(frame,text="PONTE  ARQUIVOS",style="Title.TLabel").pack(anchor="w",pady=(0,12))
         top=ttk.Frame(frame);top.pack(fill="x");top.columnconfigure(2,weight=1)
-        for col,text in ((0,"1. Versão para celular"),(1,"2. Conectar o celular")):ttk.Label(top,text=text,style="Big.TLabel").grid(row=0,column=col,sticky="w",pady=(0,8))
+        for col,text in ((0,"1. Baixar APK de TESTE R2"),(1,"2. Conectar o celular")):ttk.Label(top,text=text,style="Big.TLabel").grid(row=0,column=col,sticky="w",pady=(0,8))
         self.apk_qr=qr_image(root,APK_URL)
         apk=tk.Canvas(top,width=QR_LADO,height=QR_LADO,bg="#ffffff",highlightthickness=0);apk.grid(row=1,column=0,sticky="n",padx=(0,18));apk.create_image(QR_LADO//2,QR_LADO//2,image=self.apk_qr)
         self.canvas=tk.Canvas(top,width=QR_LADO,height=QR_LADO,bg=PANEL,highlightthickness=0);self.canvas.grid(row=1,column=1,sticky="n",padx=(0,22))
-        for col,text in ((0,"Leia com a câmera para abrir a página da variante e suas instruções de teste."),(1,"Leia com a câmera ou com o botão Ler QR Code do aplicativo. Use o mesmo Wi-Fi.")):ttk.Label(top,text=text,style="Muted.TLabel",wraplength=QR_LADO).grid(row=2,column=col,sticky="nw",pady=(6,0))
+        for col,text in ((0,"Leia com a câmera para baixar diretamente o APK Público de TESTE. Não atualiza a edição original."),(1,"Leia com a câmera ou com o botão Ler QR Code do aplicativo. Use o mesmo Wi-Fi.")):ttk.Label(top,text=text,style="Muted.TLabel",wraplength=QR_LADO).grid(row=2,column=col,sticky="nw",pady=(6,0))
         side=ttk.Frame(top);side.grid(row=0,column=2,rowspan=3,sticky="nsew")
         ttk.Label(side,textvariable=self.status,style="Big.TLabel",wraplength=290).pack(anchor="w",pady=(0,10))
         self.signals={}

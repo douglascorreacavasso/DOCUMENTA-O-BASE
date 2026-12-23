@@ -1,6 +1,6 @@
 ﻿; Instalador do PONTE Arquivos Publico (receptor Windows). Sem atualizador, serviço, tarefa agendada ou PowerShell.
 ; Gerado por GERAR_INSTALADOR.bat, que passa Payload e Saida.
-#define Versao "0.2.1"
+#define Versao "0.2.2"
 [Setup]
 AppId=DouglasCavasso.PonteArquivosPublico
 AppName=PONTE Arquivos Publico
