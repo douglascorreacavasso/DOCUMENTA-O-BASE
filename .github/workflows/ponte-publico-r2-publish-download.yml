@@ -1,0 +1,151 @@
+name: PONTE Publico R2 verified direct download
+on:
+  push:
+    branches: ["candidate/ponte-publica-paralela-0.2.1-20261223"]
+    paths: [".github/workflows/ponte-publico-r2-publish-download.yml"]
+permissions:
+  contents: read
+jobs:
+  publish_verified_download:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: candidate/ponte-publica-paralela-0.2.1-20261223
+      - name: Require successful pre-approved R2 run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api repos/${{ github.repository }}/actions/runs/51414343554 --jq '.conclusion' | grep -Fx success
+          gh api repos/${{ github.repository }}/actions/runs/51414343554/jobs --jq '.jobs[] | select(.name=="emulator") | .conclusion' | grep -Fx success
+      - uses: actions/download-artifact@v4
+        with:
+          name: PONTE-Publico-022-R2-APK-test-and-unsigned-release
+          path: /tmp/ponte-public-approved
+          run-id: 51414343554
+          github-token: ${{ github.token }}
+      - name: Publish only the approved test APK and exact checksum
+        run: |
+          set -eu
+          cd /tmp/ponte-public-approved
+          apk=app/build/outputs/apk/debug/app-debug.apk
+          grep 'app/build/outputs/apk/debug/app-debug.apk$' SHA256SUMS.txt | sha256sum -c -
+          cd "$GITHUB_WORKSPACE"
+          d=projetos/PONTE-ARQUIVOS/instaladores-publico
+          mkdir -p "$d"
+          dst="$d/PONTE-Publico-0.2.2-R2-TESTE.apk"
+          test ! -e "$dst"
+          cp /tmp/ponte-public-approved/app/build/outputs/apk/debug/app-debug.apk "$dst"
+          (cd "$d"; sha256sum PONTE-Publico-0.2.2-R2-TESTE.apk > SHA256-R2-TESTE.txt)
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path("projetos/PONTE-ARQUIVOS/desktop/gui.py")
+          s=p.read_text(encoding="utf-8")
+          old="https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/candidate/ponte-publica-paralela-0.2.1-20261223/projetos/PONTE-ARQUIVOS/PUBLICO-021.md"
+          new="https://raw.githubusercontent.com/douglascorreacavasso/DOCUMENTA-O-BASE/refs/heads/candidate/ponte-publica-paralela-0.2.1-20261223/projetos/PONTE-ARQUIVOS/instaladores-publico/PONTE-Publico-0.2.2-R2-TESTE.apk"
+          assert s.count(old)==1
+          s=s.replace(old,new).replace("1. Versão para celular","1. Baixar APK de TESTE R2").replace("Leia com a câmera para abrir a página da variante e suas instruções de teste.","Leia com a câmera para baixar diretamente o APK Público de TESTE. Não atualiza a edição original.")
+          p.write_text(s,encoding="utf-8")
+          i=Path("projetos/PONTE-ARQUIVOS/windows/ponte.iss")
+          t=i.read_text(encoding="utf-8-sig")
+          assert '#define Versao "0.2.1"' in t
+          i.write_text(t.replace('#define Versao "0.2.1"','#define Versao "0.2.2"'),encoding="utf-8-sig")
+          doc=Path("projetos/PONTE-ARQUIVOS/PUBLICO-021.md")
+          with doc.open("a",encoding="utf-8") as out:
+              out.write("\n## R2 – download direto do APK de teste\n\n[APK 0.2.2 Público TESTE]("+new+") · [SHA-256](instaladores-publico/SHA256-R2-TESTE.txt). Validação [CI](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions/runs/51414343554): scanner, 300 arquivos idênticos com tela apagada, fila reaberta e receptor Windows. R1 teste obsoleto. Não desinstale o original nem instale versão debug sobre uma versão assinada com certificado diferente. Sem assinatura pública estável.\n")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$dst" "$d/SHA256-R2-TESTE.txt" projetos/PONTE-ARQUIVOS/desktop/gui.py projetos/PONTE-ARQUIVOS/windows/ponte.iss projetos/PONTE-ARQUIVOS/PUBLICO-021.md
+          git diff --cached --quiet && exit 1
+          git commit -m "PONTE Publico R2: APK de teste aprovado, download direto e SHA"
+          git push origin HEAD:candidate/ponte-publica-paralela-0.2.1-20261223
+          expected=$(sha256sum "$dst" | cut -d ' ' -f 1)
+          url="https://raw.githubusercontent.com/${{ github.repository }}/refs/heads/candidate/ponte-publica-paralela-0.2.1-20261223/$dst"
+          for attempt in 1 2 3 4 5; do
+            if curl -fLsS "$url" -o /tmp/ponte-r2-readback.apk; then
+              actual=$(sha256sum /tmp/ponte-r2-readback.apk | cut -d ' ' -f 1)
+              if test "$actual" = "$expected"; then echo "Public direct URL verified: $url"; echo "APK SHA256: $actual"; exit 0; fi
+            fi
+            sleep 5
+          done
+          exit 1
+  windows:
+    needs: publish_verified_download
+    runs-on: windows-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: projetos/PONTE-ARQUIVOS
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: candidate/ponte-publica-paralela-0.2.1-20261223
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies on the runner only
+        run: |
+          python -m pip install cryptography==46.0.5 segno==1.6.6 pyinstaller==6.22.3
+          if($LASTEXITCODE){exit $LASTEXITCODE}
+      - name: Real TLS regression, source GUI and portable build
+        run: |
+          $scratch=Join-Path $env:RUNNER_TEMP 'ponte-publico-scratch'
+          New-Item -ItemType Directory -Path $scratch -Force | Out-Null
+          $env:PONTE_TEST_ROOT=$scratch
+          $env:PYTHONDONTWRITEBYTECODE='1'
+          python -B desktop/test_receiver.py 2>&1 | Tee-Object receiver-tests.txt
+          if($LASTEXITCODE){exit $LASTEXITCODE}
+          python -B desktop/gui.py --smoke-test gui-source.json
+          if($LASTEXITCODE){exit $LASTEXITCODE}
+          python -m PyInstaller --noconfirm --clean --onedir --windowed --noupx --icon windows/ponte.ico --name PONTE-Arquivos-Publico desktop/gui.py
+          if($LASTEXITCODE){exit $LASTEXITCODE}
+          $exe=Resolve-Path 'dist/PONTE-Arquivos-Publico/PONTE-Arquivos-Publico.exe'
+          $smoke=Join-Path (Get-Location) 'gui-frozen.json'
+          $p=Start-Process -FilePath $exe -ArgumentList @('--smoke-test',"`"$smoke`"") -Wait -PassThru -WindowStyle Hidden
+          if($p.ExitCode -or !(Test-Path $smoke)){throw "frozen smoke failed"}
+      - name: Compile independent Windows installer
+        run: |
+          $iscc="${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if(!(Test-Path $iscc)){choco install innosetup -y --no-progress; if($LASTEXITCODE){exit $LASTEXITCODE}}
+          if(!(Test-Path $iscc)){throw "Inno unavailable"}
+          $payload=Resolve-Path 'dist/PONTE-Arquivos-Publico'
+          $out=Join-Path (Get-Location) 'public-build'
+          New-Item -ItemType Directory -Path $out -Force | Out-Null
+          & $iscc '/Qp' "/DPayload=$payload" "/DSaida=$out" windows/ponte.iss
+          if($LASTEXITCODE){exit $LASTEXITCODE}
+      - name: Install and verify side-by-side isolation on CI only
+        run: |
+          $old=Join-Path $env:LOCALAPPDATA 'Programs/PonteArquivos'
+          $oldConfig=Join-Path $env:APPDATA 'PonteArquivos'
+          New-Item -ItemType Directory -Path $old,$oldConfig -Force | Out-Null
+          $marker=Join-Path $old 'sentinel-ci.txt'; Set-Content -LiteralPath $marker -Value 'original-untouched'
+          $conf=Join-Path $oldConfig 'config.json'; Set-Content -LiteralPath $conf -Value '{"pasta":"ci-test-only"}'
+          $before=(Get-FileHash $marker).Hash; $beforeConfig=(Get-FileHash $conf).Hash
+          $exe=Resolve-Path 'public-build/PONTE-Arquivos-Publico-Setup.exe'
+          $p=Start-Process $exe -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -Wait -PassThru -WindowStyle Hidden
+          if($p.ExitCode){throw "public installer failure"}
+          $app=Join-Path $env:LOCALAPPDATA 'Programs/PonteArquivosPublico'
+          $installed=Join-Path $app 'PONTE-Arquivos-Publico.exe'
+          if(!(Test-Path $installed)){throw "parallel exe absent"}
+          $smoke=Join-Path (Get-Location) 'gui-installed.json'
+          $p=Start-Process $installed -ArgumentList @('--smoke-test',"`"$smoke`"") -Wait -PassThru -WindowStyle Hidden
+          if($p.ExitCode -or !(Test-Path $smoke)){throw "installed smoke failure"}
+          if((Get-FileHash $marker).Hash -ne $before -or (Get-FileHash $conf).Hash -ne $beforeConfig){throw "original markers changed"}
+          python -B -c "import segno; segno.make('https://raw.githubusercontent.com/douglascorreacavasso/DOCUMENTA-O-BASE/refs/heads/candidate/ponte-publica-paralela-0.2.1-20261223/projetos/PONTE-ARQUIVOS/instaladores-publico/PONTE-Publico-0.2.2-R2-TESTE.apk').save('public-build/QR-DOWNLOAD-APK-R2.png',scale=8)"
+          if($LASTEXITCODE){exit $LASTEXITCODE}
+          Get-FileHash -LiteralPath $exe,$installed -Algorithm SHA256 | Select-Object Path,Hash | ConvertTo-Json | Set-Content -Encoding utf8 public-build/SHA256.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PONTE-Publico-022-Windows-QR-download
+          path: |
+            projetos/PONTE-ARQUIVOS/public-build/**
+            projetos/PONTE-ARQUIVOS/receiver-tests.txt
+            projetos/PONTE-ARQUIVOS/gui-source.json
+            projetos/PONTE-ARQUIVOS/gui-frozen.json
+            projetos/PONTE-ARQUIVOS/gui-installed.json
