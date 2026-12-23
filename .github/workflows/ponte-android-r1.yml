@@ -4,6 +4,9 @@ on:
     branches: ["candidate/ponte-arquivos-android-r1"]
     paths: ["projetos/PONTE-ARQUIVOS/android/**", ".github/workflows/ponte-android-r1.yml"]
   workflow_dispatch:
+concurrency:
+  group: ponte-android-r1-candidate
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
