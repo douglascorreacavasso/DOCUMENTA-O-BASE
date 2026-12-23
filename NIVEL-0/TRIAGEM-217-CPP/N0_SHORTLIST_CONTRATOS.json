@@ -1,0 +1,397 @@
+{
+  "schema": "n0-shortlist-review-only-v1",
+  "status": "public-documentation-candidate-review-only",
+  "source_index": [
+    {
+      "repo": "icaros-usc/pyribs",
+      "source": "ribs/archives/_cqd_score.py",
+      "source_blob": "b63e3abbb7a8d89999cf7cc67ad874a605b04f18",
+      "proof": "tests/archives/cqd_score_test.py",
+      "proof_blob": "57143cea767931d8789b2829d819d58fb02e0ca2",
+      "commit": "29fa9b0b85b6623f8e0384c910c6f5bfffcdaac0",
+      "license_file": "LICENSE",
+      "license_blob": "be72fc03975fd5993ff3eeb192c385ec2d2dbeef"
+    },
+    {
+      "repo": "flowersteam/TeachMyAgent",
+      "source": "TeachMyAgent/students/openai_baselines/common/segment_tree.py",
+      "source_blob": "cb386ecdb5bbc1d2c6a4821d29920fc8dcb71adf",
+      "proof": null,
+      "commit": "ce153440840a7073849112b868d82ed5231ff1a2",
+      "license_file": "LICENSE",
+      "license_blob": "8ff6ff5b3ba0942d491849e5114ec51e3d5b393f"
+    },
+    {
+      "repo": "online-ml/river",
+      "source": "river/drift/adwin.py",
+      "source_blob": "af906e12edb99d80027b1035d187fe6546262f69",
+      "proof": "tests/drift/test_adwin_regression.py",
+      "proof_blob": "0796c1d509ceae0d3d520a83536e12bcc1f06370",
+      "commit": "ed6c09f224fec43e4d86689f0863a510fa3fa077",
+      "license_file": "LICENSE",
+      "license_blob": "c3a351f973d0b1b38eadc6ae72917bfc5ce24f8e"
+    },
+    {
+      "repo": "CadQuery/cadquery",
+      "source": "cadquery/occ_impl/nurbs.py",
+      "source_blob": "45fc079dbb6675f5c550fcb5ea320d1bf31dfe24",
+      "proof": "tests/test_nurbs.py",
+      "proof_blob": "a3255ef66eca216dffc0c8f75709c8390ef45623",
+      "commit": "5d71e5f8fefd399a12443bba4a87f6506992d7a0",
+      "license_file": "LICENSE",
+      "license_blob": "6d3e10842660defd5ce3f2e024a4ca82c70acca8"
+    },
+    {
+      "repo": "CadQuery/cadquery",
+      "source": "cadquery/occ_impl/sketch_solver.py",
+      "source_blob": "8e332751ea016f51f90dd399ddaca9949956c06c",
+      "proof": "tests/test_sketch.py",
+      "proof_blob": "d736899e9cc0059b8fcd54aa9fc5b44b2beb4c11",
+      "commit": "5d71e5f8fefd399a12443bba4a87f6506992d7a0",
+      "license_file": "LICENSE",
+      "license_blob": "6d3e10842660defd5ce3f2e024a4ca82c70acca8"
+    },
+    {
+      "repo": "zeux/meshoptimizer",
+      "source": "js/meshopt_simplifier.js",
+      "source_blob": "e172ffcd928e2757b16c4a18f2228356f58c5961",
+      "proof": "js/meshopt_simplifier.test.js",
+      "proof_blob": "c125a91f6fc9f774e7630ef99ff80f74df3c5f03",
+      "commit": "67a14bf4845963b35b67f857234ab3baf62260d9",
+      "license_file": "LICENSE.md",
+      "license_blob": "468827f4b86ef754465396a9e163db25af406626"
+    },
+    {
+      "repo": "moj-analytical-services/splink",
+      "source": "splink/internals/comparison_library.py",
+      "source_blob": "04e7d7e2b6dc1a1b84959eddee7df32525a3f8d2",
+      "proof": "tests/test_comparison_lib.py",
+      "proof_blob": "23af9ed2b6e8c0c9ec2427457c2f3edf74046d48",
+      "commit": "0f7d6296c8d6678675f9d25cabd5d194476159b8",
+      "license_file": "LICENSE",
+      "license_blob": "0a538a9358d80699ae6016ffe4e5701afeffff21"
+    },
+    {
+      "repo": "google/or-tools",
+      "source": "ortools/sat/python/cp_model.py",
+      "source_blob": "fb00ff0103eeeba400883bb06d2dbaf0cd0f8d15",
+      "proof": "ortools/sat/python/cp_model_test.py",
+      "proof_blob": "4ebbaf3deef9c8e0472fcfb17c09c945d7651be9",
+      "commit": "2c61db315f4f5ad2ac2aed73abc1daabedfdedaf",
+      "license_file": "LICENSE",
+      "license_blob": "faa716304ebe60f0f22a999429635f2a959e51f9"
+    },
+    {
+      "repo": "facebookresearch/sam2",
+      "source": "sam2/utils/amg.py",
+      "source_blob": "986842960cf5deca00614b7b1cde1ab77dad7e6e",
+      "proof": null,
+      "commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+      "license_file": "LICENSE",
+      "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "repo": "google/meridian",
+      "source": "meridian/model/adstock_hill.py",
+      "source_blob": "d2d3c2b24b36b23e43fab082f14741a30b01bc58",
+      "proof": "meridian/model/adstock_hill_test.py",
+      "proof_blob": "43b145b30471c4d9225c9f01131daa38a8dcc640",
+      "commit": "bd907b353b9d8847c4aa28bc25eaa69ed79a7e00",
+      "license_file": "LICENSE",
+      "license_blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+    },
+    {
+      "repo": "HypothesisWorks/hypothesis",
+      "source": "hypothesis/src/hypothesis/core.py",
+      "source_blob": "e56f9fd8b06c2e0168c92e60055cf8a279c9d100",
+      "proof": "hypothesis/tests/conjecture/test_engine.py",
+      "proof_blob": "7b6bb265ed9b2923b8dcf202ab574c5072c76a01",
+      "commit": "4003edf239e77e9fd5d179fa009e241992173613",
+      "license_file": "LICENSE.txt",
+      "license_blob": "a37c2bca372e6c2c58fba6ddb50122d0d4536793"
+    },
+    {
+      "repo": "guillaumeblanc/ozz-animation",
+      "source": "include/ozz/animation/runtime/sampling_job.h",
+      "source_blob": "594a9c64842856a745c8f8117d66399985f9cdb9",
+      "proof": "test/animation/runtime/sampling_job_tests.cc",
+      "proof_blob": "47fc8ef216876f1d2985135357254fa72e4f5339",
+      "commit": "744eb9d99f606eda849acb0b1204f7a3dc20bca1",
+      "license_file": "LICENSE.md",
+      "license_blob": "38cd7c23cbae9c80ff8f1a42a3482d4859268417"
+    },
+    {
+      "repo": "recastnavigation/recastnavigation",
+      "source": "Detour/Include/DetourNavMeshQuery.h",
+      "source_blob": "dd8150c29d907275f2621b1949bd40154e5890da",
+      "proof": "Tests/Detour/Tests_Detour.cpp",
+      "proof_blob": "f08540969e42cf67277fa899366030ea4a1a16cd",
+      "commit": "9f4ce64458dfae86e1239c525ddc219c4e9e06f1",
+      "license_file": "License.txt",
+      "license_blob": "c259ddf6cd36f4745ca71bff1092d3c9d2af900d"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": "CQD score",
+      "disposition": "reusar contrato existente; prioridade P1 (benchmark)",
+      "contract": "descritores/medidas, alvos e limiares; escore e cobertura; parâmetros e seed explícitos",
+      "proof_plan": "arquivo de prova upstream com casos de 1/2 elites, formas incompatíveis e norma L1; fixture próprio 2 pontos com resultado manual e permutação invariável",
+      "dedupe": "Catálogo: contrato CQD score já identificado nos metadados; CARDUME usa diversidade; não criar novo motor. A função já aparece na federação, verificar fingerprint e interface",
+      "source": {
+        "repo": "icaros-usc/pyribs",
+        "source": "ribs/archives/_cqd_score.py",
+        "source_blob": "b63e3abbb7a8d89999cf7cc67ad874a605b04f18",
+        "proof": "tests/archives/cqd_score_test.py",
+        "proof_blob": "57143cea767931d8789b2829d819d58fb02e0ca2",
+        "commit": "29fa9b0b85b6623f8e0384c910c6f5bfffcdaac0",
+        "license_file": "LICENSE",
+        "license_blob": "be72fc03975fd5993ff3eeb192c385ec2d2dbeef"
+      },
+      "executed": false
+    },
+    {
+      "id": 2,
+      "name": "Árvore de segmentos para amostragem e agregação",
+      "disposition": "P2 candidato auxiliar provisório; não registrar novo ainda",
+      "contract": "array de pesos/valores finitos, atualizar índice, consultar soma/mínimo de intervalo, localizar prefixo; índice/resultado determinístico",
+      "proof_plan": "sem teste dedicado identificado no repo; fixture próprio vetor 8, comparação linear em todas as faixas/1000 atualizações, pesos zero/índice fora; rejeitar NaN",
+      "dedupe": "não há hit lexical exato nos 587; comparar replay/seletores existentes (Dreamer), ESCADA e memória; possível utilitário interno (não motor independente)",
+      "source": {
+        "repo": "flowersteam/TeachMyAgent",
+        "source": "TeachMyAgent/students/openai_baselines/common/segment_tree.py",
+        "source_blob": "cb386ecdb5bbc1d2c6a4821d29920fc8dcb71adf",
+        "proof": null,
+        "commit": "ce153440840a7073849112b868d82ed5231ff1a2",
+        "license_file": "LICENSE",
+        "license_blob": "8ff6ff5b3ba0942d491849e5114ec51e3d5b393f"
+      },
+      "executed": false
+    },
+    {
+      "id": 3,
+      "name": "ADWIN — mudança de distribuição",
+      "disposition": "P1 reusar / benchmark",
+      "contract": "série de observações finitas + delta; janela adaptativa, sinal de mudança, estimativa e largura",
+      "proof_plan": "upstream regressão mudança no índice esperado e série estável; fixture próprio 500 amostras estáveis, salto fixo, atraso <= alvo pré-definido, falsos alarmes explícitos",
+      "dedupe": "MNEMOS e VIGÍLIA já têm drift; CERTEZA/ORÁCULO são confiança, não substituir. Fonte concreta ADWIN é descoberta adjacente ao candidato abstrato drift_detector.py",
+      "source": {
+        "repo": "online-ml/river",
+        "source": "river/drift/adwin.py",
+        "source_blob": "af906e12edb99d80027b1035d187fe6546262f69",
+        "proof": "tests/drift/test_adwin_regression.py",
+        "proof_blob": "0796c1d509ceae0d3d520a83536e12bcc1f06370",
+        "commit": "ed6c09f224fec43e4d86689f0863a510fa3fa077",
+        "license_file": "LICENSE",
+        "license_blob": "c3a351f973d0b1b38eadc6ae72917bfc5ce24f8e"
+      },
+      "executed": false
+    },
+    {
+      "id": 4,
+      "name": "NURBS: avaliar curva/superfície",
+      "disposition": "P1 candidato auxiliar provisório",
+      "contract": "grau/knots/pontos de controle/pesos/u,v; posição/derivada e status de domínio; não editar modelo persistente",
+      "proof_plan": "testes upstream curva, superfície e derivada; própria linha/curva quadrática, pontos finais, knot inválido; erro relativo vs valor analítico, unidades explícitas",
+      "dedupe": "sem hit lexical NURBS no catálogo sanitizado; comparar família CAD/ORIGAMI/36 GARra/FOLGA/REFERENCIAL apenas se contrato equivaler; metadados ausentes não provam novidade",
+      "source": {
+        "repo": "CadQuery/cadquery",
+        "source": "cadquery/occ_impl/nurbs.py",
+        "source_blob": "45fc079dbb6675f5c550fcb5ea320d1bf31dfe24",
+        "proof": "tests/test_nurbs.py",
+        "proof_blob": "a3255ef66eca216dffc0c8f75709c8390ef45623",
+        "commit": "5d71e5f8fefd399a12443bba4a87f6506992d7a0",
+        "license_file": "LICENSE",
+        "license_blob": "6d3e10842660defd5ce3f2e024a4ca82c70acca8"
+      },
+      "executed": false
+    },
+    {
+      "id": 5,
+      "name": "Solver de esboço CAD",
+      "disposition": "P2 adaptador de ATLAS e afins",
+      "contract": "entidades 2D e restrições de distância, coincidência, tangência, ângulo/raio; solução e residual por restrição, inviável explícito",
+      "proof_plan": "upstream test_constraint_validation/test_constraint_solver; fixture próprio triângulo e círculo tangente; restrições incompatíveis não produzir solução aprovada; residual <= tolerância",
+      "dedupe": "ATLAS restrições é vizinho amplo; FOLGA propaga tolerância e REFERENCIAL muda eixos, não equivalem solver; confirmar se já existe CAD solver antes de registrar",
+      "source": {
+        "repo": "CadQuery/cadquery",
+        "source": "cadquery/occ_impl/sketch_solver.py",
+        "source_blob": "8e332751ea016f51f90dd399ddaca9949956c06c",
+        "proof": "tests/test_sketch.py",
+        "proof_blob": "d736899e9cc0059b8fcd54aa9fc5b44b2beb4c11",
+        "commit": "5d71e5f8fefd399a12443bba4a87f6506992d7a0",
+        "license_file": "LICENSE",
+        "license_blob": "6d3e10842660defd5ce3f2e024a4ca82c70acca8"
+      },
+      "executed": false
+    },
+    {
+      "id": 6,
+      "name": "Mesh simplifier com atributos/contornos",
+      "disposition": "P1 adaptador LAPIDADOR",
+      "contract": "vértices/índices/atributos e erro alvo; malha reduzida, erro e mapa; preservar bordas/material quando solicitado",
+      "proof_plan": "upstream simplificação, borda bloqueada, atributos; fixture cubo/aberto UV próprio: faces, borda, componentes, erro Hausdorff amostrado, limite de volume; não presumir que não fecha furos",
+      "dedupe": "LAPIDADOR 36 já diminui triângulos com erro/volume; nenhuma duplicação; usar comparação A/B e métricas extras",
+      "source": {
+        "repo": "zeux/meshoptimizer",
+        "source": "js/meshopt_simplifier.js",
+        "source_blob": "e172ffcd928e2757b16c4a18f2228356f58c5961",
+        "proof": "js/meshopt_simplifier.test.js",
+        "proof_blob": "c125a91f6fc9f774e7630ef99ff80f74df3c5f03",
+        "commit": "67a14bf4845963b35b67f857234ab3baf62260d9",
+        "license_file": "LICENSE.md",
+        "license_blob": "468827f4b86ef754465396a9e163db25af406626"
+      },
+      "executed": false
+    },
+    {
+      "id": 7,
+      "name": "Comparação probabilística de registros",
+      "disposition": "P1 adaptador SÓSIA",
+      "contract": "registros fictícios, colunas/comparadores, limiares e configuração; níveis de comparação/pares candidatos com explicabilidade; sem dados pessoais",
+      "proof_plan": "upstream teste distância de pares; fixture IDs sintéticos com duplicatas e homônimos; precision/recall/F1 e falsos positivos, sem persistir dados",
+      "dedupe": "SÓSIA 36 já resolve cadastros duplicados; CONCORDIA é conflito de revisores, DIAFRAGMA grupos de treino, não duplicar",
+      "source": {
+        "repo": "moj-analytical-services/splink",
+        "source": "splink/internals/comparison_library.py",
+        "source_blob": "04e7d7e2b6dc1a1b84959eddee7df32525a3f8d2",
+        "proof": "tests/test_comparison_lib.py",
+        "proof_blob": "23af9ed2b6e8c0c9ec2427457c2f3edf74046d48",
+        "commit": "0f7d6296c8d6678675f9d25cabd5d194476159b8",
+        "license_file": "LICENSE",
+        "license_blob": "0a538a9358d80699ae6016ffe4e5701afeffff21"
+      },
+      "executed": false
+    },
+    {
+      "id": 8,
+      "name": "CP-SAT restrições discretas",
+      "disposition": "P1 adaptador ATLAS",
+      "contract": "variáveis inteiras e restrições booleanas/lineares, objetivo, timeout, seed/workers; feasible/optimal/infeasible/unknown e objetivo/bound",
+      "proof_plan": "upstream variáveis e constraints; fixture 6 trabalhos, 2 máquinas com ótimo enumerado; timeout/insatisfatível distinto de ótimo; sem prometer solução ótima sem prova",
+      "dedupe": "ATLAS objetivo/restrição e ESCADA agenda didática; FOLGA tolerâncias, MANDATO autorizações; não converter MANDATO em execução, usar instâncias fictícias",
+      "source": {
+        "repo": "google/or-tools",
+        "source": "ortools/sat/python/cp_model.py",
+        "source_blob": "fb00ff0103eeeba400883bb06d2dbaf0cd0f8d15",
+        "proof": "ortools/sat/python/cp_model_test.py",
+        "proof_blob": "4ebbaf3deef9c8e0472fcfb17c09c945d7651be9",
+        "commit": "2c61db315f4f5ad2ac2aed73abc1daabedfdedaf",
+        "license_file": "LICENSE",
+        "license_blob": "faa716304ebe60f0f22a999429635f2a959e51f9"
+      },
+      "executed": false
+    },
+    {
+      "id": 9,
+      "name": "RLE de máscaras binárias",
+      "disposition": "P2 utilitário de ÍRIS/SEGUIDOR, não novo motor",
+      "contract": "máscara H×W em bool, codificar/decodificar RLE + área; informar ordem e tamanho, rejeitar contagens negativas/tamanho incompatível no adaptador",
+      "proof_plan": "teste direto não localizado upstream; fixture própria máscara 1×1, vazio, cheia, assimétrica e esparsa; bit a bit ida/volta, área exata; CPU, sem checkpoint/modelo",
+      "dedupe": "ÍRIS segmentação, SEGUIDOR rastreia máscara; CONCORDIA guarda diferenças de revisões, LACUNA audita fragmentos, RLE somente serializa máscara",
+      "source": {
+        "repo": "facebookresearch/sam2",
+        "source": "sam2/utils/amg.py",
+        "source_blob": "986842960cf5deca00614b7b1cde1ab77dad7e6e",
+        "proof": null,
+        "commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+        "license_file": "LICENSE",
+        "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      },
+      "executed": false
+    },
+    {
+      "id": 10,
+      "name": "Adstock/Hill de série temporal",
+      "disposition": "P2 candidato de MARKETING, não novo até auditar",
+      "contract": "série não negativa, lag, alpha e parâmetros de saturação; série transformada e parâmetros; uso exclusivo em séries sintéticas/autorizadas",
+      "proof_plan": "upstream decay single/multi, lag zero e alpha zero; fixture impulso com soma e monotonicidade analítica, teste fora de domínio; comparação extrapolação sem afirmar causalidade",
+      "dedupe": "marketing existente e CAUSA são vizinhos; licença Apache, não copiar modelo completo; confirmar MOTOR/receita de carryover em catálogo antes de cadastrar",
+      "source": {
+        "repo": "google/meridian",
+        "source": "meridian/model/adstock_hill.py",
+        "source_blob": "d2d3c2b24b36b23e43fab082f14741a30b01bc58",
+        "proof": "meridian/model/adstock_hill_test.py",
+        "proof_blob": "43b145b30471c4d9225c9f01131daa38a8dcc640",
+        "commit": "bd907b353b9d8847c4aa28bc25eaa69ed79a7e00",
+        "license_file": "LICENSE",
+        "license_blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+      },
+      "executed": false
+    },
+    {
+      "id": 11,
+      "name": "Testes por propriedades e redução de contraexemplos",
+      "disposition": "P1 infraestrutura de prova, não núcleo",
+      "contract": "propriedade declarada sobre gerador próprio, seed/budget; falha mínima reproduzível e resultado; sem executar código de terceiros indiscriminadamente",
+      "proof_plan": "upstream testes de shrink, flakiness e corpus; fixture próprio propriedade falsa e redução determinística com seed; timeout distinguido; executar futuramente em sandbox",
+      "dedupe": "Caderno de Prova composição já proposta, DIAFRAGMA separa datasets; Hypothesis é ferramenta de teste; MPL 2.0 preservar arquivos e notas; não registrar como motor de domínio",
+      "source": {
+        "repo": "HypothesisWorks/hypothesis",
+        "source": "hypothesis/src/hypothesis/core.py",
+        "source_blob": "e56f9fd8b06c2e0168c92e60055cf8a279c9d100",
+        "proof": "hypothesis/tests/conjecture/test_engine.py",
+        "proof_blob": "7b6bb265ed9b2923b8dcf202ab574c5072c76a01",
+        "commit": "4003edf239e77e9fd5d179fa009e241992173613",
+        "license_file": "LICENSE.txt",
+        "license_blob": "a37c2bca372e6c2c58fba6ddb50122d0d4536793"
+      },
+      "executed": false
+    },
+    {
+      "id": 12,
+      "name": "Ozz — amostra/mistura/transformações de pose",
+      "disposition": "P1 corrigir parser; adaptar COREÓGRAFO/AVATAR após prova",
+      "contract": "esqueleto próprio, animação e tempo normalizado, pesos de blend; transformações locais/modelo, status validação; arquivo de saída opcional só autorizado",
+      "proof_plan": "upstream SamplingJob 0/1/2 chaves, blend pesos/normalização, local-to-model transformação; fixture 2 joints + poses conhecidas: erro posição/rotação, extremidades, rejeição de skeleton inválido, não atravessar piso (COREÓGRAFO) separadamente",
+      "dedupe": "zero candidatos da varredura por parser; COREÓGRAFO e AVATAR 36 já cobrem mistura/animar; usar runtime/benchmark opcional, sem contar novo motor",
+      "source": {
+        "repo": "guillaumeblanc/ozz-animation",
+        "source": "include/ozz/animation/runtime/sampling_job.h",
+        "source_blob": "594a9c64842856a745c8f8117d66399985f9cdb9",
+        "proof": "test/animation/runtime/sampling_job_tests.cc",
+        "proof_blob": "47fc8ef216876f1d2985135357254fa72e4f5339",
+        "commit": "744eb9d99f606eda849acb0b1204f7a3dc20bca1",
+        "license_file": "LICENSE.md",
+        "license_blob": "38cd7c23cbae9c80ff8f1a42a3482d4859268417"
+      },
+      "executed": false
+    },
+    {
+      "id": 13,
+      "name": "Recast/Detour — gerar malha navegável e consultar caminho",
+      "disposition": "P1 corrigir parser; adaptar SENDA/AVATAR após prova",
+      "contract": "triângulos próprios, raio/altura/passo, origem/fim, filtro; malha navegável, corredor e caminho ou sem caminho; medir alcance, aplicação limitada a cenas virtuais autorizadas",
+      "proof_plan": "upstream encontrado teste auxiliar convex-poly e corredor, não prova integral findPath; fixture sala, obstáculo, porta bloqueada, dois raios de agente: conectividade, distância vs A* simples, zero segmentos fora da navegação",
+      "dedupe": "SENDA e AVATAR 36 já navegam cenário; DetourCrowd/TileCache só após prova separada. Zero candidatos por parser; não registrar novo",
+      "source": {
+        "repo": "recastnavigation/recastnavigation",
+        "source": "Detour/Include/DetourNavMeshQuery.h",
+        "source_blob": "dd8150c29d907275f2621b1949bd40154e5890da",
+        "proof": "Tests/Detour/Tests_Detour.cpp",
+        "proof_blob": "f08540969e42cf67277fa899366030ea4a1a16cd",
+        "commit": "9f4ce64458dfae86e1239c525ddc219c4e9e06f1",
+        "license_file": "License.txt",
+        "license_blob": "c259ddf6cd36f4745ca71bff1092d3c9d2af900d"
+      },
+      "executed": false
+    }
+  ],
+  "aggregates": {
+    "projects": 46,
+    "candidates": 217,
+    "python": 212,
+    "javascript": 5,
+    "test_like": 62,
+    "shortlist": 13,
+    "source_tests_verified": 10,
+    "source_tests_partial": 1,
+    "source_tests_absent": 2,
+    "raw_catalog_slugs": 610,
+    "sanitized_slugs": 587,
+    "raw_contracts": 680,
+    "sanitized_variants": 645
+  },
+  "published_payload": "Metadados agregados e links para código/licenças públicos; sem código upstream, dados brutos, caminhos privados ou execução."
+}
