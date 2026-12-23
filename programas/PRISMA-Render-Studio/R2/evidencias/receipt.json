@@ -1,0 +1,34 @@
+{
+  "schema": "prisma.encode-proof/1",
+  "scope": "authorial PPM animation + generated PCM sine; synthetic CPU encode only",
+  "ui_r1_plan_digest": "fe626fb7b50c089dcd37b61711f589e6c0df3d530471c231360a2a54e0fb6093",
+  "engine": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "config": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "crf": 21
+  },
+  "elapsed_seconds": 0.914653,
+  "output": {
+    "name": "prisma-demo.mp4",
+    "size_bytes": 64039,
+    "sha256": "d1498e96c4b94aa6efaa288ae7a270cef0e72ec0020b3f63361189cd1afbbfd0",
+    "video_codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "pixel_format": "yuv420p",
+    "fps": "24/1",
+    "frames": 24,
+    "audio_codec": "aac",
+    "sample_rate": 48000,
+    "channels": 1,
+    "duration_seconds": 1.0
+  },
+  "source_first_frame_sha256": "fea6aff7afbd39aa7c98af178d5c3e9bb41523fd634b121fb8392210e2be345d",
+  "source_audio_sha256": "95dead51c08a86d9c0728469beb494c131726a61cd74c8bfec9248584009ce3f",
+  "decoded_preview_sha256": "c70d3871b98349399d9dddcec4017c3eb743cd2a01b728152325a33c56fd4885",
+  "decode_confirmed": true,
+  "gpu_used": false,
+  "ui_executor_connected": false
+}

@@ -1,0 +1,19 @@
+{
+  "negative_cases": [
+    "format=EXR (sequência)",
+    "resolution=3840 × 2160",
+    "fps=60",
+    "engine=GPU",
+    "cache=C:/temp",
+    "quality=101",
+    "quality=NaN",
+    "command=echo",
+    "path:../run-escape",
+    "path:C:/run-output",
+    "path:run-../escape",
+    "path:run-A",
+    "path:",
+    "no-overwrite"
+  ],
+  "count": 14
+}
