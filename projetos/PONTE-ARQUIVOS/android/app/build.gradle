@@ -1,7 +1,7 @@
 plugins { id 'com.android.application' }
-android { namespace 'br.com.ponte.arquivos'; compileSdk 35; defaultConfig { applicationId 'br.com.ponte.arquivos'; minSdk 26; targetSdk 35; versionCode 3; versionName '0.2.1' }; compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }; 
-  // Assinatura fixa, para o Android aceitar atualizações por cima. A chave fica fora do Git.
-  def chave = System.getenv('PONTE_KEYSTORE')
-  if (chave) { signingConfigs { entrega { storeFile file(chave); storePassword System.getenv('PONTE_KEYSTORE_SENHA'); keyAlias 'ponte'; keyPassword System.getenv('PONTE_KEYSTORE_SENHA') } } }
+android { namespace 'br.com.ponte.arquivos'; compileSdk 35; defaultConfig { applicationId 'br.com.ponte.arquivos.publico'; minSdk 26; targetSdk 35; versionCode 3; versionName '0.2.1-public' }; compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }; 
+  // Assinatura independente da variante pública. Nunca usar a chave da edição original.
+  def chave = System.getenv('PONTE_PUBLIC_KEYSTORE')
+  if (chave) { signingConfigs { entrega { storeFile file(chave); storePassword System.getenv('PONTE_PUBLIC_KEYSTORE_SENHA'); keyAlias 'ponte-publico'; keyPassword System.getenv('PONTE_PUBLIC_KEYSTORE_SENHA') } } }
   buildTypes { release { minifyEnabled false; if (chave) signingConfig signingConfigs.entrega } } }
 dependencies { implementation 'com.journeyapps:zxing-android-embedded:4.3.0'; testImplementation 'junit:junit:4.13.2' }
