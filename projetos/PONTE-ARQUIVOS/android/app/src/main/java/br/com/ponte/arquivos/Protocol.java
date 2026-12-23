@@ -23,6 +23,9 @@ public final class Protocol {
   public static boolean deleteAllowed(boolean explicitMove,boolean receiptVerified,boolean cancelled,boolean persisted,boolean providerAllows,long expectedSize,String expectedSha,long actualSize,String actualSha){
     return explicitMove&&receiptVerified&&!cancelled&&persisted&&providerAllows&&expectedSize==actualSize&&isSha(expectedSha)&&safeEquals(expectedSha,actualSha);
   }
+  public static boolean rebindAllowed(boolean explicitConfirmation,boolean completed,String oldEndpoint,String newEndpoint,String oldPin,String newPin){
+    return explicitConfirmation&&!completed&&oldEndpoint!=null&&oldEndpoint.equals(newEndpoint)&&isSha(oldPin)&&isSha(newPin)&&!safeEquals(oldPin,newPin);
+  }
   public static String endpoint(String ip,String port){
     // Only literal RFC1918 IPv4, no DNS resolution/redirect/WAN.
     if(ip==null||!ip.matches("[0-9]{1,3}(\\.[0-9]{1,3}){3}"))throw new IllegalArgumentException("Use IPv4 privado do PC.");
