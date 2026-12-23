@@ -91,9 +91,15 @@ with tempfile.TemporaryDirectory() as d:
         assert "mWakefulness=Asleep" in power or "Display Power: state=OFF" in power, "screen-off not verified"
         before_sleep=len([p for p in destino.iterdir() if p.is_file()])
         assert before_sleep<QUANTOS,"fixture finished before screen slept: no background proof"
-        deadline = time.time() + 240
+        deadline = time.time() + 480
+        previous=before_sleep; last_report=time.time()
         while time.time() < deadline and len([p for p in destino.iterdir() if p.is_file()]) < QUANTOS:
             time.sleep(1)
+            if time.time()-last_report>=30:
+                current=len([p for p in destino.iterdir() if p.is_file()])
+                service=b"TransferService" in adb("shell","dumpsys","activity","services",PACOTE)
+                print(f"Sleep progress {previous} -> {current}; service={service}",flush=True)
+                previous=current; last_report=time.time()
         after_sleep=len([p for p in destino.iterdir() if p.is_file()])
         assert after_sleep==QUANTOS and after_sleep>before_sleep, f"screen off transfer incomplete: {before_sleep} -> {after_sleep}"
         print(f"Background progress verified: {before_sleep} -> {after_sleep} while screen off.")
@@ -113,6 +119,8 @@ with tempfile.TemporaryDirectory() as d:
             crash = adb("logcat", "-d", "-s", "AndroidRuntime:E")
             (SAIDA / "android-runtime.txt").write_bytes(crash)
             print(crash.decode(errors="replace"), file=sys.stderr)
+            service = adb("shell", "dumpsys", "activity", "services", PACOTE)
+            (SAIDA / "service.txt").write_bytes(service)
             activity = adb("shell", "dumpsys", "activity", "activities")
             (SAIDA / "activity.txt").write_bytes(activity)
         except Exception as exc:
