@@ -84,6 +84,17 @@ with tempfile.TemporaryDirectory() as d:
         srv.close_receiver(); srv = None
         assert "FATAL EXCEPTION" not in adb("logcat", "-d", "-s", "AndroidRuntime:E").decode(errors="replace")
         print(f"APROVADO: QR vincula, serviço em background, {QUANTOS} arquivos copiados idênticos e fila preservada")
+    except BaseException:
+        # Synthetic runner only: retain crash-stack evidence before emulator shuts down.
+        try:
+            crash = adb("logcat", "-d", "-s", "AndroidRuntime:E")
+            (SAIDA / "android-runtime.txt").write_bytes(crash)
+            print(crash.decode(errors="replace"), file=sys.stderr)
+            activity = adb("shell", "dumpsys", "activity", "activities")
+            (SAIDA / "activity.txt").write_bytes(activity)
+        except Exception as exc:
+            print("Could not collect crash evidence:", type(exc).__name__, file=sys.stderr)
+        raise
     finally:
         adb("shell", "settings", "put", "global", "always_finish_activities", "0")
         if srv: srv.close_receiver()
