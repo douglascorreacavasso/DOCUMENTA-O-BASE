@@ -1,0 +1,29 @@
+package br.com.ponte.arquivos;
+import java.nio.charset.StandardCharsets;
+import java.util.Base64;
+import java.security.MessageDigest;
+import java.util.Locale;
+import javax.crypto.Mac;
+import javax.crypto.spec.SecretKeySpec;
+
+public final class Protocol {
+  public static final String SCHEMA="ponte.files.v1";
+  public static String hex(byte[] a){StringBuilder s=new StringBuilder();for(byte b:a)s.append(String.format(Locale.ROOT,"%02x",b&255));return s.toString();}
+  public static String nameB64(String name){return Base64.getUrlEncoder().withoutPadding().encodeToString(name.getBytes(StandardCharsets.UTF_8));}
+  public static boolean isSha(String s){return s!=null&&s.matches("[0-9a-f]{64}");}
+  public static String receipt(String token,String id,String name,long size,String sha)throws Exception{
+    String payload=id+"\n"+nameB64(name)+"\n"+size+"\n"+sha+"\ncommitted";
+    Mac m=Mac.getInstance("HmacSHA256");m.init(new SecretKeySpec(token.getBytes(StandardCharsets.UTF_8),"HmacSHA256"));
+    return hex(m.doFinal(payload.getBytes(StandardCharsets.US_ASCII)));
+  }
+  public static boolean safeEquals(String a,String b){return a!=null&&b!=null&&MessageDigest.isEqual(a.getBytes(StandardCharsets.US_ASCII),b.getBytes(StandardCharsets.US_ASCII));}
+  public static String endpoint(String ip,String port){
+    // Only literal RFC1918 IPv4, no DNS resolution/redirect/WAN.
+    if(ip==null||!ip.matches("[0-9]{1,3}(\\.[0-9]{1,3}){3}"))throw new IllegalArgumentException("Use IPv4 privado do PC.");
+    String[] p=ip.split("\\.");int[] n=new int[4];for(int i=0;i<4;i++){n[i]=Integer.parseInt(p[i]);if(n[i]>255||!p[i].equals(Integer.toString(n[i])))throw new IllegalArgumentException("IPv4 inválido.");}
+    if(!(n[0]==10||n[0]==172&&n[1]>=16&&n[1]<=31||n[0]==192&&n[1]==168))throw new IllegalArgumentException("Endereço fora da rede local privada.");
+    int portNumber=Integer.parseInt(port);if(portNumber<1||portNumber>65535)throw new IllegalArgumentException("Porta inválida.");
+    return "https://"+ip+":"+portNumber;
+  }
+  public static boolean validName(String name){return name!=null&&!name.isEmpty()&&name.length()<=240&&!name.equals(".")&&!name.equals("..")&&!name.endsWith(".")&&!name.endsWith(" ")&&!name.matches(".*[\\\\/:*?\"<>|\\p{Cntrl}].*")&&!name.split("\\.",2)[0].matches("(?i)CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9]");}
+}
