@@ -1,0 +1,50 @@
+name: PONTE Android-Windows cross protocol R1
+on:
+  push:
+    branches: ["candidate/ponte-arquivos-integration-r1"]
+    paths: ["projetos/PONTE-ARQUIVOS/integration/**", ".github/workflows/ponte-cross-protocol-r1.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ponte-cross-protocol-r1
+  cancel-in-progress: true
+jobs:
+  cross:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact desktop receiver source
+        uses: actions/checkout@v4
+        with:
+          ref: "59da46a7a1f505e19929ca5f8ae75cf99248e0e9"
+          path: receiver-source
+          sparse-checkout: projetos/PONTE-ARQUIVOS/desktop
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+          cache-disabled: true
+      - name: Build exact Android protocol client for JVM
+        working-directory: projetos/PONTE-ARQUIVOS/integration
+        run: gradle --no-daemon --console plain jvmFixture fixtureDependencies
+      - name: Python receiver on hosted runner
+        run: python -m pip install --disable-pip-version-check cryptography==46.0.5
+      - name: Actual TLS loopback interoperability
+        shell: pwsh
+        working-directory: projetos/PONTE-ARQUIVOS/integration
+        run: |
+          python -B test_loopback.py --desktop "$env:GITHUB_WORKSPACE\receiver-source\projetos\PONTE-ARQUIVOS\desktop" --fixture "build\fixture" --temp "$env:RUNNER_TEMP" --out "$env:RUNNER_TEMP\ponte-cross-proof.json"
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: PONTE-cross-protocol-proof-R1
+          path: ${{ runner.temp }}/ponte-cross-proof.json
+          retention-days: 14
