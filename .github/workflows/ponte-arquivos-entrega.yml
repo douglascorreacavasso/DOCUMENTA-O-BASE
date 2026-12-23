@@ -1,0 +1,50 @@
+name: PONTE Arquivos - prova dos instaladores entregues
+on:
+  push:
+    branches: ["entrega/ponte-arquivos-*"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Liberar KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - run: python3 -m pip install --break-system-packages cryptography==46.0.5
+      - run: cd projetos/PONTE-ARQUIVOS/instaladores && sha256sum -c SHA256.txt
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          script: python3 -B projetos/PONTE-ARQUIVOS/QA/teste_apk_emulador.py projetos/PONTE-ARQUIVOS/instaladores/PONTE-Arquivos-0.1.0.apk
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidencias-apk
+          path: evidencias-apk
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar, abrir e desinstalar o instalador entregue
+        shell: pwsh
+        run: |
+          $exe = Resolve-Path projetos/PONTE-ARQUIVOS/instaladores/PONTE-Arquivos-Setup-0.1.0.exe
+          $p = Start-Process $exe -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -Wait -PassThru
+          if ($p.ExitCode) { throw "instalador saiu com $($p.ExitCode)" }
+          $app = "$env:LOCALAPPDATA\Programs\PonteArquivos"
+          $rel = "$env:RUNNER_TEMP\fumaca.json"
+          $p = Start-Process "$app\PONTE-Arquivos.exe" -ArgumentList '--smoke-test',$rel -Wait -PassThru
+          if ($p.ExitCode -or -not (Test-Path $rel)) { throw 'programa instalado não abriu' }
+          Get-Content $rel
+          Start-Process "$app\unins000.exe" -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES' -Wait
+          Start-Sleep 5
+          if (Test-Path "$app\PONTE-Arquivos.exe") { throw 'desinstalação incompleta' }

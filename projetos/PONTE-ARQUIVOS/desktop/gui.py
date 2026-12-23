@@ -2,6 +2,7 @@
 import os
 import queue
 import socket
+import sys
 import threading
 from pathlib import Path
 import tkinter as tk
@@ -30,7 +31,9 @@ class App:
         self.root=root;self.server=None;self.receiver=None;self.listener=None;self.running=False
         self.events=queue.Queue(maxsize=256);self.transfers={};self.closing=False
         root.title("PONTE Arquivos | Receptor Windows");root.geometry("810x680");root.minsize(730,620);root.configure(bg=BG)
-        self.ico=icon(root);root.iconphoto(True,self.ico)
+        self.ico=icon(root)
+        if getattr(sys,"frozen",False) and os.name=="nt":root.iconbitmap(default=sys.executable)
+        else:root.iconphoto(True,self.ico)
         style=ttk.Style(root);style.theme_use("clam")
         style.configure("TFrame",background=BG);style.configure("TLabel",background=BG,foreground=FG,font=("Segoe UI",10))
         style.configure("Title.TLabel",font=("Segoe UI",22,"bold"),foreground=CYAN)
