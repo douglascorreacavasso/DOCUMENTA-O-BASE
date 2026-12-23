@@ -63,7 +63,7 @@ final class PinnedClient {
   return response(c,200,201);
  }
  boolean verify(JSONObject j,String id,String name,long size,String sha)throws Exception{
-  return j!=null&&Protocol.SCHEMA.equals(j.optString("schema"))&&id.equals(j.optString("id"))&&name.equals(j.optString("name"))&&size==j.optLong("size",-1)&&sha.equals(j.optString("sha256"))&&"committed".equals(j.optString("status"))&&Protocol.safeEquals(Protocol.receipt(token,id,name,size,sha),j.optString("receipt"));
+  return j!=null&&Protocol.receiptMatches(token,id,name,size,sha,j.optString("schema"),j.optString("id"),j.optString("name"),j.optLong("size",-1),j.optString("sha256"),j.optString("status"),j.optString("receipt"));
  }
  void cancel(){HttpsURLConnection c=active;if(c!=null)c.disconnect();}
  interface Progress{void update(long done,long total)throws IOException;}
