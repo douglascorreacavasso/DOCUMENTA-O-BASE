@@ -32,6 +32,8 @@ public final class MainActivity extends Activity {
   }
 
   private final ExecutorService io = Executors.newSingleThreadExecutor();
+  private final ExecutorService thumbnails = new ThreadPoolExecutor(2,2,0L,TimeUnit.MILLISECONDS,new ArrayBlockingQueue<Runnable>(64),new ThreadPoolExecutor.DiscardOldestPolicy());
+  private TransferService.Session transfer;
   private final Handler ui = new Handler(Looper.getMainLooper());
   private final LinkedHashMap<Uri, Item> selected = new LinkedHashMap<>();
   private final ArrayList<Item> visible = new ArrayList<>();
@@ -110,7 +112,10 @@ public final class MainActivity extends Activity {
     root.addView(list, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1));
     setContentView(root);
 
-    store = new Fila(this); jobs.addAll(store.load()); showingQueue = !jobs.isEmpty(); rows.reload();
+    store = new Fila(this); transfer=TransferService.current();
+    if(transfer!=null && transfer.running) { jobs.addAll(transfer.all); client=transfer.client; busy=true; sending=true; progressCard.setVisibility(View.VISIBLE); cancel.setVisibility(View.VISIBLE); ui.post(ticker); }
+    else { jobs.addAll(store.load()); transfer=null; }
+    showingQueue = !jobs.isEmpty(); rows.reload();
     if (b == null) openLink(getIntent());
   }
 
@@ -136,6 +141,7 @@ public final class MainActivity extends Activity {
 
   private void menu(View anchor) {
     PopupMenu m = new PopupMenu(this, anchor);
+    m.getMenu().add("Diagnóstico de conexão").setOnMenuItemClickListener(i -> { say(client==null ? "Sem vínculo: abra o PONTE no PC e leia o QR atualizado. Wi-Fi local necessário." : "Vínculo TLS fixado. "+(reachable?"PC respondeu.":"PC não respondeu; verifique Wi-Fi e o PONTE no PC.")); beat(); return true; });
     m.getMenu().add("Ler QR Code de outro PC").setOnMenuItemClickListener(i -> { scan(); return true; });
     m.getMenu().add("Repetir os que faltaram").setOnMenuItemClickListener(i -> { retry(); return true; });
     m.getMenu().add("Limpar lista").setOnMenuItemClickListener(i -> { clear(); return true; });
@@ -157,14 +163,27 @@ public final class MainActivity extends Activity {
     @Override public Object getItem(int i) { return shown.get(i); }
     @Override public long getItemId(int i) { return i; }
     @Override public View getView(int i, View old, ViewGroup parent) {
-      TextView t = old != null ? (TextView) old : label("", 15);
-      if (old == null) { t.setPadding(dp(4), dp(10), dp(4), dp(10)); t.setMaxLines(2); t.setEllipsize(TextUtils.TruncateAt.MIDDLE); }
-      Object o = shown.get(i); t.setTextColor(TEXT);
-      if (o instanceof Job) {
-        Job j = (Job) o; boolean bad = !j.done() && (j.state.startsWith("Falhou") || j.state.startsWith("Já existe") || j.state.startsWith("Recibo") || j.state.startsWith("Origem") || j.state.startsWith("Recebido"));
-        t.setText((j.done() ? "✓  " : bad ? "✕  " : "…  ") + j.name + "\n      " + j.state); t.setTextColor(j.done() ? CYAN : bad ? RED : TEXT);
-      } else { Item x = (Item) o; t.setText(x.folder ? "📁  " + x.name : (selected.containsKey(x.uri) ? "☑  " : "☐  ") + x.name); }
-      return t;
+      LinearLayout line=row(); line.setGravity(Gravity.CENTER_VERTICAL); line.setPadding(dp(4),dp(4),dp(4),dp(4));
+      Object o=shown.get(i); TextView t=label("",15); t.setMaxLines(2); t.setEllipsize(TextUtils.TruncateAt.MIDDLE);
+      if(o instanceof Job){
+        Job j=(Job)o; t.setText(j.name+"\n"+j.state); t.setTextColor(j.done()?CYAN:TEXT);
+      }else{
+        Item x=(Item)o;
+        if(!x.folder){
+          CheckBox checkbox=new CheckBox(MainActivity.this); checkbox.setButtonTintList(ColorStateList.valueOf(CYAN));
+          checkbox.setChecked(selected.containsKey(x.uri)); checkbox.setClickable(false); checkbox.setFocusable(false); line.addView(checkbox);
+          ImageView preview=new ImageView(MainActivity.this); preview.setScaleType(ImageView.ScaleType.CENTER_CROP); preview.setImageResource(android.R.drawable.ic_menu_gallery);
+          line.addView(preview,new LinearLayout.LayoutParams(dp(48),dp(48)));
+          if(Build.VERSION.SDK_INT>=29 && !thumbnails.isShutdown()) thumbnails.execute(()->{
+            try{ String mime=getContentResolver().getType(x.uri); if(mime!=null && (mime.startsWith("image/")||mime.startsWith("video/"))){
+              android.graphics.Bitmap bitmap=getContentResolver().loadThumbnail(x.uri,new android.util.Size(dp(64),dp(64)),null);
+              ui.post(()->{ if(!isDestroyed() && preview.isAttachedToWindow()) preview.setImageBitmap(bitmap); });
+            }}catch(Exception ignored){}
+          });
+        }
+        t.setText((x.folder?"PASTA  ":"")+x.name);
+      }
+      line.addView(t,weight()); return line;
     }
     void click(int i) {
       Object o = shown.get(i); if (busy || !(o instanceof Item)) return; Item x = (Item) o;
@@ -227,7 +246,8 @@ public final class MainActivity extends Activity {
       PinnedClient ok = null; String text;
       try { PinnedClient next = new PinnedClient(Protocol.endpoint(ip, port), pin); next.pair(code); ok = next; text = "Vinculado ao PC " + ip + ". Escolha os arquivos."; }
       catch (java.net.ConnectException | java.net.SocketTimeoutException | java.net.NoRouteToHostException e) { text = "O celular não alcançou o PC. Confira se os dois estão no mesmo Wi-Fi e se o Windows liberou o PONTE Arquivos na rede."; }
-      catch (Exception e) { text = "Não vinculou. Leia de novo o QR Code que está na tela do PC."; }
+      catch (javax.net.ssl.SSLHandshakeException e) { text = "Identidade TLS não confirmada. Confira o QR do próprio PC; conexão bloqueada."; }
+      catch (Exception e) { text = "Não vinculou. O código pode ter expirado ou sido usado. Leia o QR atualizado no PC e tente de novo."; }
       final PinnedClient linked = ok; final String message = text;
       ui.post(() -> { client = linked; busy = false; reachable = linked != null; pcInternet = null; status.setText(message); buttons(); beat(); });
     });
@@ -275,7 +295,7 @@ public final class MainActivity extends Activity {
     if (result != RESULT_OK || data == null || busy) return;
     int flags = data.getFlags() & (Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
     if (req == TREE && data.getData() != null) {
-      treeUri = data.getData(); grant(treeUri, flags); selected.clear(); folders.clear(); folders.push(DocumentsContract.getTreeDocumentId(treeUri)); loadFolder();
+      treeUri = data.getData(); grant(treeUri, flags); folders.clear(); folders.push(DocumentsContract.getTreeDocumentId(treeUri)); loadFolder();
     } else if (req == PICK) {
       treeUri = null; folders.clear(); LinkedHashSet<Uri> uris = new LinkedHashSet<>(); ClipData clip = data.getClipData();
       if (clip != null) for (int i = 0; i < clip.getItemCount(); i++) uris.add(clip.getItemAt(i).getUri()); else uris.add(data.getData());
@@ -303,12 +323,11 @@ public final class MainActivity extends Activity {
 
   /** Monta a lista fora da tela, para não travar com milhares de arquivos. */
   private void list(boolean select, Callable<ArrayList<Item>> read) {
-    busy = true; showingQueue = false; visible.clear(); search.setText(""); rows.reload(); listTitle.setText("Carregando a lista…");
+    busy = true; showingQueue = false; if(!select) visible.clear(); search.setText(""); rows.reload(); listTitle.setText("Carregando a lista…");
     io.execute(() -> {
       ArrayList<Item> got = null; try { got = read.call(); } catch (Exception ignored) {} final ArrayList<Item> items = got;
       ui.post(() -> {
-        busy = false; if (items == null) say("Não foi possível abrir esta pasta."); else visible.addAll(items);
-        if (select) { selected.clear(); for (Item x : visible) selected.put(x.uri, x); } rows.reload();
+        busy = false; if (items == null) say("Não foi possível abrir esta pasta."); else if(select) { LinkedHashMap<Uri,Item> appended=new LinkedHashMap<>(); for(Item x:selected.values()) appended.put(x.uri,x); for(Item x:visible) if(!x.folder) appended.put(x.uri,x); for(Item x:items) { appended.put(x.uri,x); selected.put(x.uri,x); } visible.clear(); visible.addAll(appended.values()); } else visible.addAll(items); rows.reload();
       });
     });
   }
@@ -327,10 +346,12 @@ public final class MainActivity extends Activity {
   private void enqueue(boolean move) {
     if (busy) return; if (selected.isEmpty()) { say("Marque os arquivos na lista."); return; } if (!ready()) return;
     Runnable run = () -> {
-      if (busy) return; ArrayList<Job> done = new ArrayList<>(), added = new ArrayList<>(); int refused = 0; for (Job j : jobs) if (j.done()) done.add(j);
-      for (Item x : selected.values()) { if (!Protocol.validName(x.name)) { refused++; continue; } Job j = new Job(UUID.randomUUID().toString(), x.uri, x.name, move); j.endpoint = client.endpoint; j.fingerprint = client.pin; added.add(j); }
+      if (busy) return; ArrayList<Job> added = new ArrayList<>(); int refused = 0; int duplicate=0;
+      for (Item x : selected.values()) { if (!Protocol.validName(x.name)) { refused++; continue; } boolean exists=false; for(Job pending:jobs) if(!pending.done() && pending.uri.equals(x.uri) && pending.endpoint.equals(client.endpoint) && pending.fingerprint.equals(client.pin)) { exists=true; break; }
+        if(exists){ duplicate++; continue; } Job j = new Job(UUID.randomUUID().toString(), x.uri, x.name, move); j.endpoint = client.endpoint; j.fingerprint = client.pin; added.add(j); }
       if (refused > 0) say(refused + " arquivo(s) ficaram de fora: o nome não é aceito pelo Windows.");
-      store.removeDone(done); jobs.removeAll(new HashSet<>(done)); persistOk = store.save(added); if (!persistOk) { say("Não foi possível gravar a fila no celular; nada foi enviado."); rows.reload(); return; }
+      if(duplicate>0) say(duplicate+" arquivo(s) já estavam pendentes; modo de transferência original mantido.");
+      persistOk = store.save(added); if (!persistOk) { say("Não foi possível gravar a fila no celular; nada foi enviado."); rows.reload(); return; }
       jobs.addAll(added); selected.clear(); begin();
     };
     if (move) new AlertDialog.Builder(this).setTitle("Mover " + selected.size() + " arquivo(s)?").setMessage("Cada original só é apagado do celular depois que o PC confirma que recebeu o arquivo inteiro. Se algo falhar, o original fica.").setNegativeButton("Cancelar", null).setPositiveButton("Mover", (d, w) -> run.run()).show(); else run.run();
@@ -348,25 +369,26 @@ public final class MainActivity extends Activity {
 
   // ---------- Envio ----------
   private void begin() {
-    if (busy) return; final PinnedClient c = client; final ArrayList<Job> todo = new ArrayList<>(), other = new ArrayList<>();
-    for (Job j : jobs) if (!j.done()) { if (c.endpoint.equals(j.endpoint) && c.pin.equals(j.fingerprint)) { j.state = "Na fila"; todo.add(j); } else { j.state = "De outro vínculo: use Mais, Reassociar"; other.add(j); } }
-    showingQueue = true; rows.reload(); if (todo.isEmpty()) { say("Os pendentes são de outro vínculo. Use Mais, Reassociar pendentes."); return; }
-    cancelled = false; busy = true; sending = true; total = todo.size(); finished = 0; failed = 0; fileDone = 0; fileSize = 0; current = ""; phase = "Preparando"; startedAt = SystemClock.elapsedRealtime();
-    getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON); progressCard.setVisibility(View.VISIBLE); cancel.setVisibility(View.VISIBLE); cancel.setEnabled(true); buttons(); ui.removeCallbacks(ticker); ticker.run();
-    io.execute(() -> {
-      String stop = null; int unreachable = 0;
-      try {
-        for (Job j : todo) {
-          if (cancelled) break; current = j.name; fileDone = 0; fileSize = 0;
-          boolean reached = execute(j, c); if (j.done()) finished++; else if (!cancelled) failed++;
-          unreachable = reached ? 0 : unreachable + 1;
-          if (unreachable >= 3) { stop = "O PC parou de responder. Confira o programa no PC e o Wi-Fi, e leia o QR Code de novo."; break; }
-        }
-      } finally { final String why = stop; ui.post(() -> end(why)); }
-    });
+    if(busy) return;
+    final ArrayList<Job> todo=new ArrayList<>();
+    for(Job j:jobs) if(!j.done() && client.endpoint.equals(j.endpoint) && client.pin.equals(j.fingerprint)) todo.add(j);
+    showingQueue=true; rows.reload();
+    if(todo.isEmpty()){say("Sem pendentes deste vínculo. Use Mais, Reassociar se necessário.");return;}
+    if(!store.save(todo)){say("Não foi possível gravar a fila. Nada enviado.");return;}
+    try{
+      transfer=TransferService.start(this,client,jobs,todo);
+      busy=true; sending=true; cancelled=false; progressCard.setVisibility(View.VISIBLE); cancel.setVisibility(View.VISIBLE); cancel.setEnabled(true);
+      if(Build.VERSION.SDK_INT>=33 && checkSelfPermission("android.permission.POST_NOTIFICATIONS")!=android.content.pm.PackageManager.PERMISSION_GRANTED) requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"},31);
+      buttons(); ui.removeCallbacks(ticker); ticker.run();
+    }catch(RuntimeException ex){say("Android não permitiu iniciar a transferência. Fila preservada; tente novamente com o aplicativo aberto.");}
   }
-  private final Runnable ticker = new Runnable() { @Override public void run() { if (!sending) return; showProgress(); rows.notifyDataSetChanged(); ui.postDelayed(this, 200); } };
-
+  private final Runnable ticker=new Runnable(){public void run(){
+    if(transfer==null)return;
+    total=transfer.todo.size(); finished=transfer.finished; failed=transfer.failed; fileDone=transfer.fileDone; fileSize=transfer.fileSize;
+    current=transfer.current; phase=transfer.phase; startedAt=transfer.startedAt; cancelled=transfer.cancelled;
+    if(transfer.running){showProgress(); rows.notifyDataSetChanged(); ui.postDelayed(this,200);}
+    else {String why=transfer.why; transfer=null; end(why);}
+  }};
   private void showProgress() {
     int n = finished + failed, t = Math.max(1, total); double part = fileSize > 0 ? Math.min(1d, (double) fileDone / fileSize) : 0; double all = Math.min(1d, (n + part) / t);
     totalBar.setProgress((int) (all * 1000));
@@ -385,47 +407,6 @@ public final class MainActivity extends Activity {
     progressFile.setText(missing == 0 ? "Tudo está no computador." : "Os que faltaram continuam no celular. Veja o motivo na lista; para tentar de novo, use Mais, Repetir os que faltaram.");
     progressFile.setSingleLine(false); if (why != null) say(why); rows.reload();
   }
-  private void cancelSend() { if (!sending) return; cancelled = true; cancel.setEnabled(false); if (client != null) client.cancel(); say("Cancelando… nenhum outro original será apagado."); }
-
-  private void mark(Job j, String state) { j.state = state; persistOk = store.save(Collections.singletonList(j)); }
-  private void guard() throws IOException { if (!persistOk) throw new IOException("Fila não gravada"); if (cancelled || Thread.currentThread().isInterrupted()) throw new IOException("Cancelado"); }
-  private InputStream source(Uri u) throws IOException { InputStream in = getContentResolver().openInputStream(u); if (in == null) throw new IOException("Origem indisponível"); return in; }
-  private static final class Digest { final long size; final String sha; Digest(long n, String s) { size = n; sha = s; } }
-  private Digest digest(Uri uri) throws Exception {
-    MessageDigest md = MessageDigest.getInstance("SHA-256"); long n = 0;
-    try (InputStream in = source(uri)) { byte[] b = new byte[65536]; int r; while ((r = in.read(b)) != -1) { guard(); md.update(b, 0, r); n = Math.addExact(n, r); } }
-    return new Digest(n, Protocol.hex(md.digest()));
-  }
-
-  /** Envia um arquivo. Devolve false só quando o PC não respondeu ou desfez o vínculo. */
-  private boolean execute(Job j, PinnedClient c) {
-    boolean network = false;
-    try {
-      guard(); phase = "Conferindo"; mark(j, "Conferindo"); Digest d = digest(j.uri); guard();
-      if (j.size >= 0 && (j.size != d.size || !j.sha.equals(d.sha))) { mark(j, "Origem alterada: escolha o arquivo de novo"); return true; }
-      j.size = d.size; j.sha = d.sha; fileSize = d.size; mark(j, "Enviando"); guard(); network = true; JSONObject receipt = c.getReceipt(j.id);
-      if (receipt == null) {
-        phase = "Enviando";
-        try (InputStream in = source(j.uri)) { receipt = c.upload(j.id, j.name, j.size, j.sha, in, (n, all) -> { guard(); fileDone = n; }); }
-        catch (Exception e) {
-          guard(); receipt = c.getReceipt(j.id);
-          if (receipt == null) { String m = String.valueOf(e.getMessage()); mark(j, m.equals("HTTP 409") ? "Já existe no PC um arquivo com este nome" : m.equals("HTTP 413") ? "Falhou: grande demais" : m.equals("HTTP 503") ? "Falhou: o PC não conseguiu gravar (confira o espaço no disco)" : "Falhou: o PC recusou ou a conexão caiu"); return true; }
-        }
-      }
-      phase = "Confirmando"; guard(); if (!c.verify(receipt, j.id, j.name, j.size, j.sha)) { mark(j, "Recibo inválido; original mantido"); return true; }
-      if (!j.move) { mark(j, "Copiado"); return true; }
-      mark(j, "Recebido; confirmando original"); guard(); Digest now = digest(j.uri); guard();
-      if (now.size != j.size || !now.sha.equals(j.sha)) { mark(j, "Recebido; o original mudou e foi mantido"); return true; }
-      if (!Protocol.deleteAllowed(j.move, true, cancelled, persistOk, canDelete(j.uri), j.size, j.sha, now.size, now.sha)) { mark(j, "Recebido; o Android não deixou apagar o original"); return true; }
-      guard();
-      try { mark(j, DocumentsContract.deleteDocument(getContentResolver(), j.uri) ? "Movido" : "Recebido; não apagou o original, confira"); }
-      catch (Exception e) { mark(j, "Recebido; não apagou o original, confira"); }
-      return true;
-    } catch (Exception e) {
-      mark(j, cancelled ? "Cancelado; original mantido" : network ? "Falhou: o PC não respondeu" : "Falhou: não foi possível ler o arquivo no celular"); return cancelled || !network;
-    } finally { c.cancel(); }
-  }
-  private boolean canDelete(Uri uri) { try (Cursor c = getContentResolver().query(uri, new String[]{DocumentsContract.Document.COLUMN_FLAGS}, null, null, null)) { return c != null && c.moveToFirst() && (c.getInt(0) & DocumentsContract.Document.FLAG_SUPPORTS_DELETE) != 0; } catch (Exception e) { return false; } }
-
-  @Override protected void onDestroy() { cancelled = true; sending = false; ui.removeCallbacksAndMessages(null); if (client != null) client.cancel(); io.shutdownNow(); super.onDestroy(); }
+  private void cancelSend() { if (!sending) return; TransferService.cancel(transfer); cancel.setEnabled(false); say("Cancelando. Nenhum outro original será apagado."); }
+  @Override protected void onDestroy() { ui.removeCallbacksAndMessages(null); thumbnails.shutdownNow(); if(!sending && client!=null)client.cancel(); io.shutdownNow(); super.onDestroy(); }
 }
