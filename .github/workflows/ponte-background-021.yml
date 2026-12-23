@@ -1,0 +1,99 @@
+name: PONTE 0.2.1 candidate validation
+on:
+  push:
+    branches: ["candidate/ponte-background-0.2.1-20261223"]
+    paths: ["projetos/PONTE-ARQUIVOS/**", ".github/workflows/ponte-background-021.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: ponte-background-021
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+          cache-disabled: true
+      - name: Build, unit tests, and lint
+        working-directory: projetos/PONTE-ARQUIVOS/android
+        run: gradle --no-daemon --console plain testDebugUnitTest assembleDebug lintDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PONTE-0.2.1-debug-not-for-installation
+          path: projetos/PONTE-ARQUIVOS/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 14
+  cross:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+          cache-disabled: true
+      - run: python -m pip install --disable-pip-version-check cryptography==46.0.5
+      - working-directory: projetos/PONTE-ARQUIVOS/integration
+        run: gradle --no-daemon --console plain jvmFixture fixtureDependencies
+      - name: TLS against current receiver
+        shell: pwsh
+        working-directory: projetos/PONTE-ARQUIVOS/integration
+        run: python -B test_loopback.py --desktop "../desktop" --fixture "build/fixture" --temp "$env:RUNNER_TEMP" --out "$env:RUNNER_TEMP/ponte-cross-proof.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ponte-021-interoperability
+          path: ${{ runner.temp }}/ponte-cross-proof.json
+  emulator:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: PONTE-0.2.1-debug-not-for-installation
+          path: /tmp/ponte-apk
+      - name: Start emulator on CI runner only
+        run: |
+          set -eu
+          test -e /dev/kvm
+          sudo chmod a+rw /dev/kvm
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'system-images;android-35;google_apis;x86_64'
+          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd --name ponte-test --package 'system-images;android-35;google_apis;x86_64'
+          "$ANDROID_HOME/emulator/emulator" -avd ponte-test -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect > /tmp/ponte-emulator.log 2>&1 &
+          adb wait-for-device
+          timeout 180 bash -c 'until [[ "$(adb shell getprop sys.boot_completed | tr -d "\r")" == "1" ]]; do sleep 3; done'
+          adb shell input keyevent 82
+      - name: Synthetic files, home, screen sleep, queue reopening
+        working-directory: projetos/PONTE-ARQUIVOS/QA
+        run: |
+          python -m pip install --disable-pip-version-check cryptography==46.0.5
+          python -B teste_background_021.py /tmp/ponte-apk/app-debug.apk
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ponte-021-emulator-evidence
+          path: |
+            /tmp/ponte-emulator.log
+            projetos/PONTE-ARQUIVOS/QA/evidencias-apk/
