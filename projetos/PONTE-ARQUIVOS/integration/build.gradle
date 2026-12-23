@@ -1,0 +1,18 @@
+plugins { id 'java' }
+repositories { mavenCentral() }
+dependencies { implementation 'org.json:json:20240303' }
+sourceSets {
+ main {
+  java { srcDirs = ['src','../android/app/src/main/java']; include 'br/com/ponte/arquivos/Protocol.java','br/com/ponte/arquivos/PinnedClient.java','br/com/ponte/arquivos/InterOpClient.java' }
+ }
+}
+java { toolchain { languageVersion = JavaLanguageVersion.of(17) } }
+tasks.register('jvmFixture',Sync) {
+ dependsOn classes
+ from sourceSets.main.output
+ into layout.buildDirectory.dir('fixture/classes')
+}
+tasks.register('fixtureDependencies',Sync) {
+ from configurations.runtimeClasspath
+ into layout.buildDirectory.dir('fixture/lib')
+}
