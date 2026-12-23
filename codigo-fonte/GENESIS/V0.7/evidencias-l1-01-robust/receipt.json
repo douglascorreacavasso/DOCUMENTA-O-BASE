@@ -1,0 +1,1797 @@
+{
+  "metrics": {
+    "holdout_mean_delta": 0.10482143197901388,
+    "primary_mean_delta": 0.09711362852774945,
+    "nonnegative_seeds": 5,
+    "mean_A_holdout": 0.4769914578516588,
+    "mean_B_holdout": 0.5818128898306727
+  },
+  "checks": {
+    "positive_holdout": true,
+    "primary_nonnegative": true,
+    "seeds_4_of_6": true,
+    "same_budget": true,
+    "native_baseline_exact": true,
+    "CLI_API_parity": true,
+    "opt_in_guard": true
+  },
+  "gate": true,
+  "rows": [
+    {
+      "seed": 211,
+      "split": "calib",
+      "A": {
+        "seed": 211,
+        "mode": "exact_native_with_diagnostics",
+        "genome": [
+          -0.4177403537056502,
+          -0.2978111366322157,
+          0.6101997466940672,
+          0.8511152203533817,
+          1.0,
+          1.0,
+          -0.9954312912998698,
+          -0.7685695262911549,
+          0.37920533399379136,
+          -0.31507232550445036,
+          0.17334344046450864,
+          -0.4152660669986805,
+          0.07364104564772736,
+          -0.2655623136537939
+        ],
+        "best_primary": 0.667909060029189,
+        "chosen_primary": 0.667909060029189,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.316957490594603,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.316957490594603,
+              0.06502952579386391
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.316957490594603,
+            "archive_size": 3,
+            "diagnostic_primary": [
+              0.316957490594603,
+              0.08700714167743637
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.316957490594603,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.316957490594603,
+              0.26980831401769884
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.4849083435661944,
+            "archive_size": 6,
+            "diagnostic_primary": [
+              0.4849083435661944,
+              0.2577995196121207
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.4849083435661944,
+            "archive_size": 7,
+            "diagnostic_primary": [
+              0.4849083435661944,
+              0.3355990985994207
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.667909060029189,
+            "archive_size": 9,
+            "diagnostic_primary": [
+              0.667909060029189,
+              0.06231302506510863
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "B": {
+        "seed": 211,
+        "mode": "robust_archive",
+        "genome": [
+          -0.24914837891615482,
+          -0.2690985673340602,
+          0.532219514212211,
+          0.7937548728712399,
+          1.0,
+          0.8723170243745478,
+          -0.8520839254753281,
+          -0.8832193184742942,
+          0.21349680175395636,
+          -0.16136585500457157,
+          0.35547622832384745,
+          -0.7847803120351526,
+          0.9672374101046708,
+          -0.5538945882893218
+        ],
+        "best_primary": 0.4670322113099078,
+        "chosen_primary": 0.4670322113099078,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.316957490594603,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.316957490594603,
+              0.06502952579386391
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.316957490594603,
+            "archive_size": 3,
+            "diagnostic_primary": [
+              0.316957490594603,
+              0.18421086616114118
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.316957490594603,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.316957490594603,
+              0.17784331189795408
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.342363528071729,
+            "archive_size": 6,
+            "diagnostic_primary": [
+              0.342363528071729,
+              0.2947696793184992
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.4670322113099078,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.4670322113099078,
+              0.42489271992636457
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.4670322113099078,
+            "archive_size": 9,
+            "diagnostic_primary": [
+              0.4670322113099078,
+              0.26438586466239006
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "A_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.187852704354444,
+          "work_simulated": 96.06951177970065,
+          "contacts_simulated": 461.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.5484640506520282,
+          "work_simulated": 93.79361671052939,
+          "contacts_simulated": 397.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.6726958349201082,
+          "work_simulated": 95.09301047777335,
+          "contacts_simulated": 364.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.6254151397549058,
+          "work_simulated": 99.71081463801042,
+          "contacts_simulated": 342.0
+        }
+      ],
+      "B_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": -0.10108511060515722,
+          "work_simulated": 140.8904786358442,
+          "contacts_simulated": 677.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.2522276095139467,
+          "work_simulated": 153.72478235954435,
+          "contacts_simulated": 490.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.4736293180638552,
+          "work_simulated": 155.69017133000085,
+          "contacts_simulated": 525.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.37505449671842184,
+          "work_simulated": 129.80631312532816,
+          "contacts_simulated": 623.0
+        }
+      ],
+      "delta_holdout": -0.25865035399760494,
+      "delta_primary": -0.20087684871928124,
+      "native_exact": true
+    },
+    {
+      "seed": 251,
+      "split": "calib",
+      "A": {
+        "seed": 251,
+        "mode": "exact_native_with_diagnostics",
+        "genome": [
+          0.12095826587981581,
+          -0.971101618914519,
+          -1.0,
+          -0.5020689828263983,
+          -1.0,
+          0.5572612769905771,
+          -1.0,
+          0.5837567935365838,
+          -0.6891261222472475,
+          -0.05764464104646061,
+          0.21234949698440037,
+          0.6719609198297617,
+          -0.22351187073982892,
+          0.4421583681585053
+        ],
+        "best_primary": 0.44036851261800036,
+        "chosen_primary": 0.44036851261800036,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.13180517508661466,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.13180517508661466,
+              0.10805089999842055
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.3093019402693472,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.3093019402693472,
+              0.2848995403960358
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.3093019402693472,
+            "archive_size": 5,
+            "diagnostic_primary": [
+              0.3093019402693472,
+              0.2554058375498017
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.3226091630821263,
+            "archive_size": 7,
+            "diagnostic_primary": [
+              0.3226091630821263,
+              0.2836405684461035
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.3226091630821263,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.3226091630821263,
+              0.3212667121027019
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.44036851261800036,
+            "archive_size": 10,
+            "diagnostic_primary": [
+              0.44036851261800036,
+              0.29163300747051185
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "B": {
+        "seed": 251,
+        "mode": "robust_archive",
+        "genome": [
+          0.5240070042373087,
+          -0.7872406495630965,
+          -1.0,
+          -0.8107916272068989,
+          -0.8379733404371268,
+          -0.5270495791535958,
+          -0.9173629521998564,
+          0.7595593472193728,
+          -1.0,
+          -0.4109399977775066,
+          0.08152065188525592,
+          1.0,
+          0.31185237954307854,
+          0.1724684559815836
+        ],
+        "best_primary": 0.9109658931729792,
+        "chosen_primary": 0.9109658931729792,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.13180517508661466,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.13180517508661466,
+              0.10805089999842055
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.32789048765765716,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.32789048765765716,
+              0.26895092303528695
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.3967794624808616,
+            "archive_size": 6,
+            "diagnostic_primary": [
+              0.3967794624808616,
+              0.27461823243351413
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.5032263323890316,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.5032263323890316,
+              0.2836405684461035
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.7428911188934795,
+            "archive_size": 10,
+            "diagnostic_primary": [
+              0.7428911188934795,
+              0.19837585937185767
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.9109658931729792,
+            "archive_size": 12,
+            "diagnostic_primary": [
+              0.9109658931729792,
+              0.7231136040087502
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "A_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.18985618785440386,
+          "work_simulated": 75.0046961668896,
+          "contacts_simulated": 248.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.46579052046703373,
+          "work_simulated": 90.41575505540608,
+          "contacts_simulated": 215.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.435280607877595,
+          "work_simulated": 89.02291010402834,
+          "contacts_simulated": 214.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.424537191569122,
+          "work_simulated": 88.65132664472095,
+          "contacts_simulated": 214.0
+        }
+      ],
+      "B_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.3408611351171103,
+          "work_simulated": 102.57829518049978,
+          "contacts_simulated": 268.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.9330728070837827,
+          "work_simulated": 118.95851426773729,
+          "contacts_simulated": 238.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.9104285796159397,
+          "work_simulated": 119.63753270757165,
+          "contacts_simulated": 242.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.8909695518097691,
+          "work_simulated": 118.12800822179389,
+          "contacts_simulated": 258.0
+        }
+      ],
+      "delta_holdout": 0.3899668914646118,
+      "delta_primary": 0.4705973805549788,
+      "native_exact": true
+    },
+    {
+      "seed": 307,
+      "split": "holdout",
+      "A": {
+        "seed": 307,
+        "mode": "exact_native_with_diagnostics",
+        "genome": [
+          -0.24419036201607563,
+          0.23790935310913772,
+          -1.0,
+          0.5376415292771934,
+          -0.9297570827231545,
+          0.8200065636972924,
+          0.5524722264300033,
+          -0.5005173082017302,
+          0.47299569646813344,
+          0.011663209995742219,
+          0.5052300112829988,
+          0.3371963423119366,
+          0.3420173898351671,
+          0.5244088599244732
+        ],
+        "best_primary": 0.5112722519538009,
+        "chosen_primary": 0.5112722519538009,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.34749668184657234,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.34749668184657234,
+              0.12277995682150222
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.34968766931187184,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.34968766931187184,
+              0.26324853961620776
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.4712957488117424,
+            "archive_size": 6,
+            "diagnostic_primary": [
+              0.4712957488117424,
+              0.3093570019036448
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.4712957488117424,
+            "archive_size": 7,
+            "diagnostic_primary": [
+              0.4712957488117424,
+              0.2992130980691343
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.5112722519538009,
+            "archive_size": 9,
+            "diagnostic_primary": [
+              0.5112722519538009,
+              0.4274294975107996
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.5112722519538009,
+            "archive_size": 10,
+            "diagnostic_primary": [
+              0.5112722519538009,
+              0.47187422620802744
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "B": {
+        "seed": 307,
+        "mode": "robust_archive",
+        "genome": [
+          1.0,
+          0.715693263687983,
+          -0.5542780699849627,
+          0.1823200024280243,
+          -1.0,
+          0.07479105474882178,
+          0.6139910175676161,
+          -0.8544652043732957,
+          0.4963076322944032,
+          -0.49534724547131315,
+          -0.5168670789785249,
+          0.574641841688434,
+          -0.1955560448858335,
+          0.0575209628595134
+        ],
+        "best_primary": 0.5416676863705359,
+        "chosen_primary": 0.5416676863705359,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.34749668184657234,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.34749668184657234,
+              0.12277995682150222
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.34968766931187184,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.34968766931187184,
+              0.2311213238323099
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.34968766931187184,
+            "archive_size": 5,
+            "diagnostic_primary": [
+              0.34968766931187184,
+              0.3481369260428695
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.34968766931187184,
+            "archive_size": 6,
+            "diagnostic_primary": [
+              0.34968766931187184,
+              0.3192767024764286
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.5112722519538009,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.5112722519538009,
+              0.42311699186667384
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.5416676863705359,
+            "archive_size": 10,
+            "diagnostic_primary": [
+              0.5416676863705359,
+              0.3256687738249927
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "A_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.20191002010141534,
+          "work_simulated": 126.98301558139617,
+          "contacts_simulated": 350.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.42631829043206604,
+          "work_simulated": 123.40256946987799,
+          "contacts_simulated": 329.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.5289575916725361,
+          "work_simulated": 130.2354935072774,
+          "contacts_simulated": 317.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.5630573824053543,
+          "work_simulated": 131.62361064011324,
+          "contacts_simulated": 314.0
+        }
+      ],
+      "B_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.3098138649164151,
+          "work_simulated": 65.72073198282851,
+          "contacts_simulated": 419.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.4591290087174514,
+          "work_simulated": 63.21058516627054,
+          "contacts_simulated": 465.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.5625506179690556,
+          "work_simulated": 65.02524985725609,
+          "contacts_simulated": 465.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.5651731822971929,
+          "work_simulated": 66.43871437615459,
+          "contacts_simulated": 464.0
+        }
+      ],
+      "delta_holdout": 0.04410584732218581,
+      "delta_primary": 0.03039543441673498,
+      "native_exact": true
+    },
+    {
+      "seed": 359,
+      "split": "holdout",
+      "A": {
+        "seed": 359,
+        "mode": "exact_native_with_diagnostics",
+        "genome": [
+          -0.5502935582760696,
+          0.7979280428703809,
+          -0.024438963059513374,
+          -1.0,
+          1.0,
+          0.5250885775987919,
+          -0.669972461674304,
+          0.9234156852354846,
+          0.8683573056044996,
+          0.37904721150157117,
+          0.4742006354910929,
+          1.0,
+          -0.0347981017554333,
+          0.3283938289271256
+        ],
+        "best_primary": 0.5277763167171606,
+        "chosen_primary": 0.5277763167171606,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.30500527966808183,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.30500527966808183,
+              0.21246383169637498
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.30500527966808183,
+            "archive_size": 3,
+            "diagnostic_primary": [
+              0.30500527966808183,
+              0.2320106058488543
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.30500527966808183,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.30500527966808183,
+              0.29966548890904265
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.30500527966808183,
+            "archive_size": 5,
+            "diagnostic_primary": [
+              0.30500527966808183,
+              0.13816330467668136
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.5277763167171606,
+            "archive_size": 7,
+            "diagnostic_primary": [
+              0.5277763167171606,
+              0.2836611253538468
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.5277763167171606,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.5277763167171606,
+              0.4480883827630282
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "B": {
+        "seed": 359,
+        "mode": "robust_archive",
+        "genome": [
+          -0.5502935582760696,
+          0.7979280428703809,
+          -0.024438963059513374,
+          -1.0,
+          1.0,
+          0.5250885775987919,
+          -0.669972461674304,
+          0.9234156852354846,
+          0.8683573056044996,
+          0.37904721150157117,
+          0.4742006354910929,
+          1.0,
+          -0.0347981017554333,
+          0.3283938289271256
+        ],
+        "best_primary": 0.5277763167171606,
+        "chosen_primary": 0.5277763167171606,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.30500527966808183,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.30500527966808183,
+              0.21246383169637498
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.31911259042521245,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.31911259042521245,
+              0.2320106058488543
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.31911259042521245,
+            "archive_size": 5,
+            "diagnostic_primary": [
+              0.31911259042521245,
+              0.3157734558751375
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.31911259042521245,
+            "archive_size": 6,
+            "diagnostic_primary": [
+              0.31911259042521245,
+              0.31447404307310173
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.5277763167171606,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.5277763167171606,
+              0.43292981336702246
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.5277763167171606,
+            "archive_size": 9,
+            "diagnostic_primary": [
+              0.5277763167171606,
+              0.4263956561210597
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "A_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.15238545455232294,
+          "work_simulated": 107.54725148812591,
+          "contacts_simulated": 335.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.6105774203234028,
+          "work_simulated": 112.1333898862685,
+          "contacts_simulated": 344.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.5099658969329363,
+          "work_simulated": 107.91242378831215,
+          "contacts_simulated": 359.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.39144121773333573,
+          "work_simulated": 105.02318448869913,
+          "contacts_simulated": 371.0
+        }
+      ],
+      "B_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.15238545455232294,
+          "work_simulated": 107.54725148812591,
+          "contacts_simulated": 335.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.6105774203234028,
+          "work_simulated": 112.1333898862685,
+          "contacts_simulated": 344.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.5099658969329363,
+          "work_simulated": 107.91242378831215,
+          "contacts_simulated": 359.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.39144121773333573,
+          "work_simulated": 105.02318448869913,
+          "contacts_simulated": 371.0
+        }
+      ],
+      "delta_holdout": 0.0,
+      "delta_primary": 0.0,
+      "native_exact": true
+    },
+    {
+      "seed": 401,
+      "split": "holdout",
+      "A": {
+        "seed": 401,
+        "mode": "exact_native_with_diagnostics",
+        "genome": [
+          -0.9577843531723365,
+          0.23496823478868306,
+          -0.5722582048059068,
+          0.4126828221243334,
+          -1.0,
+          -0.012138311557521098,
+          0.1022544946639457,
+          0.2543678762569634,
+          -0.632018363577547,
+          -0.8655190227632132,
+          0.26007568137402437,
+          -0.24632645090154795,
+          -0.44153427800151507,
+          0.5240420565977658
+        ],
+        "best_primary": 0.6684517263281697,
+        "chosen_primary": 0.6684517263281697,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.4428331627190011,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.4428331627190011,
+              0.3336394399932813
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.4428331627190011,
+            "archive_size": 3,
+            "diagnostic_primary": [
+              0.4428331627190011,
+              0.40193382723465737
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.5781777366453797,
+            "archive_size": 5,
+            "diagnostic_primary": [
+              0.5781777366453797,
+              0.5171044036564322
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.6684517263281697,
+            "archive_size": 7,
+            "diagnostic_primary": [
+              0.6684517263281697,
+              0.4799317470341355
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.6684517263281697,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.6684517263281697,
+              0.4325501448965264
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.6684517263281697,
+            "archive_size": 9,
+            "diagnostic_primary": [
+              0.6684517263281697,
+              0.6608990655660024
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "B": {
+        "seed": 401,
+        "mode": "robust_archive",
+        "genome": [
+          -1.0,
+          0.0010624043896432511,
+          0.08387590808987674,
+          0.020244919914956194,
+          -0.8821295661614931,
+          -0.4314314071297675,
+          0.32360547134986994,
+          0.1732041810735268,
+          -0.2873565798410162,
+          -0.7093889425131836,
+          0.4945409552375756,
+          -0.4584570028568978,
+          -0.3603183902151707,
+          0.6824943466764584
+        ],
+        "best_primary": 0.6608990655660024,
+        "chosen_primary": 0.6608990655660024,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.4428331627190011,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.4428331627190011,
+              0.3336394399932813
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.5466923130632546,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.5466923130632546,
+              0.40193382723465737
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.5781777366453797,
+            "archive_size": 6,
+            "diagnostic_primary": [
+              0.5781777366453797,
+              0.5171044036564322
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.5781777366453797,
+            "archive_size": 7,
+            "diagnostic_primary": [
+              0.5781777366453797,
+              0.5576981107096809
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.5781777366453797,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.5781777366453797,
+              0.5165725502406201
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.6608990655660024,
+            "archive_size": 10,
+            "diagnostic_primary": [
+              0.6608990655660024,
+              0.4917908245991175
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "A_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.46984946180623044,
+          "work_simulated": 48.93842672795206,
+          "contacts_simulated": 424.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.6494925582552913,
+          "work_simulated": 53.4939743452275,
+          "contacts_simulated": 395.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.661012915419801,
+          "work_simulated": 54.61984059866386,
+          "contacts_simulated": 409.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.620576421983323,
+          "work_simulated": 54.028980419124736,
+          "contacts_simulated": 417.0
+        }
+      ],
+      "B_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.3957292566534366,
+          "work_simulated": 56.6619922072081,
+          "contacts_simulated": 382.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.6346526543512004,
+          "work_simulated": 52.30550187560839,
+          "contacts_simulated": 419.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.6512103455575964,
+          "work_simulated": 54.08434131073975,
+          "contacts_simulated": 410.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.5958313675946186,
+          "work_simulated": 53.105300456618984,
+          "contacts_simulated": 415.0
+        }
+      ],
+      "delta_holdout": -0.030876933326948408,
+      "delta_primary": -0.007552660762167318,
+      "native_exact": true
+    },
+    {
+      "seed": 467,
+      "split": "holdout",
+      "A": {
+        "seed": 467,
+        "mode": "exact_native_with_diagnostics",
+        "genome": [
+          0.5107425678870487,
+          0.2797453413719527,
+          0.5369190740764589,
+          -0.637700943494129,
+          0.9724576712417653,
+          0.40000486190252577,
+          0.866496965334083,
+          -0.18852594141252357,
+          -0.7022311542232547,
+          -1.0,
+          0.9437858654473911,
+          -0.2567414117268624,
+          0.286586364054069,
+          0.26073005821769396
+        ],
+        "best_primary": 0.5087694737435187,
+        "chosen_primary": 0.5087694737435187,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.31797995589346106,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.31797995589346106,
+              0.1552700775315521
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.4093238004122285,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.4093238004122285,
+              0.11724670622933439
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.4093238004122285,
+            "archive_size": 5,
+            "diagnostic_primary": [
+              0.4093238004122285,
+              0.3033051377921301
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.4093238004122285,
+            "archive_size": 6,
+            "diagnostic_primary": [
+              0.4093238004122285,
+              0.3100105011284682
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.5087694737435187,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.5087694737435187,
+              0.35049226449219134
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.5087694737435187,
+            "archive_size": 9,
+            "diagnostic_primary": [
+              0.5087694737435187,
+              0.38434999817891513
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "B": {
+        "seed": 467,
+        "mode": "robust_archive",
+        "genome": [
+          -0.8781881495267669,
+          0.35937816088416275,
+          -1.0,
+          -1.0,
+          0.4011058658933175,
+          1.0,
+          0.45902781804380255,
+          -0.42975578536464515,
+          -0.22175303763249574,
+          -0.39904331108475405,
+          -0.22851997732188045,
+          -0.46542253798852146,
+          0.41720814557251595,
+          0.9485790392134376
+        ],
+        "best_primary": 0.8466670167129542,
+        "chosen_primary": 0.8466670167129542,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.31797995589346106,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.31797995589346106,
+              0.1552700775315521
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.42931317132679603,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.42931317132679603,
+              0.4093238004122285
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.6903701166758678,
+            "archive_size": 6,
+            "diagnostic_primary": [
+              0.6903701166758678,
+              0.6454985585712673
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.8466670167129542,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.8466670167129542,
+              0.4834802645001299
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.8466670167129542,
+            "archive_size": 9,
+            "diagnostic_primary": [
+              0.8466670167129542,
+              0.6563227225420545
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.8466670167129542,
+            "archive_size": 10,
+            "diagnostic_primary": [
+              0.8466670167129542,
+              0.6223511889589062
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "A_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.03995729129071582,
+          "work_simulated": 80.66311647859368,
+          "contacts_simulated": 339.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.5302488071355661,
+          "work_simulated": 94.6072381445325,
+          "contacts_simulated": 315.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.5031321535314753,
+          "work_simulated": 91.51023911035183,
+          "contacts_simulated": 310.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.48218492563805015,
+          "work_simulated": 89.2915536957883,
+          "contacts_simulated": 310.0
+        }
+      ],
+      "B_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.48469104265490726,
+          "work_simulated": 147.92730258884433,
+          "contacts_simulated": 399.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.8585730261073983,
+          "work_simulated": 131.36081738547603,
+          "contacts_simulated": 390.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.7873738730264742,
+          "work_simulated": 127.01534001849693,
+          "contacts_simulated": 412.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.5581183464430985,
+          "work_simulated": 131.3531363933177,
+          "contacts_simulated": 399.0
+        }
+      ],
+      "delta_holdout": 0.28330827765901767,
+      "delta_primary": 0.3378975429694355,
+      "native_exact": true
+    },
+    {
+      "seed": 503,
+      "split": "holdout",
+      "A": {
+        "seed": 503,
+        "mode": "exact_native_with_diagnostics",
+        "genome": [
+          -0.18007262609840097,
+          -0.021062431441930617,
+          0.6152406805290513,
+          -0.5213112254788346,
+          -0.5750038702482178,
+          0.7907600223404404,
+          0.02373963225365311,
+          -0.8352273774523362,
+          0.11603033137440891,
+          -0.7588978376962106,
+          -0.1646462435158661,
+          -0.14348378336572248,
+          0.32699669374489415,
+          0.7866273129344178
+        ],
+        "best_primary": 0.3804348220646746,
+        "chosen_primary": 0.3804348220646746,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.20216548902492254,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.20216548902492254,
+              0.1763113219991571
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.20979801275990695,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.20979801275990695,
+              0.1464055065019752
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.20979801275990695,
+            "archive_size": 5,
+            "diagnostic_primary": [
+              0.20979801275990695,
+              0.15523348442537138
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.3804348220646746,
+            "archive_size": 7,
+            "diagnostic_primary": [
+              0.3804348220646746,
+              0.2888999295261816
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.3804348220646746,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.3804348220646746,
+              0.35691291847543377
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.3804348220646746,
+            "archive_size": 9,
+            "diagnostic_primary": [
+              0.3804348220646746,
+              0.31127819645425925
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "B": {
+        "seed": 503,
+        "mode": "robust_archive",
+        "genome": [
+          -0.23600737162347837,
+          -0.06098039673803253,
+          0.7552753956517875,
+          -0.5063381755969314,
+          -1.0,
+          0.5070651839996166,
+          0.19448002126398498,
+          -1.0,
+          -0.07674637927587544,
+          -0.705331280618624,
+          -0.02137849685286939,
+          -0.18585709357954477,
+          0.22486871626663163,
+          0.5690140528287871
+        ],
+        "best_primary": 0.592782002126234,
+        "chosen_primary": 0.592782002126234,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.20216548902492254,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.20216548902492254,
+              0.1763113219991571
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.20216548902492254,
+            "archive_size": 3,
+            "diagnostic_primary": [
+              0.20216548902492254,
+              0.1914415310398259
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.592782002126234,
+            "archive_size": 5,
+            "diagnostic_primary": [
+              0.592782002126234,
+              0.25228039561233606
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.592782002126234,
+            "archive_size": 6,
+            "diagnostic_primary": [
+              0.592782002126234,
+              0.42085187234751065
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.592782002126234,
+            "archive_size": 7,
+            "diagnostic_primary": [
+              0.592782002126234,
+              0.44263038651405673
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.592782002126234,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.592782002126234,
+              0.46978303536005916
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "A_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.11239935959480099,
+          "work_simulated": 68.03245568409254,
+          "contacts_simulated": 342.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.3465805642190687,
+          "work_simulated": 62.98022380568981,
+          "contacts_simulated": 363.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.37632852631836966,
+          "work_simulated": 65.88224428934426,
+          "contacts_simulated": 365.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.35449760466457414,
+          "work_simulated": 65.27105099511911,
+          "contacts_simulated": 362.0
+        }
+      ],
+      "B_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.40891295358098856,
+          "work_simulated": 80.30542820239162,
+          "contacts_simulated": 311.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.5946236382340359,
+          "work_simulated": 87.6826861095728,
+          "contacts_simulated": 302.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.5890703652025658,
+          "work_simulated": 88.72045130915525,
+          "contacts_simulated": 303.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.5666230078180982,
+          "work_simulated": 87.60760902431848,
+          "contacts_simulated": 304.0
+        }
+      ],
+      "delta_holdout": 0.24235597750971877,
+      "delta_primary": 0.2123471800615594,
+      "native_exact": true
+    },
+    {
+      "seed": 557,
+      "split": "holdout",
+      "A": {
+        "seed": 557,
+        "mode": "exact_native_with_diagnostics",
+        "genome": [
+          1.0,
+          -0.23417663459575447,
+          -1.0,
+          0.9554260671342519,
+          -0.3344269597550174,
+          0.1502479856837723,
+          -0.2684762293972679,
+          -1.0,
+          -0.0685379423733829,
+          0.4860302911719603,
+          0.6345159408699379,
+          -0.03490126296179567,
+          0.32814516396735455,
+          1.0
+        ],
+        "best_primary": 0.8900320336804932,
+        "chosen_primary": 0.8900320336804932,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.6028356156040023,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.6028356156040023,
+              0.3531104006407969
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.8409232690968507,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.8409232690968507,
+              0.6866935860996402
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.8409232690968507,
+            "archive_size": 5,
+            "diagnostic_primary": [
+              0.8409232690968507,
+              0.6719898560452658
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.8603066458503483,
+            "archive_size": 7,
+            "diagnostic_primary": [
+              0.8603066458503483,
+              0.7155657743645104
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.8900320336804932,
+            "archive_size": 9,
+            "diagnostic_primary": [
+              0.8900320336804932,
+              0.8669726704367808
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.8900320336804932,
+            "archive_size": 10,
+            "diagnostic_primary": [
+              0.8900320336804932,
+              0.8171185729627795
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "B": {
+        "seed": 557,
+        "mode": "robust_archive",
+        "genome": [
+          1.0,
+          -0.2890259838341238,
+          -1.0,
+          0.5174734627785278,
+          -0.22607844501333302,
+          0.06751055310205657,
+          -0.024670934752608127,
+          -1.0,
+          -0.07492180049819387,
+          0.345541761973001,
+          0.4452926613401121,
+          -0.17778118893209482,
+          0.6746590862006341,
+          0.9992873182585176
+        ],
+        "best_primary": 0.8996263081614273,
+        "chosen_primary": 0.8996263081614273,
+        "primary_evals": 56,
+        "diagnostic_evals": 24,
+        "history": [
+          {
+            "cycle": 0,
+            "best_primary": 0.6028356156040023,
+            "archive_size": 2,
+            "diagnostic_primary": [
+              0.6028356156040023,
+              0.3531104006407969
+            ]
+          },
+          {
+            "cycle": 1,
+            "best_primary": 0.8409232690968507,
+            "archive_size": 4,
+            "diagnostic_primary": [
+              0.8409232690968507,
+              0.6866935860996402
+            ]
+          },
+          {
+            "cycle": 2,
+            "best_primary": 0.8409232690968507,
+            "archive_size": 5,
+            "diagnostic_primary": [
+              0.8409232690968507,
+              0.5456056287140767
+            ]
+          },
+          {
+            "cycle": 3,
+            "best_primary": 0.8603066458503483,
+            "archive_size": 7,
+            "diagnostic_primary": [
+              0.8603066458503483,
+              0.7940762835154264
+            ]
+          },
+          {
+            "cycle": 4,
+            "best_primary": 0.8603066458503483,
+            "archive_size": 8,
+            "diagnostic_primary": [
+              0.8603066458503483,
+              0.7647892258746916
+            ]
+          },
+          {
+            "cycle": 5,
+            "best_primary": 0.8996263081614273,
+            "archive_size": 10,
+            "diagnostic_primary": [
+              0.8996263081614273,
+              0.7720238510321465
+            ]
+          }
+        ],
+        "scope": "virtual_2d_masses_only"
+      },
+      "A_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.5665130438411609,
+          "work_simulated": 124.0801654774552,
+          "contacts_simulated": 370.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.7823414187015052,
+          "work_simulated": 115.08019162362267,
+          "contacts_simulated": 410.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.8792604899806586,
+          "work_simulated": 105.13008271708995,
+          "contacts_simulated": 407.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.68880617190585,
+          "work_simulated": 100.88686352382123,
+          "contacts_simulated": 417.0
+        }
+      ],
+      "B_holdout": [
+        {
+          "friction": 0.19,
+          "displacement_virtual_m": 0.7643691416249343,
+          "work_simulated": 79.51020176287375,
+          "contacts_simulated": 399.0
+        },
+        {
+          "friction": 0.51,
+          "displacement_virtual_m": 0.934031794021189,
+          "work_simulated": 80.03253717056289,
+          "contacts_simulated": 432.0
+        },
+        {
+          "friction": 0.86,
+          "displacement_virtual_m": 0.8701690734522932,
+          "work_simulated": 81.14673676526252,
+          "contacts_simulated": 438.0
+        },
+        {
+          "friction": 1.24,
+          "displacement_virtual_m": 0.7084928061711964,
+          "work_simulated": 83.30804048927584,
+          "contacts_simulated": 400.0
+        }
+      ],
+      "delta_holdout": 0.09003542271010945,
+      "delta_primary": 0.009594274480934084,
+      "native_exact": true
+    }
+  ],
+  "friction_holdout": [
+    0.19,
+    0.51,
+    0.86,
+    1.24
+  ],
+  "physics_sha256": "22fe01aa7301d0a0713eacfc84666698ae509b83a9f8a19340e51e35ba812673",
+  "scope": "pure virtual point masses, 80 physics evals per arm per seed + independent 4 heldout; exact native verification separate"
+}
