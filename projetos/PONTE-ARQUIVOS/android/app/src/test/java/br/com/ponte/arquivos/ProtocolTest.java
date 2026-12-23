@@ -45,6 +45,7 @@ public class ProtocolTest {
  @Test public void names(){assertTrue(Protocol.validName("foto á.jpg"));for(String name:new String[]{"../escape","CON.txt","NUL","a:b","a\\b","a/b",".","..","x.","x ","a"+(char)0+"b"})assertFalse(name,Protocol.validName(name));}
  @Test public void hash(){assertTrue(Protocol.isSha("ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"));assertFalse(Protocol.isSha("abc"));assertFalse(Protocol.safeEquals("abc","abd"));}
  @Test public void qrDoPc(){String pin="ab".repeat(32),ok="ponte://parear?v=1&ip=192.168.0.10&porta=8443&pin="+pin+"&codigo=01234567";
+  Protocol.Link other=Protocol.link(ok.replace("ponte://","ponte-publico://"));assertEquals("192.168.0.10",other.ip);assertEquals("8443",other.port);
   Protocol.Link l=Protocol.link(ok);assertEquals("192.168.0.10",l.ip);assertEquals("8443",l.port);assertEquals(pin,l.pin);assertEquals("01234567",l.code);
   for(String bad:new String[]{null,"","https://exemplo.com",ok.replace("192.168.0.10","8.8.8.8"),ok.replace("v=1","v=2"),ok+"&ip=10.0.0.1",ok.replace("01234567","123"),ok.replace(pin,"zz"),ok.replace("&porta=8443","")})
    try{Protocol.link(bad);fail("aceitou "+bad);}catch(IllegalArgumentException expected){}
