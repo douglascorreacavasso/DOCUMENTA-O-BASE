@@ -1,0 +1,60 @@
+{
+  "tree_lines": 2305,
+  "L0_studies": 46,
+  "layer_counts": {
+    "1": 20,
+    "2": 26,
+    "3": 24,
+    "4": 38,
+    "5": 34,
+    "6": 9,
+    "7": 3
+  },
+  "recipes": 154,
+  "dependency_edges": 487,
+  "edges_by_type": {
+    "lower": 271,
+    "same": 0,
+    "forward": 0,
+    "outside": 216
+  },
+  "destinations": 105,
+  "direct_existing_edges": 836,
+  "local_federated": {
+    "slugs": 610,
+    "contracts": 680
+  },
+  "descriptor_rows": 587,
+  "contract_variants": 645,
+  "reported_130_exact_matches": {
+    "0.4": {
+      "reported": 20,
+      "local_exact": 20,
+      "public_exact": 0
+    },
+    "0.5": {
+      "reported": 74,
+      "local_exact": 74,
+      "public_exact": 0
+    },
+    "N0/Z": {
+      "reported": 36,
+      "local_exact": 0,
+      "public_exact": 0
+    }
+  },
+  "proposed_counts": {
+    "candidato-novo": 8,
+    "composicao": 6,
+    "preencher-lacuna-existente": 4,
+    "registrar-adaptador-existente": 1
+  },
+  "no_native_activation": true,
+  "full_snapshot_verification": {
+    "level0_reported": 36,
+    "exact_name_matches_all_610": 0,
+    "new_candidate_exact_collisions": 0,
+    "classification": "name-match-only; no runtime or existence inference"
+  },
+  "status": "auditoria estrutural; nenhuma ativação"
+}
