@@ -69,7 +69,7 @@ public final class MainActivity extends Activity {
     root.setOnApplyWindowInsetsListener((v, i) -> { v.setPadding(p, p + i.getSystemWindowInsetTop(), p, i.getSystemWindowInsetBottom()); return i; });
 
     LinearLayout head = row();
-    TextView title = label("PONTE ARQUIVOS", 20); title.setTextColor(CYAN); title.setTypeface(null, android.graphics.Typeface.BOLD);
+    TextView title = label("PONTE PÚBLICO", 20); title.setTextColor(CYAN); title.setTypeface(null, android.graphics.Typeface.BOLD);
     head.addView(title, weight());
     Button more = button("Mais ▾", null); more.setOnClickListener(this::menu); head.addView(more);
     root.addView(head);
@@ -141,6 +141,7 @@ public final class MainActivity extends Activity {
 
   private void menu(View anchor) {
     PopupMenu m = new PopupMenu(this, anchor);
+    m.getMenu().add("Ver todos os selecionados").setOnMenuItemClickListener(i -> { if(!busy){ visible.clear(); visible.addAll(selected.values()); folders.clear(); treeUri=null; showingQueue=false; search.setText(""); rows.reload(); } return true; });
     m.getMenu().add("Diagnóstico de conexão").setOnMenuItemClickListener(i -> { say(client==null ? "Sem vínculo: abra o PONTE no PC e leia o QR atualizado. Wi-Fi local necessário." : "Vínculo TLS fixado. "+(reachable?"PC respondeu.":"PC não respondeu; verifique Wi-Fi e o PONTE no PC.")); beat(); return true; });
     m.getMenu().add("Ler QR Code de outro PC").setOnMenuItemClickListener(i -> { scan(); return true; });
     m.getMenu().add("Repetir os que faltaram").setOnMenuItemClickListener(i -> { retry(); return true; });
@@ -302,7 +303,20 @@ public final class MainActivity extends Activity {
       list(true, () -> { ArrayList<Item> out = new ArrayList<>(); for (Uri u : uris) if (u != null && "content".equals(u.getScheme())) { grant(u, flags); out.add(new Item(u, nameOf(u), null, false)); } return out; });
     }
   }
-  private void grant(Uri u, int flags) { try { getContentResolver().takePersistableUriPermission(u, flags); } catch (SecurityException ignored) { /* permissão só desta vez; repetir pode exigir nova escolha */ } }
+  private void grant(Uri u, int flags) { try { getContentResolver().takePersistableUriPermission(u, flags); } catch (SecurityException ignored) { say("O provedor não liberou acesso persistente. Escolha de novo antes de enviar em segundo plano."); } }
+  private boolean persistedRead(Uri u) {
+    for (UriPermission p : getContentResolver().getPersistedUriPermissions()) {
+      if(!p.isReadPermission()) continue;
+      Uri granted=p.getUri();
+      if(granted.equals(u)) return true;
+      try {
+        if(DocumentsContract.isTreeUri(granted) && DocumentsContract.isTreeUri(u) &&
+            Objects.equals(granted.getAuthority(),u.getAuthority()) &&
+            DocumentsContract.getTreeDocumentId(granted).equals(DocumentsContract.getTreeDocumentId(u))) return true;
+      } catch(IllegalArgumentException ignored) {}
+    }
+    return false;
+  }
   private String nameOf(Uri u) { try (Cursor c = getContentResolver().query(u, new String[]{OpenableColumns.DISPLAY_NAME}, null, null, null)) { if (c != null && c.moveToFirst() && !c.isNull(0)) return c.getString(0); } catch (Exception ignored) {} return "arquivo"; }
 
   private void loadFolder() {
@@ -347,7 +361,7 @@ public final class MainActivity extends Activity {
     if (busy) return; if (selected.isEmpty()) { say("Marque os arquivos na lista."); return; } if (!ready()) return;
     Runnable run = () -> {
       if (busy) return; ArrayList<Job> added = new ArrayList<>(); int refused = 0; int duplicate=0;
-      for (Item x : selected.values()) { if (!Protocol.validName(x.name)) { refused++; continue; } boolean exists=false; for(Job pending:jobs) if(!pending.done() && pending.uri.equals(x.uri) && pending.endpoint.equals(client.endpoint) && pending.fingerprint.equals(client.pin)) { exists=true; break; }
+      for (Item x : selected.values()) { if(!persistedRead(x.uri)){ say("Há arquivo sem acesso persistente. Selecione novamente pela pasta/arquivos; nada foi enviado."); return; } if (!Protocol.validName(x.name)) { refused++; continue; } boolean exists=false; for(Job pending:jobs) if(!pending.done() && pending.uri.equals(x.uri) && pending.endpoint.equals(client.endpoint) && pending.fingerprint.equals(client.pin)) { exists=true; break; }
         if(exists){ duplicate++; continue; } Job j = new Job(UUID.randomUUID().toString(), x.uri, x.name, move); j.endpoint = client.endpoint; j.fingerprint = client.pin; added.add(j); }
       if (refused > 0) say(refused + " arquivo(s) ficaram de fora: o nome não é aceito pelo Windows.");
       if(duplicate>0) say(duplicate+" arquivo(s) já estavam pendentes; modo de transferência original mantido.");
