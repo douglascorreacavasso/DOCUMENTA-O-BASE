@@ -48,6 +48,7 @@ public final class MainActivity extends Activity {
   LinearLayout actions=row();actions.addView(button("Copiar para PC",v->enqueue(false)),weight());actions.addView(button("Mover para PC",v->enqueue(true)),weight());layout.addView(actions);
   progress=new ProgressBar(this,null,android.R.attr.progressBarStyleHorizontal);progress.setMax(1000);layout.addView(progress);
   LinearLayout controls=row();controls.addView(button("Cancelar",v->{cancelled=true;if(client!=null)client.cancel();status.setText("Cancelamento solicitado; nenhuma nova exclusão será iniciada.");}),weight());controls.addView(button("Repetir pendentes",v->retry()),weight());layout.addView(controls);
+  layout.addView(button("Reassociar pendentes após reinício do PC",v->rebindPending()));
   layout.addView(button("Limpar concluídos / esquecer seleção",v->{if(!busy){jobs.removeIf(j->done(j.state));selected.clear();visible.clear();treeUri=null;folders.clear();if(jobs.isEmpty())forgetGrants();save();render();showQueue();}}));
   queue=label("",13);layout.addView(queue);restore();render();showQueue();
  }
@@ -88,6 +89,16 @@ public final class MainActivity extends Activity {
  }
  private boolean done(String s){return s.equals("Copiado")||s.equals("Movido")||s.equals("Recebido; original já ausente");}
  private void retry(){if(busy||client==null||client.token==null)return;new AlertDialog.Builder(this).setTitle("Repetir pendentes?").setMessage("Mesmo ID, mesmo computador e mesmo conteúdo. Para tarefas de mover, a exclusão só ocorrerá após novo recibo válido.").setNegativeButton("Cancelar",null).setPositiveButton("Repetir",(d,w)->begin()).show();}
+ private void rebindPending(){
+  if(busy||client==null||client.token==null){say("Pareie o PC com novo fingerprint primeiro.");return;}
+  final PinnedClient c=client;int n=0;for(Job j:jobs)if(Protocol.rebindAllowed(true,done(j.state),j.endpoint,c.endpoint,j.fingerprint,c.pin))n++;
+  if(n==0){say("Nenhuma tarefa pendente deste mesmo endereço com fingerprint anterior.");return;}
+  new AlertDialog.Builder(this).setTitle("Reassociar "+n+" pendente(s)?").setMessage("Confirme que este é o MESMO computador e a MESMA pasta de recebimento, após reinício. Novo SHA-256:\n"+c.pin+"\nUUID e hash originais serão preservados. Não haverá transferência nem exclusão automática; depois use Repetir pendentes.").setNegativeButton("Cancelar",null).setPositiveButton("Confirmo mesmo PC e pasta",(d,w)->{
+    if(busy||client!=c)return;
+    for(Job j:jobs)if(Protocol.rebindAllowed(true,done(j.state),j.endpoint,c.endpoint,j.fingerprint,c.pin)){j.fingerprint=c.pin;j.state="Reassociado; toque Repetir";}
+    save();say(persistOk?"Reassociado; nenhum arquivo enviado ou apagado.":"Fila não persistida; transferência bloqueada.");
+  }).show();
+ }
  private void begin(){if(busy)return;save();if(!persistOk){say("Não foi possível persistir fila; originais mantidos.");return;}cancelled=false;busy=true;final PinnedClient c=client;io.execute(()->{try{for(Job j:new ArrayList<>(jobs)){if(cancelled)break;if(done(j.state))continue;if(!c.endpoint.equals(j.endpoint)||!c.pin.equals(j.fingerprint)){j.state="Outro PC: tarefa preservada";save();continue;}execute(j,c);}}finally{busy=false;runOnUiThread(()->{showQueue();progress.setProgress(0);});}});}
  private void guard()throws IOException{if(!persistOk)throw new IOException("Fila não persistida");if(cancelled||Thread.currentThread().isInterrupted())throw new IOException("Cancelado");}
  private InputStream source(Uri u)throws IOException{InputStream in=getContentResolver().openInputStream(u);if(in==null)throw new IOException("Origem indisponível");return in;}
