@@ -71,3 +71,20 @@ Estas listas somam às anteriores desta ficha; nada foi apagado.
 1. **Média.** Exportar o grafo próprio no formato do MNEMOS. Por quê: É a única parte do pedido do grafo que falta aqui.
 2. **Média.** Quebrar as linhas muito longas de src/core. Por quê: Você quer editar o código; 29 linhas passam de 400 letras.
 3. **Baixa.** Apagar o repositório antigo RIP---replica-imagem-programas, se você aprovar. Por quê: Tem só um README e um script; o programa está no RIP Studio.
+
+
+## 24/12/2026 — análise exploratória R1
+
+
+**Origem:** Limites 500/100 e truncamentos de história/índice já constam em HEAD local 1185a99d038a7769a0416647387acaa491a52fa8; fonte posterior pinada contém mesmas linhas, outras diferenças não atribuídas.
+
+**Alteração:** Paginação todas as conclusões de análise de projeto e lint (UI), preservando plano integral na sessão. Motor real 705 achados, sem aplicar. Operação apply mantém confirmação e backup.
+
+**Limites e pendências:** Analisador nativo + helper e sintaxe JS homologados; Electron UI ainda não reexecutada. Cap 4000 no índice de biblioteca e 200 eventos histórico mantidos: são também utilizados para acesso de pasta; mudança exige migração privada específica. Limites 10 mil itens/15 MB e caminhos protegidos permanecem.
+
+**Documento correspondente:** 57 - RIP-Studio.md; 43 - RIP---replica-imagem-programas.docx
+
+**Provas:** 5/5; arquivos originais conferidos pelo SHA256 e intactos. Diagnóstico não é homologação operacional, nem autorização para aplicar alterações reais.
+
+Ver código e provas em https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/tree/333da4344d3672c5b92681f8d24308ab778e54d9/documentos/candidatos/ANALISE-EXPLORATORIA-R1. A candidata não substitui instalação, banco ou branch principal. Observações, hipóteses, testes e confirmação ficam distintos; nenhuma promoção ou pesos operacionais alterados.
+
