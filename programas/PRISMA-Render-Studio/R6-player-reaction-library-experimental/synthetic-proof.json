@@ -1,0 +1,20 @@
+{
+  "fixture_only": true,
+  "render": {
+    "frames": 4,
+    "duration_ms": 560,
+    "rgba_exact": true,
+    "alpha_exact": true,
+    "bbox_exact": true,
+    "sha256": "c16caafdaa84d78942b8d1235892f6d211b5a7f76b7b4cdf83add2aa78f94bae",
+    "bytes": 380,
+    "codec": "apng",
+    "audio_streams": 0
+  },
+  "verified_cache_hit": true,
+  "store_reopen": true,
+  "idempotent": true,
+  "existing_registry_count": 1,
+  "catalog_count": 100,
+  "corrupt_cache_refused": true
+}
