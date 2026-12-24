@@ -1,0 +1,38 @@
+{
+  "checks": [
+    "two isolated process workers finished",
+    "atomic directory lock dedupes across processes",
+    "same key and output digest",
+    "exactly one encode/probe/decode across processes",
+    "stale lock refuses without overwrite",
+    "approved hit after both processes exit"
+  ],
+  "passed": 6,
+  "process_results": [
+    {
+      "state": "candidate_created",
+      "key": "324cd51f9c5a65ad429cc622721caf61356bef74ae72c7b3b97b6be53ccc8e25",
+      "sha256": "ef75dcc1e6ebe51ef57dd59aa43bb6f11f5d04b5a886faa164f1416553af316f",
+      "calls": {
+        "encode": 1,
+        "decode": 1,
+        "probe": 1
+      },
+      "elapsed": 0.433534
+    },
+    {
+      "state": "candidate_reused",
+      "key": "324cd51f9c5a65ad429cc622721caf61356bef74ae72c7b3b97b6be53ccc8e25",
+      "sha256": "ef75dcc1e6ebe51ef57dd59aa43bb6f11f5d04b5a886faa164f1416553af316f",
+      "calls": {
+        "encode": 0,
+        "decode": 0,
+        "probe": 0
+      },
+      "elapsed": 0.457159
+    }
+  ],
+  "cpu_affinity": 1,
+  "wall_seconds": 1.814721,
+  "scope": "local Linux filesystem; fresh silent synthetic ribbon, no external media"
+}
