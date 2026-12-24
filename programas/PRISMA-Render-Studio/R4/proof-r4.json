@@ -1,0 +1,92 @@
+{
+  "checks": [
+    "same-key concurrent dedupe",
+    "one true encode/probe/decode",
+    "candidate not approved reuse",
+    "explicit candidate preview hash matches",
+    "no audio and verified decode",
+    "unconfirmed approval refused",
+    "wrong approval digest refused",
+    "approval binds exact hash",
+    "approval idempotent",
+    "approved hit no subprocess rendering",
+    "source digest mismatch rejected",
+    "changed source must render and change hash",
+    "changed params invalidates",
+    "program identity scopes cache",
+    "new params/source/program caused three renders",
+    "arbitrary source path denied",
+    "no partial published dirs",
+    "restart approved cache hit",
+    "restart zero new rendering calls",
+    "corrupted cache bytes fail closed",
+    "corruption never regenerates",
+    "corrupted manifest refused",
+    "invalid cache key denied",
+    "version tag change invalidates old key"
+  ],
+  "passed": 24,
+  "metrics": {
+    "first": {
+      "key": "5e4e36222ad96c9b1af349f9ee28dd0af20a12ae7349d3aba095d3a41bbd9932",
+      "output_sha256": "05c3232fa081a6293084bbc6bb4f77bfd3ba5befadd7580e3cf1a825f7328a45",
+      "bytes": 7947,
+      "render_seconds": 0.622388,
+      "gateway_seconds": 0.6437,
+      "native_invocations": {
+        "encode": 1,
+        "decode": 1,
+        "probe": 1
+      }
+    },
+    "hit": {
+      "seconds": 0.002528,
+      "new_encode_probe_decode": {
+        "encode": 0,
+        "decode": 0,
+        "probe": 0
+      }
+    },
+    "changed": [
+      {
+        "case": "source",
+        "key": "b345c6c701a1346bf209e1d0c4946484af44cbbb525db802dec0e69dbba0ce92",
+        "bytes": 7455,
+        "sha256": "8e6cf02d1bc8a116368a9c1b28f2c37847a398e97e038f61baa3b4ce4c0c6372"
+      },
+      {
+        "case": "params",
+        "key": "143e3912ade312994c538bfdce581ccb592288262b4279609656dfc75c531158",
+        "bytes": 6065,
+        "sha256": "f07c9bcc9f8ea305bc42a490dfbfba7578c7dcaf7136847fd8c8fd2e9e4e520b"
+      },
+      {
+        "case": "program",
+        "key": "1f782731eea1f49579c6229ad1566360ad03cd45dab8aca10dae9df75b7a0737",
+        "bytes": 7947,
+        "sha256": "05c3232fa081a6293084bbc6bb4f77bfd3ba5befadd7580e3cf1a825f7328a45"
+      }
+    ],
+    "restart_hit": {
+      "seconds": 0.002373,
+      "new_encode_probe_decode": {
+        "encode": 0,
+        "decode": 0,
+        "probe": 0
+      },
+      "version_probe_initialization": true
+    },
+    "simulated_version_change": {
+      "key": "a3ab856f3d4942a982db149532f0c038eb648c420a63c96ae5b6535b1edf4855",
+      "version_tag_only_test": true,
+      "render_invocations": {
+        "encode": 1,
+        "decode": 1,
+        "probe": 1
+      }
+    }
+  },
+  "wall_seconds": 3.400191,
+  "cpu_affinity": 1,
+  "scope": "Fresh authored silent visual synthetic fixtures only, R3 native worker/process, no external calls or media; not CSS, Origami/CIS production nor GUI."
+}
