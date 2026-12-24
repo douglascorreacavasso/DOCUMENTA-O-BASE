@@ -1,0 +1,7 @@
+# ESCRIBA — auditoria de texto livre R5 (24/12/2026)
+
+[Prova e código candidato](https://github.com/douglascorreacavasso/ESCRIBA/tree/99626e31baaae47f67b2a36f05522c23e68b98b5/experimentos/auditoria-texto-livre-r5-20261224)
+
+Quatro faces rotuladas distintas de R2/R3/R4, seis linhas e um controle diagramático: 50 regiões anotadas antes de execução, 38 claras (14 dev e 24 reserva), 12 incertas; oito configurações somente dev. Grafo de continuidade de traço, penalidade de desmembrar tinta forte e concordância entre três limiares. Comparação com recorte nativo e locks anteriores, reserva nativa 0/24, R2 7/24, R3/R4 13/24, **R5 15/24 (62,5%)**, nenhum omitido ou fundido, 4 fragmentações versus R4 5, 5 caixas inadequadas versus R4 6. Diagrama 251 propostas nativas, zero nas variantes ROI-longa (abstenção geométrica). Ganho real de 2 regiões, ainda abaixo gate 80%; **reprovado para promoção**. Prancha privada mostra ganho nos grupos grandes e falha em escrita densa (1/8). Fotos intactas por SHA, programa original intocado; nenhum treinamento, reconhecimento ou tradução.
+
+28 faces e 54.301 componentes seguem fila de inspeção, não caracteres reconhecidos. Próxima hipótese: medir altura/inclinação local para excluir tinta da linha vizinha e adaptar escala à densidade; novas faces realmente independentes com fotografia nítida e limites confirmáveis estão escassas, não reutilizar reserva para tuning. AutoCrop independente não encontrado; recorte ESCRIBA nativo executado. Publicação apenas de código e agregados, sem fotos ou anotações privadas.
