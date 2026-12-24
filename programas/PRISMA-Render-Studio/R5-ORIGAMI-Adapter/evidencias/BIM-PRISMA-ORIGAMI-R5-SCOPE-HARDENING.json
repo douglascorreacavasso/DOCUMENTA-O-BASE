@@ -1,0 +1,52 @@
+{
+  "schema": "prisma-r5-origami-adapter-approval-boundary/1",
+  "source_prisma_r5": "2c988bf66d51d4dede1fe0165d8bfdce9ea605fc",
+  "source_prisma_r4": "abd72018f2af46fcfb5aec3f242987b26129d410",
+  "source_origami": "bff9fc643ca1f2e431256c5c6ad92cbb440ea898",
+  "prior_receipt_sha256": "11ade41f78d4de6098268b06bb284f09b32bf26ab6db74afd8bf7ead6ade1f10",
+  "candidate_adapter_sha256": "6cfde7d00de776cc26a3f7354953533f9a93e5faef5cc453dcdf363f24e05c2d",
+  "checks": {
+    "approval_op_refused_before_subprocess": true,
+    "unexpected_op_refused_before_subprocess": true,
+    "prior_candidate_byte_exact_reused_without_encode": true,
+    "candidate_still_not_approved": true
+  },
+  "passed": 4,
+  "total": 4,
+  "native_operations": [
+    {
+      "op": "render",
+      "state": "candidate_reused",
+      "error": null,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "native_setup": true
+    },
+    {
+      "op": "read-candidate",
+      "state": "review_only",
+      "error": null,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "native_setup": true
+    },
+    {
+      "op": "read-approved",
+      "state": null,
+      "error": "PENDING",
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "native_setup": true
+    }
+  ],
+  "scope": "Source-only allowlist hardening. Prior fixture cache read only, no new media encode/decode/probe, approve refused before subprocess, no promotion, n8n/CCS/CROMAVEU untouched. No faithful geometry render."
+}
