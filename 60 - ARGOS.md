@@ -32,7 +32,7 @@ Consultar [matriz de convergência](https://github.com/douglascorreacavasso/ARGO
 Selecionar alvo autorizado → estabelecer baseline/contrato → observar estados → explorar ações → verificar invariantes → detectar falha → reproduzir/reduzir → exportar evidências com SHA-256 → encaminhar correção → repetir cenário → comparar regressões → CERBERUS/PTSA → armazenar experiência. Cobertura insuficiente = inconclusivo. Não acessar sistemas externos ou dados reais sem autorização.
 
 ## Beneficiários
-PLAYER (jogabilidade e colisão), Studio Games (malhas, texturas e física), XODÓ (corpos, articulações e esteiras), CAIN e CAIN Autotelic (estabilidade e comportamento emergente), MYSITE (desktop e mobile), ORIGAMI (dobras e autointersecção), ROBOFICINA e Mesa3D (espaço e movimento). ARGOS investiga; CERBERUS verifica critérios universais. Integrações reais ainda pendentes.
+PLAYER (jogabilidade e colisão), Studio Games (malhas, texturas e física), XODÓ (corpos, articulações e esteiras), CAIN e CAIN Studio (estabilidade e comportamento emergente), MYSITE (desktop e mobile), ORIGAMI (dobras e autointersecção), ROBOFICINA e Mesa3D (espaço e movimento). ARGOS investiga; CERBERUS verifica critérios universais. Integrações reais ainda pendentes.
 
 ## Estado verificável
 - Pacote local v0.4.0 preservado: 49/49 testes reexecutados em Linux, 14 bancadas e capturas históricas do protótipo.

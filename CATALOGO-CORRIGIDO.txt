@@ -18,7 +18,7 @@ Após LAB_Arch-Neural-v15 (27/05/2026), excluindo as versões Arch-Neural, forks
 documentação central e homônimo do Marketron. São 45 após ARCH-NEURAL-3D-MNLS-v3 (05/11/2026).
 
 4 novos projetos em 14/12/2026
-CAIN Lab, Grava Tela, Studio Games e Pregão. DOCUMENTA-O-BASE foi criado no mesmo dia, mas é
+CAIN (à época CAIN Lab), Grava Tela, Studio Games e Pregão. DOCUMENTA-O-BASE foi criado no mesmo dia, mas é
 documentação, não programa.
 
 4 registros adicionais de planejamento e identidade
@@ -349,8 +349,8 @@ GitHub: Marketron
 Auxiliar de marketing do VA, com produção de textos, imagens, vídeos e campanhas por plataforma. Reúne
 motores de regras e estatística e encaminha publicação ao CMP.
 
-50. CAIN LAB (CAIN / Caim) | 14/12/2026
-GitHub: CAIN_Lab
+50. CAIN (original encerrado; histórico CAIN_Lab / CAIN Lab) | 14/12/2026
+GitHub: CAIN (ID 1495803565)
 Laboratório de criatividade artificial, memória, decisões, aprendizagem contextual e percepção espacial. A
 versão 0.6.0 documenta evolução experimental de estruturas e mecanismos motorizados em simulações
 isoladas.
@@ -638,7 +638,7 @@ foram alterados nesta rodada.
 --- ATUALIZAÇÃO POSTERIOR AO CATÁLOGO R10 · 14/12/2026 ---
 A versão histórica acima mantém a numeração e o texto originais. O índice vigente está em INDICE-ATUALIZADO.md.
 54. Arquiteto Infinity | 14/12/2026 | GitHub: -Arquiteto-Infinity | Orquestração local de equipes GPT, Gemini e Ollama, MVP 0.15.0.
-55. CAIN Autotelic | 14/12/2026 | GitHub: CAIN---Autotelic | Laboratório independente de metas internas e aprendizagem em universo virtual controlado, V0.1.0. Não substitui o CAIN Lab nº 50.
+55. CAIN Studio (antigo CAIN Autotelic) | 14/12/2026 | GitHub: CAIN-Studio (ID 1497137136, ativo) | Laboratório independente de metas internas e aprendizagem em universo virtual controlado, V0.1.0. Não substitui o CAIN original nº 50; desenvolvimento atual R1–R5 na fonte nº 55.
 Contagem atual pelo critério do catálogo R10: 55 iniciativas próprias, 6 novas em 14/12. Consulta paginada: 149 resultados de repositórios (inclui forks e acervos).
 Fichas novas e 22 complementos técnicos publicados em Markdown. Os Word anteriores permanecem preservados; revisão binária e capturas atuais pendentes.
 

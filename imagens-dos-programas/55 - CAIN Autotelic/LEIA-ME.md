@@ -1,7 +1,7 @@
-# 55 - CAIN Autotelic
+# 55 - CAIN Studio
 
-**Programa:** CAIN Autotelic · **Nº no inventário:** 10  
-**Documento vinculado:** [55 - CAIN---Autotelic.md](../../55%20-%20CAIN---Autotelic.md)  
+**Programa:** CAIN Studio (nome histórico: CAIN Autotelic) · **Nº no inventário:** 10  
+**Documento vinculado:** [55 - CAIN-Studio.md](../../55%20-%20CAIN-Studio.md)  
 **Fonte das imagens:** Documentação dos projetos 2026.docx (documento mestre) — imagens originais, sem reedição. Conferência de 21/12/2026.
 
 ## Ícone

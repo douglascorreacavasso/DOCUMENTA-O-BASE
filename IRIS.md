@@ -107,7 +107,7 @@ SDK embutido: `iris.perception_sdk.invoke`; cliente HTTP: `iris.perception_sdk.c
 |ORIGAMI / MIMESIS / SCAN3D|Silhuetas e evidências para reconstrução|
 |PLAYER / Studio Games / XODÓ / ÂNIMA|Regiões de referência, partes e movimentos|
 |PRÁXIS / ROBOFICINA|Regiões observadas e evidências, sem comando físico|
-|CAIN / CAIN Autotelic|Atenção, padrões e referências|
+|CAIN / CAIN Studio|Atenção, padrões e referências|
 |MRC / MNEMOS|Correções revisadas e memória, sem compartilhar dados brutos automaticamente|
 |MARKETRON / VA / Pesquisador de Marketing|Separar produtos e elementos visuais autorizados|
 |New-API / RIP Studio / Arquiteto Infinity|Integração RPC optativa, preservar fallback local|

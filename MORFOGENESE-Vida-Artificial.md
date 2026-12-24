@@ -91,7 +91,7 @@ Nova bancada Tecidos: grade 48×48, 16 células inicialmente com 25 pixels cada 
 - Evidências locais: docs/testes-node-v05.txt, docs/testes-interface-v05.txt, docs/limite-navegacao-v05.txt, docs/capturas/10-tecidos.png, docs/RELATORIO-V05.md. Pacote MORFOGENESE-V0.5-LOCAL.zip gerado e integridade ZIP testada; arquivos ainda não anexados ao GitHub.
 
 ## 7. Ecossistema próprio
-XODÓ: anatomias, corpos, linhagens; CAIN e CAIN Autotelic: regras de auto-organização e mundos; ROBOFICINA: candidatos mecânicos, restrições; PLAYER e Studio Games: criaturas e recursos de geometria; GÊNESIS: busca/diversidade; ONÍRIA: previsão; MNEMOS: memória; CINÉTICA: física; ÂNIMA: controle/animação; HEUREKA: hipóteses; MRC/MRCF: padrões e relações; OTA/OCROTA/VOTRA: referências espaciais; CERBERUS: validação. Integrações propostas, nenhum desses repositórios alterado.
+XODÓ: anatomias, corpos, linhagens; CAIN e CAIN Studio: regras de auto-organização e mundos; ROBOFICINA: candidatos mecânicos, restrições; PLAYER e Studio Games: criaturas e recursos de geometria; GÊNESIS: busca/diversidade; ONÍRIA: previsão; MNEMOS: memória; CINÉTICA: física; ÂNIMA: controle/animação; HEUREKA: hipóteses; MRC/MRCF: padrões e relações; OTA/OCROTA/VOTRA: referências espaciais; CERBERUS: validação. Integrações propostas, nenhum desses repositórios alterado.
 
 ## 8. Plano e critérios de entrega
 V0.6: divisão celular, sinais endógenos, adaptação Artistoo auditada e NCA de regeneração; V0.7: Evolution Gym e controle treinável; V0.8: 3D e colisões, paralelismo real e GPU; V0.9: ecossistemas, biblioteca persistente e interoperabilidade; V1.0: modo aula, acessibilidade, testes de regressão e distribuição Windows com instalador único, atualização, reparo e rollback.

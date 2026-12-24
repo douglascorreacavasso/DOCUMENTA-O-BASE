@@ -1,7 +1,7 @@
-# 50 - CAIN Lab
+# 50 - CAIN
 
-**Programa:** CAIN Lab · **Nº no inventário:** 11  
-**Documento vinculado:** [50 - CAIN_Lab.docx](../../50%20-%20CAIN_Lab.docx)  
+**Programa:** CAIN (nome histórico: CAIN Lab) · **Nº no inventário:** 11  
+**Documento vinculado:** [50 - CAIN.docx](../../50%20-%20CAIN.docx)  
 **Fonte das imagens:** Documentação dos projetos 2026.docx (documento mestre) — imagens originais, sem reedição. Conferência de 21/12/2026.
 
 ## Ícone

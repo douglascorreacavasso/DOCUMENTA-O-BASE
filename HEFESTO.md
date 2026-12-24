@@ -44,7 +44,7 @@ Fora do GitHub: [FreeCAD distribuição](https://www.freecad.org/download/), [OC
 Integração prioritária: CadQuery/OCCT + VTK (ativos); FreeCAD e CalculiX (interoperabilidade inicial, execução pendente); Gmsh + CalculiX + PyVista (malha e validação); FEMbyGEN + pymoo + OpenMDAO (geração/otimização); BESO/TopOpt (topologia); FullControl + PrusaSlicer + lib3mf (fabricação); Open3D/Trimesh (reconstrução); Ondsel/Chrono (mecanismos); SheetMetal (dobras); Elmer/code_aster (multifísica). Não fundir binários/licenças indiscriminadamente.
 
 ## Ecossistema próprio
-Mesa3D: fabricação; ROBOFICINA: robótica; SCAN3D/MIMESIS/OTA/OCROTA/VOTRA: reconstrução e medidas; ORIGAMI: planificação e dobras; MATERIA: propriedades físicas; CINÉTICA: dinâmica; MERE/PRÁXIS: mecanismos e uso; GÊNESIS/MORFOGÊNESE: formas evolutivas; MNEMOS/MRC: aprendizado e padrões; HEUREKA/ONÍRIA: investigação e previsão; CERBERUS: validação; CAIN Autotelic: experimentação; XODÓ/PLAYER/Studio Games: aplicação de peças; Arquiteto Infinity/RIP Studio: orquestração. Contratos previstos, conexões externas não comprovadas.
+Mesa3D: fabricação; ROBOFICINA: robótica; SCAN3D/MIMESIS/OTA/OCROTA/VOTRA: reconstrução e medidas; ORIGAMI: planificação e dobras; MATERIA: propriedades físicas; CINÉTICA: dinâmica; MERE/PRÁXIS: mecanismos e uso; GÊNESIS/MORFOGÊNESE: formas evolutivas; MNEMOS/MRC: aprendizado e padrões; HEUREKA/ONÍRIA: investigação e previsão; CERBERUS: validação; CAIN Studio: experimentação; XODÓ/PLAYER/Studio Games: aplicação de peças; Arquiteto Infinity/RIP Studio: orquestração. Contratos previstos, conexões externas não comprovadas.
 
 ## Evidências e desenvolvimento local
 0.1: geração paramétrica, triagem, STEP/STL, histórico.
