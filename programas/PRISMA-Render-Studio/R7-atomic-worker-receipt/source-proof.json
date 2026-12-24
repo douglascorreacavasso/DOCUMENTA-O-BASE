@@ -1,0 +1,188 @@
+{
+  "variant": "source",
+  "checks": {
+    "new_R6_or_R7_native_render": {
+      "pass": true,
+      "detail": {
+        "key": "bc65652feb661136ab7468a1e9abeb463b611e04e5aa8326c8a22e98e96e8cbc",
+        "sha256": "e1fd8cfc147b66e92e977c42c8a57109806fba58a9933d673b58be4a4692b619",
+        "calls": [
+          {
+            "op": "render",
+            "state": "candidate_created",
+            "error": null,
+            "invocations": {
+              "decode": 1,
+              "encode": 1,
+              "probe": 1
+            },
+            "native_setup": true
+          },
+          {
+            "op": "read-candidate",
+            "state": "review_only",
+            "error": null,
+            "invocations": {
+              "decode": 0,
+              "encode": 0,
+              "probe": 0
+            },
+            "native_setup": true
+          }
+        ]
+      }
+    },
+    "new_render_quota_cleanup": {
+      "pass": true,
+      "detail": {
+        "error": "QUOTA",
+        "invocations": {
+          "decode": 1,
+          "encode": 1,
+          "probe": 1
+        },
+        "native_setup": true,
+        "ok": false,
+        "op": "render",
+        "schema": "prisma.mini.response/1"
+      }
+    },
+    "corrupt_output_no_reencode": {
+      "pass": true,
+      "detail": {
+        "error": "CORRUPT",
+        "invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        },
+        "native_setup": true,
+        "ok": false,
+        "op": "render",
+        "schema": "prisma.mini.response/1"
+      }
+    },
+    "wrong_frames": {
+      "pass": false,
+      "detail": {
+        "fault": "wrong_frames",
+        "error": "Corrupt",
+        "left_before_retry": [
+          "bc65652feb661136ab7468a1e9abeb463b611e04e5aa8326c8a22e98e96e8cbc"
+        ],
+        "retry_state": null,
+        "retry_error": "CORRUPT",
+        "retry_invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        }
+      }
+    },
+    "missing_sha": {
+      "pass": false,
+      "detail": {
+        "fault": "missing_sha",
+        "error": "KeyError",
+        "left_before_retry": [],
+        "retry_state": "candidate_created",
+        "retry_error": null,
+        "retry_invocations": {
+          "decode": 1,
+          "encode": 1,
+          "probe": 1
+        }
+      }
+    },
+    "boolean_audio": {
+      "pass": false,
+      "detail": {
+        "fault": "boolean_audio",
+        "error": "Corrupt",
+        "left_before_retry": [
+          "bc65652feb661136ab7468a1e9abeb463b611e04e5aa8326c8a22e98e96e8cbc"
+        ],
+        "retry_state": null,
+        "retry_error": "CORRUPT",
+        "retry_invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        }
+      }
+    },
+    "wrong_codec": {
+      "pass": false,
+      "detail": {
+        "fault": "wrong_codec",
+        "error": "Corrupt",
+        "left_before_retry": [
+          "bc65652feb661136ab7468a1e9abeb463b611e04e5aa8326c8a22e98e96e8cbc"
+        ],
+        "retry_state": null,
+        "retry_error": "CORRUPT",
+        "retry_invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        }
+      }
+    },
+    "wrong_key": {
+      "pass": false,
+      "detail": {
+        "fault": "wrong_key",
+        "error": "Corrupt",
+        "left_before_retry": [
+          "bc65652feb661136ab7468a1e9abeb463b611e04e5aa8326c8a22e98e96e8cbc"
+        ],
+        "retry_state": null,
+        "retry_error": "CORRUPT",
+        "retry_invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        }
+      }
+    },
+    "nonfinite_duration": {
+      "pass": false,
+      "detail": {
+        "fault": "nonfinite_duration",
+        "error": "ValueError",
+        "left_before_retry": [],
+        "retry_state": "candidate_created",
+        "retry_error": null,
+        "retry_invocations": {
+          "decode": 1,
+          "encode": 1,
+          "probe": 1
+        }
+      }
+    },
+    "type_size": {
+      "pass": false,
+      "detail": {
+        "fault": "type_size",
+        "error": "Corrupt",
+        "left_before_retry": [
+          "bc65652feb661136ab7468a1e9abeb463b611e04e5aa8326c8a22e98e96e8cbc"
+        ],
+        "retry_state": null,
+        "retry_error": "CORRUPT",
+        "retry_invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        }
+      }
+    },
+    "primary_asset_unchanged": {
+      "pass": true,
+      "detail": null
+    }
+  },
+  "passed": 4,
+  "total": 11,
+  "scope": "actual native subprocess on synthetic silent fixture and separately injected worker fault tests; no production approval, no external media, no graphical faithful renderer"
+}
