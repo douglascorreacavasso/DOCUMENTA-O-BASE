@@ -298,3 +298,22 @@ Estas listas somam às anteriores desta ficha; nada foi apagado.
 ## Continuidade — 24/12/2026 (candidata)
 
 [Revisão individual / índice desta rodada](atualizacoes/2026-12-24/rodada-candidatos/61-MOTRIZ.md) — **Candidatos histórico L7/federação; não repetir varredura**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.
+
+
+## 24/12/2026 — análise exploratória R1
+
+
+**Origem:** extrator.py coincide byte a byte com git HEAD b7d5206a0f1d61c960220101b72b2efe4ba90fc2; cortes 12/60/20 e rank 2.5 preexistentes.
+
+**Alteração:** AST/Padrões JS registram todos métodos e funções/classes; candidatos de rank baixo disponíveis em análise paginada; varredura estática por cursor retomável em lotes. Candidatos não executados, pesos/contratos não alterados.
+
+**Limites e pendências:** Scanner estático JS é heurístico; cursor pressupõe raiz imutável entre páginas (ausência do cursor detectada; nova inserção anterior pode exigir reinício), rescan seguro. Limites de tempo/tamanho e exclusão de dados/mídias/symlinks ficam. Gates de extração real e banco de grafo operacional ficam; namespace exploratório ainda não ligado GUI.
+
+**Documento correspondente:** 61 - MOTRIZ-Fabrica-de-Motores.md e .docx
+
+**Provas:** 7/7; arquivos originais conferidos pelo SHA256 e intactos. Diagnóstico não é homologação operacional, nem autorização para aplicar alterações reais.
+
+Ver código e provas em https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/tree/c39fe5f9b64721bbe8478d7a4340ededc7844488/documentos/candidatos/ANALISE-EXPLORATORIA-R1. A candidata não substitui instalação, banco ou branch principal. Observações, hipóteses, testes e confirmação ficam distintos; nenhuma promoção ou pesos operacionais alterados.
+
+
+Proveniência desta anotação transversal consolidada sem sobrescrever a revisão anterior: [documentação candidata d9c74e7](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/commit/d9c74e7f7b2dbf0122e21403119a0ee937f36591).

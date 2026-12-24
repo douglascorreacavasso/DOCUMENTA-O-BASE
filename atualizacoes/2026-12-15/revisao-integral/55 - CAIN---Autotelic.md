@@ -153,3 +153,7 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 - 2026-12-15T02:00:19Z — [0efb481e35](https://github.com/douglascorreacavasso/CAIN---Autotelic/commit/0efb481e352cb7c2cfb6271bf4eeb1ece2dd8575): Testar colisões, limites, aprendizagem e controle aleatório
 - 2026-12-15T02:00:17Z — [fd6f3dbfaf](https://github.com/douglascorreacavasso/CAIN---Autotelic/commit/fd6f3dbfaf2dc9025e834425338af66d19be9703): CAIN Autotelic: núcleo independente de exploração e universo controlado
 - 2026-12-15T01:57:08Z — [8f6ed1975e](https://github.com/douglascorreacavasso/CAIN---Autotelic/commit/8f6ed1975edba8cd8e101bd4099dfa0766d3067b): Initial commit
+
+
+## Continuidade — 24/12/2026 (identidade confirmada)
+[CAIN STUDIO — revisão candidata](../../2026-12-24/rodada-candidatos/CAIN-STUDIO.md) identifica este CAIN---Autotelic Alpha14 como o Studio atual; o anterior CAIN_Lab é projeto distinto encerrado e resultados R15–R19 desse Lab não são resultados do Studio. Fonte correta retomada, sem alegar homologação da nova versão. Preservado texto anterior.

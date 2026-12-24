@@ -14,3 +14,6 @@ Federação [0.5.1](https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Mo
 Experimentos e candidatos não equivalem a versão estável, instalação, produto aprovado ou autorização externa. Preservar originais, grafo, aprendizado e negativos; avaliar com prova real e aval explícito antes de promoção. Códigos sem confirmação de commit específico nesta revisão permanecem pendentes de publicação verificada. Pacotes privados permanecem privados; não publicar mídias, chaves ou logs sensíveis.
 
 [Índice da rodada](README.md) · [Princípio de exploração e governança](GOVERNANCA-APRENDIZADO.md).
+
+## Exploração estática candidata R1 — atualização
+[Commit do programa c39fe5f9](https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/commit/c39fe5f9b64721bbe8478d7a4340ededc7844488), [documento transversal d9c74e7](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/commit/d9c74e7f7b2dbf0122e21403119a0ee937f36591). Extrator pin b7d5206a0f1d61c960220101b72b2efe4ba90fc2; cortes 12/60/20 e rank 2,5 preexistentes. Novas análises AST/JS e métodos/classes, paginação e cursor retomável; 7/7, originais intactos. Não executa candidato, não muda pesos/contratos; GUI, grafo operacional e extração real plena pendentes, proteger prazo/tamanho/dados e symlinks.

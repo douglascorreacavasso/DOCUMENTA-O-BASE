@@ -112,3 +112,7 @@ Estas listas somam às anteriores desta ficha; nada foi apagado.
 1. **Média.** Dividir laboratory.js (963 linhas) por experimento. Por quê: Concentra a maior parte da lógica.
 2. **Média.** Quebrar as linhas muito longas do código. Por quê: São 124 linhas com mais de 300 letras; fica difícil ver o que mudou de uma versão para outra.
 3. **Baixa.** Fixar as versões de requirements.txt e requirements-models.txt. Por quê: Nenhuma das 5 bibliotecas tem versão definida.
+
+
+## Continuidade — 24/12/2026 (identidade confirmada)
+[CAIN STUDIO — revisão candidata](atualizacoes/2026-12-24/rodada-candidatos/CAIN-STUDIO.md) identifica este CAIN---Autotelic Alpha14 como o Studio atual; o anterior CAIN_Lab é projeto distinto encerrado e resultados R15–R19 desse Lab não são resultados do Studio. Fonte correta retomada, sem alegar homologação da nova versão. Preservado texto anterior.

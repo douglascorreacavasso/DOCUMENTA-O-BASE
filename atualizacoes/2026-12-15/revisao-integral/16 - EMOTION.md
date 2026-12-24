@@ -18,3 +18,6 @@ Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens
 ## Continuidade — 24/12/2026 (candidata)
 
 [Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/16-EMOTION.md) — **R21 reprovado para autonomia; revisão assistida aprovada**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.
+
+### Complemento de publicação — 24/12/2026
+EMOTION R21 variante genérica 46235d69..., 13/13 sintéticos, resultados privados agregados, não autonomia; confira revisão individual.

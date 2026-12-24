@@ -82,3 +82,6 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 ## Continuidade — 24/12/2026 (candidata)
 
 [Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/29-BIM.md) — **R16.2 candidato proposta; não despacho autônomo**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.
+
+### Complemento de publicação — 24/12/2026
+BIM R16.2 fonte 0002e874..., 6/6 readback; confira a revisão individual.

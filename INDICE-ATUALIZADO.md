@@ -130,3 +130,6 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 ## Continuidade — 24/12/2026 (candidata)
 
 [Revisão individual / índice desta rodada](atualizacoes/2026-12-24/rodada-candidatos/README.md) — **Índice da rodada**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.
+
+### Complemento de publicação — 24/12/2026
+Segundo lote: QA44/BIM/EMOTION e PRISMA R6 candidatos publicados, 79/79 e 13/13 readbacks; CAIN STUDIO identificado como CAIN---Autotelic Alpha14 (documento 55). CAIN_Lab antigo continua nome canônico até eventual rename confirmado. Mobile R4 AOSP35 12/12 escopo aprovado; confira índice/revisão candidata.

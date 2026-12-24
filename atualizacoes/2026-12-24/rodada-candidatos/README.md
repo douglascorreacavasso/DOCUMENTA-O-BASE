@@ -15,12 +15,12 @@ Atualização documental na branch candidata, sem tocar em main. Origem cataloga
 | ROBOFICINA redesign e integrações | [ROBOFICINA](35-ROBOFICINA.md) | Candidatos síntese; hardware não homologado |
 | ORFEU redesenho, mineração e backup portátil | [ORFEU](37-ORFEU.md) | Backup candidato homologado no escopo; R6 global não recuperado |
 | MRCF mineração cooperativa e experiência portátil | [MRCF](45-MRCF.md) | Memória técnica R14–16 candidata; resultados negativos |
-| PLAYER Dungeon QA44 | [PLAYER – criar jogos](47-PLAYER.md) | QA44 e planejador estrutural candidatos; Mobile R4 runtime bloqueado |
+| PLAYER Dungeon QA44 | [PLAYER – criar jogos](47-PLAYER.md) | QA44/plano estrutural publicados; Mobile R4 runtime real escopo aprovado |
 | PLAYER design de 42 bancadas | [PLAYER – criar jogos](47-PLAYER.md) | QA44 e planejador estrutural candidatos; Mobile R4 runtime bloqueado |
 | PLAYER Mobile R3/R4 | [PLAYER – criar jogos](47-PLAYER.md) | QA44 e planejador estrutural candidatos; Mobile R4 runtime bloqueado |
 | New API integração programas e Docker | [New API](48-NEW-API.md) | Candidato R3 e integração CCS; Docker produção pendente |
 | Marketron L7-01 | [Marketron](49-MARKETRON.md) | Candidato L7-01 histórico confirmado |
-| CAIN STUDIO projeto correto (recuperação) | [CAIN STUDIO (projeto atual, distinto)](CAIN-STUDIO.md) | Fonte/documento canônico em recuperação |
+| CAIN STUDIO projeto correto (CAIN---Autotelic Alpha14) | [CAIN STUDIO (projeto atual, distinto)](CAIN-STUDIO.md) | Identidade confirmada; desenvolvimento correto em recuperação |
 | CROMAVÉU Studio redesign R0.50 | [CROMAVÉU Studio](CROMAVEU.md) | R0.50 candidato redesign; sem paridade de site/EXE |
 | FOTON QA315.1 quatro módulos | [FOTON Studio](FOTON.md) | QA315.1 candidato portátil, prova própria publicada |
 | PRISMA render/cache R5/R6 | [PRISMA Render Studio](PRISMA.md) | R5 candidato publicado; R6 readback, não render |
@@ -33,4 +33,4 @@ Atualização documental na branch candidata, sem tocar em main. Origem cataloga
 | Expansão ecossistema criatividade/camada 8 | [Processamento de referências / expansão de ecossistema](PORTFOLIO-REFERENCIAS.md) | Fila histórica e exploração candidata |
 | Motores de aprendizado por projeto | [Aprendizado, grafos e liberdade de exploração](GOVERNANCA-APRENDIZADO.md) | Princípio desta rodada; não promoção global |
 
-O arquivo Word existente permanece canônico histórico e não foi sobrescrito; companheiro Markdown existente recebeu uma nota com link para a revisão específica. Nos casos que já têm documento mestre Markdown, a nota foi anexada mantendo o texto anterior. Ausência de fonte/documento ou commit nesta rodada foi explicitada, sem inventar versão. CAIN STUDIO é distinto de CAIN_Lab encerrado; fontes do STUDIO em recuperação. Privacidade: nenhuma mídia, credencial, caminho pessoal, ID Library ou log privado publicado. [Regra exploração/teste/avaliação/promoção](GOVERNANCA-APRENDIZADO.md).
+O arquivo Word existente permanece canônico histórico e não foi sobrescrito; companheiro Markdown existente recebeu uma nota com link para a revisão específica. Nos casos que já têm documento mestre Markdown, a nota foi anexada mantendo o texto anterior. Ausência de fonte/documento ou commit nesta rodada foi explicitada, sem inventar versão. CAIN STUDIO é CAIN---Autotelic Alpha14, documento 55, distinto de CAIN_Lab encerrado; desenvolvimento retomado na fonte correta. Atualização incremental publicou código candidato QA44, BIM R16.2, EMOTION R21 genérico e PRISMA R6 (sem dados privados); readbacks 79/79 e 13/13. Mobile R4 runtime AOSP35 12/12 e 187/187 não-mobile, commit próprio em trâmite. Privacidade: nenhuma mídia, credencial, caminho pessoal, ID Library ou log privado publicado. [Regra exploração/teste/avaliação/promoção](GOVERNANCA-APRENDIZADO.md).
