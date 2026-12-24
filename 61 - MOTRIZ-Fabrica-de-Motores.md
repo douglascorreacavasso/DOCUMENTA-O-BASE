@@ -293,3 +293,20 @@ Estas listas somam às anteriores desta ficha; nada foi apagado.
 1. **Alta.** Manter um motor só por função e marcar o que é cópia. Por quê: Parte da pasta motores/ é código copiado dos seus programas. Uma correção no original não chega à cópia.
 2. **Média.** Guardar em cada motor de qual repositório e commit ele veio. Por quê: Permite avisar quando a cópia ficou velha.
 3. **Média.** Pôr o grafo padrão no contrato dos motores. Por quê: É aqui que os motores 63 a 70 vão aprender, como você decidiu.
+
+
+## 24/12/2026 — análise exploratória R1
+
+
+**Origem:** extrator.py coincide byte a byte com git HEAD b7d5206a0f1d61c960220101b72b2efe4ba90fc2; cortes 12/60/20 e rank 2.5 preexistentes.
+
+**Alteração:** AST/Padrões JS registram todos métodos e funções/classes; candidatos de rank baixo disponíveis em análise paginada; varredura estática por cursor retomável em lotes. Candidatos não executados, pesos/contratos não alterados.
+
+**Limites e pendências:** Scanner estático JS é heurístico; cursor pressupõe raiz imutável entre páginas (ausência do cursor detectada; nova inserção anterior pode exigir reinício), rescan seguro. Limites de tempo/tamanho e exclusão de dados/mídias/symlinks ficam. Gates de extração real e banco de grafo operacional ficam; namespace exploratório ainda não ligado GUI.
+
+**Documento correspondente:** 61 - MOTRIZ-Fabrica-de-Motores.md e .docx
+
+**Provas:** 7/7; arquivos originais conferidos pelo SHA256 e intactos. Diagnóstico não é homologação operacional, nem autorização para aplicar alterações reais.
+
+Ver código e provas em https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/tree/c39fe5f9b64721bbe8478d7a4340ededc7844488/documentos/candidatos/ANALISE-EXPLORATORIA-R1. A candidata não substitui instalação, banco ou branch principal. Observações, hipóteses, testes e confirmação ficam distintos; nenhuma promoção ou pesos operacionais alterados.
+
