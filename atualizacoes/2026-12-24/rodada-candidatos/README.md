@@ -1,0 +1,36 @@
+# Revisão candidata consolidada – 24/12/2026
+
+Atualização documental na branch candidata, sem tocar em main. Origem catalogada em [índice anterior](../../../INDICE-ATUALIZADO.md). 24 registros individuais e transversais cobrem 28 frentes ativas; adaptação estrutural faz parte de PLAYER e CAIN_Lab antigo é só histórico separado. Este índice não afirma 28 aplicativos distintos nem promoção de todos.
+
+| Frente | Documento de continuidade | Estado |
+|---|---|---|
+| Baixar Vídeos 0.7.0 MV3, modelos 3D e auto | [BAIXAR VÍDEOS](07-BAIXAR-VIDEOS.md) | Candidato R2 auto aprovado; global HOLD |
+| ORIGAMI integração de poses | [ORIGAMI](10-ORIGAMI.md) | Candidato histórico confirmado |
+| EMOTION persona, reconhecimento, taxonomia | [EMOTION](16-EMOTION.md) | R21 reprovado para autonomia; revisão assistida aprovada |
+| Bot do clima, CCS e entrega n8n | [CCS – Cria Chat Studio](17-CCS.md) | R38 candidato desktop; Docker/Telegram real pendente |
+| ESCRIBA redesenho livro 3D, símbolos e manuscrito | [ESCRIBA](22-ESCRIBA.md) | R1 recorte guiado aprovado; R2 escrita livre reprovado |
+| MRC mineração cooperativa, arquivo negativo | [MRC](28-MRC.md) | Candidato memória técnica; R14–16 negativos |
+| BIM R16.2 triagem e auditoria dos agentes | [BIM V3](29-BIM.md) | R16.2 candidato proposta; não despacho autônomo |
+| CIS mineração e exportação DOM/CSS | [CIS](30-CIS.md) | Candidatos anteriores; navegador pendente |
+| ROBOFICINA redesign e integrações | [ROBOFICINA](35-ROBOFICINA.md) | Candidatos síntese; hardware não homologado |
+| ORFEU redesenho, mineração e backup portátil | [ORFEU](37-ORFEU.md) | Backup candidato homologado no escopo; R6 global não recuperado |
+| MRCF mineração cooperativa e experiência portátil | [MRCF](45-MRCF.md) | Memória técnica R14–16 candidata; resultados negativos |
+| PLAYER Dungeon QA44 | [PLAYER – criar jogos](47-PLAYER.md) | QA44 e planejador estrutural candidatos; Mobile R4 runtime bloqueado |
+| PLAYER design de 42 bancadas | [PLAYER – criar jogos](47-PLAYER.md) | QA44 e planejador estrutural candidatos; Mobile R4 runtime bloqueado |
+| PLAYER Mobile R3/R4 | [PLAYER – criar jogos](47-PLAYER.md) | QA44 e planejador estrutural candidatos; Mobile R4 runtime bloqueado |
+| New API integração programas e Docker | [New API](48-NEW-API.md) | Candidato R3 e integração CCS; Docker produção pendente |
+| Marketron L7-01 | [Marketron](49-MARKETRON.md) | Candidato L7-01 histórico confirmado |
+| CAIN STUDIO projeto correto (recuperação) | [CAIN STUDIO (projeto atual, distinto)](CAIN-STUDIO.md) | Fonte/documento canônico em recuperação |
+| CROMAVÉU Studio redesign R0.50 | [CROMAVÉU Studio](CROMAVEU.md) | R0.50 candidato redesign; sem paridade de site/EXE |
+| FOTON QA315.1 quatro módulos | [FOTON Studio](FOTON.md) | QA315.1 candidato portátil, prova própria publicada |
+| PRISMA render/cache R5/R6 | [PRISMA Render Studio](PRISMA.md) | R5 candidato publicado; R6 readback, não render |
+| PONTE APK, receptor e celular físico | [PONTE Arquivos](PONTE-ARQUIVOS.md) | Candidato 0.2.2; celular físico pendente |
+| RIP/HIP histórico, fila e integrações | [RIP Studio / HIP](57-RIP-STUDIO.md) | Recibo candidato histórico, execução não reiniciada |
+| MOTRIZ Megazords / árvore | [MOTRIZ Fábrica de Motores](61-MOTRIZ.md) | Candidatos histórico L7/federação; não repetir varredura |
+| MOTRIZ federação 0.5.1 | [MOTRIZ Fábrica de Motores](61-MOTRIZ.md) | Candidatos histórico L7/federação; não repetir varredura |
+| NERAEL canônico e integração | [NERAEL](08-NERAEL.md) | Checkpoint anterior; expansão adiada |
+| Processamento referências 23/12 | [Processamento de referências / expansão de ecossistema](PORTFOLIO-REFERENCIAS.md) | Fila histórica e exploração candidata |
+| Expansão ecossistema criatividade/camada 8 | [Processamento de referências / expansão de ecossistema](PORTFOLIO-REFERENCIAS.md) | Fila histórica e exploração candidata |
+| Motores de aprendizado por projeto | [Aprendizado, grafos e liberdade de exploração](GOVERNANCA-APRENDIZADO.md) | Princípio desta rodada; não promoção global |
+
+O arquivo Word existente permanece canônico histórico e não foi sobrescrito; companheiro Markdown existente recebeu uma nota com link para a revisão específica. Nos casos que já têm documento mestre Markdown, a nota foi anexada mantendo o texto anterior. Ausência de fonte/documento ou commit nesta rodada foi explicitada, sem inventar versão. CAIN STUDIO é distinto de CAIN_Lab encerrado; fontes do STUDIO em recuperação. Privacidade: nenhuma mídia, credencial, caminho pessoal, ID Library ou log privado publicado. [Regra exploração/teste/avaliação/promoção](GOVERNANCA-APRENDIZADO.md).

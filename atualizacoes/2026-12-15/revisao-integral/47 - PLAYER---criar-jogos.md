@@ -92,3 +92,8 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 - 2026-12-14T18:51:40Z — [e85258633d](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/e85258633d8f2b788c3ae6451a108e98205b693a): PLAYER: editor geométrico nativo, topologia, normais, UV e modificadores
 - 2026-12-14T18:47:52Z — [0fcc812a89](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/0fcc812a8991a844b349238f39a902dd8ebc7a6d): PLAYER: bancada WebGL N1–N10, navegação e persistência de receitas
 - 2026-12-14T18:46:35Z — [fa3b229b60](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/fa3b229b609a0fbc67e9b172588e447d708bfe2d): PLAYER: núcleo dos dez perfis gráficos e malha com displacement
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/47-PLAYER.md) — **QA44 e planejador estrutural candidatos; Mobile R4 runtime bloqueado**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

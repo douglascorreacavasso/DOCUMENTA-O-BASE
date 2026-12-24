@@ -125,3 +125,8 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 - [37 — ORFEU · Mesa SMR / ASMR](atualizacoes/2026-12-17/37%20-%20ORFEU%20-%20Mesa%20SMR%20ASMR.md) — bancada V1 candidata; preserva o registro anterior.
 - [14 — nerael-jogo-esferas · ícone do APK, Modo Queda v3 e navegação](atualizacoes/2026-12-21/14%20-%20nerael-jogo-esferas%20-%20icone%20do%20APK.md) — 21/12/2026: ícone do aplicativo = recorte das 3 esferas da tela de carregamento do NERAEL; build automático do APK corrigido; homologação no celular pendente. Entrada aditiva, preserva o Word anterior.
 - [14 — nerael-jogo-esferas · Modo Queda v4 e v5 + tela inicial leve](atualizacoes/2026-12-22/14%20-%20nerael-jogo-esferas%20-%20Modo%20Queda%20v4%20e%20v5.md) — 22/12/2026: anti-pote travado (paleta da partida, queda inteligente, mistura exata, fases, eventos, colapso), coringa/camaleão/pincel só no Modo Queda, tela inicial em vídeo; testado em emulação, celular real pendente.
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](atualizacoes/2026-12-24/rodada-candidatos/README.md) — **Índice da rodada**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

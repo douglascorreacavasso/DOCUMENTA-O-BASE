@@ -72,3 +72,8 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 - 2026-12-15T05:56:26Z — [8ced435322](https://github.com/douglascorreacavasso/MRC/commit/8ced435322c30f4f73942ff99fcaf7a0f3fa9e8b): Atualizar caminhos reais de execução após reorganização física
 - 2026-12-15T05:56:11Z — [7308578843](https://github.com/douglascorreacavasso/MRC/commit/73085788432340c88fe9c92907f4022a63fec57b): Reorganizar fisicamente MRC: concentrar interface, motores e pesquisas em programa/ sem alterar blobs
 - 2026-12-15T05:36:29Z — [85fc5d8fea](https://github.com/douglascorreacavasso/MRC/commit/85fc5d8feaf6e63b9b60c3c8254a7933a67b1f5b): Adotar auditor estático PTSA v1.0 e protocolo universal de organização
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/28-MRC.md) — **Candidato memória técnica; R14–16 negativos**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

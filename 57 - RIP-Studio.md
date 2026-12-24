@@ -71,3 +71,8 @@ Estas listas somam às anteriores desta ficha; nada foi apagado.
 1. **Média.** Exportar o grafo próprio no formato do MNEMOS. Por quê: É a única parte do pedido do grafo que falta aqui.
 2. **Média.** Quebrar as linhas muito longas de src/core. Por quê: Você quer editar o código; 29 linhas passam de 400 letras.
 3. **Baixa.** Apagar o repositório antigo RIP---replica-imagem-programas, se você aprovar. Por quê: Tem só um README e um script; o programa está no RIP Studio.
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](atualizacoes/2026-12-24/rodada-candidatos/57-RIP-STUDIO.md) — **Recibo candidato histórico, execução não reiniciada**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

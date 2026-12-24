@@ -40,3 +40,8 @@ Métricas: erro RGB, Delta E 2000, SSIM/LPIPS em pares alinhados, luminância, g
 Protocolo Universal/PTSA: preservar histórico, index raiz apenas divulgação/download, testes limpos Linux/Windows, logs e evidências reais, rollback sem reescrever histórico, EXE/MSI único com atualização e ícone próprio. Não declarar release homologada sem instalar e desinstalar em Windows limpo. Não inventar prints ou métricas. Este documento complementa ARQUITETURA.md e documentos históricos, não os apaga.
 
 Fonte: https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/commit/9d3161a94aa8114e33690b604787cf1f6a810ab6
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](../../atualizacoes/2026-12-24/rodada-candidatos/FOTON.md) — **QA315.1 candidato portátil, prova própria publicada**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

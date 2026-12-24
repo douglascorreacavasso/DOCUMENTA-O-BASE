@@ -52,3 +52,8 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 - 2026-12-14T04:28:24Z — [a574789f6f](https://github.com/douglascorreacavasso/Marketron/commit/a574789f6f78f0b878d4b3e66e9d3268f6e6edf6): fix: aprimorar carrossel e preservar dados de marketing do VA
 - 2026-12-14T04:09:44Z — [4ac3fca561](https://github.com/douglascorreacavasso/Marketron/commit/4ac3fca56141376d8a47c0b165334ee3b26304f6): feat: sintetizar trilhas locais e informar producao audiovisual parcial
 - 2026-12-14T03:09:20Z — [e6c786aa25](https://github.com/douglascorreacavasso/Marketron/commit/e6c786aa258668f6f35a2379f8c4c2ecbe1d59cf): fix: preservar artes e videos e evitar alegacoes comerciais inventadas
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/49-MARKETRON.md) — **Candidato L7-01 histórico confirmado**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

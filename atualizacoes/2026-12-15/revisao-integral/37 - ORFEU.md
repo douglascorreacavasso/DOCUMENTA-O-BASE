@@ -88,3 +88,8 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 - 2026-12-14T17:34:14Z — [281ba67b41](https://github.com/douglascorreacavasso/ORFEU/commit/281ba67b4168ab445a2bca0965ede852f351dd8d): ORFEU: bateria local de escuta e clonagem, DJ, Beatbox e captura das bancadas
 - 2026-12-14T04:09:40Z — [d74fda6789](https://github.com/douglascorreacavasso/ORFEU/commit/d74fda678988573211f0635e5d0481437f1a7674): Protege checkpoints e HTML da galeria com gravacao atomica
 - 2026-12-14T03:09:55Z — [58b92ecf02](https://github.com/douglascorreacavasso/ORFEU/commit/58b92ecf0252f73bad17ab74cd72e526e40254d8): Recupera exercicios com audio ausente e melhora fallback local de locucao
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/37-ORFEU.md) — **Backup candidato homologado no escopo; R6 global não recuperado**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

@@ -15,3 +15,8 @@ Janela: desde 14/12/2026, 00h de Brasília; até 25 commits recentes. Os itens a
 
 ## Próxima revisão técnica
 Conferir diffs, versão, manual, resultados de testes e capturas reais dos itens acima. A coleta não executa programas, não homologa instalação e não abrange outras branches ou releases. Preservar Word anterior.
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/57-RIP-STUDIO.md) — **Recibo candidato histórico, execução não reiniciada**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

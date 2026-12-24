@@ -82,3 +82,8 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 - 2026-12-14T03:08:55Z — [49428f2485](https://github.com/douglascorreacavasso/CIS/commit/49428f2485e7ca9131549d90c310e8bde1df8ac0): docs: registra auditoria multiescala e limites da rodada 24
 - 2026-12-14T03:08:27Z — [0d7a7f9515](https://github.com/douglascorreacavasso/CIS/commit/0d7a7f951549d8e079012399a775d5409338a014): test(qa): regressões multiescala com artefato oculto pela média e proteção de uma única amostra
 - 2026-12-14T03:08:14Z — [3139c36183](https://github.com/douglascorreacavasso/CIS/commit/3139c3618361f46fca798a96cd6c72f12177d8fc): fix(qa): valida textura na resolução ampliada e impede diluição de proteção subpixel
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/30-CIS.md) — **Candidatos anteriores; navegador pendente**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

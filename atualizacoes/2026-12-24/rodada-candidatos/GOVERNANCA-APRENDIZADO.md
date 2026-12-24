@@ -1,0 +1,16 @@
+# Aprendizado, grafos e liberdade de exploração — revisão 24/12/2026
+
+**Estado técnico:** Princípio desta rodada; não promoção global.
+
+- Documento individual anterior não encontrado no main desta central; referência de candidato ou histórico em repositório próprio indicada abaixo. Não substituir documento que ainda esteja em recuperação.
+
+
+## Resultados e evidências
+Separar três fases: (1) exploração/proposta/teste livre em bancada isolada com hipóteses explícitas, alternativas paginadas e registro de falhas; (2) avaliação cega, regras de validade e segurança, consentimento, orçamento e provas reais/negativas; (3) promoção estável apenas após aval do usuário e verificação de preservação/rollback. Não confundir limite de exibição, orçamento, formato ou proteção de dados com limitação da capacidade de explorar. Não remover guardas de autorização, isolamento, integridade, privacidade, operações físicas/externas, ou critérios de teste. 
+Grafos, nós, arestas, recibos e aprendizado anterior preservados por SHA, append-only, deduplicação e backups; rejeições ficam como experiência negativa, nunca verdade/treino aprovado; separar fonte, experiência, modelo e perfil. R16.2 BIM propõe e não executa automaticamente. MRC/MRCF memória técnica negativa sem treino; EMOTION revisão editorial sem truncar silenciosamente. ESCRIBA candidato livre negativo preservado. 
+CAIN antigo CAIN_Lab encerrado: registros R15–R19 recentes foram executados no projeto errado (histórico), não correspondem ao CAIN STUDIO em foco; não promover, não alterar documento antigo encerrado sem necessidade. R15 48/48 geom. vs18/48, carga12/12 vs1/12, idle8/8, físico11/48 vs19/48 falhou; R16 5/12 gate9/12 falhou, R17 0/8 vs1/8, R18 5/5 causação e estratégia4/8 vs7/8; reservas fechadas. Agent R19 explorou 1.728 avaliações no projeto antigo, sem promoção. O CAIN STUDIO deve ser identificado separadamente.
+
+## Regra de promoção
+Experimentos e candidatos não equivalem a versão estável, instalação, produto aprovado ou autorização externa. Preservar originais, grafo, aprendizado e negativos; avaliar com prova real e aval explícito antes de promoção. Códigos sem confirmação de commit específico nesta revisão permanecem pendentes de publicação verificada. Pacotes privados permanecem privados; não publicar mídias, chaves ou logs sensíveis.
+
+[Índice da rodada](README.md) · [Princípio de exploração e governança](GOVERNANCA-APRENDIZADO.md).

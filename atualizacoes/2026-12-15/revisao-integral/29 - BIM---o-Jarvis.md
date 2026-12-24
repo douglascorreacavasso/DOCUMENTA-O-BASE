@@ -77,3 +77,8 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 - 2026-12-14T03:08:51Z — [22d6b8bec9](https://github.com/douglascorreacavasso/BIM---o-Jarvis/commit/22d6b8bec9ec10d760dca25df44629e4db716e64): feat(orbital): transmite etapas reais do núcleo durante a conversa
 - 2026-12-14T03:05:27Z — [defaf3fbb3](https://github.com/douglascorreacavasso/BIM---o-Jarvis/commit/defaf3fbb3c7ce820ef09f8a6acc942f09cab22a): fix(orbital): sincroniza áudio real, contexto e fluxo observável
 - 2026-12-14T03:04:10Z — [4798e4e184](https://github.com/douglascorreacavasso/BIM---o-Jarvis/commit/4798e4e184961b61d6bfc36e4368ef80f2ac6879): feat(desktop): mostra fluxo observável da ponte e evita duplicar pedido
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/29-BIM.md) — **R16.2 candidato proposta; não despacho autônomo**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

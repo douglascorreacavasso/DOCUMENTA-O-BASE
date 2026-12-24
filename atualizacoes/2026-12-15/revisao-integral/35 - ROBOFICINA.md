@@ -47,3 +47,8 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 - 2026-12-14T03:10:16Z — [1d8e1e4ea5](https://github.com/douglascorreacavasso/ROBOFICINA/commit/1d8e1e4ea574b3cda1ff8acb41093023905b255a): Adiciona perfil geométrico reversível do candidato compacto de quadril
 - 2026-12-14T03:09:48Z — [572a27e679](https://github.com/douglascorreacavasso/ROBOFICINA/commit/572a27e6796de3c9b477ff115161ec0ea63da029): Valida candidatos compactos dos dois quadris a cada grau
 - 2026-12-14T03:09:22Z — [2f1b2fc787](https://github.com/douglascorreacavasso/ROBOFICINA/commit/2f1b2fc787b0378d71cafd09e73bbbbfa3767614): Triagem de afastamentos compactos incluindo carcaça e placa frontal BMO
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/35-ROBOFICINA.md) — **Candidatos síntese; hardware não homologado**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

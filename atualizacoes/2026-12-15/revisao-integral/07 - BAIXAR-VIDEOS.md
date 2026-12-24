@@ -98,3 +98,8 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 - 2026-12-14T12:00:27Z — [3a5c146d99](https://github.com/douglascorreacavasso/BAIXAR-VIDEOS/commit/3a5c146d995d6691c543b218f6783742837031f4): fix(instalador): evitar conflito com variavel automatica args do PowerShell
 - 2026-12-14T12:00:13Z — [71deea32ae](https://github.com/douglascorreacavasso/BAIXAR-VIDEOS/commit/71deea32ae4481fdcf1521bebba39adc83fc5c37): fix(distribuicao): assistentes locais nas pastas Windows e navegador, icone original V6
 - 2026-12-14T11:54:41Z — [5f8a0bd6ec](https://github.com/douglascorreacavasso/BAIXAR-VIDEOS/commit/5f8a0bd6ec80800fa2efabdda5003b24edf4e2c9): feat(browser): interface híbrida, atualização ao vivo e prévia direta (0.2.0)
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/07-BAIXAR-VIDEOS.md) — **Candidato R2 auto aprovado; global HOLD**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

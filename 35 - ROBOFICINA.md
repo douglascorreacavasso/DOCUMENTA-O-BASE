@@ -130,3 +130,8 @@ Estas listas somam às anteriores desta ficha; nada foi apagado.
 1. **Alta.** Mover modelagem e STL prontos para fora do Git. Por quê: O repositório tem 2,8 GB; é o maior de todos.
 2. **Média.** Descobrir por que 38 arquivos da pasta não aceitam gravação no seu PC. Por quê: Isso pode impedir a próxima atualização.
 3. **Média.** Tirar os 17 caminhos fixos. Por quê: O núcleo procura arquivos em pastas do seu PC.
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](atualizacoes/2026-12-24/rodada-candidatos/35-ROBOFICINA.md) — **Candidatos síntese; hardware não homologado**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

@@ -69,3 +69,8 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 - 2026-12-14T03:08:54Z — [9163882432](https://github.com/douglascorreacavasso/ORIGAMI/commit/9163882432c51f28895670cdf08558b5184e80d6): fix(costuras): reconhecer vincos subdivididos e medir frestas por segmentos materiais
 - 2026-12-14T03:04:53Z — [97c988c11a](https://github.com/douglascorreacavasso/ORIGAMI/commit/97c988c11aea7a55e5b46b8ad2e1ec98fac9d991): test(bases): exigir aprovacao dimensional nos 505 quadros
 - 2026-12-14T03:04:50Z — [eaf15bc8b4](https://github.com/douglascorreacavasso/ORIGAMI/commit/eaf15bc8b4b4e935862af088f36744d4ad052491): fix(colapso): atingir tolerancia dimensional nas bases com refino angular adaptativo
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](../../2026-12-24/rodada-candidatos/10-ORIGAMI.md) — **Candidato histórico confirmado**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.

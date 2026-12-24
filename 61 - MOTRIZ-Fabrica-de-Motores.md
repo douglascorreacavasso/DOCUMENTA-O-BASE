@@ -293,3 +293,8 @@ Estas listas somam às anteriores desta ficha; nada foi apagado.
 1. **Alta.** Manter um motor só por função e marcar o que é cópia. Por quê: Parte da pasta motores/ é código copiado dos seus programas. Uma correção no original não chega à cópia.
 2. **Média.** Guardar em cada motor de qual repositório e commit ele veio. Por quê: Permite avisar quando a cópia ficou velha.
 3. **Média.** Pôr o grafo padrão no contrato dos motores. Por quê: É aqui que os motores 63 a 70 vão aprender, como você decidiu.
+
+
+## Continuidade — 24/12/2026 (candidata)
+
+[Revisão individual / índice desta rodada](atualizacoes/2026-12-24/rodada-candidatos/61-MOTRIZ.md) — **Candidatos histórico L7/federação; não repetir varredura**. Nesta branch candidata a documentação anterior permanece integral; evidências negativas, versões, pendências, origem e promoção estão explicitadas na revisão vinculada. Não substituir o histórico ou o documento Word original.
