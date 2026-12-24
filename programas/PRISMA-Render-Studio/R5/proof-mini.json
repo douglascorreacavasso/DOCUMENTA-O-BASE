@@ -1,0 +1,306 @@
+{
+  "schema": "prisma.mini.qa/1",
+  "checks": {
+    "actual_native_cis_review_abstained": true,
+    "cis_override_refused": true,
+    "cis_never_render_ticket": true,
+    "wrong_source_digest_refused_preprocess": true,
+    "external_path_refused": true,
+    "duplicate_json_key_refused": true,
+    "oversize_refused": true,
+    "traversal_refused": true,
+    "native_first_render_once": true,
+    "candidate_status_zero_reencode": true,
+    "unapproved_asset_withheld": true,
+    "candidate_preview_only": true,
+    "approval_explicit_required": true,
+    "approval_hash_required": true,
+    "explicit_approval": true,
+    "fresh_process_reuse_zero_reencode": true,
+    "approved_bytes_verified": true,
+    "approval_idempotent": true,
+    "unknown_key_not_found": true,
+    "corrupt_read_refused": true,
+    "corrupt_not_rerendered": true,
+    "all_processes_total_one_encode_probe_decode": true,
+    "one_entry_no_eviction": true
+  },
+  "operations": [
+    {
+      "op": "review-cis",
+      "state": "blocked_browser_validation",
+      "error": null,
+      "seconds": 0.098189,
+      "native_setup": false,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "review-cis",
+      "state": null,
+      "error": "INVALID",
+      "seconds": 0.069511,
+      "native_setup": false,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "render",
+      "state": null,
+      "error": "INVALID",
+      "seconds": 0.157615,
+      "native_setup": false,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "render",
+      "state": null,
+      "error": "INVALID",
+      "seconds": 0.094628,
+      "native_setup": false,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "render",
+      "state": null,
+      "error": "INVALID",
+      "seconds": 0.097331,
+      "native_setup": false,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "malformed",
+      "state": null,
+      "error": "INVALID",
+      "seconds": 0.045252,
+      "native_setup": false,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "malformed",
+      "state": null,
+      "error": "INVALID",
+      "seconds": 0.042193,
+      "native_setup": false,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "status",
+      "state": null,
+      "error": "INVALID",
+      "seconds": 0.041532,
+      "native_setup": false,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "render",
+      "state": "candidate_created",
+      "error": null,
+      "seconds": 1.280053,
+      "native_setup": true,
+      "invocations": {
+        "decode": 1,
+        "encode": 1,
+        "probe": 1
+      }
+    },
+    {
+      "op": "status",
+      "state": "candidate",
+      "error": null,
+      "seconds": 0.47297,
+      "native_setup": true,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "read-approved",
+      "state": null,
+      "error": "PENDING",
+      "seconds": 0.383214,
+      "native_setup": true,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "read-candidate",
+      "state": "review_only",
+      "error": null,
+      "seconds": 0.350478,
+      "native_setup": true,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "approve",
+      "state": null,
+      "error": "INVALID",
+      "seconds": 0.048458,
+      "native_setup": false,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "approve",
+      "state": null,
+      "error": "INVALID",
+      "seconds": 0.382119,
+      "native_setup": true,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "approve",
+      "state": "approved",
+      "error": null,
+      "seconds": 0.290242,
+      "native_setup": true,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "render",
+      "state": "approved_hit",
+      "error": null,
+      "seconds": 0.364728,
+      "native_setup": true,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "read-approved",
+      "state": "approved_asset",
+      "error": null,
+      "seconds": 0.353568,
+      "native_setup": true,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "approve",
+      "state": "already_approved",
+      "error": null,
+      "seconds": 0.301503,
+      "native_setup": true,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "status",
+      "state": "not_found",
+      "error": null,
+      "seconds": 0.345217,
+      "native_setup": true,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "read-approved",
+      "state": null,
+      "error": "CORRUPT",
+      "seconds": 0.273222,
+      "native_setup": true,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "op": "render",
+      "state": null,
+      "error": "CORRUPT",
+      "seconds": 0.250937,
+      "native_setup": true,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    }
+  ],
+  "elapsed_seconds": 5.74697,
+  "fixture": "new author-owned synthetic silent R4 fixture seed203; not CSS",
+  "receipt": {
+    "sha256": "f0e541a79e0eb0d4301cc8601680da34af19fb8e0e59966368d1c197b598b0c4",
+    "size_bytes": 11330,
+    "duration_seconds": 1.0,
+    "frames": 12,
+    "width": 320,
+    "height": 180,
+    "audio_streams": 0,
+    "decode_verified": true
+  },
+  "cis": {
+    "source_sha256": "1b7f956551963f0c726ac26ff251804f432b41778ff3de33ff7198ccb46eca7b",
+    "css_sha256": "12fe78485aee4607cbfe0e6e9ea39fa75f132e2a42b0e7bf149ca464c8f7a9aa",
+    "viewport": [
+      480,
+      320
+    ],
+    "target_count": 1,
+    "browser_validation_required": true,
+    "rendered": false
+  },
+  "notes": "Each native_setup=true includes R4 executable version/config setup; reported invocations are encode/probe/decode of media only. One process per operation."
+}

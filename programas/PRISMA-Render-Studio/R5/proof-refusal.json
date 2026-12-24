@@ -1,0 +1,15 @@
+{
+  "schema": "prisma.mini.refusal.qa/1",
+  "checks": {
+    "url_in_source": true,
+    "cache_root_in_request": true,
+    "unknown_operation": true,
+    "unknown_program": true,
+    "source_wrong_type": true
+  },
+  "elapsed_seconds": 0.675739,
+  "processes": 5,
+  "cache_created": false,
+  "native_setup": 0,
+  "media_invocations": 0
+}
