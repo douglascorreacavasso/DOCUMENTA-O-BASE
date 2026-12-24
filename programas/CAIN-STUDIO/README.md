@@ -2,7 +2,7 @@
 
 > **Identidade oficial (24/12/2026):** CAIN Studio — [CAIN-Studio](https://github.com/douglascorreacavasso/CAIN-Studio), ID 1497137136, antigo CAIN---Autotelic (Autotelic/Alpha14). Em desenvolvimento. O [CAIN](https://github.com/douglascorreacavasso/CAIN), ID 1495803565, antigo CAIN_Lab/CAIN Lab, é o projeto original encerrado. Os dois permanecem independentes; não transferir evidências, pesos ou históricos.
 
-[Documento mestre atualizado](../../55%20-%20CAIN-Studio.md) · [continuidade e provas R1–R5](../../atualizacoes/2026-12-24/rodada-candidatos/CAIN-STUDIO.md) · [relatório R5](R5/README.md).
+[Documento mestre atualizado](../../55%20-%20CAIN-Studio.md) · [continuidade e provas R1–R5](../../atualizacoes/2026-12-24/rodada-candidatos/CAIN-STUDIO.md) · [relatório R5](R5/README.md) · [relatório R6](R6/README.md).
 
 | Experimento | Fonte candidata | Estado |
 |---|---|---|
@@ -11,5 +11,6 @@
 | R3 | [6ca728d](https://github.com/douglascorreacavasso/CAIN-Studio/tree/6ca728d2d1d81090339674c7f262745325a64e9f/experimentos/studio-exploracao-r3) | 384 ensaios; reprovado |
 | R4 | [34a820f](https://github.com/douglascorreacavasso/CAIN-Studio/tree/34a820fd7ae85a5f1bc4bee5a693c0ac46d809fd/experimentos/studio-exploracao-r4) | 576 ensaios principais; reprovado |
 | R5 | [729a2ae](https://github.com/douglascorreacavasso/CAIN-Studio/tree/729a2aee3a3f760c5bdffaf5e663128b78a69614/experimentos/studio-exploracao-r5) | 2.478 ensaios; adaptativa empatou com aleatória; reprovado |
+| R6 | [73a5c65](https://github.com/douglascorreacavasso/CAIN-Studio/tree/73a5c65bfcbbf00168e6fd250bf469df940b4884/experimentos/studio-exploracao-r6) | 2.758 ensaios; composição por feedback empatou com controle; reprovado |
 
-Nenhuma instalação, peso ou motor estável promovido. Próxima hipótese explora geração/topologia/composição, custo equiparado e novas sementes.
+Nenhuma instalação, peso ou motor estável promovido. Próxima hipótese: composição entre fragmentos independentes, com material/custo equiparado e novas sementes; não repetir reservas.
