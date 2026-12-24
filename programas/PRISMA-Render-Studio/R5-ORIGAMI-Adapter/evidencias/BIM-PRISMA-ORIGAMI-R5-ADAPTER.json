@@ -1,0 +1,328 @@
+{
+  "schema": "prisma-r5-origami-native-adapter/1",
+  "source_prisma_r5": "2c988bf66d51d4dede1fe0165d8bfdce9ea605fc",
+  "source_prisma_r4": "abd72018f2af46fcfb5aec3f242987b26129d410",
+  "source_origami": "bff9fc643ca1f2e431256c5c6ad92cbb440ea898",
+  "source_sha256": {
+    "ORIGAMI/nerael_origami_v04.py": "d7d10642785bad4eb5602c3ccef3a5f348c2e21c64f3be1e159a20d3ddd92f03",
+    "R3/local_render.py": "18622067fc3b5f30c410c1854adad5ca2003485c1e320f4a4b7012d80f191a03",
+    "R4/render_cache.py": "ebf5d4fcf653df5cf4aeef1c017a3a7f3502b8d0e95747995bf349cf25f70bad",
+    "R5/mini_render.py": "0b392890a0023871557b862f1fab9aeebe1f2ec223c8d6cf84628ef9128d0397",
+    "origami_prisma_bridge.py": "29ef6bc6a2a270748fe153dc9a6054de03a55771a62d3002b8c09a97ef4d69ad",
+    "test_origami_bridge.py": "ade339110b1a19e279dcf3096fd63c1609c251089dcee9619fa36c3b548b895d"
+  },
+  "checks": {
+    "native_fold_actual": true,
+    "faithful_abstained_prior_to_cache": true,
+    "unknown_external_fields_refused": true,
+    "program_injection_refused": true,
+    "actual_r5_candidate_render": true,
+    "native_readback_sha": true,
+    "video_silent_cpu_native": true,
+    "fresh_process_reuse_identical_bytes": true,
+    "approved_readback_withheld": true,
+    "changed_native_digest_descriptor": true,
+    "changed_geometry_new_candidate_key": true,
+    "changed_parameter_new_key_same_fold": true,
+    "separate_root_not_found": true,
+    "r5_unlisted_program_refused": true,
+    "native_seed_alias_found": true,
+    "truncated_digest_alias_blocked_before_render": true,
+    "only_three_native_encodes": true,
+    "no_approval_operation": true
+  },
+  "passed": 18,
+  "total": 18,
+  "receipts": {
+    "first": {
+      "schema": "origami.prisma.preview-receipt/1",
+      "state": "candidate_created",
+      "rendered": true,
+      "review_only": true,
+      "approved": false,
+      "faithful_geometry": false,
+      "native_source": {
+        "geometry_sha256": "6b392423bf9bb4395c874158f04cfdef8a12cc10eed11357bb31c481b586cf30",
+        "native_panel_count": 4,
+        "native_vertices": 10,
+        "native_geometry_errors": {
+          "erro_maximo_comprimento": 1.1102230246251565e-16,
+          "erro_maximo_area": 5.551115123125783e-17
+        },
+        "descriptor_sha256": "586863614853a36a4d5f382bbaecacf604d78bd2d11086be9bb29175184f5d27"
+      },
+      "key": "55e3a0716006c41cfabf175dea663b3f058dac790f4ebbdb0f9e3b140f13054b",
+      "render_receipt": {
+        "attempt": 1,
+        "audio_streams": 0,
+        "decode_verified": true,
+        "duration_seconds": 1.0,
+        "elapsed_seconds": 0.557807,
+        "fps": 12,
+        "frames": 12,
+        "height": 180,
+        "id": "8e10b0314d1280411e0b5d84",
+        "plan_sha256": "55e3a0716006c41cfabf175dea663b3f058dac790f4ebbdb0f9e3b140f13054b",
+        "schema": "prisma.render-receipt/1",
+        "sha256": "89012a36ea74702ea80a37819011d1133f9a615a4b24a59c3234f682002e8f16",
+        "size_bytes": 11067,
+        "video_codec": "h264",
+        "width": 320
+      },
+      "preview_sha256": "89012a36ea74702ea80a37819011d1133f9a615a4b24a59c3234f682002e8f16",
+      "preview_size": 11067
+    },
+    "reused": {
+      "schema": "origami.prisma.preview-receipt/1",
+      "state": "candidate_reused",
+      "rendered": false,
+      "review_only": true,
+      "approved": false,
+      "faithful_geometry": false,
+      "native_source": {
+        "geometry_sha256": "6b392423bf9bb4395c874158f04cfdef8a12cc10eed11357bb31c481b586cf30",
+        "native_panel_count": 4,
+        "native_vertices": 10,
+        "native_geometry_errors": {
+          "erro_maximo_comprimento": 1.1102230246251565e-16,
+          "erro_maximo_area": 5.551115123125783e-17
+        },
+        "descriptor_sha256": "586863614853a36a4d5f382bbaecacf604d78bd2d11086be9bb29175184f5d27"
+      },
+      "key": "55e3a0716006c41cfabf175dea663b3f058dac790f4ebbdb0f9e3b140f13054b",
+      "render_receipt": {
+        "attempt": 1,
+        "audio_streams": 0,
+        "decode_verified": true,
+        "duration_seconds": 1.0,
+        "elapsed_seconds": 0.557807,
+        "fps": 12,
+        "frames": 12,
+        "height": 180,
+        "id": "8e10b0314d1280411e0b5d84",
+        "plan_sha256": "55e3a0716006c41cfabf175dea663b3f058dac790f4ebbdb0f9e3b140f13054b",
+        "schema": "prisma.render-receipt/1",
+        "sha256": "89012a36ea74702ea80a37819011d1133f9a615a4b24a59c3234f682002e8f16",
+        "size_bytes": 11067,
+        "video_codec": "h264",
+        "width": 320
+      },
+      "preview_sha256": "89012a36ea74702ea80a37819011d1133f9a615a4b24a59c3234f682002e8f16",
+      "preview_size": 11067
+    },
+    "changed_fold": {
+      "schema": "origami.prisma.preview-receipt/1",
+      "state": "candidate_created",
+      "rendered": true,
+      "review_only": true,
+      "approved": false,
+      "faithful_geometry": false,
+      "native_source": {
+        "geometry_sha256": "7e29d552f6c8bcd907612dca6bcb3aca529e2b4c4e697df66c33c0032d479f62",
+        "native_panel_count": 4,
+        "native_vertices": 10,
+        "native_geometry_errors": {
+          "erro_maximo_comprimento": 1.6653345369377348e-16,
+          "erro_maximo_area": 1.1102230246251565e-16
+        },
+        "descriptor_sha256": "02f9cf4f44671ffcf64e5a3428a89045aec68f53c1ed26fb22624bab1501a9ba"
+      },
+      "key": "b4de1af20c6f53238ca20cfd0e303ce72e29240a06af30322c1372088c151fb6",
+      "render_receipt": {
+        "attempt": 1,
+        "audio_streams": 0,
+        "decode_verified": true,
+        "duration_seconds": 1.0,
+        "elapsed_seconds": 0.51798,
+        "fps": 12,
+        "frames": 12,
+        "height": 180,
+        "id": "87c7c50bc12b3ae760210d86",
+        "plan_sha256": "b4de1af20c6f53238ca20cfd0e303ce72e29240a06af30322c1372088c151fb6",
+        "schema": "prisma.render-receipt/1",
+        "sha256": "0ea4bb5074ebef6412abdb323882ab4e3770c327b86ab05f8de562ee620f3dde",
+        "size_bytes": 10948,
+        "video_codec": "h264",
+        "width": 320
+      },
+      "preview_sha256": "0ea4bb5074ebef6412abdb323882ab4e3770c327b86ab05f8de562ee620f3dde",
+      "preview_size": 10948
+    },
+    "changed_crf": {
+      "schema": "origami.prisma.preview-receipt/1",
+      "state": "candidate_created",
+      "rendered": true,
+      "review_only": true,
+      "approved": false,
+      "faithful_geometry": false,
+      "native_source": {
+        "geometry_sha256": "6b392423bf9bb4395c874158f04cfdef8a12cc10eed11357bb31c481b586cf30",
+        "native_panel_count": 4,
+        "native_vertices": 10,
+        "native_geometry_errors": {
+          "erro_maximo_comprimento": 1.1102230246251565e-16,
+          "erro_maximo_area": 5.551115123125783e-17
+        },
+        "descriptor_sha256": "586863614853a36a4d5f382bbaecacf604d78bd2d11086be9bb29175184f5d27"
+      },
+      "key": "b04f0669e6fcdd313d1f8aa4c698efaaa218bda541b6c8edb73712c08b2f9c94",
+      "render_receipt": {
+        "attempt": 1,
+        "audio_streams": 0,
+        "decode_verified": true,
+        "duration_seconds": 1.0,
+        "elapsed_seconds": 0.439365,
+        "fps": 12,
+        "frames": 12,
+        "height": 180,
+        "id": "a6934e8cdcb997edad947067",
+        "plan_sha256": "b04f0669e6fcdd313d1f8aa4c698efaaa218bda541b6c8edb73712c08b2f9c94",
+        "schema": "prisma.render-receipt/1",
+        "sha256": "b31cec8d2174868ed684f530836585285a642df298743b680dad76618b8e4677",
+        "size_bytes": 8905,
+        "video_codec": "h264",
+        "width": 320
+      },
+      "preview_sha256": "b31cec8d2174868ed684f530836585285a642df298743b680dad76618b8e4677",
+      "preview_size": 8905
+    }
+  },
+  "native_operations": [
+    {
+      "op": "render",
+      "state": "candidate_created",
+      "error": null,
+      "invocations": {
+        "decode": 1,
+        "encode": 1,
+        "probe": 1
+      },
+      "native_setup": true
+    },
+    {
+      "op": "read-candidate",
+      "state": "review_only",
+      "error": null,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "native_setup": true
+    },
+    {
+      "op": "render",
+      "state": "candidate_reused",
+      "error": null,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "native_setup": true
+    },
+    {
+      "op": "read-candidate",
+      "state": "review_only",
+      "error": null,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "native_setup": true
+    },
+    {
+      "op": "read-approved",
+      "state": null,
+      "error": "PENDING",
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "native_setup": true
+    },
+    {
+      "op": "render",
+      "state": "candidate_created",
+      "error": null,
+      "invocations": {
+        "decode": 1,
+        "encode": 1,
+        "probe": 1
+      },
+      "native_setup": true
+    },
+    {
+      "op": "read-candidate",
+      "state": "review_only",
+      "error": null,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "native_setup": true
+    },
+    {
+      "op": "render",
+      "state": "candidate_created",
+      "error": null,
+      "invocations": {
+        "decode": 1,
+        "encode": 1,
+        "probe": 1
+      },
+      "native_setup": true
+    },
+    {
+      "op": "read-candidate",
+      "state": "review_only",
+      "error": null,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "native_setup": true
+    },
+    {
+      "op": "status",
+      "state": "not_found",
+      "error": null,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "native_setup": true
+    },
+    {
+      "op": "render",
+      "state": null,
+      "error": "INVALID",
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "native_setup": false
+    }
+  ],
+  "native_totals": {
+    "encode": 3,
+    "probe": 3,
+    "decode": 3
+  },
+  "collision": {
+    "distinct_native_folds_examined": 25,
+    "equal_descriptor": "c2acc4c6ba5d5f3a10a9dcc34b5793086dc5158d528ab199ceb4f124d31605d5",
+    "different_geometry_hashes": [
+      "da1bd7649080c90417d65d4ec31e4be6070658fdaebfbbb097d2c974e42bda89",
+      "da8d86904e9d6c6a51cb72c8e620f468613c91b3d540aef21cade32bf2e3bc6a"
+    ]
+  },
+  "elapsed_seconds": 5.743338,
+  "scope": "Real ORIGAMI Faixa native geometry and R5 CLI/R4/R3 CPU silent synthetic ribbon cache; illustrative preview ONLY not mesh/crease renderer. Candidate reuse readback only, approved bytes withheld, no approval, no CROMAVEU, no music/audio/media external, no promotion. Local trusted-process label, not authentication."
+}
