@@ -1,0 +1,50 @@
+{
+  "checks": [
+    "post-quota-patch same key, one actual encode",
+    "candidate bytes include manifest exactly",
+    "full quota denies new ticket before render",
+    "full quota denies approval bytes without mutation",
+    "approval metadata counted",
+    "full approved cache remains reusable",
+    "full quota refuses new entry no eviction",
+    "new artifact too large refused before cache commit",
+    "oversized candidate leaves no partial entry",
+    "abandoned stage blocks mutation, never deleted",
+    "two separate process quota requests finished",
+    "cross-process quota serializes different keys",
+    "exact quota total not exceeded and one candidate retained"
+  ],
+  "passed": 13,
+  "metrics": {
+    "candidate_bytes": 12693,
+    "approved_bytes": 12992,
+    "cross_process_quota": {
+      "results": [
+        {
+          "state": "candidate_created",
+          "calls": {
+            "encode": 1,
+            "decode": 1,
+            "probe": 1
+          }
+        },
+        {
+          "state": "quota_refused",
+          "calls": {
+            "encode": 1,
+            "decode": 1,
+            "probe": 1
+          }
+        }
+      ],
+      "usage": {
+        "logical_bytes": 9365,
+        "entries": 1,
+        "max_bytes": 12000
+      }
+    }
+  },
+  "wall_seconds": 4.175492,
+  "cpu_affinity": 1,
+  "scope": "Final quota patch; distinct authored silent fixtures and separate processes, logical artifact bytes, no private media"
+}
