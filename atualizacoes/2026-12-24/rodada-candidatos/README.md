@@ -15,7 +15,7 @@ Atualização documental na branch candidata, sem tocar em main. Origem cataloga
 | ROBOFICINA redesign e integrações | [ROBOFICINA](35-ROBOFICINA.md) | Candidatos síntese; hardware não homologado |
 | ORFEU redesenho, mineração e backup portátil | [ORFEU](37-ORFEU.md) | Backup candidato homologado no escopo; R6 global não recuperado |
 | MRCF mineração cooperativa e experiência portátil | [MRCF](45-MRCF.md) | Memória técnica R14–16 candidata; resultados negativos |
-| PLAYER Dungeon QA44/QA45 | [PLAYER – criar jogos](47-PLAYER.md) | QA44 funcional histórico 103/103; QA45 gate C# 11/11 e compilação, Unity pendente |
+| PLAYER Dungeon QA44/QA45 | [PLAYER – criar jogos](47-PLAYER.md) | QA44 funcional histórico 103/103; QA45 gate C# 11/11, contrato 13/13 e Unity nativa 44/44 escopo falha, estética/gameplay pendentes |
 | PLAYER design de 42 bancadas | [PLAYER – criar jogos](47-PLAYER.md) | QA44/estrutura publicados; Mobile R4 runtime Android real publicado e aprovado no escopo |
 | PLAYER Mobile R3/R4 | [PLAYER – criar jogos](47-PLAYER.md) | QA44/estrutura publicados; Mobile R4 runtime Android real publicado e aprovado no escopo |
 | New API integração programas e Docker | [New API](48-NEW-API.md) | Candidato R3 e integração CCS; Docker produção pendente |
