@@ -1,0 +1,680 @@
+{
+  "variant": "baseline",
+  "original_cache_key": "55e3a0716006c41cfabf175dea663b3f058dac790f4ebbdb0f9e3b140f13054b",
+  "original_manifest_sha256": "eeb925a15892caf561f6c2fe5d21d226e3a313ea419cb9a7f3f56b5b055748b4",
+  "original_output_sha256": "89012a36ea74702ea80a37819011d1133f9a615a4b24a59c3234f682002e8f16",
+  "results": [
+    {
+      "case": "positive_legacy_unchanged",
+      "op": "status",
+      "expected": "valid",
+      "pass": true,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "positive_legacy_unchanged",
+      "op": "read-candidate",
+      "expected": "valid",
+      "pass": true,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "frames_mismatch",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "frames_mismatch",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "width_mismatch",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "width_mismatch",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "height_bool",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "height_bool",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "fps_mismatch",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "fps_mismatch",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "codec_wrong",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "codec_wrong",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "duration_mismatch",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "duration_mismatch",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "audio_streams_bool",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "audio_streams_bool",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "attempt_bool",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "attempt_bool",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "elapsed_negative",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "elapsed_negative",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "size_float",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "size_float",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "receipt_unknown_field",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "receipt_unknown_field",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "receipt_id_malformed",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "receipt_id_malformed",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "receipt_schema_mismatch",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "receipt_schema_mismatch",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "receipt_sha_mismatch",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": true,
+      "state": null,
+      "error": "CORRUPT",
+      "returncode": 2,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "receipt_sha_mismatch",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": true,
+      "state": null,
+      "error": "CORRUPT",
+      "returncode": 2,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "receipt_field_missing",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "receipt_field_missing",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "unknown_program_identity",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "unknown_program_identity",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "shape_parameter_missing",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "shape_parameter_missing",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "fractional_param",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "fractional_param",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "invalid_renderer_pin",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "invalid_renderer_pin",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "renderer_version_mismatch",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "renderer_version_mismatch",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "identity_schema_mismatch",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "identity_schema_mismatch",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "duplicate_json_key",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "candidate",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "duplicate_json_key",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    },
+    {
+      "case": "nonfinite_json",
+      "op": "status",
+      "expected": "corrupt",
+      "pass": false,
+      "state": null,
+      "error": "UNSTRUCTURED_PROCESS_FAILURE",
+      "returncode": 1,
+      "stderr_sha256": "34fb3b48fe3fb56c764b2b4c360526f92e4b607a0c767eb2a8359d1392f5eb76",
+      "invocations": null
+    },
+    {
+      "case": "nonfinite_json",
+      "op": "read-candidate",
+      "expected": "corrupt",
+      "pass": false,
+      "state": "review_only",
+      "error": null,
+      "returncode": 0,
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      }
+    }
+  ],
+  "passed": 4,
+  "total": 48,
+  "false_accepts": 43
+}

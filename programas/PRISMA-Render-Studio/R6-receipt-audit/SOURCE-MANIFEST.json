@@ -1,0 +1,72 @@
+{
+  "base": "2c988bf66d51d4dede1fe0165d8bfdce9ea605fc",
+  "archive_sha256": "84ec9eb753ec668e7797869697c8ced1018fdb1dbf2f21ebd055b852ffc4ed9a",
+  "scope": "source and synthetic metadata receipts only; no cache/media, no render, no promotion",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "1332fedd7126d15faaf2b89ad76673ba01b03805a1c88762681030908541816d",
+      "blob": "2ec3cfbcf19d27fcf09983bab7cde75ddc731e45"
+    },
+    {
+      "path": "audit_receipts.py",
+      "sha256": "4b2c13b3abe19e9c36ee5770792668d2b5816e4f72217f4fba6f1f5caa10425b",
+      "blob": "bed5b04ae6908ae34e2879cedb921144e61d0318"
+    },
+    {
+      "path": "audit_holdout.py",
+      "sha256": "ac6cd136e25aa202ca5f6d6e93ec63a9eb26a3a5a62c99df98bdc521d27fff99",
+      "blob": "f92e30d6096b863f7cc7a306b1f01dd8888ec7f3"
+    },
+    {
+      "path": "baseline-receipt.json",
+      "sha256": "21aa2f1cba5cff558968c426b2e3c363dffbc24d528f839df0299ecf39509f2c",
+      "blob": "8f5d34af6045574166d07d8eb9aff9185a2a33c8"
+    },
+    {
+      "path": "candidate-receipt.json",
+      "sha256": "81bc9b6dc82e07964dba6bd702822191af2c57827b77e26548466a1b2ed6cfb0",
+      "blob": "517cac642b0d3845c39dbdc3707b18448e656ac3"
+    },
+    {
+      "path": "baseline-holdout.json",
+      "sha256": "ca294bace35df21886f40230239f711c77f875076f3b227b54ef1afe77063294",
+      "blob": "cd79acd25b7d85cf75dd8c8cfbd86bb45a113dfd"
+    },
+    {
+      "path": "candidate-holdout.json",
+      "sha256": "6102d8c496048026f14a1d7489c1efd2a3c1bceb5840e98ca59fce5fa0afdec6",
+      "blob": "d9212540478ce38afef2789f05079492952e1409"
+    },
+    {
+      "path": "patch-r4.diff",
+      "sha256": "5c7614a1b6d437fd2d90e655b26f797af58269d7e40f4cbf0876c2d3e3656628",
+      "blob": "7b8d80fd6eddf2c27246ed8d4205904864e5a1b9"
+    },
+    {
+      "path": "patch-r5.diff",
+      "sha256": "9c996668f5a39e2b603f9143490b7157ecbd8ad594342a5073bb30e340b8304c",
+      "blob": "f7719458932478b601d26d35e1e2d730f25295e2"
+    },
+    {
+      "path": "patch-bridge.diff",
+      "sha256": "67938f7744ff2ff3f39fd2979bb227b5380062cb8aa8c28e0c31bbc5c38c0cac",
+      "blob": "ec657096919488bfcfecc8daba539c36d7c2085e"
+    },
+    {
+      "path": "candidate/R4/render_cache.py",
+      "sha256": "a46eeaf9b8d4780362d0bf35b3267182f475106e5136839e16f1d1d1ab7ca59f",
+      "blob": "67e4d7f757d5348083a5f7d285b505acbf222f1e"
+    },
+    {
+      "path": "candidate/R5/mini_render.py",
+      "sha256": "b8241ab79b8b7410e4395a821f8185413d0f2f0ce317b2701df00c69b31b80ee",
+      "blob": "8776fe9114342103c51c31f1070b2c42dabfb9c3"
+    },
+    {
+      "path": "candidate/origami_prisma_bridge.py",
+      "sha256": "83349885f5c3b4dc6898098bf1615a163538ac0339d2986601ee36aebe9897a7",
+      "blob": "84bfbf0bcaffaf80f3322fa50b5c29d80b312957"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+--- baseline/R4/render_cache.py	2026-12-24 05:13:11.422491151 -0300
++++ candidate/R4/render_cache.py	2026-12-24 11:17:10.561928256 -0300
+@@ -1,6 +1,6 @@
+ #!/usr/bin/env python3
+ """PRISMA R4 silent cache experiment. No arbitrary media, network, command or audio."""
+-import hashlib, importlib.util, json, os, re, secrets, shutil, stat, tempfile, threading, time
++import hashlib, importlib.util, json, math, os, re, secrets, shutil, stat, tempfile, threading, time
+ from contextlib import contextmanager
+ from pathlib import Path
+ ROOT=Path(__file__).resolve().parent
+@@ -10,6 +10,8 @@
+ DEFAULT_CACHE_BYTES=256*1024*1024
+ MAX_CACHE_BYTES=1024*1024*1024
+ KEY=re.compile(r'[a-f0-9]{64}\Z')
++JOB_ID=re.compile(r'[a-f0-9]{24}\Z')
++LEGACY_GATEWAY_SHA='ebf5d4fcf653df5cf4aeef1c017a3a7f3502b8d0e95747995bf349cf25f70bad'
+ PROGRAMS={'origami-demo','cis-demo','prisma-demo'}
+ def digest_bytes(b):return hashlib.sha256(b).hexdigest()
+ def canonical(x):return json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=True,allow_nan=False).encode()
+@@ -29,10 +31,17 @@
+ def load_json(path):
+     try:
+         regular(path,16384)
+-        v=json.loads(path.read_bytes())
++        def pairs(items):
++            d={}
++            for k,v in items:
++                if k in d:raise ValueError('duplicate JSON key')
++                d[k]=v
++            return d
++        def bad_constant(_):raise ValueError('nonfinite JSON constant')
++        v=json.loads(path.read_bytes(),object_pairs_hook=pairs,parse_constant=bad_constant)
+         if type(v) is not dict:raise ValueError()
+         return v
+-    except (OSError,ValueError,TypeError) as e:raise Corrupt('Cache metadata unavailable or invalid') from e
++    except (OSError,ValueError,TypeError,RecursionError) as e:raise Corrupt('Cache metadata unavailable or invalid') from e
+ def fsync_dir(path):
+     fd=os.open(path,os.O_RDONLY|os.O_DIRECTORY)
+     try:os.fsync(fd)
+@@ -65,6 +74,38 @@
+     if t['source_sha256']!=digest(s):raise ValueError('Source digest mismatch')
+     if type(p) is not dict or set(p)!={'width','height','fps','seconds','crf'} or (p['width'],p['height'])!=(320,180) or type(p['width']) is not int or type(p['height']) is not int or type(p['fps']) is not int or p['fps'] not in (12,24) or type(p['seconds']) is not int or p['seconds'] not in (1,2) or type(p['crf']) is not int or not 18<=p['crf']<=32:raise ValueError('Only bounded CPU silent output')
+     return {'source':dict(s),**p}
++def exact_fields(obj,fields):
++    return type(obj) is dict and set(obj)==set(fields.split())
++def hex64(x):
++    return type(x) is str and KEY.fullmatch(x) is not None
++def strict_int(x,expected):
++    return type(x) is int and x==expected
++def finite_number(x,minimum,maximum):
++    return type(x) in (int,float) and minimum<=x<=maximum and math.isfinite(x)
++def validate_cache_manifest(m,key,expected=None):
++    # Validate the semantic relationship of the cached output receipt to its plan;
++    # hashing the media bytes alone does not validate the width, codec or other receipt fields.
++    if not exact_fields(m,'schema key identity receipt') or m['schema']!='prisma.cache-candidate/1' or m['key']!=key:
++        raise Corrupt('Manifest key mismatch')
++    ident=m['identity'];r=m['receipt']
++    if not exact_fields(ident,'schema program source_sha256 params renderer') or ident['schema']!='prisma.cache-key/1' or type(ident['program']) is not str or ident['program'] not in PROGRAMS or not hex64(ident['source_sha256']):
++        raise Corrupt('Invalid cache identity')
++    p=ident['params']
++    if not exact_fields(p,'width height fps seconds crf') or not strict_int(p['width'],320) or not strict_int(p['height'],180) or type(p['fps']) is not int or p['fps'] not in (12,24) or type(p['seconds']) is not int or p['seconds'] not in (1,2) or type(p['crf']) is not int or not 18<=p['crf']<=32:
++        raise Corrupt('Invalid cache parameters')
++    render=ident['renderer']
++    hashes='r3_source_sha256 gateway_source_sha256 ffmpeg_version_sha256 ffprobe_version_sha256 ffmpeg_binary_sha256 ffprobe_binary_sha256'
++    if not exact_fields(render,'version '+hashes) or render['version']!='r4-silent-cache/1' or any(not hex64(render[h]) for h in hashes.split()) or render['r3_source_sha256']!=R3_SHA or render['gateway_source_sha256'] not in (LEGACY_GATEWAY_SHA,digest_bytes(Path(__file__).read_bytes())):
++        raise Corrupt('Invalid or unsupported renderer identity')
++    if digest(ident)!=key or expected is not None and ident!=expected:
++        raise Corrupt('Manifest identity digest mismatch')
++    fields='schema id attempt plan_sha256 size_bytes sha256 duration_seconds video_codec audio_streams width height fps frames decode_verified elapsed_seconds'
++    if not exact_fields(r,fields) or r['schema']!='prisma.render-receipt/1' or type(r['id']) is not str or not JOB_ID.fullmatch(r['id']) or not strict_int(r['attempt'],1) or r['plan_sha256']!=key or not hex64(r['sha256']):
++        raise Corrupt('Receipt identity invalid')
++    if type(r['size_bytes']) is not int or not 0<r['size_bytes']<=MAX_OUTPUT or r['decode_verified'] is not True or not strict_int(r['audio_streams'],0) or r['video_codec']!='h264' or not strict_int(r['width'],p['width']) or not strict_int(r['height'],p['height']) or not strict_int(r['fps'],p['fps']) or not strict_int(r['frames'],p['fps']*p['seconds']) or not finite_number(r['duration_seconds'],0,3) or abs(r['duration_seconds']-p['seconds'])>=.06 or not finite_number(r['elapsed_seconds'],0,1e9):
++        raise Corrupt('Receipt contradicts cached plan')
++    return r
++
+ class SilentRenderer(r3.RenderQueue):
+     """Native R3 worker, progress/process/cancel/download reused; new silent encoder only."""
+     VERSION='r4-silent-cache/1'
+@@ -157,9 +198,7 @@
+         return info
+     def read(self,key,expected=None):
+         p=self.path(key);directory(p);m=load_json(p/'manifest.json')
+-        if set(m)!={'schema','key','identity','receipt'} or m['schema']!='prisma.cache-candidate/1' or m['key']!=key or digest(m['identity'])!=key or expected is not None and m['identity']!=expected:raise Corrupt('Manifest key mismatch')
+-        r=m['receipt']
+-        if type(r) is not dict or r.get('decode_verified') is not True or r.get('audio_streams')!=0 or r.get('plan_sha256')!=key:raise Corrupt('Legacy or invalid output receipt')
++        r=validate_cache_manifest(m,key,expected)
+         try:
+             n=regular(p/'output.mp4',MAX_OUTPUT);data=(p/'output.mp4').read_bytes()
+         except OSError as e:raise Corrupt('Cache output unavailable') from e

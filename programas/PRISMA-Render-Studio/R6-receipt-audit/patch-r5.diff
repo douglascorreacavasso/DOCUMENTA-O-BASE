@@ -1,0 +1,11 @@
+--- baseline/R5/mini_render.py	2026-12-24 05:13:11.422566966 -0300
++++ candidate/R5/mini_render.py	2026-12-24 11:17:10.562577857 -0300
+@@ -1,7 +1,7 @@
+ """One-shot bounded local JSON bridge to the pinned native PRISMA R4 gateway."""
+ import argparse, base64, hashlib, importlib.util, json, re, sys
+ from pathlib import Path
+-R4_SHA='ebf5d4fcf653df5cf4aeef1c017a3a7f3502b8d0e95747995bf349cf25f70bad'
++R4_SHA='a46eeaf9b8d4780362d0bf35b3267182f475106e5136839e16f1d1d1ab7ca59f'
+ MAX_REQUEST=32768
+ KEY=re.compile(r'[a-f0-9]{64}\Z')
+ OPS={'render','status','read-candidate','approve','read-approved','review-cis'}

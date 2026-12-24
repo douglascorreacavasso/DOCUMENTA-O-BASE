@@ -1,0 +1,11 @@
+--- baseline/origami_prisma_bridge.py	2026-12-24 05:13:11.470332639 -0300
++++ candidate/origami_prisma_bridge.py	2026-12-24 11:17:10.562888095 -0300
+@@ -4,7 +4,7 @@
+ import base64, hashlib, importlib.util, json, math, os, re, subprocess, sys
+ from pathlib import Path
+ ROOT=Path(__file__).resolve().parent
+-PINS={'ORIGAMI/nerael_origami_v04.py':'d7d10642785bad4eb5602c3ccef3a5f348c2e21c64f3be1e159a20d3ddd92f03','R3/local_render.py':'18622067fc3b5f30c410c1854adad5ca2003485c1e320f4a4b7012d80f191a03','R4/render_cache.py':'ebf5d4fcf653df5cf4aeef1c017a3a7f3502b8d0e95747995bf349cf25f70bad','R5/mini_render.py':'0b392890a0023871557b862f1fab9aeebe1f2ec223c8d6cf84628ef9128d0397'}
++PINS={'ORIGAMI/nerael_origami_v04.py':'d7d10642785bad4eb5602c3ccef3a5f348c2e21c64f3be1e159a20d3ddd92f03','R3/local_render.py':'18622067fc3b5f30c410c1854adad5ca2003485c1e320f4a4b7012d80f191a03','R4/render_cache.py':'a46eeaf9b8d4780362d0bf35b3267182f475106e5136839e16f1d1d1ab7ca59f','R5/mini_render.py':'b8241ab79b8b7410e4395a821f8185413d0f2f0ce317b2701df00c69b31b80ee'}
+ KEY=re.compile(r'[0-9a-f]{64}\Z')
+ def canonical(v):return json.dumps(v,sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False).encode('utf8')
+ def digest(v):return hashlib.sha256(canonical(v)).hexdigest()
