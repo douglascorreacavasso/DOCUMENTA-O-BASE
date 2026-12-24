@@ -133,3 +133,6 @@ O índice histórico de 57 iniciativas permanece preservado; a entrada 58 é adi
 
 ### Complemento de publicação — 24/12/2026
 Segundo lote: QA44/BIM/EMOTION e PRISMA R6 candidatos publicados, 79/79 e 13/13 readbacks; CAIN STUDIO identificado como CAIN---Autotelic Alpha14 (documento 55). CAIN_Lab antigo continua nome canônico até eventual rename confirmado. Mobile R4 AOSP35 12/12 escopo aprovado; confira índice/revisão candidata.
+
+### Complemento final de candidatos — 24/12/2026
+CAIN STUDIO do documento 55: [R1](https://github.com/douglascorreacavasso/CAIN---Autotelic/commit/b1337e49caf7392376dca84856799ad219532e3c), [R2](https://github.com/douglascorreacavasso/CAIN---Autotelic/commit/9a192b2e0752b8d54ad724af0dad09b4a8061a51) publicados; exploração CLI aprovada, superioridade neural/objetivo físico reprovados, sem promoção. PLAYER [Mobile R4](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/fbc7e042cf4f2e1c32d35fe94431f7607ee92f71) publicado, 12/12 Android real e 187/187 regressões não-mobile. Acompanhar [índice desta rodada](atualizacoes/2026-12-24/rodada-candidatos/README.md). CAIN_Lab antigo não renomeado; permanece histórico separado.

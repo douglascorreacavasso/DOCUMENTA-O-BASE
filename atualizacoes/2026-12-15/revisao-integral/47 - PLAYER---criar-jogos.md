@@ -100,3 +100,6 @@ Janela completa para este HEAD fixado, conforme paginação retornada. Total obs
 
 ### Complemento de publicação — 24/12/2026
 QA44 source-only 53ade9a7..., estrutura R1.1 034819b..., Mobile AOSP35 12/12 real e regressão 187/187; confira revisão individual atual.
+
+### Publicação Mobile R4 — 24/12/2026
+[Commit fbc7e04](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/commit/fbc7e042cf4f2e1c32d35fe94431f7607ee92f71), 15 arquivos source sanitizados; 12/12 runtime Android AOSP35 com APK autoral instalado/listado/aberto/removido e teardown, 187/187 não-mobile preservados. Sem Google Play, conta, APK do Tie Dye autorizado, tela/toque final ou promoção de versão instalada.

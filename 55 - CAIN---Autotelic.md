@@ -116,3 +116,6 @@ Estas listas somam às anteriores desta ficha; nada foi apagado.
 
 ## Continuidade — 24/12/2026 (identidade confirmada)
 [CAIN STUDIO — revisão candidata](atualizacoes/2026-12-24/rodada-candidatos/CAIN-STUDIO.md) identifica este CAIN---Autotelic Alpha14 como o Studio atual; o anterior CAIN_Lab é projeto distinto encerrado e resultados R15–R19 desse Lab não são resultados do Studio. Fonte correta retomada, sem alegar homologação da nova versão. Preservado texto anterior.
+
+### Resultado próprio CAIN STUDIO — R1/R2, 24/12/2026
+[Exploração R1](https://github.com/douglascorreacavasso/CAIN---Autotelic/commit/b1337e49caf7392376dca84856799ad219532e3c): 192 avaliações novas, 8 regressões, 9/9 blobs conferidos, rede reprovada no gate funcional 14/24 contra 15/24 em cada controle. [Diagnóstico R2](https://github.com/douglascorreacavasso/CAIN---Autotelic/commit/9a192b2e0752b8d54ad724af0dad09b4a8061a51): suporte 0/48 ambos, mediana queda 3,63157→1,94601 (-46,4%), mínimo 0,251549 ainda >0,25. Modo nativo “Novidade equilibrada” 400/400 ciclos com objetos vs161/400, sem atingir meta; não comprova criatividade funcional. CLI candidato, UI/EXE pendentes, default/pesos/instalação preservados. Fonte CAIN---Autotelic, não CAIN_Lab encerrado.
