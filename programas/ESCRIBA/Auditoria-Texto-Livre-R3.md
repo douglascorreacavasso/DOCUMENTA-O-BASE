@@ -1,0 +1,7 @@
+# ESCRIBA — auditoria de texto livre R3 (24/12/2026)
+
+[Relatório e código candidato](https://github.com/douglascorreacavasso/ESCRIBA/tree/ee38d7f75e340bd3850b055c00899fd3a71284aa/experimentos/auditoria-texto-livre-r3-20261224)
+
+Avanço experimental: quatro novas faces, 31 regiões anotadas visualmente, 20 claras; reserva 14 claras + controle diagramático. Referências congeladas antes da avaliação; teste com recorte nativo ESCRIBA e baseline R2 fixo. Projeção de colunas R3: 7/14 (50%) contra R2 9/14 (64,3%) e nativo 0/14. Linha esparsa R3 5/5, compacta 2/9; seis fusões R3, zero fragmentações, zero omissões. R2: duas fusões + três fragmentações. Controle: 150 caixas nativas, zero R2/R3. Candidato R3 **reprovado**, pois gate ≥80% e ganho sobre R2 não atingidos. Não transferir para aprendizagem, não promover. Prancha privada confirmou caixa ampla que engole traços compactos; recorte AutoCrop separado não encontrado, nativo executado. Fotos originais verificadas por SHA e mantidas intactas.
+
+Os 54.301 componentes das 28 faces continuam fila de revisão, não símbolos reconhecidos. Sem tradução nem hipóteses de frases apoiadas. Próxima rodada: cortes locais que ponderem conectividade/traço dominante, nova reserva independente com fronteiras manuais, obter pares positivos de identidade confirmados. Publicação somente de código e métricas sem fotos, caminhos, caixas ou IDs privados; instalação original intocada.
