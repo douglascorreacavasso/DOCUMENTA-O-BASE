@@ -12,6 +12,7 @@ MAX_CACHE_BYTES=1024*1024*1024
 KEY=re.compile(r'[a-f0-9]{64}\Z')
 JOB_ID=re.compile(r'[a-f0-9]{24}\Z')
 LEGACY_GATEWAY_SHA='ebf5d4fcf653df5cf4aeef1c017a3a7f3502b8d0e95747995bf349cf25f70bad'
+R10_PREVIOUS_GATEWAY_SHA='2edb7cd63745d40edb843c776fa43824f10550efb8172d8e10cd198fd61cd502'
 R9_GATEWAY_SHA='626fa515df6de3a85f6ad792e1dd9554c52feaed971ebf46dd3035f9bb8c67de'
 R8_GATEWAY_SHA='3977b69ce563fc398070552b606dfc7c1ce1cf7b5a03d9f68d145c61b33654fa'
 R7_GATEWAY_SHA='009f1dc9346315b38078e08fc62ebe5edf2ac95c661adcefbd94fa7cef8a0a22'
@@ -31,7 +32,7 @@ class Quota(RuntimeError):pass
 win=None
 if os.name=='nt':
     p=ROOT/'windows_fs.py'
-    if digest_bytes(p.read_bytes())!='52e8c430d9f3635890714a75dcb646bbfe371a4fb2504876420f5b5b80194057':raise RuntimeError('Pinned Windows filesystem source mismatch')
+    if digest_bytes(p.read_bytes())!='19bd4356357bf432ad6466eb97e7953ceec266259ec1e149a6148f13d0005fbc':raise RuntimeError('Pinned Windows filesystem source mismatch')
     win_spec=importlib.util.spec_from_file_location('prisma_win_fs',p)
     win=importlib.util.module_from_spec(win_spec);win_spec.loader.exec_module(win)
 def win_private(path):
@@ -65,7 +66,9 @@ def load_json(path):
     except (OSError,ValueError,TypeError,RecursionError) as e:raise Corrupt('Cache metadata unavailable or invalid') from e
 def fsync_dir(path):
     if win is not None:
-        win.checkpoint_directory(path);return
+        try:win.checkpoint_directory(path)
+        except (OSError,win.Unsafe) as exc:raise Corrupt('Unsafe Windows directory checkpoint') from exc
+        return
     fd=os.open(path,os.O_RDONLY|os.O_DIRECTORY)
     try:os.fsync(fd)
     finally:os.close(fd)
@@ -130,7 +133,7 @@ def validate_cache_manifest(m,key,expected=None):
         raise Corrupt('Invalid cache parameters')
     render=ident['renderer']
     hashes='r3_source_sha256 gateway_source_sha256 ffmpeg_version_sha256 ffprobe_version_sha256 ffmpeg_binary_sha256 ffprobe_binary_sha256'
-    if not exact_fields(render,'version '+hashes) or render['version']!='r4-silent-cache/1' or any(not hex64(render[h]) for h in hashes.split()) or render['r3_source_sha256']!=R3_SHA or render['gateway_source_sha256'] not in (LEGACY_GATEWAY_SHA,R6_GATEWAY_SHA,R7_GATEWAY_SHA,R8_GATEWAY_SHA,R9_GATEWAY_SHA,digest_bytes(Path(__file__).read_bytes())):
+    if not exact_fields(render,'version '+hashes) or render['version']!='r4-silent-cache/1' or any(not hex64(render[h]) for h in hashes.split()) or render['r3_source_sha256']!=R3_SHA or render['gateway_source_sha256'] not in (LEGACY_GATEWAY_SHA,R6_GATEWAY_SHA,R7_GATEWAY_SHA,R8_GATEWAY_SHA,R9_GATEWAY_SHA,R10_PREVIOUS_GATEWAY_SHA,digest_bytes(Path(__file__).read_bytes())):
         raise Corrupt('Invalid or unsupported renderer identity')
     if digest(ident)!=key or expected is not None and ident!=expected:
         raise Corrupt('Manifest identity digest mismatch')
@@ -317,7 +320,12 @@ class Gateway:
                 r=validate_cache_manifest(m,key,ident)
                 if type(data) is not bytes or len(data)!=r['size_bytes'] or digest_bytes(data)!=r['sha256']:raise Corrupt('Render receipt mismatch')
                 manifest_bytes=canonical(m);self.require_space(len(data)+len(manifest_bytes))
-                stage=self.root/('.stage-'+key+'-'+secrets.token_hex(8));stage.mkdir(mode=0o700);fsync_dir(self.root)
+                stage=self.root/('.stage-'+key+'-'+secrets.token_hex(8))
+                if win is not None:
+                    try:win.create_private_directory(stage)
+                    except (OSError,win.Unsafe) as exc:raise Corrupt('Unsafe Windows stage creation') from exc
+                else:stage.mkdir(mode=0o700)
+                fsync_dir(self.root)
                 # Never delete evidence on an interrupted/failed transaction.
                 write_new(stage/'output.mp4',data);write_new(stage/'manifest.json',manifest_bytes);fsync_dir(stage)
                 rename_no_replace(stage,p);fsync_dir(self.root)
