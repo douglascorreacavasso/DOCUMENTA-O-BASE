@@ -1,0 +1,11 @@
+# PRISMA R9 — retomada transacional após interrupção do stage (candidato Linux)
+
+Base R8 preservada: `5fe934038e9ec3f7f151e2445e4a6f50cb18b03d`. Cinco fontes R8 verificadas pelos hashes Git. Este pacote roda `python -B test_stage.py` em Linux/Python 3.12 com ffmpeg/ffprobe e libc renameat2. A comparação usa exclusivamente diretórios temporários e animações sintéticas silenciosas autorais.
+
+A R8 bloqueava resíduos mesmo após o worker terminar o encode. A R9 cria diretórios `.stage-<chave>-<nonce>` identificáveis. Sob as travas exclusivas de chave e quota, valida recibo, identidade da requisição, manifesto canônico, tamanho e SHA do artefato. Um stage completo é promovido pelo renameat2 RENAME_NOREPLACE atômico, sem recodificação, mantendo aprovação explícita independente. Um stage incompleto/alterado mas com estrutura segura vai à quarentena identificada, sem excluir bytes, e o fluxo retorna ao render nativo normal. Quarentena e stages contam na quota. Múltiplos resíduos da mesma chave, symlinks, hardlinks e nomes desconhecidos são recusados; não há migração automática de stage R8 antigo. A versão R8 de manifesto comprometido permanece legível.
+
+## Validação
+Os testes interrompem processos reais com SIGKILL, em pontos instrumentados de escrita de output ou fsync do stage após ffmpeg/ffprobe/decode. As provas com contagens nativas e hashes estão em `proof.json`. Os hooks somente selecionam o momento da interrupção; não substituem renderer nem resultados. ORIGAMI testa preview ilustrativo e recuperação, não render fiel da geometria.
+
+## Limites
+Linux/local filesystem somente, sem homologação no Windows, NFS, queda de energia ou acesso concorrente não cooperativo; não misturar R8 e R9 no mesmo cache. O cache privado é uma fronteira de confiança local, não autenticação criptográfica do produtor contra adulteração integral de recibo e mídia. Resíduos antigos permanecem bloqueados para inspeção manual. Não há limpeza automática, remoção de dados do usuário, instalação ou homologação de produção. O caminho de aprovação intermediária não faz parte da recuperação de stage e permanece inalterado. Nenhuma imagem CROMAVÉU, mídia externa, áudio, música, treinamento ou pesos modificados.
