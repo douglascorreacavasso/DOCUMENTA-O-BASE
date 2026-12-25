@@ -1,0 +1,29 @@
+{
+  "caption_removed": true,
+  "only_caption_style_changed": true,
+  "rounded": true,
+  "three_controls": true,
+  "takefocus": true,
+  "same_title_row": true,
+  "screenshot": true,
+  "drag_real": true,
+  "resize_real": true,
+  "resize_sizes": [
+    [
+      996,
+      720
+    ],
+    [
+      1036,
+      740
+    ]
+  ],
+  "resize_rounded": true,
+  "max": true,
+  "max_unclipped": true,
+  "restore": true,
+  "restore_rounded": true,
+  "min": true,
+  "restore_min": true,
+  "existing_close_handler": true
+}

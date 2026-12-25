@@ -95,7 +95,10 @@ class App:
         self.status=tk.StringVar(value="Parado");self.code=tk.StringVar(value="—")
         self.fingerprint=tk.StringVar(value="—");self.address=tk.StringVar(value="—")
         frame=ttk.Frame(root,padding=18);frame.pack(fill="both",expand=True)
-        ttk.Label(frame,text="PONTE  ARQUIVOS",style="Title.TLabel").pack(anchor="w",pady=(0,12))
+        from janela_integrada import integrar_janela
+        barra_janela=ttk.Frame(frame);barra_janela.pack(fill="x",pady=(0,12))
+        titulo_janela=ttk.Label(barra_janela,text="PONTE  ARQUIVOS",style="Title.TLabel");titulo_janela.pack(side="left")
+        root.after_idle(lambda: integrar_janela(root,barra_janela,titulo_janela,tk,ttk))
         top=ttk.Frame(frame);top.pack(fill="x");top.columnconfigure(2,weight=1)
         for col,text in ((0,"1. Baixar no celular"),(1,"2. Conectar o celular")):ttk.Label(top,text=text,style="Big.TLabel").grid(row=0,column=col,sticky="w",pady=(0,8))
         self.apk_qr=qr_image(root,APK_URL)

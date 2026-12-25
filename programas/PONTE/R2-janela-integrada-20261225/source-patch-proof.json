@@ -1,0 +1,13 @@
+{
+  "source_sha": "3eb2c666801a561a934bb6e9faa66437a6c5ecb9bacdd840f8a97a78584f82ab",
+  "patched_sha": "73d2bfe8da73dece58630d07b393d92ddd3c5100ce48f0f1cb565b7b2ec5f160",
+  "helper_sha": "1e4b67e964430baca14932ada5863d99e9c8f2492311ab15ed777d90c76514d9",
+  "compiled_normal_gui_fingerprint_match": true,
+  "publico_candidate_fingerprint_match": false,
+  "ast_ok": true,
+  "source_only": true,
+  "normal_installed_exe_unchanged": true,
+  "publico_installed_exe_unchanged": true,
+  "production_entrypoint_executed": false,
+  "network_or_user_data_access": false
+}
