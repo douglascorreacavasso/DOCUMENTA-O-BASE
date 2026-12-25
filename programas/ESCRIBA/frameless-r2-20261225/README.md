@@ -1,0 +1,5 @@
+# ESCRIBA frameless R2 - candidato cumulativo
+
+Nove telas diferentes no entry point real, perfil vazio QA: principal, investigacao, biblioteca, emblemas, conceitos/relacoes, grafo/fila, cruzamento de grafos, recorrencias e lexico. Native title/rim removidos, controles 3 integrados, cantos arredondados, Sizegrip; 12 flags da regressao anterior; os seis novos abriram pelo fluxo nativo de navegacao e voltaram ao principal ao fechar. Capturas somente QA sintetica. O R1 fica preservado; aplique R2 diretamente sobre os hashes originais (nao por cima do R1). Sem alteração em scanner, aprendizagem ou dados. Outras submesas e modais sao pendentes: nao afirmar todas. Antes de instalar, aguarde EXE fechar, recompile a candidata com codigo e dependencias originais, rode testes do EXE e backup integral com rollback. Nenhum executavel atual substituido.
+
+Candidato publicado, 12/12 readbacks: https://github.com/douglascorreacavasso/ESCRIBA/tree/0b7eb3da0f0b65bcbca1a5560b3e3fb1fe84b39c/experimentos/frameless-r2-20261225
