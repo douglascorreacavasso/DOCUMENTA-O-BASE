@@ -1,0 +1,20 @@
+# PRISMA R11 — ponte ORIGAMI ↔ PRISMA R10 no Windows (candidata)
+
+Base R10 `b6cb0a1fb68ffdbb987e639cfd7be016496115dd`; motor Python ORIGAMI v04 e ponte R9 em `e296722f1da0e10b41af69fe31fa48045170919e` preservados. A ponte candidata usa os arquivos irmãos de R9 e R10, valida cinco pins SHA256, mantém o contrato de prévia ilustrativa somente para revisão e recusa representação fiel que não pode cumprir. Nenhum motor nativo ou gateway alterado. Não confundir com o experimento JS de poses do repositório ORIGAMI R1.
+
+## Mudanças de interoperabilidade
+
+- Em Windows: raiz NTFS absoluta, DACL protegida validada e ancestrais sem reparse; pasta de vinculação criada pelo backend Win32 R10 com DACL protegida; arquivo com criação exclusiva binária, ACL herdada restrita, lstat, tipo e link count; vínculo em disputa, diferente, parcial ou inseguro é recusado, preservando bytes.
+- Em Linux: modo privado e O_NOFOLLOW preservados; vínculo em hardlink agora também recusado.
+- A chamada pública de teste é `Bridge(private_root).render_preview(request)`. A geometria do motor nativo ainda é recalculada por chamada: não se afirma zero novo solver. A renderização é silenciosa e ilustrativa, derivada do descritor reduzido; não é um vídeo fiel de dobra nem homologação física. A colisão real entre dois folds com mesma seed reduzida não gera novo render ou alias indevido.
+- A política da prévia continua separada da aprovação. Não expõe operação de aprovação nem aceita mídia arbitrária. A fronteira local confia no titular da raiz privada, não em atores hostis da mesma conta.
+
+## Evidência real e reproduzível
+
+- Linux Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, FFmpeg/ffprobe reais: **9/9** (proof-linux.json).
+- Windows Server 2022 x64, Python 3.12.10, mesmas versões NumPy/SciPy, FFmpeg 9.0.2: **12/12**, [CI 51766869895](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions/runs/51766869895), head testado `74f54f0ec518bd05190d7b60e879eb6ba549e386`; prove em proof-windows-ci.json. Os nove gates compartilhados não são 21 funcionalidades distintas.
+- Faixa autoral 4 painéis, 10 vértices, erro máximo comprimento 1,11e-16 e área 8,33e-17 unidades virtuais; primeiro render real 1 encode/1 probe/1 decode, repetição e instância de adaptador nova recuperaram bytes idênticos com 0/0/0. Interrupção real do processo de gateway após escrever stage completo; Windows TerminateProcess recuperou a mesma mídia SHA256 `67e62e03880a1762234e19a703622f8d23248235b0ae16aa52ad82a5989cec8a` com zero encode/probe/decode, seguido por hit e sem aprovação. Linux SIGKILL prova equivalente no próprio ambiente, SHA `75bceb1391890574a55b9f9e91360f8490d88446dc2586847a3bbb901ff30647`; **não** se afirma bytes iguais entre plataformas/builds FFmpeg.
+- 4 propostas de geometrias nativas identificaram colisão real de descritor; vínculo original preservado sem chamada ao renderer. Contraprovas: hardlink, raiz DACL não protegida, junction com alvo intacto. Sem fixtures de áudio ou mídia privada.
+- [CI negativa 51766734687](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions/runs/51766734687) recusou SHA do checkout do motor ORIGAMI antes de qualquer execução. Segunda CI confirmou o checkout SHA `96e6b20bd1889c096858cda830030ea77c835284f4288ffecadb26e2f7a0908f`, restaurou bytes originais diretamente do blob Git `fac749fa14ac822c51e2ce626994c29c37657aca` com SHA `d7d10642785bad4eb5602c3ccef3a5f348c2e21c64f3be1e159a20d3ddd92f03` somente no checkout descartável, sem normalizar ou alterar fonte original. Dependências pinadas e FFmpeg com arquivo SHA verificado no runner, sem instalação no PC.
+
+Para executar em cópia autorizada com o R9/R10 irmãos originais intactos, NumPy/SciPy e FFmpeg/ffprobe instalados localmente, use `python -B test_bridge.py`. O teste cria apenas fixtures temporárias privadas; não usa nenhuma pasta de trabalho real. A validação Windows pressupõe NTFS local, sem reparse e pasta privada. PC físico, UI ORIGAMI/PRISMA, render fiel, rede, outros filesystems, falta de energia, concorrência não cooperativa e implantação ainda não homologados.
