@@ -1,0 +1,9 @@
+# Frameless candidato - ESCRIBA
+
+main.py --self-test-ui exit 0; 12 original UI flags true; 3 tested native windows; menu 5 original items and invoke(2) opened investigator; real min/max/restore, close via protocol, Tk Sizegrip synthetic event changed geometry; no WS_CAPTION/WS_THICKFRAME; rounded clip; remaining secondary/modal Toplevels not converted
+
+Modelo visual de ORFEU R4: sem titulo Windows, controles integrados ao cabecalho existente, geometria arredondada. Patch exclusivamente de interface/launcher; manter pesos, dados e fontes cognitivas intactos. Sem tema global. Nenhuma instalacao promovida. Os EXEs originais continuavam abertos no momento da QA; aguardar encerramento natural. Aplique o patch somente em uma copia da fonte com hashes-source coincidentes, gere EXE/installer candidato com pipeline original e teste novamente entrypoint, icone, navegação e rollback. Antes de qualquer substituicao, backup integral do binario e dependencias (sem mover dados), hashes e teste de restauracao, depois troca lado a lado; verificar o processo fechado e rollback se regressao. Nao trocar executavel ativo nem usar perfil real no teste. Provas visuais locais exclusivamente de dados sinteticos.
+
+Código e manifesto candidato: https://github.com/douglascorreacavasso/ESCRIBA/tree/ea9ce5fc32cbe0b98afff1b08128649934937cd3/experimentos/frameless-20261225
+
+Fonte candidata verificada em 6/6 arquivos por readback remoto. ZIP de patches em Downloads; binário anterior preservado. Status: candidato, não instalado.
