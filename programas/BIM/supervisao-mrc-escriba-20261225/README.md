@@ -17,3 +17,12 @@ Segunda foto candidata, 23 regiões congeladas: 7 variantes geométricas recorre
 
 ## Terceira rodada de supervisão
 Fila candidata 27→28, somente uma revisão nova ESCRIBA. Backup incremental de 16 SQLite, quick_check e restauração byte a byte em cópia; dry-run idêntico, registro duplicado 0, tarefa pendente, prioridade e demais tarefas inalteradas, fila final inativa. Recibo nativo 0bc8db4c6abcf9e39336fd2dd5f669e5a94e8c9594e5d24ceb52e74a6f6ce3d5 certifica revisão da evidência: 20/23 regiões no segundo lote e 22/29 no agregado de duas fotos. Sem aprovação do scanner, sem tradução ou despacho de programa pelo BIM.
+
+## R20 — detector causal de quebra abrupta
+96 treino, 96 calibração, 280 holdout novos (200 válidos, 80 abstenções), seeds separadas e pré-registro antes da abertura; motores nativos efetivamente chamados. 6/8 critérios: REPROVADO, sem promoção. Cobertura 93,5% igual; interval score geral 17,7066→17,6195 (−0,49%, limiar −2%), abruptos 35,7948→35,4617 (−0,93%, limiar −5%); largura 12,7957→12,9073. 45 gatilhos, avaliação causal, partições separadas e ledgers preservados. Nenhuma reutilização do holdout R19 ou treinamento de produção; não fazer ajustes sobre holdout. Recibo BIM de evidência negativa: 202e4c6d9e8b68eafd4cf5dc4cbaf6ef2a20c3647143b854dcc73dd9424660fe.
+
+## Terceira revisão visual — associação de vistas
+Duas tomadas da mesma face candidata, uma girada, apresentaram 15 âncoras estruturais correspondentes (ângulos e contagens equivalentes). Todas 15 regiões anotadas antes de coordenadas atingiram IoU≥0,5 com segmentação anterior após inversão geométrica nativa. 37/44 regiões ao todo em três fotos candidatas. Forte evidência visual de vistas relacionadas, ainda sem confirmar identidade física. As 15 âncoras são controles não textuais, não glifos identificados. Nenhum treino, tradução ou HTR; nenhuma reexecução do segmentador. Dados privados e IDs individuais ficam localmente. Recibo BIM: cbcb26976d6a7a4076ce2493713e957e120acc38b687bad6622174654d63b871.
+
+## Quarta rodada de supervisão
+Fila 28→30; dois novos recibos nativos R20 MRC/MRCF e revisão visual ESCRIBA, 16 backups SQLite, quick_check e restauração em cópia byte a byte, dry-run idêntico, 2 revisões registradas e duplicata 0. Tarefas mantidas pendentes, fila inativa. BIM não despachou programas. Recibos 202e4c6d9e8b68eafd4cf5dc4cbaf6ef2a20c3647143b854dcc73dd9424660fe e cbcb26976d6a7a4076ce2493713e957e120acc38b687bad6622174654d63b871.
