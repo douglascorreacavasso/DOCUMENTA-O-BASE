@@ -23,6 +23,17 @@ jobs:
           git checkout --detach FETCH_HEAD
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           if ((git rev-parse HEAD) -ne $env:GITHUB_SHA) { throw "Unexpected source" }
+          $checks = @{
+            "candidate/R3/local_render.py" = "18622067fc3b5f30c410c1854adad5ca2003485c1e320f4a4b7012d80f191a03"
+            "candidate/R4/render_cache.py" = "2edb7cd63745d40edb843c776fa43824f10550efb8172d8e10cd198fd61cd502"
+            "candidate/R4/windows_fs.py" = "52e8c430d9f3635890714a75dcb646bbfe371a4fb2504876420f5b5b80194057"
+            "candidate/R5/mini_render.py" = "6b4ba3f631451671af93a653e085a5626ee3295592eba5c5964f3abebfda65dd"
+          }
+          foreach ($f in $checks.Keys) {
+            $actual = (Get-FileHash -Algorithm SHA256 "programas/PRISMA-Render-Studio/R10-windows-fs/$f").Hash.ToLowerInvariant()
+            Write-Host "$f $actual"
+            if ($actual -ne $checks[$f]) { throw "Pinned checkout changed $f" }
+          }
       - name: Actual Windows NTFS process and ACL tests, renderer mode explicit
         shell: pwsh
         run: |
