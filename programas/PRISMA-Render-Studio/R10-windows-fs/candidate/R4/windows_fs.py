@@ -116,20 +116,24 @@ def private(path,protected=False):
             if sid==current_sid() and not header[1]&0x08:current_grant=True
         if not current_grant:raise Unsafe('Current user grant required')
     finally:free(desc)
-def make_root(path):
+def create_private_directory(path,allow_existing=False):
     path=Path(path);local_parent(path)
-    # Parent is a trusted local configuration; explicitly inspect it as well.
+    # Parent is a trusted local configuration; inspect it before creation.
     private(path.parent)
     user=current_sid();desc=P()
     sec='O:'+user+'D:P(A;OICI;FA;;;'+user+')(A;OICI;FA;;;SY)(A;OICI;FA;;;BA)'
     if not sddl(sec,1,C.byref(desc),None):raise failure()
     try:
         attrs=SA(C.sizeof(SA),desc,False)
-        if not create_dir(str(path),C.byref(attrs)) and C.get_last_error()!=ERROR_ALREADY_EXISTS:raise failure()
+        if not create_dir(str(path),C.byref(attrs)):
+            error=C.get_last_error()
+            if not allow_existing or error!=ERROR_ALREADY_EXISTS:raise C.WinError(error)
     finally:free(desc)
     st=path.lstat()
     if not stat.S_ISDIR(st.st_mode) or not plain(st):raise Unsafe('Root is not a plain directory')
     private(path,protected=True)
+def make_root(path):
+    create_private_directory(path,allow_existing=True)
 def checked_lock_info(handle):
     if get_type(handle)!=FILE_TYPE_DISK:raise Unsafe('Lock is not a disk file')
     i=INFO()
