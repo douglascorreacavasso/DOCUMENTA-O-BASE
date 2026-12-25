@@ -14,3 +14,6 @@ Recibo BIM de revisão negativa, não aprovação: 3f889ae3de5de68fd20bbac3a8ff7
 
 ## Segundo lote visual (mesma data)
 Segunda foto candidata, 23 regiões congeladas: 7 variantes geométricas recorrentes, 7 agrupamentos associados, diagrama principal, 7 círculos e agrupamento inferior. Pré-processamento anterior rotacionado; reconstruída somente a transformação geométrica exata e aplicado o inverso às coordenadas existentes (segmentação não repetida). 20/23 regiões com IoU≥0,5: 7/7 emblemas, 6/7 grupos, 1/1 diagrama, 6/7 círculos, agrupamento inferior sem correspondência. Total parcial 22/29 em duas fotos. Não aprovação de glifos, sem significado linguístico atribuído, sem treino. A primeira foto tinha matriz identidade, comparações válidas. Revisão local por IDs, imagem e dados individuais não publicados.
+
+## Terceira rodada de supervisão
+Fila candidata 27→28, somente uma revisão nova ESCRIBA. Backup incremental de 16 SQLite, quick_check e restauração byte a byte em cópia; dry-run idêntico, registro duplicado 0, tarefa pendente, prioridade e demais tarefas inalteradas, fila final inativa. Recibo nativo 0bc8db4c6abcf9e39336fd2dd5f669e5a94e8c9594e5d24ceb52e74a6f6ce3d5 certifica revisão da evidência: 20/23 regiões no segundo lote e 22/29 no agregado de duas fotos. Sem aprovação do scanner, sem tradução ou despacho de programa pelo BIM.
