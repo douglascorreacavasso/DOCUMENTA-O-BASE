@@ -1,0 +1,32 @@
+name: PRISMA R10 Windows NTFS candidate
+on:
+  push:
+    branches: ['candidate/prisma-r10-windows-fs-20261225']
+    paths: ['.github/workflows/prisma-r10-windows-fs-candidate.yml']
+permissions:
+  contents: read
+jobs:
+  native-filesystem:
+    runs-on: windows-2022
+    timeout-minutes: 8
+    steps:
+      - name: Fetch only the pinned candidate source (public)
+        shell: pwsh
+        run: |
+          git init .
+          git config core.autocrlf false
+          git remote add origin "https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE.git"
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$env:GITHUB_SHA"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          git sparse-checkout init --cone
+          git sparse-checkout set "programas/PRISMA-Render-Studio/R10-windows-fs"
+          git checkout --detach FETCH_HEAD
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          if ((git rev-parse HEAD) -ne $env:GITHUB_SHA) { throw "Unexpected source" }
+      - name: Actual Windows NTFS process and ACL tests, renderer mode explicit
+        shell: pwsh
+        run: |
+          $env:TEMP = Join-Path $env:LOCALAPPDATA "Temp"
+          $env:TMP = $env:TEMP
+          python -B "programas/PRISMA-Render-Studio/R10-windows-fs/test_windows.py"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
