@@ -1,0 +1,5 @@
+# TARÔ — auditoria da janela instalada
+
+Nenhuma alteração local. O EXE instalado tem entrada PyInstaller 3.12 `lancador_web`, correspondente bytecode ao fonte `ferramentas_instalador/lancador_web.py` (opt0/1), SHA fonte 94afe9f88473f7ab87724eeb7afb16eefa512d5bc9ba7786147afc728b8ab81d; SHA EXE 6b0d66ac76a3521e0a26a5e07d1dea44b9b5db47e85b3cbb0ea2a54cf0393413. O launcher utiliza Edge/Chrome --app e fallback navegador padrão. O `app/nucleo_portatil.py` com pywebview não é a entrada instalada. Não aplicar patch de janela de outro runtime. Próximo passo, caso aprovado: host opcional isolado para o URL loopback existente, com prova de paridade, sem substituir perfil do navegador. Nenhuma leitura pessoal nem execução do programa realizada.
+
+Auditoria publicada: https://github.com/douglascorreacavasso/TARO/blob/cd9b680315fdb77ed24e986fe56e1bb32dc66514/docs/AUDITORIA-JANELA-20261225.md
