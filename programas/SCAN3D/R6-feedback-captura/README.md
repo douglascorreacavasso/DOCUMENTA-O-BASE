@@ -1,0 +1,6 @@
+# SCAN3D R6 — orientação de captura por motivo observado
+25/12/2026. [Candidato e provas R6](https://github.com/douglascorreacavasso/SCAN3D/tree/843c6947eebfb36508d1bd90173a17db84b86840/documentos/homologacao/fotogrametria-r6-feedback).
+
+17/17 verificações pré-declaradas no OpenCV 5.1.0 real. O feedback da entrada nativa separa sem pares, planaridade dominante de todas as sementes avaliadas e insuficiência de suporte geométrico com contadores de essencial/pose/trilhas. Mantém `ValueError` compatível, critérios, matemática, resultados e fonte produtivo intactos. A caixa frontal nova recusou 10/10 pares por homografia; orientação para fotografar canto, outra face, variar posição e manter sobreposição. Elipsoide novo aceitou a mesma semente 3–4 e 120 pontos nos dois braços, igualdade exata de poses/pontos; falta de trilhas em 12 tentativas e uma pose insuficiente em contraprovas controladas, sem alegar imagem nova nesses casos. Sem recálculo R3–R5.
+
+Não homologado scanner completo, UI, malha, física, calibração, aplicativo instalado ou EDIFICA. Matriz essencial inválida contabilizada no código mas não alcançada empiricamente. O relatório e o patch ficam em branch candidata somente, sem promoção. Ver recibo bruto, critérios pré-declarados e teste no repositório acima.
