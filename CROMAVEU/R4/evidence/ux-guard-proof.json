@@ -1,0 +1,57 @@
+{
+  "policy_sha": "de01e25697cbde1f046fbbe4860885a5f2d6eecdcfe607bc145408f6ec88c329",
+  "invariants": 12,
+  "tests": [
+    {
+      "field": "menu",
+      "refused": "UX08 redundant menu"
+    },
+    {
+      "field": "palette_changed",
+      "refused": "UX09 identity or chrome"
+    },
+    {
+      "field": "progress_source",
+      "refused": "UX10 fake progress"
+    },
+    {
+      "field": "layers_visible",
+      "refused": "UX04/05/11 work area"
+    },
+    {
+      "field": "neural_promotion",
+      "refused": "UX12 no automatic promotion"
+    },
+    {
+      "field": "topbars",
+      "refused": "UX09 identity or chrome"
+    },
+    {
+      "field": "scroll_reachable",
+      "refused": "UX04/05/11 work area"
+    },
+    {
+      "sql": "update ux_invariants set body='overwrite' where id='ux:v2:UX01'",
+      "refused": "immutable UX version"
+    },
+    {
+      "sql": "update edges set weight=.2 where dst='ux:v2:UX01'",
+      "refused": "immutable hard UX edge"
+    },
+    {
+      "sql": "delete from nodes where id='ux:v2:UX01'",
+      "refused": "immutable UX node"
+    },
+    {
+      "feedback_refused": "hard edges immutable",
+      "edge": [
+        "constraint:objective_ux",
+        "ux:v2:UX01",
+        "protege"
+      ]
+    }
+  ],
+  "no_neural_weights_changed": true,
+  "imported_rows": 2,
+  "historical_reanalysis": 0
+}

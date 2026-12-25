@@ -1,0 +1,38 @@
+[
+  {
+    "relative_to_local_repo_root": "OTA/ota/material_appearance.py",
+    "sha256": "6b3ecd3a2fdc52602148d73f4edb20c71ab10d384ea90f8ed8bef1390e342a7f"
+  },
+  {
+    "relative_to_local_repo_root": "OTA/ota/visao3d.py",
+    "sha256": "26fae234f21c0bacde6a7fd7b15380329a73c7d5fd6a1614fb597d1c28eaa41b"
+  },
+  {
+    "relative_to_local_repo_root": "OCROTA/programa/motores/ocr_camadas.py",
+    "sha256": "9a7bab5e8d9cb8fa8261a2dd3325d39182d6c9860b47e9997db3c075be669b97"
+  },
+  {
+    "relative_to_local_repo_root": "OCROTA/programa/motores/contour_observation.py",
+    "sha256": "6143a9d2cf121a5a473e44ffb5286fba7b8936bd91c86f43ecf50a101acdc75b"
+  },
+  {
+    "relative_to_local_repo_root": "Fábrica de Regras/PROGRAMA/mre.py",
+    "sha256": "af41e90b366a33609e2e8536e8ae7780c5a873f1556284bd64ddf8d0a8d3c19a"
+  },
+  {
+    "relative_to_local_repo_root": "Fábrica de Receitas/src/fabrica.py",
+    "sha256": "e308a7c86ccba3d489d02c5dca09ec651ea33c0e1c4f620bdd900c76404ff9f3"
+  },
+  {
+    "relative_to_local_repo_root": "FABRICA_DE_FORMULAS/fabrica/engine.py",
+    "sha256": "05c8acfa32a58e23a97f1a7c42c7a74b6b998ca8bf962c05cd37088cd48b23cf"
+  },
+  {
+    "relative_to_local_repo_root": "Fabrica_Metacognicao/app/cognicao_dados.py",
+    "sha256": "d7f18c3d7c6549b6c880689b8507b171bb5ef8e75f568773ec08995760684dce"
+  },
+  {
+    "relative_to_local_repo_root": "Fábrica de Receitas/src/mrc.py",
+    "sha256": "e016ca5116dfc24a4fe328058577047995b610a55d482b01fa47a4d3c1162f82"
+  }
+]

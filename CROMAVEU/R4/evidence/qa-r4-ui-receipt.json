@@ -1,0 +1,9 @@
+{
+  "annotations": 237,
+  "all_none": true,
+  "highlight": true,
+  "feedback_persisted": true,
+  "quarantine_restore": true,
+  "historical_result_unchanged": true,
+  "scope": "isolated health database, no benchmark data changed"
+}

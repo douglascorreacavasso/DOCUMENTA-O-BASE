@@ -1,0 +1,16 @@
+/* R0.39 evaluation only: native CSS animation in isolated background subtree.
+   Reference state = R0.38 measured static hybrid. Motion state = native CIS textures. */
+.cosmic-bg.cis-live{position:fixed!important;inset:0!important;overflow:hidden;isolation:isolate;container-type:size;pointer-events:none;z-index:-1!important;opacity:1!important;background:#312143!important}
+.cosmic-bg.cis-live::before{content:'';position:absolute!important;inset:0!important;z-index:0!important;background:url(assets/cis-base.jpg) center/100% 100% no-repeat!important;filter:brightness(.89) saturate(1.05)!important;transform:none!important;opacity:1!important}
+.cosmic-bg.cis-live[data-state="reference"],.cosmic-bg.cis-live[data-reduced="true"]{background:#312143 url(assets/poster-no-stars.jpg) center/100% 100% no-repeat!important}
+.cosmic-bg.cis-live[data-state="reference"]::before,.cosmic-bg.cis-live[data-reduced="true"]::before{opacity:0!important;background:none!important}
+.cosmic-bg.cis-live[data-state="reference"] .ref-layer,.cosmic-bg.cis-live[data-reduced="true"] .ref-layer{opacity:1!important}
+.cosmic-bg.cis-live[data-state="reference"] .motion-layer,.cosmic-bg.cis-live[data-reduced="true"] .motion-layer{opacity:0!important}
+body[data-cis-mode="reference"] .glass{box-shadow:inset 0 1px 0 #fff3f433,inset 0 0 8px #e6a6e31c;border-color:#e8c7eb59}
+body[data-cis-mode="reference"] .artboard svg text{font-family:"Arial Narrow",Arial,sans-serif;font-stretch:condensed}
+.cosmic-bg.cis-live .v3-orbita{animation-play-state:paused!important}
+/* The real controller updates Web Animations playback state on activation; CSS is never an infinite autoplay at load. */
+@media(prefers-reduced-motion:reduce){.cosmic-bg.cis-live .motion-layer{opacity:0!important}.cosmic-bg.cis-live .ref-layer{opacity:1!important}}
+/* Keep typography and glass chrome constant when only background state changes. */
+body .glass{box-shadow:inset 0 1px 0 #fff3f433,inset 0 0 8px #e6a6e31c;border-color:#e8c7eb59}
+body .artboard svg text{font-family:"Arial Narrow",Arial,sans-serif;font-stretch:condensed}

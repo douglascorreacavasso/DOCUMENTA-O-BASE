@@ -1,0 +1,50 @@
+{
+  "schema": "cromaveu-design-intent-model/1",
+  "source": "synthetic",
+  "version": "cromaveu-design-intent-v2-family-compositional",
+  "vectorizer": {
+    "analyzer": "char_wb",
+    "ngram_range": [
+      3,
+      4
+    ],
+    "n_features": 8192,
+    "alternate_sign": false,
+    "norm": "l2",
+    "lowercase": true,
+    "dtype": "float32"
+  },
+  "intents": [
+    "redesign",
+    "adjust",
+    "compare",
+    "annotate",
+    "diagnose",
+    "learn",
+    "abstain"
+  ],
+  "constraints": [
+    "preserve_palette",
+    "preserve_identity",
+    "preserve_layout",
+    "contrast",
+    "hierarchy",
+    "objective_ux",
+    "dark",
+    "glass",
+    "illustrated",
+    "anime",
+    "cyberpunk",
+    "futuristic",
+    "professional",
+    "minimal",
+    "contradiction",
+    "abstain"
+  ],
+  "threshold": 0.6,
+  "hidden": [
+    64
+  ],
+  "status": "consultive_not_promoted",
+  "weights_sha256": "15e7545967e7a0e70442ab6fc09f59027089504ac8332293de702df6894d77d0"
+}

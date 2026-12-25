@@ -1,0 +1,15 @@
+{
+  "abrupt_termination_of_own_child": true,
+  "phase_committed_before_termination": 1,
+  "sqlite_integrity": "ok",
+  "running_recovered_as_pending": true,
+  "resumed_from_phase": 1,
+  "result": {
+    "pending": 0,
+    "running": 0,
+    "done": 1,
+    "error": 0
+  },
+  "scan_count": 1,
+  "scope": "isolated motor process abrupt termination, simulated outage; no physical power cut"
+}
