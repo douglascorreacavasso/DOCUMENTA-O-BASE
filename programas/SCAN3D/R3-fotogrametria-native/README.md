@@ -1,0 +1,11 @@
+# SCAN3D — R3 prova nativa de fotogrametria perspectiva (25/12/2026)
+
+**Resultado negativo preservado: não homologado para reconstrução métrica nem pipeline automático.** Candidato isolado baseado no R2, sem modificar produto. Quatro fontes OpenCV/contorno/modelagem/cache nativas conferidas por Git blob. Dois paralelepípedos autorais de dimensões distintas, oito imagens perspectiva de textura fixa por objeto, câmera virtual com escala conhecida. Critérios congelados, uma rodada de cálculo; sem retunar ou repetir R2.
+
+- Com poses, máscaras e correspondências OpenCV projectPoints dadas ao motor nativo: 800/800 trilhas trianguladas; medianas de erro 3D 0,00000287 e 0,00000320 mm; p95 < 0,000006 mm; ambas malhas fechadas/finita, erros de volume 15,48% e 1,08%. Porém erros máximos de dimensão **26,40% e 12,00%**, acima do gate 8%. Correspondências dadas não provam o scanner automático, nem precisão física.
+- FG.escanear com oito imagens (só caixa e altura dadas) executou RootSIFT, encontrou 655 pontos medianos e 11 pares, iniciou vistas 5/6 com 32 pontos. Registrou duas câmeras e recusou exportar (mínimo 3). Sete métricas automáticas não alcançadas não são acertos. Três vistas idênticas corretamente recusadas sem malha.
+- 12/15 critérios de fato avaliados, sete métricas posteriores não atingidas. Native OpenCV 5.1.0, NumPy 2.3.5, SciPy 1.17.0, scikit-image 0.26.0 em Linux, Python3.12.16. Prova R2 de ocupação não reexecutada.
+
+Candidato com código do teste, protocolo, recibo e dois PNGs autorais: https://github.com/douglascorreacavasso/SCAN3D/tree/6472d2300c038d87f6579c3d1f45bcea064a450e/documentos/homologacao/fotogrametria-r3-native . Seis arquivos e blobs conferidos; apenas adições sobre R2. Próxima hipótese distinta: separar efeito da orientação/escala e do suporte de silhueta sobre dimensões, avaliar registro incremental com sobreposição controlada em novos mundos. Não reduzir gate nem reaproveitar R3 como holdout.
+
+Não é calibração de câmera física, teste no Windows local, GUI, escaneamento de apartamento, avaliação operacional de impressão ou EDIFICA. Nenhuma versão instalada/promovida, branch principal preservada; sem mídias privadas, sem peso/treinamento ou custo externo.
