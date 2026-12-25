@@ -34,7 +34,7 @@ jobs:
             Write-Host "$f $actual"
             if ($actual -ne $checks[$f]) { throw "Pinned checkout changed $f" }
           }
-      - name: Actual Windows NTFS process and ACL tests, renderer mode explicit
+      - name: Actual Windows NTFS process and protected test parent, renderer mode explicit
         shell: pwsh
         run: |
           $env:TEMP = Join-Path $env:LOCALAPPDATA "Temp"
