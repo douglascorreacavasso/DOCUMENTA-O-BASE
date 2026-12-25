@@ -1,0 +1,66 @@
+{
+  "checks": {
+    "complete_stage_recovers_identical_bytes_zero_work": {
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "output_sha256": "a9e437242f2cec483a080946de78f1b01ae3174b9608c3bf526b8f51cc472dc1",
+      "pass": true
+    },
+    "explicit_digest_approval_after_recovery": {
+      "pass": true
+    },
+    "hardlinked_lock_refused_preserved": {
+      "pass": true
+    },
+    "hardlinked_stage_refused_preserved": {
+      "pass": true
+    },
+    "lock_released_after_process_kill_same_file": {
+      "pass": true
+    },
+    "native_lock_excludes_second_process": {
+      "pass": true
+    },
+    "native_no_clobber_empty": {
+      "pass": true
+    },
+    "native_no_clobber_nonempty": {
+      "pass": true
+    },
+    "partial_stage_retained_new_work_only": {
+      "invocations": {
+        "decode": 1,
+        "encode": 1,
+        "probe": 1
+      },
+      "pass": true
+    },
+    "quarantine_counts_in_quota": {
+      "pass": true,
+      "usage": {
+        "entries": 1,
+        "logical_bytes": 13964,
+        "max_bytes": 268435456
+      }
+    },
+    "r9_committed_entry_still_readable": {
+      "pass": true
+    },
+    "recovered_stage_reuses_zero_work": {
+      "pass": true
+    },
+    "recovery_is_not_approval": {
+      "pass": true
+    }
+  },
+  "passed": 13,
+  "platform": "Linux",
+  "python": "3.12.16",
+  "renderer": "native_ffmpeg",
+  "scope": "Process termination only; no power-loss or network filesystem proof.",
+  "total": 13,
+  "version": "6.18.64"
+}
