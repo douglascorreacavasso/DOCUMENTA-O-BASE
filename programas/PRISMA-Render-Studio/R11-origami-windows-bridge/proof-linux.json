@@ -1,0 +1,75 @@
+{
+  "checks": {
+    "actual_distinct_folds_same_seed_never_alias": {
+      "descriptor": "117eab1561f94bb18623070a6fe7b2197dd491a2df41a8b3e4dcf6e7f4f3b9d5",
+      "geometry_pair": [
+        "e9015291cf33f57111f8138cae9da877db02f673962f353bcd8af5f3ebaaa7c0",
+        "e95cfa2bdf7b5b12c76dc3b4de62afede142d80b5b5f6d1572b8acd7946e8e01"
+      ],
+      "native_proposals": 4,
+      "pass": true
+    },
+    "binding_hardlink_refused_preserved": {
+      "pass": true
+    },
+    "faithful_geometry_refused_before_any_render": {
+      "pass": true
+    },
+    "fresh_adapter_reuses_same_committed_bytes": {
+      "pass": true
+    },
+    "native_fold_and_cli_review": {
+      "geometry": "f134905cd1df5671e490ea1a923e61a698fc241be6e56204e8e5e08939c0a8ab",
+      "invocations": {
+        "decode": 1,
+        "encode": 1,
+        "probe": 1
+      },
+      "native_errors": {
+        "erro_maximo_area": 8.326672684688674e-17,
+        "erro_maximo_comprimento": 1.1102230246251565e-16
+      },
+      "output": "75bceb1391890574a55b9f9e91360f8490d88446dc2586847a3bbb901ff30647",
+      "pass": true
+    },
+    "native_interrupted_origami_stage_recovered_without_render": {
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "output": "75bceb1391890574a55b9f9e91360f8490d88446dc2586847a3bbb901ff30647",
+      "pass": true,
+      "termination": "SIGKILL"
+    },
+    "recovered_bridge_cache_hit": {
+      "pass": true
+    },
+    "repeat_same_request_identical_cached_output": {
+      "invocations": {
+        "decode": 0,
+        "encode": 0,
+        "probe": 0
+      },
+      "pass": true
+    },
+    "review_never_becomes_automatic_approval": {
+      "pass": true
+    }
+  },
+  "numpy": "2.3.5",
+  "passed": 9,
+  "pins": {
+    "ORIGAMI/nerael_origami_v04.py": "d7d10642785bad4eb5602c3ccef3a5f348c2e21c64f3be1e159a20d3ddd92f03",
+    "R3/local_render.py": "18622067fc3b5f30c410c1854adad5ca2003485c1e320f4a4b7012d80f191a03",
+    "R4/render_cache.py": "ad274c1072b659d57893972437fa6f1a9abfafd6b3127ad2de929332744079b4",
+    "R4/windows_fs.py": "19bd4356357bf432ad6466eb97e7953ceec266259ec1e149a6148f13d0005fbc",
+    "R5/mini_render.py": "cbd7cc7abe58bcee9d26d2781bec1cb5da3093a5c261a74538e79a03381f0584"
+  },
+  "platform": "Linux",
+  "python": "3.12.16",
+  "scipy": "1.17.0",
+  "scope": "Native motor and real silent illustrative PRISMA preview only. Geometry computed per bridge call, not zero solver calls. Process termination, not power loss.",
+  "total": 9,
+  "version": "6.18.64"
+}

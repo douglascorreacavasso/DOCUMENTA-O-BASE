@@ -1,0 +1,64 @@
+name: PRISMA R11 ORIGAMI bridge Windows candidate
+on:
+  push:
+    branches: ['candidate/prisma-r11-origami-windows-20261225']
+    paths: ['.github/workflows/prisma-r11-origami-windows-candidate.yml']
+permissions:
+  contents: read
+jobs:
+  native-bridge:
+    runs-on: windows-2022
+    timeout-minutes: 10
+    steps:
+      - name: Fetch only the pinned candidate source (public)
+        shell: pwsh
+        run: |
+          git init .
+          git config core.autocrlf false
+          git remote add origin "https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE.git"
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$env:GITHUB_SHA"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          git sparse-checkout init --cone
+          git sparse-checkout set "programas/PRISMA-Render-Studio/R9-stage-recovery/candidate/ORIGAMI" "programas/PRISMA-Render-Studio/R10-windows-fs/candidate" "programas/PRISMA-Render-Studio/R11-origami-windows-bridge"
+          git checkout --detach FETCH_HEAD
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          if ((git rev-parse HEAD) -ne $env:GITHUB_SHA) { throw "Unexpected source" }
+          $checks = @{
+            "candidate/R3/local_render.py" = "18622067fc3b5f30c410c1854adad5ca2003485c1e320f4a4b7012d80f191a03"
+            "candidate/R4/render_cache.py" = "ad274c1072b659d57893972437fa6f1a9abfafd6b3127ad2de929332744079b4"
+            "candidate/R4/windows_fs.py" = "19bd4356357bf432ad6466eb97e7953ceec266259ec1e149a6148f13d0005fbc"
+            "candidate/R5/mini_render.py" = "cbd7cc7abe58bcee9d26d2781bec1cb5da3093a5c261a74538e79a03381f0584"
+          }
+          foreach ($f in $checks.Keys) {
+            $actual = (Get-FileHash -Algorithm SHA256 "programas/PRISMA-Render-Studio/R10-windows-fs/$f").Hash.ToLowerInvariant()
+            Write-Host "$f $actual"
+            if ($actual -ne $checks[$f]) { throw "Pinned checkout changed $f" }
+          }
+      - name: Pinned numerical motor dependencies (runner only)
+        shell: pwsh
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: --no-cache-dir numpy==2.3.5 scipy==1.17.0
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python -B -c "import numpy, scipy; print(numpy.__version__, scipy.__version__)"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+      - name: Verified FFmpeg Windows build (ephemeral, no installation)
+        shell: pwsh
+        run: |
+          $archive = Join-Path $env:RUNNER_TEMP "prisma-ffmpeg-9.0.2.7z"
+          $extract = Join-Path $env:RUNNER_TEMP "prisma-ffmpeg-9.0.2"
+          Invoke-WebRequest -Uri "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.0.2-essentials_build.7z" -OutFile $archive -TimeoutSec 120
+          $expected = "4705843ccaaf54257c16ad90f3e952ece33c17df964ecf7bfdbb0f49c7171077"
+          if ((Get-FileHash -Algorithm SHA256 $archive).Hash.ToLowerInvariant() -ne $expected) { throw "FFmpeg archive pin mismatch" }
+          Write-Host "Verified FFmpeg archive SHA256 $expected"
+          & 7z x $archive "-o$extract" -y
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $ff = @(Get-ChildItem -LiteralPath $extract -Recurse -File -Filter "ffmpeg.exe")
+          $fp = @(Get-ChildItem -LiteralPath $extract -Recurse -File -Filter "ffprobe.exe")
+          if ($ff.Count -ne 1 -or $fp.Count -ne 1 -or $ff[0].DirectoryName -ne $fp[0].DirectoryName) { throw "Unexpected archive layout" }
+          Write-Host "FFmpeg executable SHA256 $((Get-FileHash $ff[0].FullName -Algorithm SHA256).Hash)"
+          Write-Host "FFprobe executable SHA256 $((Get-FileHash $fp[0].FullName -Algorithm SHA256).Hash)"
+          $env:PATH = $ff[0].DirectoryName + ";" + $env:PATH
+          $env:TEMP = Join-Path $env:LOCALAPPDATA "Temp"
+          $env:TMP = $env:TEMP
+          python -B "programas/PRISMA-Render-Studio/R11-origami-windows-bridge/test_bridge.py"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
