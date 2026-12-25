@@ -15,3 +15,6 @@
 | R7 | [a839856](https://github.com/douglascorreacavasso/CAIN-Studio/tree/a839856e0df5b865c08f6a17d3cf9ea832130e2a/experimentos/studio-exploracao-r7) | 2.814 ensaios nativos + 2.394 cruzados; transferência 63/64, dupla função 0/64; reprovado |
 
 Nenhuma instalação, peso ou motor estável promovido. Próxima hipótese: pré-qualificar suporte, preservar pose/ancoragem e conectar doador motor independente sob mesmo orçamento e nova reserva.
+
+### R8 — [relatório específico](R8/README.md)
+[493cd580](https://github.com/douglascorreacavasso/CAIN-Studio/tree/493cd580105630fe5493f8c28c2b9f1444a7b745/experimentos/studio-exploracao-r8) — gate de viabilidade reprovado, 736 chamadas únicas, 24 abstenções, zero pares e braços não executados. Próxima hipótese conforme R8.
