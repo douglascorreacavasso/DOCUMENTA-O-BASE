@@ -142,7 +142,12 @@ def verify():
                 try:m.rename_no_replace(src,dst)
                 except OSError:failed=True
                 ck('native_no_clobber_'+name,failed and (src/'proof').read_bytes()==b'new' and (list(dst.iterdir())==[] if name=='empty' else (dst/'proof').read_bytes()==b'old'))
-        c=tmp/'complete';stage,files=interrupted(c,'complete');r=run(c,'render',ticket=ticket())
+        c=tmp/'complete';stage,files=interrupted(c,'complete')
+        if os.name=='nt':
+            m.win.private(stage,protected=True)
+            for name in files:m.win.private(stage/name)
+            ck('stage_protected_dacl_and_child_acls_verified',True)
+        r=run(c,'render',ticket=ticket())
         dest=c/r.get('key','missing')
         ck('complete_stage_recovers_identical_bytes_zero_work',r.get('state')=='candidate_recovered' and n_render(r)==0 and not stage.exists() and all((dest/n).read_bytes()==d for n,d in files.items()),output_sha256=hashlib.sha256(files['output.mp4']).hexdigest(),invocations=r.get('invocations'))
         key=r['key'];r=run(c,'read-approved',key=key);ck('recovery_is_not_approval',r.get('error')=='PENDING')
