@@ -1,0 +1,7 @@
+# QA3146 — geometria de comparação e máscara nativa
+
+25/12/2026: prova real Windows Server 2022, Edge 159.0.4402.55. Candidata arquivada, sem alteração código de produto. [CI 51781455635](https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/actions/runs/51781455635), [fontes, recibo, 10 capturas](https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/tree/29153231b6dfc79798454d10f6102ef2af3334b0/experimentos/qa3146-geometry-edge).
+
+- Original QA3145 16/40, candidata 40/40 nos mesmos gates, mais 74/74 específicos: candidata 114/114 no escopo. Oito larguras de 320 a 1440; original deformava comparador/editor e resolução da máscara. Escala fit/100%, scroll, teclado divisor, clique real da varinha exato no PNG nativo 188×132, exportação preservada, padding e dimensões incompatíveis rejeitados, save/reopen de máscara. Sem POST, rede externa ou erro JS observado.
+- ZIP QA3146 SHA-256 90671aa824cdc58076e0aaa7002f7898922fa8e5fb44cf770d705042a500b983; QA3145 original 3 blobs exatos; 10 source/asset pins; CI ZIP SHA-256 45100a096d90260eb93fc93c82d84eda9c5ac78f694594f9c433370803a30fbd. 30/30 readbacks.
+- Candidata anterior distinta da QA315.3: nenhuma fusão. Fixture status HTTP apenas, não produto backend. Arrasto do divisor, pincel/laço/cancelamento, migração máscara histórica, Óptica/Lote, EXE, PC, layout global e integração permanecem pendentes. Visual 390px mostra indicação ativa do pincel apesar de varinha e barra zoom próxima do status. Não promover.
