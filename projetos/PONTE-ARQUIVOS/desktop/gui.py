@@ -68,6 +68,68 @@ def icon(root):
     im.put(BG,to=(5,10,11,20));im.put(BG,to=(21,10,27,20));im.put(FG,to=(10,14,22,18));im.put(FG,to=(16,11,20,21))
     return im
 
+def integrar_janela(root,barra,titulo,tk,ttk):
+    import ctypes
+    from ctypes import wintypes as w
+    if os.name!="nt":return None
+    u=ctypes.WinDLL("user32",use_last_error=True);g=ctypes.WinDLL("gdi32",use_last_error=True)
+    u.GetAncestor.argtypes=[w.HWND,w.UINT];u.GetAncestor.restype=w.HWND
+    u.GetWindowThreadProcessId.argtypes=[w.HWND,ctypes.POINTER(w.DWORD)]
+    u.GetWindowLongW.argtypes=[w.HWND,ctypes.c_int];u.GetWindowLongW.restype=ctypes.c_long
+    u.SetWindowLongW.argtypes=[w.HWND,ctypes.c_int,ctypes.c_long];u.SetWindowLongW.restype=ctypes.c_long
+    u.SetWindowPos.argtypes=[w.HWND,w.HWND,ctypes.c_int,ctypes.c_int,ctypes.c_int,ctypes.c_int,w.UINT]
+    u.GetWindowRect.argtypes=[w.HWND,ctypes.POINTER(w.RECT)]
+    u.SetWindowRgn.argtypes=[w.HWND,w.HANDLE,w.BOOL]
+    g.CreateRoundRectRgn.argtypes=[ctypes.c_int]*6;g.CreateRoundRectRgn.restype=w.HANDLE
+    g.DeleteObject.argtypes=[w.HANDLE]
+    root.update_idletasks();hwnd=u.GetAncestor(w.HWND(root.winfo_id()),2);pid=w.DWORD()
+    if not hwnd or not u.GetWindowThreadProcessId(hwnd,ctypes.byref(pid)) or pid.value!=os.getpid():return None
+    style=u.GetWindowLongW(hwnd,-16)
+    u.SetWindowLongW(hwnd,-16,style&~0x00c40000);u.SetWindowPos(hwnd,None,0,0,0,0,0x0027)
+    if u.GetWindowLongW(hwnd,-16)&0x00c00000:return None
+    last=[None];drag=[]
+    def shape(event=None):
+        if event is not None and event.widget is not root:return
+        if root.state()=="iconic":return
+        r=w.RECT()
+        if not u.GetWindowRect(hwnd,ctypes.byref(r)):return
+        key=(r.right-r.left,r.bottom-r.top,root.state())
+        if key==last[0]:return
+        last[0]=key
+        if key[2]=="zoomed":u.SetWindowRgn(hwnd,None,True);return
+        if min(key[:2])<32:return
+        try:dpi=u.GetDpiForWindow(hwnd)
+        except Exception:dpi=96
+        rad=max(12,round(22*dpi/96));reg=g.CreateRoundRectRgn(0,0,key[0]+1,key[1]+1,rad,rad)
+        if reg and not u.SetWindowRgn(hwnd,reg,True):g.DeleteObject(reg)
+    def toggle():
+        root.state("normal" if root.state()=="zoomed" else "zoomed");root.after_idle(shape)
+    def close():
+        handler=root.protocol("WM_DELETE_WINDOW")
+        if handler:root.tk.call(handler)
+        else:root.destroy()
+    def start(e):
+        if root.state()=="normal":drag[:]=[e.x_root,e.y_root,root.winfo_x(),root.winfo_y()]
+    def move(e):
+        if drag and root.state()=="normal":root.geometry(f"+{drag[2]+e.x_root-drag[0]}+{drag[3]+e.y_root-drag[1]}")
+    def resize(dx,dy):
+        if root.state()!="normal":return
+        mw,mh=root.minsize();r=w.RECT();u.GetWindowRect(hwnd,ctypes.byref(r));u.SetWindowPos(hwnd,None,0,0,max(mw,r.right-r.left+dx),max(mh,r.bottom-r.top+dy),0x0016);root.after_idle(shape)
+    titulo.configure(cursor="fleur");titulo.bind("<ButtonPress-1>",start,add="+");titulo.bind("<B1-Motion>",move,add="+");titulo.bind("<Double-Button-1>",lambda e:toggle(),add="+")
+    buttons={}; style_ui=ttk.Style(root); bg=style_ui.lookup('TFrame','background') or '#112233'; fg=style_ui.lookup('TLabel','foreground') or '#e6edf4';style_ui.configure('Window.TButton',background=bg,foreground=fg,padding=3);style_ui.map('Window.TButton',background=[('active','#294255')]);
+    for key,text,cmd in (("close","×",close),("max","□",toggle),("min","−",root.iconify)):
+        b=ttk.Button(barra,text=text,width=3,command=cmd,takefocus=True,style='Window.TButton');b.pack(side="right",padx=2);buttons[key]=b
+    for key,xy in (("Left",(-32,0)),("Right",(32,0)),("Up",(0,-32)),("Down",(0,32))):
+        root.bind("<Control-Alt-"+key+">",lambda e,a=xy:resize(*a),add="+")
+    grip=ttk.Label(root,text='◢',cursor='size_nw_se');grip.place(relx=1,rely=1,anchor='se');grip.lift();rs=[]
+    def rstart(e):rs[:]=[e.x_root,e.y_root]
+    def rend(e):
+        if rs:resize(e.x_root-rs[0],e.y_root-rs[1]);rs.clear()
+    grip.bind('<ButtonPress-1>',rstart);grip.bind('<ButtonRelease-1>',rend)
+    root.bind("<Configure>",shape,add="+");root.bind("<Map>",shape,add="+");shape()
+    return {"hwnd":hwnd,"buttons":buttons,"shape":shape,"resize":resize,"native_style_before":style,"native_style_after":u.GetWindowLongW(hwnd,-16)}
+
+
 class App:
     def __init__(self,root,folder=""):
         self.root=root;self.server=None;self.receiver=None;self.listener=None;self.running=False
@@ -95,7 +157,9 @@ class App:
         self.status=tk.StringVar(value="Parado");self.code=tk.StringVar(value="—")
         self.fingerprint=tk.StringVar(value="—");self.address=tk.StringVar(value="—")
         frame=ttk.Frame(root,padding=18);frame.pack(fill="both",expand=True)
-        ttk.Label(frame,text="PONTE  ARQUIVOS",style="Title.TLabel").pack(anchor="w",pady=(0,12))
+        barra_janela=ttk.Frame(frame);barra_janela.pack(fill="x",pady=(0,12))
+        titulo_janela=ttk.Label(barra_janela,text="PONTE  ARQUIVOS",style="Title.TLabel");titulo_janela.pack(side="left")
+        root.after_idle(lambda: setattr(self,"_janela_integrada",integrar_janela(root,barra_janela,titulo_janela,tk,ttk)))
         top=ttk.Frame(frame);top.pack(fill="x");top.columnconfigure(2,weight=1)
         for col,text in ((0,"1. Baixar no celular"),(1,"2. Conectar o celular")):ttk.Label(top,text=text,style="Big.TLabel").grid(row=0,column=col,sticky="w",pady=(0,8))
         self.apk_qr=qr_image(root,APK_URL)
@@ -240,10 +304,49 @@ class App:
         if self.server:self.stop()
         self.root.destroy()
 
+def _ponte_ui_shell_test(root, output):
+    """Explicit synthetic QA mode; no receiver or network calls."""
+    global local_addresses
+    def deny(*args,**kwargs):raise AssertionError("Network forbidden in UI shell QA")
+    local_addresses=lambda:["127.0.0.1"]
+    # Mock only this QA process: fail if a network call is attempted.
+    socket.socket=deny;socket.getaddrinfo=deny;socket.create_connection=deny
+    root.geometry("940x740+40+40")
+    app=App(root);root.update_idletasks();root.update()
+    assert app.server is None and app.listener is None and app.receiver is None and not app.running and app.folder.get()==""
+    app.draw("qr",link("192.0.2.1",PORTA,"a"*64,"12345678"));root.update_idletasks()
+    shell=app._janela_integrada
+    from ctypes import wintypes as w
+    import ctypes
+    u=ctypes.windll.user32;g=ctypes.windll.gdi32
+    u.GetWindowRgn.argtypes=(w.HWND,w.HRGN);u.GetWindowRgn.restype=ctypes.c_int
+    g.CreateRectRgn.argtypes=(ctypes.c_int,ctypes.c_int,ctypes.c_int,ctypes.c_int);g.CreateRectRgn.restype=w.HRGN
+    g.PtInRegion.argtypes=(w.HRGN,ctypes.c_int,ctypes.c_int);g.DeleteObject.argtypes=(w.HGDIOBJ,)
+    def rounded():
+        rr=g.CreateRectRgn(0,0,0,0);n=u.GetWindowRgn(shell["hwnd"],rr);valid=n>0 and not g.PtInRegion(rr,0,0) and g.PtInRegion(rr,20,20);g.DeleteObject(rr);return bool(valid)
+    def native_size():
+        rect=w.RECT();assert u.GetWindowRect(shell["hwnd"],ctypes.byref(rect));return rect.right-rect.left,rect.bottom-rect.top
+    qr=app.qr.width();proof={"schema":"ponte.gui.smoke.v2","tk":str(tk.TkVersion),"title":root.title(),"default_no_listener":True,"qr_px":qr,"test_only":True,"no_network":True,"folder_empty":app.folder.get()=="","caption_removed":(shell["native_style_after"]&0xc00000)==0,"rounded":rounded(),"hwnd":int(shell["hwnd"]),"pid":os.getpid()}
+    orig=native_size();shell["resize"](40,20);root.update();proof["resize"]=native_size()==(orig[0]+40,orig[1]+20);proof["resize_round"]=rounded()
+    shell["buttons"]["max"].invoke();root.update();proof["max"]=root.state()=="zoomed";proof["max_no_round"]=not rounded()
+    shell["buttons"]["max"].invoke();root.update();proof["restore"]=root.state()=="normal";proof["restore_round"]=rounded()
+    shell["buttons"]["min"].invoke();root.update();proof["min"]=root.state()=="iconic";root.deiconify();root.update();proof["restore_min"]=root.state()=="normal"
+    # An external test harness may capture this precise synthetic HWND. No other window is captured.
+    assert app.server is None and app.listener is None and app.receiver is None and not app.running and app.folder.get()==""
+    proof["no_listener_after_controls"]=True
+    output.write_text(json.dumps(proof,ensure_ascii=False,indent=2),encoding="utf-8")
+    def finish():
+        shell["buttons"]["close"].invoke()
+        proof["close_handler"]=app.closing and app.quit.is_set()
+        proof["no_listener_after_close"]=app.server is None and not app.running and app.listener is None
+        output.write_text(json.dumps(proof,ensure_ascii=False,indent=2),encoding="utf-8")
+    root.after(10000,finish);root.mainloop()
+
 def main():
     import argparse
-    parser=argparse.ArgumentParser();parser.add_argument("--smoke-test",type=Path);args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument("--smoke-test",type=Path);parser.add_argument("--ui-shell-test",type=Path);args=parser.parse_args()
     root=tk.Tk()
+    if args.ui_shell_test:return _ponte_ui_shell_test(root,args.ui_shell_test)
     if args.smoke_test:
         root.withdraw();app=App(root);root.update_idletasks()
         assert app.server is None and not app.running and app.folder.get()==""

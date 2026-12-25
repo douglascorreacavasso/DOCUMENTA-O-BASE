@@ -1,0 +1,12 @@
+{
+  "installed_original_sha": "cbec4f0413e0589a20995b029d4fdfb26f4aa8ed2dd05fb5fb577b76b6ff8eb1",
+  "installed_new_sha": "6851f44039022fd7f915208c157534d348625f18e319269b55be45e55d7d893a",
+  "backup_sha": "cbec4f0413e0589a20995b029d4fdfb26f4aa8ed2dd05fb5fb577b76b6ff8eb1",
+  "rollback_copy_sha": "cbec4f0413e0589a20995b029d4fdfb26f4aa8ed2dd05fb5fb577b76b6ff8eb1",
+  "installed_readback_exact": true,
+  "runtime_files_exact": 971,
+  "only_gui_carchive_changed": true,
+  "publico_untouched": true,
+  "normal_receiver_not_started": true,
+  "isolated_actual_gui_proof_pass": true
+}

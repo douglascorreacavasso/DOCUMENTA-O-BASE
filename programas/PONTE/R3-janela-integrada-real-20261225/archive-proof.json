@@ -1,0 +1,14 @@
+{
+  "original_sha": "cbec4f0413e0589a20995b029d4fdfb26f4aa8ed2dd05fb5fb577b76b6ff8eb1",
+  "candidate_sha": "6851f44039022fd7f915208c157534d348625f18e319269b55be45e55d7d893a",
+  "original_backup_sha": "cbec4f0413e0589a20995b029d4fdfb26f4aa8ed2dd05fb5fb577b76b6ff8eb1",
+  "source_sha": "3eb2c666801a561a934bb6e9faa66437a6c5ecb9bacdd840f8a97a78584f82ab",
+  "candidate_source_sha": "079aac73a99d17d8edb05e962478ab733b094f6c910087aa6c90eb5c2f786a09",
+  "only_entry_gui_changed": true,
+  "other_carchive_entries_exact": 13,
+  "PE_prefix_identical": true,
+  "complete_PYZ_identical": true,
+  "runtime_files_exact": 971,
+  "compiled_gui_original_exact": true,
+  "user_data_copied": false
+}
