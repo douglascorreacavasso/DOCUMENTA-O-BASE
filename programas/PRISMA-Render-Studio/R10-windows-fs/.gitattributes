@@ -1,0 +1,2 @@
+# Pinned Python source must have identical LF bytes on Windows/Linux.
+*.py text eol=lf
