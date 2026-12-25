@@ -1,7 +1,7 @@
 """One-shot bounded local JSON bridge to the pinned native PRISMA R4 gateway."""
 import argparse, base64, hashlib, importlib.util, json, re, sys
 from pathlib import Path
-R4_SHA='2edb7cd63745d40edb843c776fa43824f10550efb8172d8e10cd198fd61cd502'
+R4_SHA='ad274c1072b659d57893972437fa6f1a9abfafd6b3127ad2de929332744079b4'
 MAX_REQUEST=32768
 KEY=re.compile(r'[a-f0-9]{64}\Z')
 OPS={'render','status','read-candidate','approve','read-approved','review-cis'}
