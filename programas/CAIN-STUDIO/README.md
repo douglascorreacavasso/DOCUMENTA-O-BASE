@@ -18,3 +18,7 @@ Nenhuma instalação, peso ou motor estável promovido. Próxima hipótese: pré
 
 ### R8 — [relatório específico](R8/README.md)
 [493cd580](https://github.com/douglascorreacavasso/CAIN-Studio/tree/493cd580105630fe5493f8c28c2b9f1444a7b745/experimentos/studio-exploracao-r8) — gate de viabilidade reprovado, 736 chamadas únicas, 24 abstenções, zero pares e braços não executados. Próxima hipótese conforme R8.
+
+## CAIN Studio R9 — descoberta conjunta, 25/12/2026 (DEV exclusivo)
+[Provas R9](https://github.com/douglascorreacavasso/CAIN-Studio/tree/820f4b27ca9a83442b60f93e6f01a8fa236ed164/experimentos/studio-exploracao-r9), 20/20 arquivos conferidos SHA. 24 mundos inéditos em 12 pares, 288 propostas de suporte e 288 de motor; 3 suportes robustos distintos, 96 motores elegíveis, pool 24. C/J mesmo orçamento de 24 tentativas estáticas (24 únicas com cache); ambos 1 montagem em 1 mundo, 23 abstenções/24 vagas, gate mínimo 8/4 reprovado. Por braço 11 sem encaixe preservado e 12 sem motor ancorado. 1.182 chamadas nativas únicas recontadas de evidências (576+3+3+24+576), 12 checkpoints e 8 hashes congelados íntegros. Comparação funcional não executada, sem taxa de ganho ou reserva. Não promover, não retunar estes dados; CAIN original, main, pesos e instalação intactos. Próxima hipótese: descoberta nativa de fragmentos mais compactos, compatibilidade definida antes da geração e DEV inédito.
+[Relatório específico](R9/README.md).
