@@ -1,0 +1,214 @@
+{
+  "ci": {
+    "workflow_run": 51759811181,
+    "job": 160012122840,
+    "conclusion": "success",
+    "head_sha": "07ae250e08da26a8ae18c83701506418e00e8a3c",
+    "url": "https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/actions/runs/51759811181",
+    "os": "Windows Server 2022 x64 10.0.20348",
+    "runner_image": "windows-2022 20261213.394.1",
+    "source_pins_sha256": {
+      "win": "19bd4356357bf432ad6466eb97e7953ceec266259ec1e149a6148f13d0005fbc",
+      "gateway": "ad274c1072b659d57893972437fa6f1a9abfafd6b3127ad2de929332744079b4",
+      "mini": "cbd7cc7abe58bcee9d26d2781bec1cb5da3093a5c261a74538e79a03381f0584",
+      "r3": "18622067fc3b5f30c410c1854adad5ca2003485c1e320f4a4b7012d80f191a03"
+    }
+  },
+  "ffmpeg": {
+    "provider": "Gyan Doshi, linked by https://ffmpeg.org/download.html",
+    "version": "9.0.2 essentials",
+    "archive_url": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.0.2-essentials_build.7z",
+    "checksum_source": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.0.2-essentials_build.7z.sha256",
+    "archive_sha256": "4705843ccaaf54257c16ad90f3e952ece33c17df964ecf7bfdbb0f49c7171077",
+    "archive_bytes": 35430500,
+    "ffmpeg_sha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec",
+    "ffprobe_sha256": "f0d36ecbbdd3bcfac3efa078c96c7271c2e68b3810595552ac3b7f17e9a65c52",
+    "install": "none; extracted in ephemeral hosted runner"
+  },
+  "observed_runs": [
+    {
+      "checks": {
+        "broad_parent_refused_without_creation": {
+          "pass": true
+        },
+        "complete_stage_recovers_identical_bytes_zero_work": {
+          "invocations": {
+            "fixture": 0
+          },
+          "output_sha256": "d530b918f489c1f05cfccca3415b434f69182e81ab1acb6162a81f155956c561",
+          "pass": true
+        },
+        "explicit_digest_approval_after_recovery": {
+          "pass": true
+        },
+        "hardlinked_lock_refused_preserved": {
+          "pass": true
+        },
+        "hardlinked_stage_refused_preserved": {
+          "pass": true
+        },
+        "junction_stage_refused_preserved": {
+          "pass": true
+        },
+        "lock_released_after_process_kill_same_file": {
+          "pass": true
+        },
+        "native_lock_excludes_second_process": {
+          "pass": true
+        },
+        "native_no_clobber_empty": {
+          "pass": true
+        },
+        "native_no_clobber_nonempty": {
+          "pass": true
+        },
+        "partial_stage_retained_new_work_only": {
+          "invocations": {
+            "fixture": 1
+          },
+          "pass": true
+        },
+        "protected_root_dacl_created_and_verified": {
+          "pass": true
+        },
+        "quarantine_counts_in_quota": {
+          "pass": true,
+          "usage": {
+            "entries": 1,
+            "logical_bytes": 1501,
+            "max_bytes": 268435456
+          }
+        },
+        "recovered_stage_reuses_zero_work": {
+          "pass": true
+        },
+        "recovery_is_not_approval": {
+          "pass": true
+        },
+        "stage_protected_dacl_and_child_acls_verified": {
+          "pass": true
+        },
+        "test_parent_explicit_private_dacl": {
+          "pass": true
+        },
+        "unprotected_existing_root_refused": {
+          "pass": true
+        },
+        "windows_live_handle_denies_rename": {
+          "pass": true
+        }
+      },
+      "passed": 19,
+      "platform": "Windows",
+      "python": "3.12.10",
+      "renderer": "protocol_fixture_not_media",
+      "scope": "Process termination only; no power-loss or network filesystem proof.",
+      "total": 19,
+      "version": "2022Server"
+    },
+    {
+      "checks": {
+        "broad_parent_refused_without_creation": {
+          "pass": true
+        },
+        "complete_stage_recovers_identical_bytes_zero_work": {
+          "invocations": {
+            "decode": 0,
+            "encode": 0,
+            "probe": 0
+          },
+          "output_sha256": "7118953f9f393cf3ccaea50b4febc5fad46955a236dcf10c3943bf43d33d4d96",
+          "pass": true
+        },
+        "explicit_digest_approval_after_recovery": {
+          "pass": true
+        },
+        "hardlinked_lock_refused_preserved": {
+          "pass": true
+        },
+        "hardlinked_stage_refused_preserved": {
+          "pass": true
+        },
+        "junction_stage_refused_preserved": {
+          "pass": true
+        },
+        "lock_released_after_process_kill_same_file": {
+          "pass": true
+        },
+        "native_lock_excludes_second_process": {
+          "pass": true
+        },
+        "native_no_clobber_empty": {
+          "pass": true
+        },
+        "native_no_clobber_nonempty": {
+          "pass": true
+        },
+        "partial_stage_retained_new_work_only": {
+          "invocations": {
+            "decode": 1,
+            "encode": 1,
+            "probe": 1
+          },
+          "pass": true
+        },
+        "protected_root_dacl_created_and_verified": {
+          "pass": true
+        },
+        "quarantine_counts_in_quota": {
+          "pass": true,
+          "usage": {
+            "entries": 1,
+            "logical_bytes": 13961,
+            "max_bytes": 268435456
+          }
+        },
+        "recovered_stage_reuses_zero_work": {
+          "pass": true
+        },
+        "recovery_is_not_approval": {
+          "pass": true
+        },
+        "stage_protected_dacl_and_child_acls_verified": {
+          "pass": true
+        },
+        "test_parent_explicit_private_dacl": {
+          "pass": true
+        },
+        "unprotected_existing_root_refused": {
+          "pass": true
+        },
+        "windows_live_handle_denies_rename": {
+          "pass": true
+        }
+      },
+      "passed": 19,
+      "platform": "Windows",
+      "python": "3.12.10",
+      "renderer": "native_ffmpeg",
+      "scope": "Process termination only; no power-loss or network filesystem proof.",
+      "total": 19,
+      "version": "2022Server"
+    }
+  ],
+  "prior_counterproofs": [
+    {
+      "run": 51759378030,
+      "head_sha": "a51787df87554727414397607a87397520588498",
+      "job": 160010752928,
+      "result": "source pin mismatch caused by Windows checkout EOL conversion before execution; candidate .gitattributes eol=lf then 4/4 source SHA verified"
+    },
+    {
+      "run": 51759520363,
+      "head_sha": "9301b94ff9a7323cb6e7b224c9bdbf3018c23d32",
+      "job": 160011175833,
+      "result": "unexpected trustee in runner default Temp ACL; app correct refusal, test provisioned private parent without weakening rule"
+    },
+    {
+      "run": 51759609305,
+      "head_sha": "5394c4e5673e8ed4cbe7106a036d23acffeacfa8",
+      "job": 160011469596,
+      "result": "7 native checks passed, native Path.mkdir stage ACL contained unexpected trustee; corrected Win32 creation with protected ACL and tested stage child ACL"
+    }
+  ]
+}
