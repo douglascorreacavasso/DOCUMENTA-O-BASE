@@ -1,0 +1,332 @@
+{
+  "passed": 15,
+  "total": 15,
+  "checks": {
+    "R8_partial_blocked": {
+      "pass": true,
+      "error": "CORRUPT"
+    },
+    "R8_complete_blocked": {
+      "pass": true,
+      "error": "CORRUPT"
+    },
+    "R9_valid_stage_atomically_recovered": {
+      "pass": true,
+      "result": {
+        "elapsed_seconds": 0.003881,
+        "invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        },
+        "key": "4fd32530da2d5ce174cba5b45894f9c9be4c84b6b20a5d5ddbe153dd92b1d8df",
+        "native_setup": true,
+        "ok": true,
+        "op": "render",
+        "receipt": {
+          "attempt": 1,
+          "audio_streams": 0,
+          "decode_verified": true,
+          "duration_seconds": 2.0,
+          "elapsed_seconds": 0.801676,
+          "fps": 12,
+          "frames": 24,
+          "height": 180,
+          "id": "3ad365d560c5df36428f6ab0",
+          "plan_sha256": "4fd32530da2d5ce174cba5b45894f9c9be4c84b6b20a5d5ddbe153dd92b1d8df",
+          "schema": "prisma.render-receipt/1",
+          "sha256": "6fab924ae89f25946dd74a37b0ae51eff09ac6ac32e651be01929ebfd831851c",
+          "size_bytes": 11536,
+          "video_codec": "h264",
+          "width": 320
+        },
+        "schema": "prisma.mini.response/1",
+        "state": "candidate_recovered"
+      },
+      "original_sha256": "6fab924ae89f25946dd74a37b0ae51eff09ac6ac32e651be01929ebfd831851c"
+    },
+    "R9_recovered_key_reused_without_encode": {
+      "pass": true,
+      "result": {
+        "elapsed_seconds": 0.000364,
+        "invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        },
+        "key": "4fd32530da2d5ce174cba5b45894f9c9be4c84b6b20a5d5ddbe153dd92b1d8df",
+        "native_setup": true,
+        "ok": true,
+        "op": "render",
+        "receipt": {
+          "attempt": 1,
+          "audio_streams": 0,
+          "decode_verified": true,
+          "duration_seconds": 2.0,
+          "elapsed_seconds": 0.801676,
+          "fps": 12,
+          "frames": 24,
+          "height": 180,
+          "id": "3ad365d560c5df36428f6ab0",
+          "plan_sha256": "4fd32530da2d5ce174cba5b45894f9c9be4c84b6b20a5d5ddbe153dd92b1d8df",
+          "schema": "prisma.render-receipt/1",
+          "sha256": "6fab924ae89f25946dd74a37b0ae51eff09ac6ac32e651be01929ebfd831851c",
+          "size_bytes": 11536,
+          "video_codec": "h264",
+          "width": 320
+        },
+        "schema": "prisma.mini.response/1",
+        "state": "candidate_reused"
+      }
+    },
+    "recovered_is_not_implicitly_approved": {
+      "pass": true,
+      "result": {
+        "error": "PENDING",
+        "invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        },
+        "native_setup": true,
+        "ok": false,
+        "op": "read-approved",
+        "schema": "prisma.mini.response/1"
+      }
+    },
+    "R9_partial_quarantined_retry_real_render": {
+      "pass": true,
+      "result": {
+        "elapsed_seconds": 0.875831,
+        "invocations": {
+          "decode": 1,
+          "encode": 1,
+          "probe": 1
+        },
+        "key": "4fd32530da2d5ce174cba5b45894f9c9be4c84b6b20a5d5ddbe153dd92b1d8df",
+        "native_setup": true,
+        "ok": true,
+        "op": "render",
+        "receipt": {
+          "attempt": 1,
+          "audio_streams": 0,
+          "decode_verified": true,
+          "duration_seconds": 2.0,
+          "elapsed_seconds": 0.842487,
+          "fps": 12,
+          "frames": 24,
+          "height": 180,
+          "id": "db824b8a8ee003d0f08c359f",
+          "plan_sha256": "4fd32530da2d5ce174cba5b45894f9c9be4c84b6b20a5d5ddbe153dd92b1d8df",
+          "schema": "prisma.render-receipt/1",
+          "sha256": "6fab924ae89f25946dd74a37b0ae51eff09ac6ac32e651be01929ebfd831851c",
+          "size_bytes": 11536,
+          "video_codec": "h264",
+          "width": 320
+        },
+        "schema": "prisma.mini.response/1",
+        "state": "candidate_created"
+      }
+    },
+    "R9_quarantine_counts_quota": {
+      "pass": true,
+      "usage": {
+        "logical_bytes": 24407,
+        "entries": 1,
+        "max_bytes": 268435456
+      }
+    },
+    "R9_tampered_stage_not_reused": {
+      "pass": true,
+      "result": {
+        "elapsed_seconds": 0.652649,
+        "invocations": {
+          "decode": 1,
+          "encode": 1,
+          "probe": 1
+        },
+        "key": "4fd32530da2d5ce174cba5b45894f9c9be4c84b6b20a5d5ddbe153dd92b1d8df",
+        "native_setup": true,
+        "ok": true,
+        "op": "render",
+        "receipt": {
+          "attempt": 1,
+          "audio_streams": 0,
+          "decode_verified": true,
+          "duration_seconds": 2.0,
+          "elapsed_seconds": 0.642069,
+          "fps": 12,
+          "frames": 24,
+          "height": 180,
+          "id": "6c3199e19054c6e52f9390a5",
+          "plan_sha256": "4fd32530da2d5ce174cba5b45894f9c9be4c84b6b20a5d5ddbe153dd92b1d8df",
+          "schema": "prisma.render-receipt/1",
+          "sha256": "6fab924ae89f25946dd74a37b0ae51eff09ac6ac32e651be01929ebfd831851c",
+          "size_bytes": 11536,
+          "video_codec": "h264",
+          "width": 320
+        },
+        "schema": "prisma.mini.response/1",
+        "state": "candidate_created"
+      }
+    },
+    "quota_no_promotion_no_deletion": {
+      "pass": true,
+      "result": {
+        "error": "QUOTA",
+        "invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        },
+        "native_setup": true,
+        "ok": false,
+        "op": "render",
+        "schema": "prisma.mini.response/1"
+      }
+    },
+    "ambiguous_duplicate_stage_refused_no_overwrite": {
+      "pass": true,
+      "result": {
+        "error": "CORRUPT",
+        "invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        },
+        "native_setup": true,
+        "ok": false,
+        "op": "render",
+        "schema": "prisma.mini.response/1"
+      }
+    },
+    "stage_symlink_refused_and_preserved": {
+      "pass": true,
+      "result": {
+        "error": "CORRUPT",
+        "invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        },
+        "native_setup": true,
+        "ok": false,
+        "op": "render",
+        "schema": "prisma.mini.response/1"
+      }
+    },
+    "R8_legacy_committed_entry_readable": {
+      "pass": true,
+      "result": {
+        "invocations": {
+          "decode": 0,
+          "encode": 0,
+          "probe": 0
+        },
+        "key": "a39fac80309e5e24a457c1944fe5bb06951bd905af18bec39df052a5bed9d1e9",
+        "native_setup": true,
+        "ok": true,
+        "op": "status",
+        "receipt": {
+          "attempt": 1,
+          "audio_streams": 0,
+          "decode_verified": true,
+          "duration_seconds": 2.0,
+          "elapsed_seconds": 0.578295,
+          "fps": 12,
+          "frames": 24,
+          "height": 180,
+          "id": "a508d133eee803761d5fe378",
+          "plan_sha256": "a39fac80309e5e24a457c1944fe5bb06951bd905af18bec39df052a5bed9d1e9",
+          "schema": "prisma.render-receipt/1",
+          "sha256": "6fab924ae89f25946dd74a37b0ae51eff09ac6ac32e651be01929ebfd831851c",
+          "size_bytes": 11536,
+          "video_codec": "h264",
+          "width": 320
+        },
+        "schema": "prisma.mini.response/1",
+        "state": "candidate"
+      }
+    },
+    "origami_bridge_new_silent_preview_and_reuse": {
+      "pass": true,
+      "calls": [
+        {
+          "op": "render",
+          "state": "candidate_created",
+          "error": null,
+          "invocations": {
+            "decode": 1,
+            "encode": 1,
+            "probe": 1
+          },
+          "native_setup": true
+        },
+        {
+          "op": "read-candidate",
+          "state": "review_only",
+          "error": null,
+          "invocations": {
+            "decode": 0,
+            "encode": 0,
+            "probe": 0
+          },
+          "native_setup": true
+        },
+        {
+          "op": "render",
+          "state": "candidate_reused",
+          "error": null,
+          "invocations": {
+            "decode": 0,
+            "encode": 0,
+            "probe": 0
+          },
+          "native_setup": true
+        },
+        {
+          "op": "read-candidate",
+          "state": "review_only",
+          "error": null,
+          "invocations": {
+            "decode": 0,
+            "encode": 0,
+            "probe": 0
+          },
+          "native_setup": true
+        }
+      ]
+    },
+    "origami_bridge_recovers_real_interrupted_stage": {
+      "pass": true,
+      "calls": [
+        {
+          "op": "render",
+          "state": "candidate_recovered",
+          "error": null,
+          "invocations": {
+            "decode": 0,
+            "encode": 0,
+            "probe": 0
+          },
+          "native_setup": true
+        },
+        {
+          "op": "read-candidate",
+          "state": "review_only",
+          "error": null,
+          "invocations": {
+            "decode": 0,
+            "encode": 0,
+            "probe": 0
+          },
+          "native_setup": true
+        }
+      ]
+    },
+    "atomic_rename_rejects_existing_destination": {
+      "pass": true
+    }
+  },
+  "scope": "Linux actual SIGKILL after native encode and output or full stage fsync; test hooks choose crash location, no simulated results; isolated silent author-owned synthetic media."
+}
