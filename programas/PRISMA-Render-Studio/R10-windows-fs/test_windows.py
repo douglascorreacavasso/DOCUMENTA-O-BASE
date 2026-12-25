@@ -86,6 +86,35 @@ def verify():
     if '--require-render' in sys.argv and not SILENT:raise RuntimeError('Native FFmpeg/ffprobe unavailable')
     with tempfile.TemporaryDirectory(prefix='prisma-r10-') as td:
         tmp=Path(td).absolute()
+        if os.name=='nt':
+            # The runner's default Temp ACL may have extra inherited trustees.
+            # Provision only our fresh test parent with an explicit protected DACL;
+            # leave application root checks (including private parent) unchanged.
+            w=m.win
+            tmp=tmp/'private'
+            w.local_parent(tmp)
+            user=w.current_sid();desc=w.P()
+            owner='O:'+user+'D:P(A;OICI;FA;;;'+user+')(A;OICI;FA;;;SY)(A;OICI;FA;;;BA)'
+            if not w.sddl(owner,1,w.C.byref(desc),None):raise w.failure()
+            try:
+                attrs=w.SA(w.C.sizeof(w.SA),desc,False)
+                if not w.create_dir(str(tmp),w.C.byref(attrs)):raise w.failure()
+            finally:w.free(desc)
+            w.private(tmp,protected=True)
+            ck('test_parent_explicit_private_dacl',True)
+            # Counterproof: do not accept a permissive existing parent and do
+            # not modify it or create a cache under it.
+            broad=tmp/'broad-parent';desc=w.P()
+            if not w.sddl(owner+'(A;OICI;FR;;;WD)',1,w.C.byref(desc),None):raise w.failure()
+            try:
+                attrs=w.SA(w.C.sizeof(w.SA),desc,False)
+                if not w.create_dir(str(broad),w.C.byref(attrs)):raise w.failure()
+            finally:w.free(desc)
+            refused=False
+            try:
+                with gateway(broad/'no-cache'):pass
+            except m.Corrupt:refused=True
+            ck('broad_parent_refused_without_creation',refused and not (broad/'no-cache').exists())
         c=tmp/'lock'
         p,l=launch(c,'lock')
         try:
