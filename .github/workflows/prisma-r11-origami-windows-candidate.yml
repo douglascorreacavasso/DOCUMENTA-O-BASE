@@ -34,6 +34,11 @@ jobs:
             Write-Host "$f $actual"
             if ($actual -ne $checks[$f]) { throw "Pinned checkout changed $f" }
           }
+          # The historical R9 motor may be checked out using inherited EOL rules.
+          # Read its exact pinned Git blob as bytes into this disposable checkout;
+          # do not normalize or modify the original branch.
+          python -B -c "import subprocess,hashlib,pathlib; p='programas/PRISMA-Render-Studio/R9-stage-recovery/candidate/ORIGAMI/nerael_origami_v04.py'; file=pathlib.Path(p); raw=subprocess.check_output(['git','cat-file','blob','HEAD:'+p]); actual=hashlib.sha256(raw).hexdigest(); print('ORIGAMI checkout SHA256',hashlib.sha256(file.read_bytes()).hexdigest(),'exact Git blob SHA256',actual); assert actual=='d7d10642785bad4eb5602c3ccef3a5f348c2e21c64f3be1e159a20d3ddd92f03'; file.write_bytes(raw); assert hashlib.sha256(file.read_bytes()).hexdigest()==actual"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
       - name: Pinned numerical motor dependencies (runner only)
         shell: pwsh
         run: |

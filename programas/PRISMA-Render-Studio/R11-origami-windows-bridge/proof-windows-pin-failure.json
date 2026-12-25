@@ -1,0 +1,8 @@
+{
+  "run": 51766734687,
+  "head": "e2f26674a2cc9d3c1f9db29267460dc5a63cb725",
+  "conclusion": "failure",
+  "scope": "Before native integration tests: four PRISMA source hashes matched, numerical dependencies and FFmpeg archive verified. ORIGAMI motor checkout did not match already-pinned blob. Exact published Git blob fac749fa14ac822c51e2ce626994c29c37657aca verified locally SHA256 d7d10642785bad4eb5602c3ccef3a5f348c2e21c64f3be1e159a20d3ddd92f03. Second run retrieves exact Git blob in disposable checkout and verifies before writing. No pin loosened; no R9 source changed.",
+  "error": "SOURCE_PIN_MISMATCH",
+  "job": 160034369851
+}
