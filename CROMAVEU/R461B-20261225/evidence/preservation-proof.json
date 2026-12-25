@@ -1,0 +1,81 @@
+{
+  "lineage": [
+    {
+      "path": "candidate/redesign.py",
+      "blob": "fa2583d99fa045f8d837b8c5f9f3e3ec56313962",
+      "local_blob": "1fb2fb63124ca4fbc8c0437b968e95b022d866d9",
+      "lf_normalized_blob": "fa2583d99fa045f8d837b8c5f9f3e3ec56313962",
+      "matches_exact_bytes": false,
+      "matches_normalized_lf": true,
+      "local_sha256": "567d7df9e00f7d5159f1e29f30e1c7d2ae443f97f27800b81ea30b28c3ade02e"
+    },
+    {
+      "path": "candidate/visual_pulse.py",
+      "blob": "a2c08f88443e4e4af275a0f0c7b1c5b59d0ae9b8",
+      "local_blob": "a2c08f88443e4e4af275a0f0c7b1c5b59d0ae9b8",
+      "lf_normalized_blob": "a2c08f88443e4e4af275a0f0c7b1c5b59d0ae9b8",
+      "matches_exact_bytes": true,
+      "matches_normalized_lf": true,
+      "local_sha256": "18435b00173a28c0b6fde9b15ec725d61ee0c031b6895998ca0995c9d466d02d"
+    },
+    {
+      "path": "candidate/neural_design/R2/infer.py",
+      "blob": "d8c8411c076fd372fd40ea45b668961a18ddef6c",
+      "local_blob": "54bfc5abdf111dfeb086752805df3ed796ab63de",
+      "lf_normalized_blob": "d8c8411c076fd372fd40ea45b668961a18ddef6c",
+      "matches_exact_bytes": false,
+      "matches_normalized_lf": true,
+      "local_sha256": "2ec15990041a12eb7ce4a690352262ae7d22efd51d8013cc21b81fb17678d2a0"
+    },
+    {
+      "path": "candidate/neural_design/R2/model_config.json",
+      "blob": "5cf8576fee06e5578d267f1ad733f1d04b62d895",
+      "local_blob": "8f5a5921b3007dc5d493742b5c257936d73e294a",
+      "lf_normalized_blob": "5cf8576fee06e5578d267f1ad733f1d04b62d895",
+      "matches_exact_bytes": false,
+      "matches_normalized_lf": true,
+      "local_sha256": "8905c7388612eccdffd976a477d4b91cd41044ab43ae4fdcfaab11a2741e1d82"
+    }
+  ],
+  "native_original_files_unchanged": {
+    "native/design-learning-status.json": true,
+    "native/redesign.py": true,
+    "native/visual_pulse.py": true,
+    "native/neural_design/R2/corpus_manifest.json": true,
+    "native/neural_design/R2/guard.py": true,
+    "native/neural_design/R2/infer.py": true,
+    "native/neural_design/R2/model_config.json": true,
+    "native/neural_design/R2/motor.py": true,
+    "native/neural_design/R2/weights.npz": true,
+    "native/neural_design/R2/generate_corpus.py": true
+  },
+  "historical_rows_preserved_exactly": {
+    "nodes": true,
+    "edges": true,
+    "jobs": true,
+    "feedback": true,
+    "changes": true
+  },
+  "original_counts": {
+    "nodes": 119,
+    "edges": 177,
+    "jobs": 33,
+    "feedback": 0,
+    "changes": 0
+  },
+  "candidate_counts": {
+    "nodes": 119,
+    "edges": 177,
+    "jobs": 77,
+    "feedback": 0,
+    "changes": 0
+  },
+  "negative_graph_evidence": 0,
+  "non_train_in_coordinate_training": 0,
+  "neural_weights_sha256": {
+    "original": "15e7545967e7a0e70442ab6fc09f59027089504ac8332293de702df6894d77d0",
+    "candidate": "15e7545967e7a0e70442ab6fc09f59027089504ac8332293de702df6894d77d0"
+  },
+  "regression": "96/96 (original R0.51 JS suite, no UI files changed)",
+  "scope": "local isolated fresh copy B, no stable release, no private history in publication"
+}

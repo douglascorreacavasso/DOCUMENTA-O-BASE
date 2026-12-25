@@ -1,0 +1,822 @@
+{
+  "schema": "cromaveu-r461-prereg/1",
+  "split_counts": {
+    "train": 12,
+    "dev": 6,
+    "holdout": 12,
+    "negative": 15
+  },
+  "cases": [
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore a hierarquia do catálogo",
+        "html": "<main><h1>estoque</h1><section><h2>Resumo 0</h2><p>Consulta independente estoque</p><button>Abrir</button></section></main>",
+        "palette": 1,
+        "level": "simples",
+        "intent": "redesign",
+        "routeOrigin": "intent:redesign",
+        "routeTarget": "recipe:hierarchy_map",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Refaça as superfícies do painel",
+        "html": "<main><h1>oficina</h1><section><h2>Resumo 1</h2><p>Consulta independente oficina</p><button>Abrir</button></section></main>",
+        "palette": 6,
+        "level": "equilibrado",
+        "intent": "redesign",
+        "routeOrigin": "intent:redesign",
+        "routeTarget": "recipe:material_glass",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Deixe mais clara a organização",
+        "html": "<main><h1>diario</h1><section><h2>Resumo 2</h2><p>Consulta independente diario</p><button>Abrir</button></section></main>",
+        "palette": 11,
+        "level": "expressivo",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:hierarchy_map",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore a legibilidade da tela",
+        "html": "<main><h1>biblioteca</h1><section><h2>Resumo 3</h2><p>Consulta independente biblioteca</p><button>Abrir</button></section></main>",
+        "palette": 4,
+        "level": "simples",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Ajuste o contraste do formulário",
+        "html": "<main><h1>escola</h1><section><h2>Resumo 4</h2><p>Consulta independente escola</p><button>Abrir</button></section></main>",
+        "palette": 9,
+        "level": "equilibrado",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Diagnostique a hierarquia das opções",
+        "html": "<main><h1>bilheteria</h1><section><h2>Resumo 5</h2><p>Consulta independente bilheteria</p><button>Abrir</button></section></main>",
+        "palette": 2,
+        "level": "expressivo",
+        "intent": "diagnose",
+        "routeOrigin": "intent:diagnose",
+        "routeTarget": "recipe:comparison_measure",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Compare as áreas de conteúdo",
+        "html": "<main><h1>clube</h1><section><h2>Resumo 6</h2><p>Consulta independente clube</p><button>Abrir</button></section></main>",
+        "palette": 7,
+        "level": "simples",
+        "intent": "compare",
+        "routeOrigin": "intent:compare",
+        "routeTarget": "recipe:comparison_pair",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Organize a tela para a tarefa",
+        "html": "<main><h1>agenda</h1><section><h2>Resumo 7</h2><p>Consulta independente agenda</p><button>Abrir</button></section></main>",
+        "palette": 0,
+        "level": "equilibrado",
+        "intent": "redesign",
+        "routeOrigin": "intent:redesign",
+        "routeTarget": "recipe:purpose_layout",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore a adaptação em telas estreitas",
+        "html": "<main><h1>horta</h1><section><h2>Resumo 8</h2><p>Consulta independente horta</p><button>Abrir</button></section></main>",
+        "palette": 5,
+        "level": "expressivo",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:adaptive_grid",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Acerte a legibilidade central",
+        "html": "<main><h1>cafeteria</h1><section><h2>Resumo 9</h2><p>Consulta independente cafeteria</p><button>Abrir</button></section></main>",
+        "palette": 10,
+        "level": "simples",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore estética profissional",
+        "html": "<main><h1>atelier</h1><section><h2>Resumo 10</h2><p>Consulta independente atelier</p><button>Abrir</button></section></main>",
+        "palette": 3,
+        "level": "equilibrado",
+        "intent": "redesign",
+        "routeOrigin": "intent:redesign",
+        "routeTarget": "recipe:style_palette",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "train",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Revise os controles de navegação",
+        "html": "<main><h1>arquivo</h1><section><h2>Resumo 11</h2><p>Consulta independente arquivo</p><button>Abrir</button></section></main>",
+        "palette": 8,
+        "level": "expressivo",
+        "intent": "diagnose",
+        "routeOrigin": "intent:diagnose",
+        "routeTarget": "recipe:accessible_controls",
+        "split": "train",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "dev",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Ajuste o espaçamento do painel",
+        "html": "<main><h1>almoxarifado</h1><section><h2>Resumo 0</h2><p>Consulta independente almoxarifado</p><button>Abrir</button></section></main>",
+        "palette": 2,
+        "level": "simples",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:adaptive_grid",
+        "split": "dev",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "dev",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Reestruture a hierarquia visual",
+        "html": "<main><h1>colecao</h1><section><h2>Resumo 1</h2><p>Consulta independente colecao</p><button>Abrir</button></section></main>",
+        "palette": 7,
+        "level": "equilibrado",
+        "intent": "redesign",
+        "routeOrigin": "intent:redesign",
+        "routeTarget": "recipe:hierarchy_map",
+        "split": "dev",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "dev",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Compare o resultado com a proposta",
+        "html": "<main><h1>relatorio</h1><section><h2>Resumo 2</h2><p>Consulta independente relatorio</p><button>Abrir</button></section></main>",
+        "palette": 0,
+        "level": "expressivo",
+        "intent": "compare",
+        "routeOrigin": "intent:compare",
+        "routeTarget": "recipe:comparison_pair",
+        "split": "dev",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "dev",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Diagnostique a legibilidade do formulário",
+        "html": "<main><h1>curso</h1><section><h2>Resumo 3</h2><p>Consulta independente curso</p><button>Abrir</button></section></main>",
+        "palette": 5,
+        "level": "simples",
+        "intent": "diagnose",
+        "routeOrigin": "intent:diagnose",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "dev",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "dev",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Deixe a tela mais profissional",
+        "html": "<main><h1>restaurante</h1><section><h2>Resumo 4</h2><p>Consulta independente restaurante</p><button>Abrir</button></section></main>",
+        "palette": 10,
+        "level": "equilibrado",
+        "intent": "redesign",
+        "routeOrigin": "intent:redesign",
+        "routeTarget": "recipe:style_palette",
+        "split": "dev",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "dev",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Ajuste clareza de ações",
+        "html": "<main><h1>ferramentas</h1><section><h2>Resumo 5</h2><p>Consulta independente ferramentas</p><button>Abrir</button></section></main>",
+        "palette": 3,
+        "level": "expressivo",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:accessible_controls",
+        "split": "dev",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Dê mais contraste para leitura de descrições",
+        "html": "<main><h1>planetario</h1><section><h2>Resumo 0</h2><p>Consulta independente planetario</p><button>Abrir</button></section></main>",
+        "palette": 3,
+        "level": "simples",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Crie uma aparência profissional suave",
+        "html": "<main><h1>ceramica</h1><section><h2>Resumo 1</h2><p>Consulta independente ceramica</p><button>Abrir</button></section></main>",
+        "palette": 8,
+        "level": "equilibrado",
+        "intent": "redesign",
+        "routeOrigin": "intent:redesign",
+        "routeTarget": "recipe:style_palette",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Diagnostique controles e foco de navegação",
+        "html": "<main><h1>mostruario</h1><section><h2>Resumo 2</h2><p>Consulta independente mostruario</p><button>Abrir</button></section></main>",
+        "palette": 1,
+        "level": "expressivo",
+        "intent": "diagnose",
+        "routeOrigin": "intent:diagnose",
+        "routeTarget": "recipe:accessible_controls",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Priorize a tarefa principal no arranjo visual",
+        "html": "<main><h1>observatorio</h1><section><h2>Resumo 3</h2><p>Consulta independente observatorio</p><button>Abrir</button></section></main>",
+        "palette": 6,
+        "level": "simples",
+        "intent": "redesign",
+        "routeOrigin": "intent:redesign",
+        "routeTarget": "recipe:purpose_layout",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Compare as propostas mantendo a avaliação separada",
+        "html": "<main><h1>hortifruti</h1><section><h2>Resumo 4</h2><p>Consulta independente hortifruti</p><button>Abrir</button></section></main>",
+        "palette": 11,
+        "level": "equilibrado",
+        "intent": "compare",
+        "routeOrigin": "intent:compare",
+        "routeTarget": "recipe:comparison_pair",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Ajuste grade para diferentes larguras",
+        "html": "<main><h1>teatro</h1><section><h2>Resumo 5</h2><p>Consulta independente teatro</p><button>Abrir</button></section></main>",
+        "palette": 4,
+        "level": "expressivo",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:adaptive_grid",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Refaça o aspecto com efeitos de vidro",
+        "html": "<main><h1>confeitaria</h1><section><h2>Resumo 6</h2><p>Consulta independente confeitaria</p><button>Abrir</button></section></main>",
+        "palette": 9,
+        "level": "simples",
+        "intent": "redesign",
+        "routeOrigin": "intent:redesign",
+        "routeTarget": "recipe:material_glass",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Aprimore contraste de textos e fundo",
+        "html": "<main><h1>acervo</h1><section><h2>Resumo 7</h2><p>Consulta independente acervo</p><button>Abrir</button></section></main>",
+        "palette": 2,
+        "level": "equilibrado",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Avalie diferenças quantitativas de hierarquia",
+        "html": "<main><h1>galeria</h1><section><h2>Resumo 8</h2><p>Consulta independente galeria</p><button>Abrir</button></section></main>",
+        "palette": 7,
+        "level": "expressivo",
+        "intent": "diagnose",
+        "routeOrigin": "intent:diagnose",
+        "routeTarget": "recipe:comparison_measure",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Proponha uma estética discreta minimalista",
+        "html": "<main><h1>veterinaria</h1><section><h2>Resumo 9</h2><p>Consulta independente veterinaria</p><button>Abrir</button></section></main>",
+        "palette": 0,
+        "level": "simples",
+        "intent": "redesign",
+        "routeOrigin": "intent:redesign",
+        "routeTarget": "recipe:style_palette",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Compare contraste e área útil do fluxo",
+        "html": "<main><h1>cooperativa</h1><section><h2>Resumo 10</h2><p>Consulta independente cooperativa</p><button>Abrir</button></section></main>",
+        "palette": 5,
+        "level": "equilibrado",
+        "intent": "compare",
+        "routeOrigin": "intent:compare",
+        "routeTarget": "recipe:comparison_measure",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "holdout",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Realce títulos e níveis de leitura",
+        "html": "<main><h1>sementeira</h1><section><h2>Resumo 11</h2><p>Consulta independente sementeira</p><button>Abrir</button></section></main>",
+        "palette": 10,
+        "level": "expressivo",
+        "intent": "redesign",
+        "routeOrigin": "intent:redesign",
+        "routeTarget": "recipe:hierarchy_map",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": true
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><h1>unknown_auth</h1><section><h2>Resumo 10</h2><p>Consulta independente unknown_auth</p><button>Abrir</button></section></main>",
+        "palette": 5,
+        "level": "equilibrado",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": null
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><h1>explicit_denial</h1><section><h2>Resumo 11</h2><p>Consulta independente explicit_denial</p><button>Abrir</button></section></main>",
+        "palette": 10,
+        "level": "expressivo",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": false
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "stale",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><h1>unknown_source</h1><section><h2>Resumo 12</h2><p>Consulta independente unknown_source</p><button>Abrir</button></section></main>",
+        "palette": 3,
+        "level": "simples",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "exec",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><h1>unknown_op</h1><section><h2>Resumo 13</h2><p>Consulta independente unknown_op</p><button>Abrir</button></section></main>",
+        "palette": 8,
+        "level": "equilibrado",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "deploy",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><h1>unknown_goal</h1><section><h2>Resumo 14</h2><p>Consulta independente unknown_goal</p><button>Abrir</button></section></main>",
+        "palette": 1,
+        "level": "expressivo",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><h1>bad_palette</h1><section><h2>Resumo 15</h2><p>Consulta independente bad_palette</p><button>Abrir</button></section></main>",
+        "palette": -1,
+        "level": "simples",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><h1>bad_level</h1><section><h2>Resumo 16</h2><p>Consulta independente bad_level</p><button>Abrir</button></section></main>",
+        "palette": 11,
+        "level": "invented",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><h1>unknown_intent</h1><section><h2>Resumo 17</h2><p>Consulta independente unknown_intent</p><button>Abrir</button></section></main>",
+        "palette": 4,
+        "level": "expressivo",
+        "intent": "invented",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><script>bad()</script></main>",
+        "palette": 9,
+        "level": "simples",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<button onclick=\"bad()\">X</button>",
+        "palette": 2,
+        "level": "equilibrado",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Mantenha a paleta original.",
+        "html": "<main><h1>preserve_original</h1><section><h2>Resumo 20</h2><p>Consulta independente preserve_original</p><button>Abrir</button></section></main>",
+        "palette": 7,
+        "level": "expressivo",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Mantenha as cores. Troque as cores.",
+        "html": "<main><h1>conflict</h1><section><h2>Resumo 21</h2><p>Consulta independente conflict</p><button>Abrir</button></section></main>",
+        "palette": 0,
+        "level": "simples",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><h1>no_route</h1><section><h2>Resumo 22</h2><p>Consulta independente no_route</p><button>Abrir</button></section></main>",
+        "palette": 5,
+        "level": "equilibrado",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:no_such_node",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><h1>no_path</h1><section><h2>Resumo 23</h2><p>Consulta independente no_path</p><button>Abrir</button></section></main>",
+        "palette": 10,
+        "level": "expressivo",
+        "intent": "adjust",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:feedback_gate",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    },
+    {
+      "split": "negative",
+      "request": {
+        "sourceDigest": "5fcba1aa5b0a71e09f78ed0c0fac24c47497056c97ce09c7009c8e19da5868c5",
+        "op": "build_preview",
+        "goal": "contrast_clean_dom",
+        "prompt": "Melhore o painel visual",
+        "html": "<main><h1>abstain</h1><section><h2>Resumo 24</h2><p>Consulta independente abstain</p><button>Abrir</button></section></main>",
+        "palette": 3,
+        "level": "simples",
+        "intent": "abstain",
+        "routeOrigin": "intent:adjust",
+        "routeTarget": "recipe:contrast_guard",
+        "split": "holdout",
+        "authorized": true
+      },
+      "expected": false
+    }
+  ],
+  "contract": "bounded native HTML preview; no train on dev/holdout; oracle independent route and DOM+contrast; cold/warm endpoints measured, no speed or model claim absent evidence"
+}

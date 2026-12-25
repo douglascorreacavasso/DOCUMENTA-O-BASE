@@ -1,0 +1,27 @@
+{
+  "canonical_published": "729ab4ed8bd2c3abbc4675ae1059b51942015ba1",
+  "native_source": "R0.51-CCS-VISIVEL-20261224 local candidate",
+  "sources": {
+    "native/design-learning-status.json": "2cd5b04bf01f50d92b66b7adfcb651010e379540fda777194240d97987f52449",
+    "native/redesign.py": "567d7df9e00f7d5159f1e29f30e1c7d2ae443f97f27800b81ea30b28c3ade02e",
+    "native/visual_pulse.py": "18435b00173a28c0b6fde9b15ec725d61ee0c031b6895998ca0995c9d466d02d",
+    "native/neural_design/R2/corpus_manifest.json": "87e91a34c138881e41547236c5f13be98807190050b746aaf3a91e2f886539e9",
+    "native/neural_design/R2/guard.py": "a5dfe2ea48e602d8dc3feaae0b304271f189f04629c6d38ff0a6e198b8486e4e",
+    "native/neural_design/R2/infer.py": "2ec15990041a12eb7ce4a690352262ae7d22efd51d8013cc21b81fb17678d2a0",
+    "native/neural_design/R2/model_config.json": "8905c7388612eccdffd976a477d4b91cd41044ab43ae4fdcfaab11a2741e1d82",
+    "native/neural_design/R2/motor.py": "d1fc89d54cdc8cc43ff0085de65284de8efd4776e6f206938fa40b59ab1e0423",
+    "native/neural_design/R2/weights.npz": "15e7545967e7a0e70442ab6fc09f59027089504ac8332293de702df6894d77d0",
+    "native-pulses.sqlite": "8b4f7250367e905d90621da421433f188311086fa5b5013abc96e8c0b0ab165c",
+    "native/neural_design/R2/generate_corpus.py": "f417581ce31935a99800e70440a2c3bf730ec915a31e5843665f85de1192dc09"
+  },
+  "historical_counts": {
+    "nodes": 119,
+    "edges": 177,
+    "jobs": 33,
+    "feedback": 0,
+    "changes": 0
+  },
+  "contract_base": "c3be6adefb425d887b31b18280c29683b2a52a52",
+  "private_weights": true,
+  "private_database": true
+}

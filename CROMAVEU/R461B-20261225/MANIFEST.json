@@ -1,0 +1,24 @@
+{
+  "schema": "cromaveu-r461b-package/1",
+  "files": {
+    "adapter.py": "dbf91563f5c32ffaca3b92970dde74370aeebc6bf50b8d0adf129ffd6b49ac5c",
+    "oracle.py": "3a6394539c88f0db283fbc50893886fc531ff903052d324ca5913b149814b465",
+    "benchmark.py": "b55461fa94ddd05ad428db9fea6dcdeec77a1bd6e0d4465ff062639a66890e7f",
+    "browser_verify.py": "71dcd5a20bf6b2089396dd535ef750d5c818c6aba49e8a95f04bc1e55fb1b8ba",
+    "prepare_local.py": "3e231202013334e850b308dae75a995841f8c69f55d75e630e07dbd97a283b3b",
+    "demo.py": "58b1afa8239a510f9769a63d0ef03e968ae58c16e268e1f23c132f0414be72f0",
+    "LAUNCH-R461B-QA.cmd": "b8264664dcac2e1076de9c1ee94d076e17134e38ee258f241c86a6b475158fc4",
+    "PORTABLE-CONTRACT.json": "c4aae49298c229e30dee1c35970d8b3e5afb8b3bd674d1b072f0e04a73b31ef5",
+    "SOURCE-PINS.json": "6723eba7180bb54a2c15b29dfa960a2530c2d62ff8dbc690c3dad3a721bb019e",
+    "FACTORY-PINS.json": "5a099b05e8d45051b4d1850bc1e1dab080034cc94841a3714b6e2efc0aae60fd",
+    "README.md": "55e1ac9b66e7de264d68c8e478bbc641829408d88bdd58f6cf692909a7830e80",
+    "DOCUMENTACAO-BASE.md": "4bb705dd21448cb7878481d7c8d8505b65ba21eec485898100cdbe10ba4e624c",
+    "evidence/prereg.json": "9f26e19b4149b3f14564aa56b46edc75cc809385a277070e70676e18963ae2b9",
+    "evidence/summary.json": "3db0f433b3ad00cd4cf9bdd065755cc8c71e98dae4fcd95ba6bc7a60475135f8",
+    "evidence/coordinates-proof.json": "61b99fba10f2c0dfca27bad508c0dfb7dcd984b1516ce0acdee1b39f117d1521",
+    "evidence/browser-proof.json": "db75df1eca1945c254a353712878de3c741a52fd4b10b6da2d90e84ba058cb7b",
+    "evidence/preservation-proof.json": "a9dac1612a08bcac6cd307441b86f8a980216210969a03ace308b9a88dcbb052",
+    "evidence/regression.log": "9339f6924f517f5a76716729b82752dc6af09fda752d40545a5a635270a76524"
+  },
+  "scope": "source and synthetic proofs only, excludes weights, private history, images and references"
+}

@@ -1,0 +1,716 @@
+{
+  "engine": "Microsoft Edge headless (Playwright msedge)",
+  "results": [
+    {
+      "case": 18,
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 14.966840144691318,
+      "observed": {
+        "title": "planetario",
+        "bodyText": "Consulta independente planetario",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(23, 40, 59)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(23, 40, 59)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(23, 40, 59)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(23, 40, 59)",
+            "bg": "rgb(239, 244, 251)",
+            "image": "none"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(23, 40, 59)",
+            "bg": "rgb(239, 244, 251)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 390
+      },
+      "screenshot_sha256": "9195313cd0dac79e6615fbe71789ecf2ad4dd6f91889220e91d53187e7804b49",
+      "passed": true
+    },
+    {
+      "case": 18,
+      "viewport": [
+        1000,
+        700
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 14.966840144691318,
+      "observed": {
+        "title": "planetario",
+        "bodyText": "Consulta independente planetario",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(23, 40, 59)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(23, 40, 59)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(23, 40, 59)",
+            "bg": "rgb(255, 255, 255)",
+            "image": "none"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(23, 40, 59)",
+            "bg": "rgb(239, 244, 251)",
+            "image": "none"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(23, 40, 59)",
+            "bg": "rgb(239, 244, 251)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 1000
+      },
+      "screenshot_sha256": "e5d5ba9eb8fe53e8ef496d16759ff655382e546980499df309631c0c507a5070",
+      "passed": true
+    },
+    {
+      "case": 19,
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 12.081757269445548,
+      "observed": {
+        "title": "ceramica",
+        "bodyText": "Consulta independente ceramica",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(54, 54, 35)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(54, 54, 35)",
+            "bg": "rgb(255, 253, 247)",
+            "image": "none"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(54, 54, 35)",
+            "bg": "rgb(255, 253, 247)",
+            "image": "none"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(54, 54, 35)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(125deg, rgb(245, 240, 230), rgb(255, 253, 247))"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(54, 54, 35)",
+            "bg": "rgb(245, 240, 230)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 390
+      },
+      "screenshot_sha256": "cddb6691e9f4d2444c18850c9a86285521e97760acffbadfa45d22df1053ecee",
+      "passed": true
+    },
+    {
+      "case": 19,
+      "viewport": [
+        1000,
+        700
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 12.081757269445548,
+      "observed": {
+        "title": "ceramica",
+        "bodyText": "Consulta independente ceramica",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(54, 54, 35)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(54, 54, 35)",
+            "bg": "rgb(255, 253, 247)",
+            "image": "none"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(54, 54, 35)",
+            "bg": "rgb(255, 253, 247)",
+            "image": "none"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(54, 54, 35)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(125deg, rgb(245, 240, 230), rgb(255, 253, 247))"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(54, 54, 35)",
+            "bg": "rgb(245, 240, 230)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 1000
+      },
+      "screenshot_sha256": "f7c2e88d5fe7f96bb95c36272b521d4e373a921ce43e291e1a114cdac23e0b19",
+      "passed": true
+    },
+    {
+      "case": 20,
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 13.840753518762893,
+      "observed": {
+        "title": "mostruario",
+        "bodyText": "Consulta independente mostruario",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(40, 35, 31)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(40, 35, 31)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(135deg, rgb(255, 253, 248), rgb(247, 241, 231))"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(40, 35, 31)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(135deg, rgb(255, 253, 248), rgb(247, 241, 231))"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(40, 35, 31)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(125deg, rgb(247, 241, 231), rgb(255, 253, 248))"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(40, 35, 31)",
+            "bg": "rgb(247, 241, 231)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 390
+      },
+      "screenshot_sha256": "68f0118f78aa98ca6c9b0d0fdf135d21482085d315103e498bd08c15196d68c3",
+      "passed": true
+    },
+    {
+      "case": 20,
+      "viewport": [
+        1000,
+        700
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 13.840753518762893,
+      "observed": {
+        "title": "mostruario",
+        "bodyText": "Consulta independente mostruario",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(40, 35, 31)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(40, 35, 31)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(135deg, rgb(255, 253, 248), rgb(247, 241, 231))"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(40, 35, 31)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(135deg, rgb(255, 253, 248), rgb(247, 241, 231))"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(40, 35, 31)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(125deg, rgb(247, 241, 231), rgb(255, 253, 248))"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(40, 35, 31)",
+            "bg": "rgb(247, 241, 231)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 1000
+      },
+      "screenshot_sha256": "cc65ff16d56e9b120f1a2e570b164fec5a0fe4ebed332be48e1b5043a314cecf",
+      "passed": true
+    },
+    {
+      "case": 21,
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 13.524138399368242,
+      "observed": {
+        "title": "observatorio",
+        "bodyText": "Consulta independente observatorio",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(64, 35, 51)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(64, 35, 51)",
+            "bg": "rgb(255, 250, 255)",
+            "image": "none"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(64, 35, 51)",
+            "bg": "rgb(255, 250, 255)",
+            "image": "none"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(64, 35, 51)",
+            "bg": "rgb(249, 239, 246)",
+            "image": "none"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(64, 35, 51)",
+            "bg": "rgb(249, 239, 246)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 390
+      },
+      "screenshot_sha256": "df95f36e76851e6018c1a1c82570b1b54e0a51ad64898493a7a237b7efbc69e4",
+      "passed": true
+    },
+    {
+      "case": 21,
+      "viewport": [
+        1000,
+        700
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 13.524138399368242,
+      "observed": {
+        "title": "observatorio",
+        "bodyText": "Consulta independente observatorio",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(64, 35, 51)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(64, 35, 51)",
+            "bg": "rgb(255, 250, 255)",
+            "image": "none"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(64, 35, 51)",
+            "bg": "rgb(255, 250, 255)",
+            "image": "none"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(64, 35, 51)",
+            "bg": "rgb(249, 239, 246)",
+            "image": "none"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(64, 35, 51)",
+            "bg": "rgb(249, 239, 246)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 1000
+      },
+      "screenshot_sha256": "5195ab07ac5fc18eb8d02e25febd42d3ccfc7c2d886fc20844c3cf3654af826a",
+      "passed": true
+    },
+    {
+      "case": 22,
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 13.50706950218132,
+      "observed": {
+        "title": "hortifruti",
+        "bodyText": "Consulta independente hortifruti",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(60, 37, 33)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(60, 37, 33)",
+            "bg": "rgb(255, 248, 243)",
+            "image": "none"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(60, 37, 33)",
+            "bg": "rgb(255, 248, 243)",
+            "image": "none"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(60, 37, 33)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(125deg, rgb(246, 238, 233), rgb(255, 248, 243))"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(60, 37, 33)",
+            "bg": "rgb(246, 238, 233)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 390
+      },
+      "screenshot_sha256": "1174a16c736c810ca2e3936b9a950711ce5b2d98b871b811f009070f23306077",
+      "passed": true
+    },
+    {
+      "case": 22,
+      "viewport": [
+        1000,
+        700
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 13.50706950218132,
+      "observed": {
+        "title": "hortifruti",
+        "bodyText": "Consulta independente hortifruti",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(60, 37, 33)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(60, 37, 33)",
+            "bg": "rgb(255, 248, 243)",
+            "image": "none"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(60, 37, 33)",
+            "bg": "rgb(255, 248, 243)",
+            "image": "none"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(60, 37, 33)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(125deg, rgb(246, 238, 233), rgb(255, 248, 243))"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(60, 37, 33)",
+            "bg": "rgb(246, 238, 233)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 1000
+      },
+      "screenshot_sha256": "b188835fa1bbb5b303ee82fce516f53d87fe23ba4e6728ef0a163d78d8a33a98",
+      "passed": true
+    },
+    {
+      "case": 23,
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 12.82550128748225,
+      "observed": {
+        "title": "teatro",
+        "bodyText": "Consulta independente teatro",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(241, 245, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(241, 245, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(135deg, rgb(36, 44, 60), rgb(23, 28, 41))"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(241, 245, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(135deg, rgb(36, 44, 60), rgb(23, 28, 41))"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(241, 245, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(125deg, rgb(23, 28, 41), rgb(36, 44, 60))"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(241, 245, 255)",
+            "bg": "rgb(23, 28, 41)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 390
+      },
+      "screenshot_sha256": "273b08b0f35318017639d68877dfb2d6ac9780700718c059c76e109e9583e653",
+      "passed": true
+    },
+    {
+      "case": 23,
+      "viewport": [
+        1000,
+        700
+      ],
+      "checks": {
+        "sentinel": true,
+        "paragraphVisible": true,
+        "buttonPreviewDisabled": true,
+        "noHorizontalOverflow": true,
+        "noNetwork": true,
+        "actualComputedSurfaceContrastAA": true
+      },
+      "min_actual_text_surface_ratio": 12.82550128748225,
+      "observed": {
+        "title": "teatro",
+        "bodyText": "Consulta independente teatro",
+        "button": "Abrir",
+        "disabled": true,
+        "paragraphVisible": true,
+        "overflow": false,
+        "ancestry": [
+          {
+            "tag": "P",
+            "color": "rgb(241, 245, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "none"
+          },
+          {
+            "tag": "SECTION",
+            "color": "rgb(241, 245, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(135deg, rgb(36, 44, 60), rgb(23, 28, 41))"
+          },
+          {
+            "tag": "MAIN",
+            "color": "rgb(241, 245, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(135deg, rgb(36, 44, 60), rgb(23, 28, 41))"
+          },
+          {
+            "tag": "BODY",
+            "color": "rgb(241, 245, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "image": "linear-gradient(125deg, rgb(23, 28, 41), rgb(36, 44, 60))"
+          },
+          {
+            "tag": "HTML",
+            "color": "rgb(241, 245, 255)",
+            "bg": "rgb(23, 28, 41)",
+            "image": "none"
+          }
+        ],
+        "bodyWidth": 1000
+      },
+      "screenshot_sha256": "1ebfc3abad337c27499fe85955d98a293b7b65ca0e9ca0a5fddba7f3308f0616",
+      "passed": true
+    }
+  ],
+  "total": 12,
+  "pass": 12,
+  "scope": "Native generated preview rendering in actual browser, synthetic inputs only; no GUI of installed app, no claim exact visual approval; gradient contrast uses observed stops."
+}
