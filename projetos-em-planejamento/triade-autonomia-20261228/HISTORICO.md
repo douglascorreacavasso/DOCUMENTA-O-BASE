@@ -86,3 +86,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-039: critérios SHA esperado e tamanho máximo, alternativas de listagem e seed escolhido explicitamente, sem inferência de autoridade.
 - ADR-040: autorização estática opt-in do Executor por ID e inputs, binding de perfil, verificador do critério independente; sonda Windows por missão isolada sem recibo/catálogo.
 - 222 testes locais aprovados, 21 novos, três regressões D0, três documentos Word com seis desenhos; sem merge ou homologação externa.
+
+## 0.1.0-d11.candidate.1 — 28/12/2026
+
+- ADR-041: broker local pré-autorizado, regras imutáveis e deduplicação, cota e namespace reservado; claim persistente e reutilização D8–D10 sem reembolso.
+- ADR-042: referências literais sobre evidência de listagem validada, escopo e recibo vinculados, ambiguidade explícita; não implica autorização.
+- ADR-043: laboratório POSIX de escrita mínima isolada, identidade/hash, journal prepared/created/rollback_pending/rolled_back, interrupções incertas sem reconciliação automática.
+- ADR-044: medidas descritivas de fila/duração e ensaio pareado mínimo; não afirmar generalização, homologação ou suporte Windows.
+- 246 testes aprovados, 24 novos, três verificações D0; Word D11 com seis desenhos, fontes DOT, versões anteriores preservadas.
