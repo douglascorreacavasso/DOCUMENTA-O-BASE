@@ -151,7 +151,7 @@
     "no_private_db_or_runtime_log_payload": true,
     "setup_not_run": true
   },
-  "installed": false,
+  "installed": true,
   "private_payload_in_git": false,
   "prior_combined_native_0515": {
     "scope": "isolated package checkout; no production write",
@@ -201,5 +201,43 @@
     "node": 17,
     "synthetic_provenance_python": 1,
     "scope": "actual source-board and OCR representation registration/replay/identity; no OCR text inference in this synthetic test"
+  },
+  "live_static_gate": {
+    "schema": "cromaveu-0516-deploy-static/1",
+    "version": "0.51.6",
+    "installed_payload_files_verified": 397,
+    "installer_sha": "8445de511b645221261c577d63930e91bb1a702f3b14b6e64d084f824e9525cc",
+    "installed_exe_sha": "1d455a84df4fef5d214dbb3ca6096cbef008ae9211a47b55b6fae606f016d142",
+    "before_workspace_all_files_preserved": true,
+    "old_db_rows_identical": true,
+    "no_reboot": true,
+    "app_not_started": true
+  },
+  "live_native_gate": {
+    "schema": "cromaveu-0516-deploy-live-qa/1",
+    "version": "0.51.6",
+    "library_items": 116,
+    "counts": {
+      "pending": 0,
+      "running": 0,
+      "done": 109,
+      "error": 0
+    },
+    "quarantined": 7,
+    "all_original_items_scans_and_graph_preserved": true,
+    "quarantine_reason_source_preserved": true,
+    "new_schema_empty_before_import": true,
+    "payload_verified_before_launch": 397,
+    "no_import_started": true,
+    "ordinary_visible_launch": true,
+    "observations": 105,
+    "graph": {
+      "nodes": 335,
+      "edges": 1121,
+      "jobs": 33,
+      "feedback": 0,
+      "changes": 0
+    },
+    "source_boards_count": 0
   }
 }
