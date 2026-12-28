@@ -144,3 +144,11 @@ PLAYER: prova adicional do próprio executável congelado instalado, HTTP loopba
 [Fábrica de Metacognição 31.3.4](https://github.com/douglascorreacavasso/Fabrica_Metacognicao/pull/2), fonte compilada d9e93450, CI Windows 52326282484; upgrade no AppId existente, exit 0. 1196/1196 arquivos idênticos ao portátil CI; backup técnico 1092/1092, registro e dois atalhos. Testes do portátil e EXE instalado 47 verificações/9 cenários cada; interface, navegação, positivo estrutural, negativo com abstenção, MLP frio reabre exato. Perfil real não aberto, processo encerrado ao final. Recibo publicado no PR commit ed7d2d0c4318979edd2b191dde1fdc03b4d76b6a. Doze programas distintos atualizados fisicamente nesta rodada. 
 
 Inventário cumulativo anterior à instalação MMC (11 físicos) SHA-256 `a5c235f0431ef73f0014e405bb41f480d4731db62cca73a2695f53839ef83183`: 66 registros; 18 candidatos CI aprovados, quatro revalidações CI e demais categorias separadas. MNEMOS CI e instalador verdes, sem instalação existente. CROMAVÉU bancada local, sem duplicar repositório. Mesa3D e XODÓ em fila serializada.
+
+### Mesa3D e XODÓ — atualização física confirmada
+
+Mesa3D: delta de três arquivos com SHA exato, preservados EXE, ícone, servidor e desktop; clone e instalação real 12/12 cada, funções Node 17/17, DFS original padrão, duas observações positivas e uma negativa em dois ciclos, MLP frio e grafo independente. Reabertura validada, sem hardware, biblioteca ou perfil real. Documentação própria atualizada commit ec0c9479010003392dd166cfa8c165bd0e94a8a9.
+
+[XODÓ](https://github.com/douglascorreacavasso/XOD-/tree/candidate/xodo-cain-decor-neural-20261228): quatro estáticos atualizados, SHA exatos, 19/19 Node, 16/16 testes browser no clone e 16/16 usando os módulos realmente instalados. Após método normal falhar, proposta de decoração virtual validada pela ferramenta nativa; negativa sem alterar estado, quatro recibos em memória fria. EXE, ícone, catálogo e saves preservados, sem abrir jogo completo ou acessar conteúdo de modelos. Documentação própria commit 451c4b77e73ce528e437352c5d1fc9aba9d6a38f.
+
+Quatorze programas distintos com atualizações físicas nesta rodada. Fila serial segue para Receitas e ARTESÃO; FOTON e Infinity apenas com pacote CI e testes pertinentes.
