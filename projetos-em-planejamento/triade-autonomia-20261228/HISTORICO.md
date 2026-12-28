@@ -94,3 +94,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-043: laboratório POSIX de escrita mínima isolada, identidade/hash, journal prepared/created/rollback_pending/rolled_back, interrupções incertas sem reconciliação automática.
 - ADR-044: medidas descritivas de fila/duração e ensaio pareado mínimo; não afirmar generalização, homologação ou suporte Windows.
 - 246 testes aprovados, 24 novos, três verificações D0; Word D11 com seis desenhos, fontes DOT, versões anteriores preservadas.
+
+## 0.1.0-d12.candidate.1 — 28/12/2026
+
+- ADR-045: ciclo de vida de serviço local opt-in, thread/host confiável, cota de polls e proprietário persistentes; pausa/parada e recuperação confirmada sem devolver orçamento.
+- ADR-046: revalidar nomes com prova de duas missões distintas no mesmo escopo, escolha literal explicitada, autoridade falsa e recomputação pelo ÍMPETO.
+- ADR-047: registrar identidade após criação exclusiva antes dos bytes; reconciliar somente identidade/hash comprovados ou ausência observada, sob confirmação de parada; nunca adotar incógnita.
+- ADR-048: bancada Windows opt-in de duas sondas fixas isoladas; recusa em Linux, sem homologação ou rota de escrita.
+- 269 testes aprovados, 23 novos, três verificações D0; Word D12 com seis desenhos, DOT e Mermaid, versões anteriores preservadas.
