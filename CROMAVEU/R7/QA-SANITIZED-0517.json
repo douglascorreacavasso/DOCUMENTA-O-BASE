@@ -204,7 +204,7 @@
     "qa_registry_only": true,
     "original_live_uninstall_registry_unchanged": true
   },
-  "live_installed": false,
+  "live_installed": true,
   "negative_ota_seed_experiment": {
     "seeds": 12,
     "observed": 6,
@@ -216,5 +216,49 @@
     "node_planner_cain_regressions": 17,
     "failed": 0,
     "publication_environment_alias_fixed": true
+  },
+  "live_static_deployment": {
+    "version": "0.51.7",
+    "payload_verified": 397,
+    "setup_sha": "0ff31debdbdbade7ab5ae4696cbd98d01a49f4e0c9c51c7726e90212e67cd67c",
+    "exe_sha": "2aa382e4657cf7a99a7b10eacaa3e3596b5ebc6f6dab21fbfe261679153aacac",
+    "workspace_all_bytes_exact": true,
+    "old_sqlite_rows_exact": true,
+    "two_error_checkpoints_preserved": true,
+    "no_launch_no_retry_no_mining": true
+  },
+  "live_retry_audit": {
+    "version": "0.51.7",
+    "receipt_count": 2,
+    "receipts": [
+      {
+        "state": "pending",
+        "resume_step": 2,
+        "ota_status": "abstained",
+        "negative_preserved": true,
+        "worker_started": false
+      },
+      {
+        "state": "pending",
+        "resume_step": 2,
+        "ota_status": "abstained",
+        "negative_preserved": true,
+        "worker_started": false
+      }
+    ],
+    "two_native_negatives_preserved_in_audit": true,
+    "unrelated_rows_exact": true,
+    "checkpoint_step2_honest_abstention": true,
+    "graph_quarantine_unchanged": true,
+    "counts": {
+      "pending": 665,
+      "running": 0,
+      "done": 113,
+      "error": 0
+    },
+    "quarantined": 9,
+    "scan11_open": true,
+    "no_mining_started": true,
+    "no_training": true
   }
 }
