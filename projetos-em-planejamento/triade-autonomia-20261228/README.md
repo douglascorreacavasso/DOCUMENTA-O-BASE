@@ -122,3 +122,15 @@ Os marcos são metas, não percentuais de maturação. Seguir PTSA: cada ciclo v
 | EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [e290de8e6800](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/e290de8e6800e95b9c942458b86c2ec7976cf78a) | [Word com diagramas](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/e290de8e6800e95b9c942458b86c2ec7976cf78a/documentos/ARQUITETURA-D5.docx) | [Prova D5](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/e290de8e6800e95b9c942458b86c2ec7976cf78a/documentos/VERIFICACAO-D5.md) |
 
 Candidatos em revisão; sem homologação externa.
+
+## Piloto D6
+
+[Checkpoint D6](CHECKPOINT.md): ondas de replanejamento, prévia de sequência e quinta capacidade de leitura; preparação de CAIN opt-in, 140 testes locais. Word com desenhos, fontes DOT editáveis e Markdown/Mermaid preservados.
+
+| Projeto | Candidato | Commit | Arquitetura Word | Evidência |
+|---|---|---|---|---|
+| ÍMPETO | [PR #1](https://github.com/douglascorreacavasso/-MPETO/pull/1) | [939bc16a7ca4](https://github.com/douglascorreacavasso/-MPETO/commit/939bc16a7ca4173b96f5015ea073dda1e56bb883) | [Word com desenhos](https://github.com/douglascorreacavasso/-MPETO/blob/939bc16a7ca4173b96f5015ea073dda1e56bb883/documentos/ARQUITETURA-D6.docx) | [Prova D6](https://github.com/douglascorreacavasso/-MPETO/blob/939bc16a7ca4173b96f5015ea073dda1e56bb883/documentos/VERIFICACAO-D6.md) |
+| EXEGESE | [PR #1](https://github.com/douglascorreacavasso/EXEGESE/pull/1) | [2688406f15e8](https://github.com/douglascorreacavasso/EXEGESE/commit/2688406f15e8efe3538289e0f93c33e3352ab1f9) | [Word com desenhos](https://github.com/douglascorreacavasso/EXEGESE/blob/2688406f15e8efe3538289e0f93c33e3352ab1f9/documentos/ARQUITETURA-D6.docx) | [Prova D6](https://github.com/douglascorreacavasso/EXEGESE/blob/2688406f15e8efe3538289e0f93c33e3352ab1f9/documentos/VERIFICACAO-D6.md) |
+| EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [9a1708e4a1fa](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/9a1708e4a1fa3c2114b24a7fd2bcdd9ae2474e2c) | [Word com desenhos](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/9a1708e4a1fa3c2114b24a7fd2bcdd9ae2474e2c/documentos/ARQUITETURA-D6.docx) | [Prova D6](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/9a1708e4a1fa3c2114b24a7fd2bcdd9ae2474e2c/documentos/VERIFICACAO-D6.md) |
+
+Candidatos em revisão; sem homologação Windows/BIM/CAIN real.

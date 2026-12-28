@@ -46,3 +46,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-019: observações do Executor deduplicadas por recibo e capacidade solicitada; ranking descritivo, sem remapeamento nem concessão de autoridade.
 - ADR-020: documento Word obrigatório com desenhos de componentes e fluxogramas incorporados a cada revisão da arquitetura; fontes Markdown/Mermaid preservados.
 - 123 testes locais aprovados, incluindo 16 novos; três regressões D0 aprovadas. Candidatos, sem merge ou homologação Windows/BIM/CAIN.
+
+## 0.1.0-d6.candidate.1 — 28/12/2026
+
+- ADR-021: busca em ondas persistidas, próximo lote somente após lote terminal sem alvo, limite de orçamento e sem duplicação de tarefa.
+- ADR-022: prévia de sequência explícita EXEGESE, sem persistência de interpretação ou despacho; cada cláusula passa por catálogo/política.
+- ADR-023: quinta capacidade POSIX read_only, contagem LF em UTF-8 e verificação por duas observações, política independente do Executor.
+- ADR-024: adapter CAIN opt-in somente loopback, instância configurada, resposta validada como permutação; double HTTP, sem modelo real. Aprendizado anterior tem prioridade.
+- 140 testes aprovados, três regressões D0. Word com desenhos e fontes DOT por candidato; sem homologação externa, sem merge.
