@@ -1,0 +1,33 @@
+# CAIN Studio R24 — integração desacoplada de receptores
+
+2026-12-28 · checkpoint incremental, não relatório de conclusão.
+
+## Contrato de integração
+
+- Cada receptor possui uma instância lógica própria do CAIN, com base inicial versionada e verificável. A conexão é por contrato tipado e adaptador de domínio, não por fusão da base do receptor com a do CAIN.
+- Identidade do receptor e do projeto deve particionar estado, memória, grafo, feedback, recibos e parâmetros aprendidos. Não copiar dados particulares de outros projetos, nem fundir pesos de modelos.
+- Disponibilizar ação criativa opcional na interface; também conectar o motor aos pontos do fluxo normal em que a exploração de alternativas é útil. O receptor valida viabilidade e utilidade antes de aceitar uma alternativa. O fluxo padrão e fallback permanecem operáveis sem CAIN.
+- Separar base imutável de experiência local. Feedback real, ligado a recibo de validação, deve ser persistido e sobreviver à reabertura. Desduplicar de forma durável e rejeitar recibos fora do receptor/projeto. Não permitir que avanço, rejeição ou aprendizado de outro receptor contamine a instância.
+- R24 é planejamento simbólico com macros adaptativas condicionadas a evidência. R17 contém grafo de transições com acertos/erros e memória de habilidades. Integrar os módulos efetivamente necessários, conservar o manifesto e distinguir aprendizado de grafo, memória/política e treino de redes neurais. A presença de um motor ou arquivo isolado não comprova treino/ganho de desempenho.
+- Qualquer proposta deve passar verificação independente do domínio (p.ex. invariantes, transições, testes de compilação, simulador ou critérios de qualidade). Comparar com a baseline a igual orçamento; resultado negativo mantém fallback e histórico, sem promover automaticamente.
+- A validação de versão exige testes de interface/entrada real, negativos, isolamento entre receptores/projetos, persistência após reabertura, preservação da versão e dos dados anteriores, commit verificável, CI e prova de atualização local quando já houver instalação. Repositórios com fonte incompleta permanecem bloqueados; não criar substitutos fictícios.
+
+## Critérios de estado
+
+1. Inventário e versão base confirmados.
+2. Candidato com integração funcional e testes de desenvolvimento.
+3. Candidato publicado (commit/PR e CI) — não equivale a release instalada.
+4. Instalação validada / atualização incremental verificada, com prova de preservação; se não existe instalação anterior, registrar não aplicável.
+5. Isolamento e aprendizagem no receptor demonstrados por recibos reais e testes. Um resultado de preferências/grafo não equivale a treino neural; usar critérios separados.
+
+## Prova de referência do grafo
+
+Usando o módulo `R17/motores/grafo_aprendizado.js` do pacote R24, teste unitário isolado em memória verificou 6/6 condições: dois eventos distintos (um acerto e um erro), repetição idempotente de recibo, reabertura lógica, probabilidades 2/3 e 1/3, primeira sugestão consistente com feedback e segundo perfil sem eventos. Este resultado comprova apenas o comportamento do módulo em fixture, não substitui teste do adaptador de cada programa.
+
+## Primeira atualização de acompanhamento
+
+Inventário histórico: 66 receptores, 17 com recibos de integração/instalação escopados (não implicam treino neural ou integração completa do novo contrato), um candidato com instalação bloqueada, um item em inventário e 47 pendentes. A matriz passa por revalidação das versões e do isolamento.
+
+- S3D: [PR 1](https://github.com/douglascorreacavasso/S3D---Simula-3D/pull/1), candidato 0.1.0 experimental, CI Windows aprovado. 36 contextos: busca padrão 20/21 alcançáveis e 42 alternativas válidas; R24 18/21 e 37, sem alternativas inválidas. Busca padrão preservada. Instalação física anterior não identificada. Integração de grafo em desenvolvimento.
+- ESCRIBA, CCS, MRCF, ASTRAL e motores OCR/visão: integração em desenvolvimento; não declarar concluídos até emissão dos recibos finais.
+- MIMESIS: fonte integral indisponível; não há integração homologada.
