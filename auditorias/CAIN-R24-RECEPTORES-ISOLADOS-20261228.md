@@ -120,3 +120,7 @@ Inventário cumulativo: 66 entradas, 7 atualizações físicas confirmadas nesta
 - [MRC prova civil autônoma](https://github.com/douglascorreacavasso/MRC/pull/5): CI 52323284931 verde. Demonstração sintética de independência estatística, sem integração com a aplicação; nenhuma evidência de superioridade CAIN sobre método correto.
 - RIP, Infinity, Receitas e Metacognição: revalidações candidatas em CI, sem promoção. CROMAVÉU: prova local de layout, 21/21 imutabilidade, sem repositório próprio localizado e sem instalação.
 - Instalações locais serializadas, backup e execução nativa exigidos. Não utilizar GPU como substituto fictício para RAM de instalador. Nenhum peso neural promovido sem dados suficientes e validação independente.
+
+### Studio Games 0.4.4 — atualização física confirmada
+
+PR3, commit 901c7e1399300f9ad4c3b9ba154f954abb0e0ea1. 76 arquivos idênticos ao pacote Windows verificado; backup da versão anterior com 78 arquivos e atalhos, possibilidade de retorno 0.4.3 comprovada, perfis e projetos reais intactos. Dois lançamentos nativos com perfil de teste independente: baseline 3 fases/2884 transições; R24 exploratório 3 e 2 fases após limite de tempo; duas observações verificadas das duas classes, snapshot idêntico após reinicialização, pesos iniciais preservados, sem treino. EXE e ASAR conferidos e processo encerrado normalmente. Oito programas distintos receberam atualizações físicas nesta rodada. Próxima fila MRCF, sem instalações concorrentes.
