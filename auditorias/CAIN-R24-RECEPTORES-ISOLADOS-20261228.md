@@ -136,3 +136,11 @@ CI Windows 52318102778, instalador exato verificado SHA-256 A3F1D37E6987781A405E
 - [PLAYER 5.45.8](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/pull/3), instalador CI comprovado, backup 282 arquivos do programa e três dados/updater. EXE, registro, 14 pins e 161 web assets verificados, grafo aprendido e atualização preservados. Self-test do EXE congelado confirmou TAG 5.45.8-rc.1, cinco assets HTTP e feedback; assets instalados executaram 12 seeds, R19 41/48 e R24 32/48, mantendo R19 padrão, R24 opcional e MLP frio. A prova adicional HTTP R24 pelo EXE instalado depende da garantia de perfil isolado; não acessar jogo ou dados originais.
 
 Onze programas distintos com atualização física nesta rodada; MRCF recebeu duas versões. Nenhuma conclusão de superioridade universal, nenhum ganho neural de domínio inventado. 
+
+### Complemento PLAYER e instalação da Metacognição — 12h57 BRT
+
+PLAYER: prova adicional do próprio executável congelado instalado, HTTP loopback em perfil sintético exclusivo, 4/4 mapas R24 aprovados pelo motor, 47 transições e quatro avaliações, MLP zero amostras/ciclos, autoencerramento, grafo/dados/updater intactos. SHA-256 `0c21b3e9ed0f014b954d4ba3136f16072578989c11b8e2b49db0774b496b3e34`. R19 permanece padrão.
+
+[Fábrica de Metacognição 31.3.4](https://github.com/douglascorreacavasso/Fabrica_Metacognicao/pull/2), fonte compilada d9e93450, CI Windows 52326282484; upgrade no AppId existente, exit 0. 1196/1196 arquivos idênticos ao portátil CI; backup técnico 1092/1092, registro e dois atalhos. Testes do portátil e EXE instalado 47 verificações/9 cenários cada; interface, navegação, positivo estrutural, negativo com abstenção, MLP frio reabre exato. Perfil real não aberto, processo encerrado ao final. Recibo publicado no PR commit ed7d2d0c4318979edd2b191dde1fdc03b4d76b6a. Doze programas distintos atualizados fisicamente nesta rodada. 
+
+Inventário cumulativo anterior à instalação MMC (11 físicos) SHA-256 `a5c235f0431ef73f0014e405bb41f480d4731db62cca73a2695f53839ef83183`: 66 registros; 18 candidatos CI aprovados, quatro revalidações CI e demais categorias separadas. MNEMOS CI e instalador verdes, sem instalação existente. CROMAVÉU bancada local, sem duplicar repositório. Mesa3D e XODÓ em fila serializada.
