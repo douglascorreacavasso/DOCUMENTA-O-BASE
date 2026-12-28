@@ -1,0 +1,37 @@
+/* Isolation contract: only the background subtree, no selectors on studio chrome. */
+.cosmic-bg{position:absolute;inset:0;overflow:hidden;isolation:isolate;container-type:size;background:#312143!important;pointer-events:none}
+.cosmic-bg::before{position:absolute!important;z-index:0!important;inset:0!important;transform:none!important;filter:none!important;background-size:100% 100%!important}
+.cosmic-bg .ref-layer,.cosmic-bg .motion-layer,.cosmic-bg .star-layer{position:absolute;inset:0;pointer-events:none}
+.cosmic-bg .ref-layer{z-index:1;opacity:1;transition:opacity .55s ease}
+.cosmic-bg .ref-orb{position:absolute;display:block;background-size:100% 100%;background-repeat:no-repeat}
+.cosmic-bg .motion-layer{z-index:2;opacity:0;transition:opacity .55s ease}
+.cosmic-bg .star-layer{z-index:30;background:url(assets/cis-stars.png) center/100% 100% no-repeat}
+.cosmic-bg:not([data-state="reference"]) .ref-layer{opacity:0}
+.cosmic-bg:not([data-state="reference"]) .motion-layer{opacity:1}
+.cosmic-bg .v3-palco{position:absolute;inset:0;transform-style:flat!important;display:grid;place-items:center}
+.cosmic-bg .v3-halo,.cosmic-bg .v3l,.cosmic-bg .v3-rotulo{display:none!important}
+.cosmic-bg .v3-esfera{width:18cqh!important;height:18cqh!important;position:absolute!important;left:calc(50% - 9cqh);top:calc(50% - 9cqh);border:0!important;background:url(assets/coral-motion.png) center/contain no-repeat!important;box-shadow:none!important;z-index:20!important;animation:none!important;overflow:visible!important}
+.cosmic-bg .v3-orbita[data-halo="fucsia"]{--r:29cqh;--d:32cqh;--tex:url(assets/fucsia-motion.png);--rot:207deg!important}
+.cosmic-bg .v3-orbita[data-halo="violeta-central"]{--r:37cqh;--d:50cqh;--tex:url(assets/violeta-central-motion.png);--rot:299deg!important}
+.cosmic-bg .v3-orbita[data-halo="ciano"]{--r:43cqh;--d:42cqh;--tex:url(assets/ciano-motion.png);--rot:158deg!important}
+.cosmic-bg .v3-orbita[data-halo="lilas-inferior"]{--r:32cqh;--d:37cqh;--tex:url(assets/lilas-inferior-motion.png);--rot:31deg!important}
+.cosmic-bg .v3-orbita{width:calc(2 * var(--r))!important;height:calc(2 * var(--r))!important;left:calc(50% - var(--r));top:calc(50% - var(--r));animation:v3-giro 1s linear infinite!important;animation-play-state:paused!important;transform-origin:50% 50%;will-change:transform;overflow:visible}
+.cosmic-bg .v3-sat-h{width:var(--d)!important;height:var(--d)!important;right:calc(-.5 * var(--d))!important;top:50%!important;transform:translateY(-50%)!important;opacity:1;transition:opacity 1.6s ease;z-index:1}
+.cosmic-bg .v3-sat{width:100%!important;height:100%!important;border:0!important;box-shadow:none!important;background:var(--tex) center/contain no-repeat!important;border-radius:50%!important}
+.cosmic-bg .v3-sat::before{display:none!important}
+.cosmic-bg .ghost-ring{position:absolute;inset:0;opacity:0;transition:opacity 1.65s ease;pointer-events:none}
+.cosmic-bg .ghost{position:absolute;left:50%;top:50%;width:var(--d);height:var(--d);background:var(--tex) center/contain no-repeat;transform:translate(-50%,-50%) rotate(var(--a)) translateX(var(--r)) rotate(calc(-1 * var(--a)));opacity:var(--weight);border:none;box-shadow:none}
+.cosmic-bg[data-energy="fast"] .ghost-ring{opacity:1}
+.cosmic-bg[data-energy="fast"] .v3-sat-h{opacity:.20}
+.cosmic-bg[data-energy="mid"] .ghost-ring{opacity:.18}
+.cosmic-bg[data-energy="mid"] .v3-sat-h{opacity:.9}
+.cosmic-bg[data-reduced="true"] .motion-layer{opacity:0!important}
+.cosmic-bg[data-reduced="true"] .ref-layer{opacity:1!important}
+@media(prefers-reduced-motion:reduce){.cosmic-bg .motion-layer{opacity:0!important}.cosmic-bg .ref-layer{opacity:1!important}.cosmic-bg *{transition:none!important;animation-play-state:paused!important}}
+/* Reference correction: soften clipped capture boundaries, not the overall layout;
+   all pixels still originate in CIS crops. */
+.cosmic-bg .ref-orb{filter:blur(.9cqh);mask-image:radial-gradient(ellipse closest-side at 50% 50%,#000 0 77%,rgba(0,0,0,.75) 89%,transparent 100%)}
+.cosmic-bg::before{filter:brightness(.89) saturate(1.05)!important}
+/* The ghost samples simulate exposure only. A feathered circular exposure
+   window keeps differently colored rings distinct; real orb nodes unchanged. */
+.cosmic-bg .ghost-ring{inset:calc(-.5 * var(--d));filter:saturate(1.35) brightness(1.13);mask-image:radial-gradient(circle at 50% 50%,transparent calc(var(--r) - 11cqh),#000 calc(var(--r) - 5cqh),#000 calc(var(--r) + 3cqh),transparent calc(var(--r) + 11cqh))}

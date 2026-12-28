@@ -1,0 +1,24 @@
+/* CIS source */:root{--arn:calc(1672 / 941)}
+.cosmic-bg::before{content:'';position:fixed;inset:-4%;z-index:-1;pointer-events:none;filter:none;background:url(assets/cis-base.jpg) center/cover no-repeat;transform:rotate(0.0deg) scale(1.000)}
+.cosmic-bg{background:transparent}
+.cosmic-bg .palco{width:min(1672px, 100vw)!important}
+:root{--pw:min(100vw, calc(100vh * var(--arn)))}
+
+
+.v3-orbitas{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:20}
+.v3-palco{position:absolute;inset:0;display:grid;place-items:center;transform-style:preserve-3d}
+.v3-esfera{position:relative;border-radius:50%;overflow:hidden;display:grid;place-items:center;box-sizing:border-box;z-index:10}
+.v3-halo{position:absolute;border-radius:50%;pointer-events:none;z-index:0}
+.v3l{position:absolute;border-radius:50%;pointer-events:none}
+.v3-detalhe svg{width:100%;height:100%;display:block}
+.v3-rotulo{position:relative;z-index:20;user-select:none;line-height:1}
+.v3-orbita{position:absolute;border-radius:50%;pointer-events:none;animation:v3-giro linear infinite;transform:rotate(var(--rot))}
+.v3-sat-h{position:absolute}.v3-sat{position:relative;border-radius:50%;box-sizing:border-box}
+.v3-sat:before{content:"";position:absolute;left:14%;top:10%;width:54%;height:28%;border-radius:50%;background:linear-gradient(180deg, rgba(255,255,255,.92), rgba(255,255,255,0));filter:blur(.7px);opacity:.88}
+@keyframes v3-giro{from{transform:rotate(var(--rot)) rotate(0deg)}to{transform:rotate(var(--rot)) rotate(360deg)}}
+/* giro 3D lento: a luz (vidro + detalhe) anda e o corpo inclina de leve, como uma esfera girando */
+body:not(.anim-nenhuma) .el.esfera.v3[data-mov="girar3d"] .mov{animation:none!important;transform:none!important}
+body:not(.anim-nenhuma) .el[data-mov="girar3d"] .v3-esfera{animation:v3-corpo 12s ease-in-out infinite}
+body:not(.anim-nenhuma) .el[data-mov="girar3d"] .v3-detalhe svg{animation:v3-luz 12s ease-in-out infinite}
+@keyframes v3-corpo{0%,100%{transform:perspective(80cqw) rotateY(-7deg) rotateX(2deg)}50%{transform:perspective(80cqw) rotateY(7deg) rotateX(-2deg)}}
+@keyframes v3-luz{0%,100%{transform:translateX(-4%) scaleX(.96)}50%{transform:translateX(4%) scaleX(.96)}}

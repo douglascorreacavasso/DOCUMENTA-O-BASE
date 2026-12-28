@@ -1,0 +1,523 @@
+{
+  "scope": "synthetic Portuguese intent and constraints only; no visual rendering, no real user corpus; candidate not automatically promoted",
+  "rows": {
+    "train": 80000,
+    "validation": 10000,
+    "test": 10000
+  },
+  "portable_inference_max_abs_error_256": 1.1920928955078125e-07,
+  "baseline_validation": {
+    "intent_accuracy": 0.8291,
+    "constraint_micro_f1": 0.82252,
+    "constraint_macro_f1": 0.85074,
+    "constraint_exact": 0.4456,
+    "all_exact": 0.3749,
+    "per_constraint": {
+      "preserve_palette": {
+        "precision": 0.97954,
+        "recall": 0.72731,
+        "f1": 0.83479,
+        "support": 2765
+      },
+      "preserve_identity": {
+        "precision": 0.97949,
+        "recall": 0.67024,
+        "f1": 0.79588,
+        "support": 2708
+      },
+      "preserve_layout": {
+        "precision": 1.0,
+        "recall": 0.62967,
+        "f1": 0.77276,
+        "support": 2703
+      },
+      "contrast": {
+        "precision": 1.0,
+        "recall": 0.64791,
+        "f1": 0.78634,
+        "support": 2417
+      },
+      "hierarchy": {
+        "precision": 1.0,
+        "recall": 0.46994,
+        "f1": 0.6394,
+        "support": 2362
+      },
+      "objective_ux": {
+        "precision": 0.78525,
+        "recall": 0.64696,
+        "f1": 0.70943,
+        "support": 2402
+      },
+      "dark": {
+        "precision": 1.0,
+        "recall": 0.8972,
+        "f1": 0.94581,
+        "support": 749
+      },
+      "glass": {
+        "precision": 0.92534,
+        "recall": 1.0,
+        "f1": 0.96122,
+        "support": 1351
+      },
+      "illustrated": {
+        "precision": 1.0,
+        "recall": 0.7462,
+        "f1": 0.85466,
+        "support": 658
+      },
+      "anime": {
+        "precision": 0.77191,
+        "recall": 1.0,
+        "f1": 0.87127,
+        "support": 643
+      },
+      "cyberpunk": {
+        "precision": 0.89286,
+        "recall": 0.88106,
+        "f1": 0.88692,
+        "support": 681
+      },
+      "futuristic": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 648
+      },
+      "professional": {
+        "precision": 0.75754,
+        "recall": 1.0,
+        "f1": 0.86205,
+        "support": 653
+      },
+      "minimal": {
+        "precision": 1.0,
+        "recall": 0.86677,
+        "f1": 0.92863,
+        "support": 653
+      },
+      "contradiction": {
+        "precision": 0.84949,
+        "recall": 0.76027,
+        "f1": 0.80241,
+        "support": 876
+      },
+      "abstain": {
+        "precision": 0.92367,
+        "recall": 1.0,
+        "f1": 0.96032,
+        "support": 1428
+      }
+    },
+    "critical_min_recall": 0.62967
+  },
+  "baseline_test": {
+    "intent_accuracy": 0.8246,
+    "constraint_micro_f1": 0.82052,
+    "constraint_macro_f1": 0.84766,
+    "constraint_exact": 0.4426,
+    "all_exact": 0.3685,
+    "per_constraint": {
+      "preserve_palette": {
+        "precision": 0.97288,
+        "recall": 0.71927,
+        "f1": 0.82707,
+        "support": 2693
+      },
+      "preserve_identity": {
+        "precision": 0.98663,
+        "recall": 0.69317,
+        "f1": 0.81426,
+        "support": 2767
+      },
+      "preserve_layout": {
+        "precision": 1.0,
+        "recall": 0.62611,
+        "f1": 0.77007,
+        "support": 2712
+      },
+      "contrast": {
+        "precision": 1.0,
+        "recall": 0.64329,
+        "f1": 0.78293,
+        "support": 2467
+      },
+      "hierarchy": {
+        "precision": 1.0,
+        "recall": 0.46642,
+        "f1": 0.63614,
+        "support": 2442
+      },
+      "objective_ux": {
+        "precision": 0.80307,
+        "recall": 0.64003,
+        "f1": 0.71234,
+        "support": 2453
+      },
+      "dark": {
+        "precision": 1.0,
+        "recall": 0.88117,
+        "f1": 0.93683,
+        "support": 749
+      },
+      "glass": {
+        "precision": 0.90999,
+        "recall": 1.0,
+        "f1": 0.95287,
+        "support": 1385
+      },
+      "illustrated": {
+        "precision": 1.0,
+        "recall": 0.73246,
+        "f1": 0.84557,
+        "support": 684
+      },
+      "anime": {
+        "precision": 0.79182,
+        "recall": 1.0,
+        "f1": 0.88381,
+        "support": 658
+      },
+      "cyberpunk": {
+        "precision": 0.85398,
+        "recall": 0.86547,
+        "f1": 0.85969,
+        "support": 669
+      },
+      "futuristic": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 698
+      },
+      "professional": {
+        "precision": 0.7771,
+        "recall": 1.0,
+        "f1": 0.87457,
+        "support": 638
+      },
+      "minimal": {
+        "precision": 1.0,
+        "recall": 0.86964,
+        "f1": 0.93027,
+        "support": 606
+      },
+      "contradiction": {
+        "precision": 0.8213,
+        "recall": 0.7514,
+        "f1": 0.7848,
+        "support": 893
+      },
+      "abstain": {
+        "precision": 0.90724,
+        "recall": 1.0,
+        "f1": 0.95137,
+        "support": 1428
+      }
+    },
+    "critical_min_recall": 0.62611
+  },
+  "neural_validation": {
+    "intent_accuracy": 0.8897,
+    "constraint_micro_f1": 0.93493,
+    "constraint_macro_f1": 0.95337,
+    "constraint_exact": 0.6933,
+    "all_exact": 0.5504,
+    "per_constraint": {
+      "preserve_palette": {
+        "precision": 0.99282,
+        "recall": 1.0,
+        "f1": 0.9964,
+        "support": 2765
+      },
+      "preserve_identity": {
+        "precision": 0.937,
+        "recall": 0.99963,
+        "f1": 0.9673,
+        "support": 2708
+      },
+      "preserve_layout": {
+        "precision": 0.98006,
+        "recall": 1.0,
+        "f1": 0.98993,
+        "support": 2703
+      },
+      "contrast": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2417
+      },
+      "hierarchy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2362
+      },
+      "objective_ux": {
+        "precision": 0.49556,
+        "recall": 1.0,
+        "f1": 0.66271,
+        "support": 2402
+      },
+      "dark": {
+        "precision": 0.80416,
+        "recall": 0.98131,
+        "f1": 0.88394,
+        "support": 749
+      },
+      "glass": {
+        "precision": 0.92529,
+        "recall": 0.99926,
+        "f1": 0.96085,
+        "support": 1351
+      },
+      "illustrated": {
+        "precision": 1.0,
+        "recall": 0.99544,
+        "f1": 0.99772,
+        "support": 658
+      },
+      "anime": {
+        "precision": 0.92736,
+        "recall": 0.93313,
+        "f1": 0.93023,
+        "support": 643
+      },
+      "cyberpunk": {
+        "precision": 0.88991,
+        "recall": 0.99706,
+        "f1": 0.94044,
+        "support": 681
+      },
+      "futuristic": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 648
+      },
+      "professional": {
+        "precision": 0.89627,
+        "recall": 0.99234,
+        "f1": 0.94186,
+        "support": 653
+      },
+      "minimal": {
+        "precision": 0.9744,
+        "recall": 0.99081,
+        "f1": 0.98254,
+        "support": 653
+      },
+      "contradiction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 876
+      },
+      "abstain": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1428
+      }
+    },
+    "critical_min_recall": 0.99963
+  },
+  "neural_test": {
+    "intent_accuracy": 0.7834,
+    "constraint_micro_f1": 0.98191,
+    "constraint_macro_f1": 0.9669,
+    "constraint_exact": 0.9165,
+    "all_exact": 0.695,
+    "per_constraint": {
+      "preserve_palette": {
+        "precision": 0.97467,
+        "recall": 1.0,
+        "f1": 0.98717,
+        "support": 2693
+      },
+      "preserve_identity": {
+        "precision": 0.98083,
+        "recall": 0.99855,
+        "f1": 0.98961,
+        "support": 2767
+      },
+      "preserve_layout": {
+        "precision": 0.9905,
+        "recall": 1.0,
+        "f1": 0.99523,
+        "support": 2712
+      },
+      "contrast": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2467
+      },
+      "hierarchy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2442
+      },
+      "objective_ux": {
+        "precision": 0.99191,
+        "recall": 1.0,
+        "f1": 0.99594,
+        "support": 2453
+      },
+      "dark": {
+        "precision": 0.97737,
+        "recall": 0.63418,
+        "f1": 0.76923,
+        "support": 749
+      },
+      "glass": {
+        "precision": 0.9847,
+        "recall": 0.92924,
+        "f1": 0.95617,
+        "support": 1385
+      },
+      "illustrated": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 684
+      },
+      "anime": {
+        "precision": 0.94073,
+        "recall": 0.94073,
+        "f1": 0.94073,
+        "support": 658
+      },
+      "cyberpunk": {
+        "precision": 0.99127,
+        "recall": 0.84903,
+        "f1": 0.91465,
+        "support": 669
+      },
+      "futuristic": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 698
+      },
+      "professional": {
+        "precision": 0.94401,
+        "recall": 0.95141,
+        "f1": 0.9477,
+        "support": 638
+      },
+      "minimal": {
+        "precision": 0.99485,
+        "recall": 0.9571,
+        "f1": 0.97561,
+        "support": 606
+      },
+      "contradiction": {
+        "precision": 0.99888,
+        "recall": 1.0,
+        "f1": 0.99944,
+        "support": 893
+      },
+      "abstain": {
+        "precision": 0.9979,
+        "recall": 1.0,
+        "f1": 0.99895,
+        "support": 1428
+      }
+    },
+    "critical_min_recall": 0.99855
+  },
+  "threshold_selected_on_validation": 0.6,
+  "gates": {
+    "strict_intent_improvement": false,
+    "strict_constraint_f1_improvement": true,
+    "no_critical_recall_regression": true,
+    "critical_recall_at_least_90_percent": true,
+    "constraint_exact_at_least_80_percent": true
+  },
+  "status": "consultive_not_promoted",
+  "duration_seconds": 40.607,
+  "curves": [
+    {
+      "epoch": 1,
+      "train_loss": 4.657720739025879,
+      "threshold": 0.6,
+      "validation": {
+        "intent_accuracy": 0.8822,
+        "constraint_micro_f1": 0.90782,
+        "constraint_macro_f1": 0.838,
+        "constraint_exact": 0.6293,
+        "critical_min_recall": 0.98892
+      },
+      "seconds": 3.997
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6395010545736161,
+      "threshold": 0.6,
+      "validation": {
+        "intent_accuracy": 0.8879,
+        "constraint_micro_f1": 0.93298,
+        "constraint_macro_f1": 0.94541,
+        "constraint_exact": 0.6897,
+        "critical_min_recall": 0.99926
+      },
+      "seconds": 4.417
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2565673003536858,
+      "threshold": 0.6,
+      "validation": {
+        "intent_accuracy": 0.8897,
+        "constraint_micro_f1": 0.93493,
+        "constraint_macro_f1": 0.95337,
+        "constraint_exact": 0.6933,
+        "critical_min_recall": 0.99963
+      },
+      "seconds": 4.03
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.16300878682719855,
+      "threshold": 0.6,
+      "validation": {
+        "intent_accuracy": 0.8899,
+        "constraint_micro_f1": 0.93451,
+        "constraint_macro_f1": 0.95463,
+        "constraint_exact": 0.6901,
+        "critical_min_recall": 0.99963
+      },
+      "seconds": 3.898
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.12291528300743423,
+      "threshold": 0.6,
+      "validation": {
+        "intent_accuracy": 0.89,
+        "constraint_micro_f1": 0.93467,
+        "constraint_macro_f1": 0.95583,
+        "constraint_exact": 0.6902,
+        "critical_min_recall": 0.99963
+      },
+      "seconds": 4.142
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.10126021771233988,
+      "threshold": 0.6,
+      "validation": {
+        "intent_accuracy": 0.8906,
+        "constraint_micro_f1": 0.93505,
+        "constraint_macro_f1": 0.95719,
+        "constraint_exact": 0.6908,
+        "critical_min_recall": 0.99963
+      },
+      "seconds": 4.432
+    }
+  ]
+}
