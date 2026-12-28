@@ -70,3 +70,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-031: métrica agregada de texto read_only por duas observações; núcleo puro portátil, preflight Windows sintático sem I/O nem capacidade habilitada.
 - ADR-032: fábrica de replanners por missão, experiência somente verificada; captura final explicitamente invocada.
 - 181 testes locais aprovados, 20 novos, três regressões D0, Word e fontes DOT em todos os repositórios. Candidatos em rascunho, sem homologação externa.
+
+## 0.1.0-d9.candidate.1 — 28/12/2026
+
+- ADR-033: folga estimada de prazo relativo e tarefas restantes, política opcional imutável sobre orçamento D8; empate ponderado e cursor.
+- ADR-034: intenção de cancelamento durável, propagação e reconciliação cooperativa; recibos confirmados preservados, ausência de confirmação permanece uncertain, sem reembolso ou kill.
+- ADR-035: diagnóstico estático de slots correlacionado, sem comando, mutação ou autoridade; prévia D8 e gate separados.
+- ADR-036: sonda Windows candidata relativa a handle de raiz confiável, separada de catálogo e RPC; double não comprova funcionamento nativo. Gate explícito e ensaio opt-in.
+- 201 testes locais aprovados, 20 novos, três regressões D0. Word D9 e fontes DOT em todos os repositórios; sem merge ou homologação externa.

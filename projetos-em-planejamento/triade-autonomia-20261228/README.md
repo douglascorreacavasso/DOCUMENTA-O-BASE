@@ -158,3 +158,15 @@ Candidatos em revisão; sem homologação Windows/BIM/CAIN real.
 | EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [46e574fa99d3](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/46e574fa99d371ea03deea89f95ba9146b46ffa6) | [Word com desenhos](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/46e574fa99d371ea03deea89f95ba9146b46ffa6/documentos/ARQUITETURA-D8.docx) | [Prova D8](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/46e574fa99d371ea03deea89f95ba9146b46ffa6/documentos/VERIFICACAO-D8.md) |
 
 Candidatos em revisão, não homologados em Windows/BIM/CAIN real.
+
+## Piloto D9
+
+[Checkpoint D9](CHECKPOINT.md): supervisor cooperativo, prioridades por folga, esclarecimento tipado e sonda candidata Windows; 201 testes locais. Word com seis desenhos incorporados e fontes DOT preservadas.
+
+| Projeto | Candidato | Commit | Arquitetura Word | Evidência |
+|---|---|---|---|---|
+| ÍMPETO | [PR #1](https://github.com/douglascorreacavasso/-MPETO/pull/1) | [17ca98db8ddd](https://github.com/douglascorreacavasso/-MPETO/commit/17ca98db8ddd3dfe3ea693e34617243fa6544e7d) | [Word com desenhos](https://github.com/douglascorreacavasso/-MPETO/blob/17ca98db8ddd3dfe3ea693e34617243fa6544e7d/documentos/ARQUITETURA-D9.docx) | [Prova D9](https://github.com/douglascorreacavasso/-MPETO/blob/17ca98db8ddd3dfe3ea693e34617243fa6544e7d/documentos/VERIFICACAO-D9.md) |
+| EXEGESE | [PR #1](https://github.com/douglascorreacavasso/EXEGESE/pull/1) | [81407323d9d1](https://github.com/douglascorreacavasso/EXEGESE/commit/81407323d9d14d5b565cd0babd871e6d46e7aa49) | [Word com desenhos](https://github.com/douglascorreacavasso/EXEGESE/blob/81407323d9d14d5b565cd0babd871e6d46e7aa49/documentos/ARQUITETURA-D9.docx) | [Prova D9](https://github.com/douglascorreacavasso/EXEGESE/blob/81407323d9d14d5b565cd0babd871e6d46e7aa49/documentos/VERIFICACAO-D9.md) |
+| EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [554163b11bc5](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/554163b11bc557fb96d4d17d209199aae00443a5) | [Word com desenhos](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/554163b11bc557fb96d4d17d209199aae00443a5/documentos/ARQUITETURA-D9.docx) | [Prova D9](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/554163b11bc557fb96d4d17d209199aae00443a5/documentos/VERIFICACAO-D9.md) |
+
+Candidatos em revisão; Windows não homologado, BIM/CAIN real pendentes.
