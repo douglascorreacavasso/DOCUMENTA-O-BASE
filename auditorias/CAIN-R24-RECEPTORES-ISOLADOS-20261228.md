@@ -103,3 +103,20 @@ Catálogo: as 66 entradas foram inventariadas. Algumas são motores registrados 
 ### Neuróbica 0.1.2 — atualização física confirmada
 
 O candidato personalizado 0.1.2 foi publicado no [PR 1](https://github.com/douglascorreacavasso/Neurobica/pull/1), commit ed1dd834c81b2f6213425d098b84d7c92406d884, e aplicado à instalação existente incrementalmente. 18/18 QA de navegador; EXE original R2 executou smoke nativo 502 botões/progresso. 122 arquivos de backup verificados, perfil e progresso intactos, quatro arquivos atualizados com prova. A seleção pelo histórico muda de acordo com desempenho local; CAIN combina novos desafios de contas e séries a partir de bases verificadas, sem alegações clínicas ou aprendizagem neural ainda não medida. Bootstrap anterior preservado. Sete programas distintos receberam atualizações físicas nesta rodada. O trabalho nos receptores restantes e a revalidação das versões anteriores continuam; sem substituir versões estáveis por candidatos sem prova.
+
+### Ponto de controle — 28/12, 12h15 BRT
+
+Inventário cumulativo: 66 entradas, 7 atualizações físicas confirmadas nesta rodada, 17 candidatos CI validados e mais 6 revalidações de versões anteriores com CI verde. Outros candidatos têm instalação em fila, bloqueada ou instalador pendente; demos parciais, ensaios negativos/autônomos e exclusões continuam separados. SHA-256 do inventário: `894e904bcb84b1d9d12915f9a7223994def04bc1a2a85a4cf5a5c3e4eca7701e`.
+
+- [Studio Games 0.4.4](https://github.com/douglascorreacavasso/Studio-Games/pull/3): 8/8, CI completa verde, instalador verificado e payload 76 arquivos conferido; duas execuções nativas e restauração de perfil neural frio. Instalação 0.4.3 preservada até disponibilidade de recursos.
+- [XODÓ](https://github.com/douglascorreacavasso/XOD-/tree/candidate/xodo-cain-decor-neural-20261228): 19/19 e CI exclusiva 52322612021 verde, decoração virtual após falha da grade nativa, verificação independente e histórico frio. Não executou o laboratório de corpos; modelos e versões anteriores preservados.
+- [PLAYER 5.45.8](https://github.com/douglascorreacavasso/PLAYER---criar-jogos/pull/3): cinco CI verdes; R24 opcional obteve 32/48 ante 41/48 do R19. Não substituir R19; MLP frio, não instalado.
+- Mesa3D: PR2, candidato c017a3a9, 17/17, CI 52321311648 verde, dois rótulos positivos e um negativo, DFS preservada.
+- FOTON 0.12.0: PR2, CI 52320349674/52320349646 verdes, 34/34; referência empatou com CAIN em 12 testes. Candidato não instalado.
+- [BIM](https://github.com/douglascorreacavasso/BIM---o-Jarvis/pull/2): cinco CI verdes, perfil MLP v2 por projeto, oito descritores e zero amostras/ciclos; planejamento existente intacto. Não executa nem autoriza tarefas externas.
+- ORFEU PR2: avaliação diagnóstica numérica não musical, CI 52320878677 verde; não comprovou superioridade frente à referência robusta; instalação ativa preservada.
+- Fábrica de Fórmulas PR1 fc3d41fd: CI 52322662124 verde, 7/7, validação sintética aritmética; três métodos acertaram 8/8. Conserva método normal.
+- CIS: CI push/PR/regressões verdes, resultado negativo em casos difíceis preservado; sem promoção da restauração R24.
+- [MRC prova civil autônoma](https://github.com/douglascorreacavasso/MRC/pull/5): CI 52323284931 verde. Demonstração sintética de independência estatística, sem integração com a aplicação; nenhuma evidência de superioridade CAIN sobre método correto.
+- RIP, Infinity, Receitas e Metacognição: revalidações candidatas em CI, sem promoção. CROMAVÉU: prova local de layout, 21/21 imutabilidade, sem repositório próprio localizado e sem instalação.
+- Instalações locais serializadas, backup e execução nativa exigidos. Não utilizar GPU como substituto fictício para RAM de instalador. Nenhum peso neural promovido sem dados suficientes e validação independente.
