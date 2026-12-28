@@ -34,3 +34,17 @@ Inventário histórico: 66 receptores, 17 com recibos de integração/instalaç�
 
 ### Atualização de escopo às 11h07
 Geração criativa deve resolver problemas com novas combinações, não apenas renomear ou selecionar uma opção conhecida. Os testes de integração distinguirão fluxo normal suficiente de fluxo normal esgotado, proposta inédita de duplicata, candidato válido de inválido e persistência isolada após reabertura. S3D 0.1.1 acrescentou grafo real em PR 1 (commit b6260de5e8b7a48f363f6d8a81ff3659090c4f33; CI PR aprovado). A integração de geração de experimentos inéditos segue em teste. OCROTA PR 3 publicado com versão inicial, revisão do fluxo normal ainda em desenvolvimento.
+
+## Checkpoint 11h18 — primeiro lote
+
+| Receptor | Versão e resultado | Evidência |
+|---|---|---|
+| CCS | 0.12.21+CAIN.R24.1, atualização incremental física verificada 40/40 SHA; 20+20+23 testes, perfil/launcher preservados; abertura normal pendente | [PR 1](https://github.com/douglascorreacavasso/CCS---CRIA-CHAT-STUDIO-V12.3/pull/1), fc31916661df478a7adddbd253e2aed969634e40 |
+| ASTRAL | 5.7.2, instalação registrada, 376/376 SHA, 340 arquivos de perfil preservados, duas QA 23/23, desafio novo composto e fallback após métodos conhecidos; abertura normal pendente | [PR 1](https://github.com/douglascorreacavasso/ASTRAL/pull/1), a1b89843e581e15e076c9e2976c603699a8baa5b, CI 52312365606 |
+| MRCF | 1.2.1, instalação física e QA entrypoint, 146/146 payload, 109/109 backup, 2/2 dados; 23 gates e três novos desenhos prospectivos em controles sintéticos. Nenhum nulo replicado; sem alegação preditiva | [PR 1](https://github.com/douglascorreacavasso/MCRF---padr-es-de-dados-menores/pull/1), código 0e7e89ec49aeb3ac6792a6c84293561b2029f278, CI 52312545930 |
+| S3D | 0.1.2 publicado, 27/27 CAIN, 15014/15014 regressões simulador, 18 receitas verificadas; integração de geração e fallback de analogia exclusivamente virtual; sem instalação anterior localizada | [PR 1](https://github.com/douglascorreacavasso/S3D---Simula-3D/pull/1), 1ec079dee0e5e2f92fa086744fdcb61b03897ddf, CI 52312340560/52312354058 |
+| OCROTA | candidato documental: fallback após falha OCR normal, busca de combinações, 2/3 holdout exato vs 0/3 nativo, um abstido, 11/11 testes + launcher, grafo separado. Sem instalação identificada | [PR 3](https://github.com/douglascorreacavasso/OCROTA/pull/3), 3de4a869b5800ea44adf513f60e412d51ccf55af, CI 52312668719/52312679665 |
+| ESCRIBA | 2.5.3 candidato fonte 13/13, 4/4 casos de recorte com IoU 1, sem botão extra. Pacote QA 1171/1171; smoke positivo congelado bloqueado pela guarda de CPU/RAM, produção 2.5.2 preservada | [branch candidata](https://github.com/douglascorreacavasso/ESCRIBA/tree/candidate/escriba-cain-r24-2.5.3), 35ceb38c5935333b4feb306cf5bcbd3d16ec82da |
+| MOTRIZ | bancada R24 pura: seis receitas diferentes, 126/126 verificações independentes e 72/72 executor real, grafo persistente 3/3; novidade apenas contra os pais auditados, não toda biblioteca. Instalação 0.4.2 intacta | [candidato no mesmo repositório](https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/tree/candidate/motriz-r24-geracao-tipificada-20261228), 25e8f014e4336a912d742c1745b0e9643e1d17aa |
+
+Os resultados são de planejamento/grafo e testes funcionais; não certificam rede neural profunda, aprendizagem de pesos ou vantagem universal. O acompanhamento continua em lotes, sem alterar versões estáveis não homologadas.
