@@ -194,3 +194,9 @@ Inventário ativo atualizado SHA-256 `ba25c25f52fa86ceab49fbb5cdac96c1685b321351
 - ORIGAMI 0.1.1 em execução e respondendo; não alterar instalação. Verificar possibilidade de candidato de arte virtual isolado, sem quebrar a sessão ativa.
 
 Inventário ativo `e61bf414f04bf857b17e494dc43333eeaa8c9e57c8b608922daf2646dd63dbfe`: **64 registros, 18 atualizações físicas, 19 candidatos CI aprovados**, dois CI aprovados com instalação bloqueada, uma demo parcial, uma demonstração civil autônoma não integrada, 17 bloqueios de fonte/dependência/escopo, duas exclusões preexistentes, um app em uso, um motor catalogado sem receptor independente, um ensaio negativo e uma revalidação R19 sem integração R24. Não reintroduzir os três excluídos por decisão do proprietário. 
+
+### ORIGAMI — candidato publicado, sessão ativa preservada
+
+[Branch ORIGAMI R24 papel virtual](https://github.com/douglascorreacavasso/ORIGAMI/tree/candidate/cain-r24-papel-virtual-20261228), 87bb4b25cddf5e70f1c4cd51533d7b4aa2e52af7; CI 52340463783 verde, sete blobs conferidos. 39/39 provas, cinco contornos sintéticos, 15 propostas decorativas inéditas após esgotamento/revisão de R19, área/contorno/estado preservados, negativa e abstenção. MLP em partida fria, sem superioridade universal ou treinamento. Instalação 0.1.1 segue aberta e preservada; atualização somente após janela de encerramento normal, sem descartar trabalho.
+
+Inventário ativo SHA-256 `59ee57463ca8cad48304124981227b267f6929ef71aa3de327bcba8ffe415cf8`: 64 registros, 18 atualizações físicas, 19 candidatos CI aprovados e 3 candidatos CI aprovados com instalação bloqueada. ORIGAMI foi movido do bloqueio de app em uso para este último grupo. Nenhum projeto excluído reintroduzido.
