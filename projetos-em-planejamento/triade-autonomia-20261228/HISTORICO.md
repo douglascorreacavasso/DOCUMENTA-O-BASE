@@ -32,3 +32,9 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-011: expansão delimitada por recibo real e orçamento; meta composta busca digest sem falso sucesso quando alternativas não coincidem.
 - ADR-012: proposta de ordenação não tem autoridade; somente permutação validada, fallback determinístico. Separação de experiências preservada.
 - ADR-013: catálogo POSIX com nova capacidade de contagem literal; sonda não equivale a suporte Windows. 79 testes finais aprovados em Linux.
+
+## 0.1.0-d4.candidate.1 — 28/12/2026
+
+- ADR-014: comunicação por processos locais fixos e envelope versionado; configuração local independente, sem shell ou transporte remoto.
+- ADR-015: experiência separada por receptor, projeto, escopo e digest; feedback somente de observações revalidadas, deduplicação por missão/tarefa, ranking prioriza e nunca prova estado presente.
+- ADR-016: propostas D4 correlacionadas não concedem autorização nem ampliam candidatos. 107 testes funcionais locais aprovados.

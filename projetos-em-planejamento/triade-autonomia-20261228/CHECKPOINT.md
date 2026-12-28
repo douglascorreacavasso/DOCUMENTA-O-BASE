@@ -53,3 +53,18 @@ Primeira descoberta dinâmica delimitada: ÍMPETO lista e cria candidatos por ev
 | EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [82f35a79c818](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/82f35a79c8184abda80831b8a8951d3e673c6648) | [Prova D3](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/82f35a79c8184abda80831b8a8951d3e673c6648/documentos/VERIFICACAO-D3.md) |
 
 Levantamento por commits fixados da API CAIN, BIM Gerente e MOTRIZ em [PORTFOLIO-D3.md](https://github.com/douglascorreacavasso/-MPETO/blob/e5b24ca86b07458a40abb34e490cbff38bffb344/documentos/PORTFOLIO-D3.md); sem modificar esses projetos. MÉTIS não localizado nominalmente. Porta de proposta testada em callback, não integração real. Linux somente leitura, sonda Windows com recusa simulada, sem modelo neural, CI, instalação física ou homologação. Próxima rodada: contrato versionado de propostas/feedback por receptor, ampliar metas verificáveis e ensaiar CAIN/BIM com conectores reais e ambiente autorizado.
+
+
+## D4 — 0.1.0-d4.candidate.1 (28/12/2026)
+
+Comunicação real entre processos locais: ÍMPETO inicia workers EXEGESE e Executor fixos via stdin/stdout JSON, envelope versionado, correlação por hash, configuração do Executor independente do pedido. Novo manifest D4 e schema wire idênticos; contratos D0 preservados. Banco de experiência do ÍMPETO separado de missão, interpretação e recibo. Feedback deduplicado e revalidado, particionado por receptor/projeto/escopo/digest; ranking empírico suavizado, sem modelo neural. Envelope de propostas opcional, não concede autorização.
+
+107 testes unittest aprovados (79 anteriores + 28 novos: 22 EXEGESE, 25 Executor, 60 integração), três regressões D0 aprovadas. 44 arquivos candidatos conferidos por SHA; 27 blobs anteriores preservados ÍMPETO e 26 em cada outro repo; mains intactas. Demo real em fixtures: missão 1, 3 recibos, 2 feedbacks; missão 2, 2 recibos, 1 feedback, fonte experiência. Quando o alvo muda, novo teste comprovou outro candidato; sem falso sucesso. Comparação de uma fixture, não benchmark geral.
+
+| Projeto | Candidato | Commit | Evidência |
+|---|---|---|---|
+| -MPETO | [PR #1](https://github.com/douglascorreacavasso/-MPETO/pull/1) | [f0f02104338f](https://github.com/douglascorreacavasso/-MPETO/commit/f0f02104338f9515fa59071380d3457983ab5f34) | [Prova D4](https://github.com/douglascorreacavasso/-MPETO/blob/f0f02104338f9515fa59071380d3457983ab5f34/documentos/VERIFICACAO-D4.md) |
+| EXEGESE | [PR #1](https://github.com/douglascorreacavasso/EXEGESE/pull/1) | [abb7471ebea6](https://github.com/douglascorreacavasso/EXEGESE/commit/abb7471ebea60fa4c778e97c851d5f47a2433b05) | [Prova D4](https://github.com/douglascorreacavasso/EXEGESE/blob/abb7471ebea60fa4c778e97c851d5f47a2433b05/documentos/VERIFICACAO-D4.md) |
+| EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [1e079e660472](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/1e079e6604726217373ffacf2ff189dbb0211bb5) | [Prova D4](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/1e079e6604726217373ffacf2ff189dbb0211bb5/documentos/VERIFICACAO-D4.md) |
+
+[Demo reproduzível](https://github.com/douglascorreacavasso/-MPETO/blob/f0f02104338f9515fa59071380d3457983ab5f34/exemplos/demo-d4.py). Linux read-only, processos locais confiáveis, sem sandbox do SO ou autenticação remota, sem API real CAIN/BIM/MÉTIS/Gerente ou modelos neurais. Windows real, UI, instalação e homologação pendentes. Próxima rodada: conector real do portfólio com política explícita, ampliação de metas verificáveis e mecanismos de aprendizagem independentes; validação Windows em ambiente apropriado.
