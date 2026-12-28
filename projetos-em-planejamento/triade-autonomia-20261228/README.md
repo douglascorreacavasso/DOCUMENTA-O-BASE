@@ -1,0 +1,96 @@
+# Tríade da autonomia — ÍMPETO, EXEGESE e EXECUTOR UNIVERSAL
+
+**Direção e idealização:** Douglas Corrêa Cavasso  
+**Revisão:** 0.1.0-draft.1 · 28/12/2026  
+**Estado:** documentação de engenharia inicial — proposta, não software implementado, homologado ou instalado.  
+**Portfólio:** [DOCUMENTAÇÃO BASE](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE); [Protocolo Universal](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PROTOCOLO.md); [PTSA v1](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PTSA_PROTOCOLO_V1.0.md).
+
+## Decisão de arquitetura
+
+Três projetos independentes, integráveis via API local tipada, sem fusão de bancos, grafos, redes neurais, pesos ou históricos. O contrato é público à arquitetura; a experiência permanece particular de cada instância, projeto e receptor. Cada serviço pode ser aberto e testado sozinho, e nenhum depende de uma interface gráfica para executar sua função de domínio.
+
+| Projeto | Pergunta que resolve | Entrada | Saída | Repositório localizado |
+|---|---|---|---|---|
+| ÍMPETO | O que precisa ser feito agora para atingir a missão? | Objetivos, estado, evidência, capacidade e autorização | Tarefa selecionada, justificativa, estado da missão | -MPETO |
+| EXEGESE | O que essa intenção significa, exatamente? | Solicitação, contexto, inventário de capacidades e escopo | Contrato tipado, ambiguidades ou rejeição | EXEGESE |
+| Executor Universal | Como realizar a ação, neste ambiente, com evidência? | Contrato validado, autorização e capacidades medidas | Recibo verificável, resultado, erro ou bloqueio | EXECUTOR-UNIVERSAL |
+
+Repositórios individuais criados em 28/12/2026 pelo autor e localizados no GitHub; a publicação dos documentos é verificada por commit. Não inventar números de portfólio: registrar após validar o inventário contemporâneo.
+
+## Fluxo sistêmico
+
+```mermaid
+flowchart TD
+    U["Douglas / BIM: objetivo autorizado"] --> I["ÍMPETO: missão, prioridade, próximo objetivo"]
+    I --> G{"Coordenação de recursos necessária?"}
+    G -- Sim --> M["Gerente: reserva e delegação"]
+    G -- Não --> X["EXEGESE: interpretação e contrato"]
+    M --> X
+    X --> V{"Contrato válido, claro e autorizado?"}
+    V -- Não --> I
+    V -- Sim --> E["Executor: capability, adaptador e ação"]
+    E --> P["Validação independente e recibo"]
+    P --> I
+    I --> D{"Critério de conclusão atingido?"}
+    D -- Sim --> F["Missão concluída com evidência"]
+    D -- Não --> K{"Há ação viável no escopo?"}
+    K -- Sim --> I
+    K -- Não --> B["Bloqueio explícito / requisito humano"]
+    X -. ambiguidade .-> U
+    E -. recurso indisponível .-> M
+    I -. estratégia esgotada .-> C["CAIN: proposta criativa isolada"]
+    C --> X
+```
+
+## Contratos de integração e propriedade
+
+- ÍMPETO é o único proprietário do estado da missão. EXEGESE não decide prioridades globais; Executor não inventa tarefas; o Gerente continua proprietário de reservas e alocação.
+- ÍMPETO encaminha a intenção ao EXEGESE diretamente para trabalho simples; para concorrência ou recursos compartilhados usa o Gerente.
+- EXEGESE produz uma representação intermediária declarativa, composta de capacidades, parâmetros, precondições, saídas e verificação. Não executa; resolve ambiguidade ou para; nunca converte texto em shell privilegiado por padrão.
+- O Executor valida capacidade, escopo, versão, orçamento, autorização vigente, argumentos e ambiente. Faz binding para adaptador, executa no menor privilégio, retorna recibo. Um comando desconhecido é bloqueio, não autorização implícita.
+- O CAIN pode sugerir novas combinações via catálogo e evidência; propostas não executam por si. Cada receptor mantém base CAIN separada (R24 como referência de integração candidata, não pressuposto de ganho).
+- MÉTIS pode replanejar estados simbólicos; APRENDIZ pode propor receitas, MNEMOS pode fornecer transferência com opt-in, RIP e MOTRIZ fornecem artefatos/contratos e provas. Não confundir capacidade catalogada com capacidade instalada ou homologada.
+- BIM: usar o Gerente e a fila existente; seu agente legado é referência de ferramenta, não comprovação de execução universal. V3/CAIN R24 continua consultivo no candidato observado. Não modificar aplicações instaladas nesta rodada.
+- NERAEL: interface opcional para oferecer metas e recuperar recibos; não alterar o cérebro, pesos ou grafo canônico sem integração e prova autorizadas.
+
+## Estados e falhas
+
+- Missão: draft → authorized → queued → running → paused/blocked → verified_completed/closed_incomplete/cancelled.
+- Tarefa: planned → ready → leased → dispatched → running → verifying → succeeded/failed/blocked/cancelled. Estado uncertain é possível ao cair após efeito e antes do recibo; reconciliar antes de qualquer repetição.
+- Resultado de ação `succeeded` descreve apenas a ação com saída verificada; missão só encerra após validar todos os critérios declarados. Um caso bloqueado não é concluído nem treinado como sucesso.
+- Idempotência: chave estável por ação e escopo, hash de contrato e recibo, lease com vencimento e fencing token. Repetição após resultado ambíguo exige reconciliação por adaptador, não retry cego.
+- Continuidade: checkpoints transacionais, logs encadeados, reinício autorizado por política da missão, orçamento persistente, cancelamento/pause com confirmação de fronteira. Sem execução escondida na máquina ou início automático não autorizado.
+
+## Segurança, governança e dados
+
+Somente alvos explicitamente autorizados. Catálogo allowlist; capacidade declarativa registrada/revisada; sem acesso amplo a credenciais nem exposição de segredos; segredos são referências protegidas pelo adaptador. Conteúdo de arquivo, página ou modelo é dado não confiável. Permissões não aumentam pela interpretação. Fluxo de alto impacto, publicação, alteração de segurança, comunicação externa e mudanças irreversíveis exigem autorização apropriada; se faltar, pausar apenas a dependência e continuar tarefas independentes. Rascunho e simulação não são efeito real.
+
+Isolamento per-receptor/projeto: cada serviço tem sua base imutável versionada e instância local independente; troca apenas contrato, fatos autorizados e recibos. Aprendizado: distinguir regras/receitas, memória episódica, grafo, parâmetros de seleção e treino real de pesos; cada forma tem critérios de prova. Sem promoção automática sem comparação contra baseline, revisão, validação em holdout e rollback. Não compartilhar bases privadas na publicação.
+
+## Ordem de implementação
+
+1. Congelar contratos e fixtures, validar schemas e invariante de estados; cada programa testável com simuladores explícitos.
+2. Executor Universal R1: núcleo e adaptadores read-only Windows/Linux; depois sandbox reversível e Mac em hardware/CI apropriados.
+3. EXEGESE R1: gramática e transformação tipada, registro de capacidades; baseline determinística; IA local opcional experimental.
+4. ÍMPETO R1: fila durável e metas autorizadas, dependências, orçamento, checkpoint e validação; sem descoberta não delimitada.
+5. Integração triangular R2 com Gerente/BIM, catálogo MOTRIZ e adaptadores especializados reais isolados.
+6. CAIN, MÉTIS e aprendizado condicionado por evidência; teste A/B de benefício; integração de outros receptores em lotes.
+7. Instalação, UX, atualização e publicação homologadas por plataforma; preservação de dados, reversão, CI e recibos físicos.
+
+## Critérios transversais de homologação
+
+Proposta de primeira bateria (não executada nesta revisão): 30 missões inéditas estratificadas (dados, arquivos, auditoria, desenvolvimento isolado), baseline no BIM sem a tríade e braços com componentes separados, mesmo orçamento/recursos. Medir conclusão verificada, intervenções humanas, taxas de falhas e falsos sucessos, tentativas duplicadas, uso de CPU/RAM/tempo, segurança de escopo, recuperação e efeitos reais. 100% dos testes de segurança e integridade básicos obrigatórios; zero falso sucesso em negativos; nenhuma ação fora do escopo, nenhum replay indevido. Ganhos de desempenho/aprendizado exigem evidência e comparação justa. Resultados negativos são preservados.
+
+Os marcos são metas, não percentuais de maturação. Seguir PTSA: cada ciclo válido exige hipótese, ação/teste, evidência, estado de entrada/saída e desfecho. Não contar prompts, passos vazios nem log como ciclo.
+
+## Índice do pacote
+
+- [ÍMPETO](https://github.com/douglascorreacavasso/-MPETO)
+- [EXEGESE](https://github.com/douglascorreacavasso/EXEGESE)
+- [Executor Universal](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL)
+- Histórico e decisões: acompanhar CHANGELOG nos três repositórios e a ficha da DOCUMENTAÇÃO BASE.
+- O conjunto de schemas e fixtures de contrato é replicado de forma idêntica nas pastas de cada projeto, sob versão e hash de referência; não editar versões divergentes silenciosamente.
+
+## Checkpoint de publicação
+
+[Commits individuais verificados e evidências D0](CHECKPOINT.md).

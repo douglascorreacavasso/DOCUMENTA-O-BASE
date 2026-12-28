@@ -1,0 +1,16 @@
+# História e decisões da tríade
+
+## 0.1.0-draft.1 — 28/12/2026
+
+- Proposta de Douglas: separar proatividade, interpretação e execução adaptativa.
+- ADR-001: 3 repositórios e serviços independentes; não fundir memórias nem pesos.
+- ADR-002: linguagem intermediária tipada; políticas de autorização são independentes de LLM.
+- ADR-003: recibos, checkpoints e idempotência como condição de continuidade; estados terminais distinguem conclusão, falha e bloqueio.
+- ADR-004: reaproveitar funções comprovadas do portfólio; nenhuma integração externa declarada homologada.
+- ADR-005: Python 3.11+ / SQLite para baseline local, HTTP loopback autenticado opcional; interfaces desktop propostas, não implementadas. Escolhas sujeitas a ensaio.
+- ADR-006: não movimentar a branch principal do portfólio antes de revisão; publicar candidato documental separado; os três repositórios públicos foram criados pelo autor e localizados na conta principal; manter nomes reais.
+- Verificação D0 local: 3 schemas, 3 fixtures, 7 negativos de formato, 3 hashes e correlação de IDs por projeto passaram; cópias iguais; testes de runtime ainda inexistentes.
+
+## Registro obrigatório de evolução
+Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motivo, autor, provas reais, negativos, regressões, bloqueios, versão candidata, decisão de promoção e rollback. Atualizar README, arquitetura, fluxos, contrato e plano quando afetados. Não declarar homologado a partir de desenho, arquivo ou teste sintético.
+
