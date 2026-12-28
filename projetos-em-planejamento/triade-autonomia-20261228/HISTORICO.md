@@ -38,3 +38,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-014: comunicação por processos locais fixos e envelope versionado; configuração local independente, sem shell ou transporte remoto.
 - ADR-015: experiência separada por receptor, projeto, escopo e digest; feedback somente de observações revalidadas, deduplicação por missão/tarefa, ranking prioriza e nunca prova estado presente.
 - ADR-016: propostas D4 correlacionadas não concedem autorização nem ampliam candidatos. 107 testes funcionais locais aprovados.
+
+## 0.1.0-d5.candidate.1 — 28/12/2026
+
+- ADR-017: meta textual verificável com literal, mínimo de ocorrências, candidatos derivados da listagem e isolamento da experiência por objetivo.
+- ADR-018: aprendizado explícito de alias exato no EXEGESE, confirmação local e recibo de sucesso, sem alterar gramática reconhecida; revalidação de catálogo e política em cada uso.
+- ADR-019: observações do Executor deduplicadas por recibo e capacidade solicitada; ranking descritivo, sem remapeamento nem concessão de autoridade.
+- ADR-020: documento Word obrigatório com desenhos de componentes e fluxogramas incorporados a cada revisão da arquitetura; fontes Markdown/Mermaid preservados.
+- 123 testes locais aprovados, incluindo 16 novos; três regressões D0 aprovadas. Candidatos, sem merge ou homologação Windows/BIM/CAIN.

@@ -110,3 +110,15 @@ Os marcos são metas, não percentuais de maturação. Seguir PTSA: cada ciclo v
 ## Piloto D4
 
 [Checkpoint D4](CHECKPOINT.md): processos locais independentes, envelope versionado e feedback comprovado em banco de experiência separado. 107 testes aprovados em Linux; candidato, sem homologação.
+
+## Piloto D5
+
+[Checkpoint D5](CHECKPOINT.md): ampliação da descoberta textual e aprendizado separado dos três componentes, 123 testes locais aprovados. Cada arquitetura passa a ter documento Word com desenhos visuais de componentes e fluxo operacional, mantido a cada revisão junto aos fontes Markdown/Mermaid.
+
+| Projeto | Candidato | Commit | Arquitetura (.docx) | Evidência |
+|---|---|---|---|---|
+| ÍMPETO | [PR #1](https://github.com/douglascorreacavasso/-MPETO/pull/1) | [70207fdf707a](https://github.com/douglascorreacavasso/-MPETO/commit/70207fdf707aed74ba307265436466d057b99958) | [Word com diagramas](https://github.com/douglascorreacavasso/-MPETO/blob/70207fdf707aed74ba307265436466d057b99958/documentos/ARQUITETURA-D5.docx) | [Prova D5](https://github.com/douglascorreacavasso/-MPETO/blob/70207fdf707aed74ba307265436466d057b99958/documentos/VERIFICACAO-D5.md) |
+| EXEGESE | [PR #1](https://github.com/douglascorreacavasso/EXEGESE/pull/1) | [72c03e8b3361](https://github.com/douglascorreacavasso/EXEGESE/commit/72c03e8b3361ef53123f8621574064306be198c1) | [Word com diagramas](https://github.com/douglascorreacavasso/EXEGESE/blob/72c03e8b3361ef53123f8621574064306be198c1/documentos/ARQUITETURA-D5.docx) | [Prova D5](https://github.com/douglascorreacavasso/EXEGESE/blob/72c03e8b3361ef53123f8621574064306be198c1/documentos/VERIFICACAO-D5.md) |
+| EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [e290de8e6800](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/e290de8e6800e95b9c942458b86c2ec7976cf78a) | [Word com diagramas](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/e290de8e6800e95b9c942458b86c2ec7976cf78a/documentos/ARQUITETURA-D5.docx) | [Prova D5](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/e290de8e6800e95b9c942458b86c2ec7976cf78a/documentos/VERIFICACAO-D5.md) |
+
+Candidatos em revisão; sem homologação externa.

@@ -68,3 +68,19 @@ Comunicação real entre processos locais: ÍMPETO inicia workers EXEGESE e Exec
 | EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [1e079e660472](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/1e079e6604726217373ffacf2ff189dbb0211bb5) | [Prova D4](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/1e079e6604726217373ffacf2ff189dbb0211bb5/documentos/VERIFICACAO-D4.md) |
 
 [Demo reproduzível](https://github.com/douglascorreacavasso/-MPETO/blob/f0f02104338f9515fa59071380d3457983ab5f34/exemplos/demo-d4.py). Linux read-only, processos locais confiáveis, sem sandbox do SO ou autenticação remota, sem API real CAIN/BIM/MÉTIS/Gerente ou modelos neurais. Windows real, UI, instalação e homologação pendentes. Próxima rodada: conector real do portfólio com política explícita, ampliação de metas verificáveis e mecanismos de aprendizagem independentes; validação Windows em ambiente apropriado.
+
+## D5 — 0.1.0-d5.candidate.1 — 28/12/2026
+
+Busca textual dinâmica por literal e mínimo comprovado no ÍMPETO, aprendizado explícito de expressões exatas com revalidação no EXEGESE e telemetria operacional independente no Executor. O ranking aprendido não altera autorizações nem substitui evidência atual. Contratos D0 e transporte D4 preservados.
+
+**123 testes locais aprovados** (107 anteriores + 16 novos: 28 EXEGESE, 30 Executor, 65 integração), três regressões D0 aprovadas. Piloto textual pareado executado em processos locais: 3 recibos na primeira missão, 2 na segunda, com experiência isolada por meta. Sem alvo, não conclui. 43 arquivos alterados conferidos por SHA, incluindo os três documentos Word binários; branches main intactas.
+
+| Projeto | Candidato | Commit | Arquitetura (.docx) | Evidência |
+|---|---|---|---|---|
+| ÍMPETO | [PR #1](https://github.com/douglascorreacavasso/-MPETO/pull/1) | [70207fdf707a](https://github.com/douglascorreacavasso/-MPETO/commit/70207fdf707aed74ba307265436466d057b99958) | [Word com diagramas](https://github.com/douglascorreacavasso/-MPETO/blob/70207fdf707aed74ba307265436466d057b99958/documentos/ARQUITETURA-D5.docx) | [Prova D5](https://github.com/douglascorreacavasso/-MPETO/blob/70207fdf707aed74ba307265436466d057b99958/documentos/VERIFICACAO-D5.md) |
+| EXEGESE | [PR #1](https://github.com/douglascorreacavasso/EXEGESE/pull/1) | [72c03e8b3361](https://github.com/douglascorreacavasso/EXEGESE/commit/72c03e8b3361ef53123f8621574064306be198c1) | [Word com diagramas](https://github.com/douglascorreacavasso/EXEGESE/blob/72c03e8b3361ef53123f8621574064306be198c1/documentos/ARQUITETURA-D5.docx) | [Prova D5](https://github.com/douglascorreacavasso/EXEGESE/blob/72c03e8b3361ef53123f8621574064306be198c1/documentos/VERIFICACAO-D5.md) |
+| EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [e290de8e6800](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/e290de8e6800e95b9c942458b86c2ec7976cf78a) | [Word com diagramas](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/e290de8e6800e95b9c942458b86c2ec7976cf78a/documentos/ARQUITETURA-D5.docx) | [Prova D5](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/e290de8e6800e95b9c942458b86c2ec7976cf78a/documentos/VERIFICACAO-D5.md) |
+
+Regra permanente: atualizar o documento de arquitetura **Word (.docx) com desenhos visuais** dos componentes e fluxogramas em cada revisão; manter os fontes técnicos Markdown/Mermaid. Os três Word D5 foram renderizados e conferidos, três páginas e duas figuras embutidas cada. Figuras não são formas editáveis no Word.
+
+Limites: laboratório Linux, leitura sob política local; não houve instalação no PC físico, teste Windows, CI remoto ou integração real com CAIN/BIM. Próxima rodada: propostas/replanejamento verificáveis e conexão efetiva com portfólio mediante interface e autorização; plataformas adicionais requerem testes reais. PRs seguem em rascunho, sem merge.
