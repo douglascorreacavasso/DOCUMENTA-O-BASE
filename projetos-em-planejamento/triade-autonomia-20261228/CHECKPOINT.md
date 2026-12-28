@@ -38,3 +38,18 @@ DAG, dependências/prioridade persistidas, lease SQLite e token de confirmação
 | EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [86fd7673cf13](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/86fd7673cf13ec39e3ee3834d3294d13f61d01a7) | [Prova D2](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/86fd7673cf13ec39e3ee3834d3294d13f61d01a7/documentos/VERIFICACAO-D2.md) |
 
 Limitações: somente laboratório Linux de leitura, callbacks locais confiáveis, lease local, deadline cooperativo; sem integração CAIN/MÉTIS/BIM/Gerente, modelos locais, Windows, CI, instalação física ou homologação. Próxima rodada: descoberta de tarefas/alternativas dentro do escopo; adaptador Windows somente com validação real; interfaces formais aos existentes sem fundir aprendizado.
+
+
+## D3 — 0.1.0-d3.candidate.1 (28/12/2026)
+
+Primeira descoberta dinâmica delimitada: ÍMPETO lista e cria candidatos por evidência, testa digests, descarta alternativas e conclui somente ao localizar conteúdo esperado; tarefa restante é dispensada. Porta local opcional para propostas de ordenação validada; rejeita nomes externos/duplicatas e mantém fallback determinístico. EXEGESE inclui aliases inequívocos, erro de clarificação e contagem literal em texto. Executor inclui quarta capacidade, comparação de contagem e hash, sonda de plataforma e validação independente do candidato contra recibo de listagem. Três bancos separados e schemas D0 preservados.
+
+79 testes unittest aprovados (52 anteriores + 27 novos: 15 EXEGESE, 18 Executor, 46 integração), três regressões D0 aprovadas. 37 arquivos publicados e verificados por SHA; 21 blobs anteriores preservados por repo; main intacta. Fixture: alvo b.txt descoberto após a.txt incompatível, 3 recibos; callback controlado ordenando b.txt primeiro, 2 recibos. Não é resultado do CAIN real.
+
+| Projeto | Candidato | Commit | Evidência |
+|---|---|---|---|
+| -MPETO | [PR #1](https://github.com/douglascorreacavasso/-MPETO/pull/1) | [e5b24ca86b07](https://github.com/douglascorreacavasso/-MPETO/commit/e5b24ca86b07458a40abb34e490cbff38bffb344) | [Prova D3](https://github.com/douglascorreacavasso/-MPETO/blob/e5b24ca86b07458a40abb34e490cbff38bffb344/documentos/VERIFICACAO-D3.md) |
+| EXEGESE | [PR #1](https://github.com/douglascorreacavasso/EXEGESE/pull/1) | [cd8bd9b6b91b](https://github.com/douglascorreacavasso/EXEGESE/commit/cd8bd9b6b91bba10d2d19d3ef57b93653573934a) | [Prova D3](https://github.com/douglascorreacavasso/EXEGESE/blob/cd8bd9b6b91bba10d2d19d3ef57b93653573934a/documentos/VERIFICACAO-D3.md) |
+| EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [82f35a79c818](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/82f35a79c8184abda80831b8a8951d3e673c6648) | [Prova D3](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/82f35a79c8184abda80831b8a8951d3e673c6648/documentos/VERIFICACAO-D3.md) |
+
+Levantamento por commits fixados da API CAIN, BIM Gerente e MOTRIZ em [PORTFOLIO-D3.md](https://github.com/douglascorreacavasso/-MPETO/blob/e5b24ca86b07458a40abb34e490cbff38bffb344/documentos/PORTFOLIO-D3.md); sem modificar esses projetos. MÉTIS não localizado nominalmente. Porta de proposta testada em callback, não integração real. Linux somente leitura, sonda Windows com recusa simulada, sem modelo neural, CI, instalação física ou homologação. Próxima rodada: contrato versionado de propostas/feedback por receptor, ampliar metas verificáveis e ensaiar CAIN/BIM com conectores reais e ambiente autorizado.
