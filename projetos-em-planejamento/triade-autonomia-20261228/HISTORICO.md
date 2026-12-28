@@ -62,3 +62,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-027: replanejar apenas cauda do pool de ondas, permutação verificada, hash de decisão e cursor persistidos; estratégia por missão opcional na carteira.
 - ADR-028: sexta capacidade POSIX read_only, contagem de palavras por whitespace Unicode, recibo com evidência. Plano Windows sem adaptador funcional.
 - 161 testes locais aprovados, três regressões D0; Word e fontes DOT atualizados; sem homologação externa ou merge.
+
+## 0.1.0-d8.candidate.1 — 28/12/2026
+
+- ADR-029: teto durável de passos reservados por carteira, serviço virtual ponderado, persistência antes do despacho e sem reembolso; reserva pendente impede novas admissões até recuperação explícita.
+- ADR-030: objetivo estático conhecido convertido em proposta DAG canônica, list_first opcional; texto livre não dá autoridade, prévia não despacha e gate continua obrigatório.
+- ADR-031: métrica agregada de texto read_only por duas observações; núcleo puro portátil, preflight Windows sintático sem I/O nem capacidade habilitada.
+- ADR-032: fábrica de replanners por missão, experiência somente verificada; captura final explicitamente invocada.
+- 181 testes locais aprovados, 20 novos, três regressões D0, Word e fontes DOT em todos os repositórios. Candidatos em rascunho, sem homologação externa.
