@@ -1,0 +1,18 @@
+{
+  "base_version": "0.51.6",
+  "candidate_version": "0.51.7",
+  "normalized_lf_sha_before": {
+    "miner.py": "e590de5b31045d62780b544e69e850411290fcb389c2630a97880102c3e36fa7",
+    "entry_final.py": "728a91049b18fc81a038b55a432f316eb688b1a5632b0be86a4bbe3e9da38a41",
+    "launcher_final.cs": "68710c513489777f94a04961f7a834c5dfc99ff6b2471f0e00c9d9cd10254c83",
+    "VERSION": "a6e6be2972c4770e17da184f3df73114c7ef4d5631d4cc5efcadeec2c4a0cc03"
+  },
+  "normalized_lf_sha_after": {
+    "miner.py": "7277eac44c54dc2a94e4e35caff2e91fe7cd03e42e64010b37ed2aa9dff2faf6",
+    "entry_final.py": "9a4ea6da6c47b645d774ac3d7b8c11cf1856fdc89897a060c46513df52a595b1",
+    "launcher_final.cs": "9a3e5d31468ada039acd14680d4f2e2e8200f565c2b22e73ab75ed52f2966cfb",
+    "VERSION": "ac7cf64bdccb403597a5b5117de1bc3e1b985c2f9362e769c0665a4ac54f3a9f"
+  },
+  "scope": "source-only overlay on previously sanitized R6, no private data",
+  "publication_only_correction": "R6 public environment alias CV_OCROTA_MOTORS_ROOT restored; installed R6/R7 local source already points to correct OCROTA path"
+}

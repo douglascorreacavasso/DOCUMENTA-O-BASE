@@ -1,0 +1,220 @@
+{
+  "native_staging": {
+    "schema": "cromaveu-0517-native-staging-qa/1",
+    "exact_payload_candidate": true,
+    "original_baseline_items": 787,
+    "original_rows_preserved_except_two_explicit_retry_items_checkpoints_and_audit": true,
+    "startup_rows_exact": true,
+    "graph_unchanged": true,
+    "quarantined": 9,
+    "native_http_negative_cases": [
+      {
+        "case": "wrong_origin",
+        "http_status": 403,
+        "error": "local_origin"
+      },
+      {
+        "case": "wrong_checkpoint",
+        "http_status": 422,
+        "error": "retry checkpoint changed"
+      },
+      {
+        "case": "wrong_error",
+        "http_status": 422,
+        "error": "retry scope"
+      }
+    ],
+    "actual_retry_receipts": [
+      {
+        "state": "pending",
+        "resume_step": 2,
+        "ota_status": "abstained",
+        "negative_preserved": true,
+        "worker_started": false
+      },
+      {
+        "state": "pending",
+        "resume_step": 2,
+        "ota_status": "abstained",
+        "negative_preserved": true,
+        "worker_started": false
+      }
+    ],
+    "repeat_retry_rejected": true,
+    "worker_never_started": true,
+    "two_downstream_actual_receipts": [
+      {
+        "ota_abstained": true,
+        "prior_error_audit_exact": true,
+        "ocr_native_words": 1,
+        "ocr_assisted_words": 24,
+        "regions": 3,
+        "palette_colors": 8,
+        "native_stages": [
+          3,
+          4,
+          5
+        ],
+        "factories_executed": true,
+        "review": "hypothesis"
+      },
+      {
+        "ota_abstained": true,
+        "prior_error_audit_exact": true,
+        "ocr_native_words": 8,
+        "ocr_assisted_words": 25,
+        "regions": 3,
+        "palette_colors": 8,
+        "native_stages": [
+          3,
+          4,
+          5
+        ],
+        "factories_executed": true,
+        "review": "hypothesis"
+      }
+    ],
+    "live_untouched": true,
+    "no_training": true,
+    "staging_graceful_shutdown": true
+  },
+  "installer": {
+    "schema": "cromaveu-0517-release-candidate",
+    "version": "0.51.7",
+    "installer_sha": "0ff31debdbdbade7ab5ae4696cbd98d01a49f4e0c9c51c7726e90212e67cd67c",
+    "installer_bytes": 35311223,
+    "compiled_files": 397,
+    "changed_vs_0516": [
+      "CROMAVEU Studio.exe",
+      "entry_final.py",
+      "launcher_final.cs",
+      "miner.py",
+      "versao.txt"
+    ],
+    "icons": {
+      "exe": {
+        "sha": "2aa382e4657cf7a99a7b10eacaa3e3596b5ebc6f6dab21fbfe261679153aacac",
+        "sizes_exact": [
+          [
+            16,
+            16
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            48,
+            48
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            256,
+            256
+          ]
+        ]
+      },
+      "setup": {
+        "sha": "0ff31debdbdbade7ab5ae4696cbd98d01a49f4e0c9c51c7726e90212e67cd67c",
+        "sizes_exact": [
+          [
+            16,
+            16
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            48,
+            48
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            256,
+            256
+          ]
+        ]
+      }
+    },
+    "staging_qa_sha": "3e535d4984d9dc87d972bcf2d71f91b41724d9448afefebf6798e56f0ab61e28",
+    "no_private_data_payload": true,
+    "production_setup_not_run": true,
+    "qa_install_matrix": [
+      {
+        "case": "clean_old",
+        "version": "0.51.6",
+        "payload_files_verified": 397,
+        "workspace_exact": true,
+        "production_registry_unchanged": true
+      },
+      {
+        "case": "upgrade_old_to_new",
+        "version": "0.51.7",
+        "payload_files_verified": 397,
+        "workspace_exact": true,
+        "production_registry_unchanged": true
+      },
+      {
+        "case": "repair_new",
+        "version": "0.51.7",
+        "payload_files_verified": 397,
+        "workspace_exact": true,
+        "production_registry_unchanged": true
+      },
+      {
+        "case": "rollback_to_old",
+        "version": "0.51.6",
+        "payload_files_verified": 397,
+        "workspace_exact": true,
+        "production_registry_unchanged": true
+      },
+      {
+        "case": "clean_new",
+        "version": "0.51.7",
+        "payload_files_verified": 397,
+        "workspace_exact": true,
+        "production_registry_unchanged": true
+      }
+    ],
+    "qa_matrix_scope": "same 397 payload files, distinct QA AppId and paths; production setup not executed",
+    "qa_launcher_health_exit": 0,
+    "qa_registry_only": true,
+    "original_live_uninstall_registry_unchanged": true
+  },
+  "live_installed": false,
+  "negative_ota_seed_experiment": {
+    "seeds": 12,
+    "observed": 6,
+    "abstained_insufficient": 6,
+    "no_cherry_pick": true
+  },
+  "sanitized_checkout_reexecution": {
+    "synthetic_retry_contract": 1,
+    "node_planner_cain_regressions": 17,
+    "failed": 0,
+    "publication_environment_alias_fixed": true
+  }
+}
