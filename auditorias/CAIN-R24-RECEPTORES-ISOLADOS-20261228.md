@@ -208,3 +208,9 @@ Inventário ativo SHA-256 `59ee57463ca8cad48304124981227b267f6929ef71aa3de327bcb
 - MOTRIZ: permanece em execução; não houve encerramento, migração ou alteração.
 
 Novo inventário ativo SHA-256 `663a01d19ee9f682c09994a0d756e7bf5dde523a95998aaff6d3fd37d2ba7afe`: mantém 64 registros, 18 atualizações físicas, 19 candidatos CI validados e três CI validados bloqueados para instalação. Nenhuma mudança de escopo, nenhum novo ganho neural demonstrado.
+
+### ORIGAMI — encerramento autorizado confirmado (17h33)
+
+O proprietário autorizou explicitamente o encerramento forçado do ORIGAMI após não haver saída normal disponível. Foram verificados a identidade do launcher e de seu servidor filho, ausência de escrita durante a janela de observação e backup de sete arquivos de dados atuais, com SHA-256 idêntico antes, na cópia e após o encerramento. Somente os dois processos do ORIGAMI foram encerrados; os demais aplicativos permanecem intactos. Os três pins de código do baseline 0.1.1 correspondem ao manifesto do candidato e os sete novos arquivos estão sem colisões. QA de instalação ainda pendente: RAM disponível 7,55 GiB, abaixo do guard de 10,5 GiB. Nenhuma promoção ou alteração nos dados.
+
+Inventário ativo `113dfe0e9b6ee6f05763bb96e471bdbb912d9d99633b16b2557a6db06041ac5d`: mantém 64 registros, 18 físicos, 19 CI, três CI com instalação pendente/bloqueada.
