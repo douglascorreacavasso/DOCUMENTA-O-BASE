@@ -220,3 +220,9 @@ Inventário ativo `113dfe0e9b6ee6f05763bb96e471bdbb912d9d99633b16b2557a6db06041a
 Com RAM novamente acima da margem segura, o código fonte pinado de 0.1.1 recebeu CAIN.R24.1, sem substituir o launcher, servidor, AppId, versão-base ou referencias. [Branch e recibo](https://github.com/douglascorreacavasso/ORIGAMI/blob/70a7d59cd6201803d97b7944934e1be3ee0d5bc3/CAIN-R19-PAPEL-CANDIDATO/README-R24.md). CI 52382686070 (VM) e 52382686691 (browser real) aprovados; Edge local clone e código efetivamente instalado em catálogo sintético PASS. Três propostas R19 primeiro, três inéditas R24 depois de revisão, aplicação e desfazer. 12 arquivos SHA conferidos, quatro originais com backup, rollback fixture, sete dados atuais e cinco arquivos protegidos byte-exatos. Sem uso de referência real, perfil, treino ou promoção de pesos. Recibo SHA-256 `505c544a63cbdeaac73ca031726f088ef4d180f60a3dd12574450ab5379b3d23`.
 
 Inventário ativo `99a3808e1bf053a3a3e88c4cd89f27f47c62c80418505f31f1fc295357f6a6cc`: **64 registros, 19 atualizações físicas, 19 candidatos CI aprovados, dois candidatos CI aprovados com instalação bloqueada (MOTRIZ e TARÔ)**. Demais estados e exclusões mantidos.
+
+### Exclusão TARÔ por decisão do proprietário — 17h57
+
+Douglas retirou TARÔ da lista de integração criativa do CAIN. O teste de um adaptador web alternativo foi interrompido; apenas bancada isolada, sem alteração da instalação atual, perfis, armazenamento ou publicação do novo adaptador. O candidato anterior permanece apenas como histórico; não promover ou retomar esta integração. Não é remoção/desinstalação do programa.
+
+Inventário ativo `285ef7cefe3f80967fc3004f70f7e13ecaf704d0c0a7e8b29bf198d5464d8d31`: **63 registros, 19 atualizações físicas, 19 candidatos CI validados e um CI bloqueado para instalação, MOTRIZ**. Não alterar o escopo dos demais projetos ou as três exclusões anteriores.
