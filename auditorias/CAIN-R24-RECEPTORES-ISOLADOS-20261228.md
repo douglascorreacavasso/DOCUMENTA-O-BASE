@@ -162,3 +162,11 @@ Quatorze programas distintos com atualizações físicas nesta rodada. Fila seri
 - MOTRIZ: 0.5.1 Fusão não recebe diretamente rotas CAIN tipificadas do PR2; identidade e experiência da versão funcional 0.4.2 devem ser preservadas. Adendo de auditoria e plano incremental 023c5117318ebd38394ca8871e485e07f8074389; candidato de compatibilidade com fixtures sem alterar o processo ativo, não executar migração real até validação e autorização apropriada.
 
 Inventário cumulativo SHA-256 `ab929b83777fbf2d9023cf540ab18410985d762574e491a080259bb9826a7890`: 66 registros, 18 programas distintos com atualização física nesta rodada, 18 candidatos com CI aprovada registrados separadamente, 2 CI aprovadas com instalação bloqueada, 1 instalador pendente, 1 demo parcial CI, 1 Fórmulas em fila e demais bloqueios/negativos/exclusões explícitos. Não é conclusão de 66 redes neurais treinadas.
+
+### Escopo definitivo corrigido pelo proprietário — 13h14:37 BRT
+
+**Retirados permanentemente da lista ativa:** Arquiteto Infinity, Studio Games e Estúdio Xodó (Studio-XODO). **XODÓ V7 R39B permanece**; é um projeto diferente do Estúdio Xodó. PLAYER é o único estúdio/plataforma de criação de games. Não pesquisar, testar, atualizar ou reinstalar os três excluídos. Não apagar, desinstalar nem desfazer registros históricos.
+
+O inventário de 66 registros continha Studio Games (ID2) e Arquiteto Infinity (ID6), mas não Estúdio Xodó como entrada distinta. A lista revisada contém **64 registros**, mantendo os IDs históricos, incluindo XODÓ (ID3) e PLAYER (ID1). Dos 18 programas anteriormente atualizados nesta rodada, **16 continuam no escopo**; dois foram excluídos depois da atualização. A decisão não implica remover arquivos ou reverter instalações. SHA-256 do inventário ativo: `c391352a453c140ee3b11fd455365fbf501b4c12e2e6467cb7eea6eb7751a12e`.
+
+A auditoria neural separada R10 de 98 entradas continha os três nomes (IDs13,24,46). A revisão [R11 ativa](./CHECKLIST-ROLLOUT-MOTORES-NEURAIS-R11-ATIVO-20261228.md) possui **95 entradas**, 11 validações históricas inalteradas, sem novas aprovações de treinamento. Esta decisão substitui referências antigas de escopo, não altera provas históricas. 
