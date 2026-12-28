@@ -1,0 +1,205 @@
+{
+  "source_tests": {
+    "passed": 17,
+    "failures": 0,
+    "suite": [
+      "planner.test.mjs",
+      "creative-r19.test.mjs"
+    ]
+  },
+  "native_ui": {
+    "native_entry": "entry_final.py --health isolated",
+    "source_prompt": "Criar catálogo de produtos com busca",
+    "real_ui_control": "Criar com CAIN R19",
+    "variants": [
+      {
+        "kind": "planner:catalogo:cain-focus-soft",
+        "items": 22,
+        "receipt": "a68b5ca6c9880f19b1477569686900bca9e4c0e64a57fbc234a96660260c60e4"
+      },
+      {
+        "kind": "planner:catalogo:cain-rail-solid",
+        "items": 22,
+        "receipt": "eb368529321e4d57c102ac413c656ecf19a2024dd0e1d8bce7e04f945403df2d"
+      }
+    ],
+    "base_unchanged_until_approval": true,
+    "explicit_apply_and_rollback": true,
+    "feedback_is_project_local": true,
+    "errors": [],
+    "no_live_import": true
+  },
+  "local_preservation": {
+    "scope": "production SQLite read-only backup into isolated candidate workspace, no original file writes, no mining",
+    "all_original_rows_exact": true,
+    "database_row_counts": {
+      "design-mining.sqlite": {
+        "items": 116,
+        "scans": 10,
+        "scan_items": 110,
+        "checkpoints": 0,
+        "quarantine": 7,
+        "region_feedback": 0,
+        "audit": 3
+      },
+      "visual-design-pulses.sqlite": {
+        "nodes": 335,
+        "edges": 1121,
+        "jobs": 33,
+        "feedback": 0,
+        "changes": 0,
+        "sqlite_sequence": 0,
+        "ux_invariants": 12,
+        "mined_observations": 105
+      }
+    },
+    "native_status": {
+      "items": 116,
+      "counts": {
+        "pending": 0,
+        "running": 0,
+        "done": 109,
+        "error": 0
+      },
+      "quarantined": 7
+    },
+    "graph_counts": {
+      "nodes": 335,
+      "edges": 1121,
+      "jobs": 33
+    },
+    "no_live_import": true
+  },
+  "local_installer": {
+    "schema": "cromaveu-0516-release-candidate",
+    "version": "0.51.6",
+    "installer_sha": "8445de511b645221261c577d63930e91bb1a702f3b14b6e64d084f824e9525cc",
+    "installer_bytes": 35310489,
+    "compiled_files": 397,
+    "icons": {
+      "exe": {
+        "sha": "1d455a84df4fef5d214dbb3ca6096cbef008ae9211a47b55b6fae606f016d142",
+        "icon_sizes_exact": [
+          [
+            16,
+            16
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            48,
+            48
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            256,
+            256
+          ]
+        ]
+      },
+      "setup": {
+        "sha": "8445de511b645221261c577d63930e91bb1a702f3b14b6e64d084f824e9525cc",
+        "icon_sizes_exact": [
+          [
+            16,
+            16
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            48,
+            48
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            256,
+            256
+          ]
+        ]
+      }
+    },
+    "physical_launcher_health_exit": 0,
+    "qa_ui_sha": "2ca61e2268a925fd48f2b7403b7b1a26cee34cbc33e910677249bda660825b2d",
+    "preservation_sha": "74ecb0dba5c0564d30fcad42184d67e68930644b7f82868545f256c3700dff99",
+    "original_icon_and_workspace_root_exact": true,
+    "no_private_db_or_runtime_log_payload": true,
+    "setup_not_run": true
+  },
+  "installed": false,
+  "private_payload_in_git": false,
+  "prior_combined_native_0515": {
+    "scope": "isolated package checkout; no production write",
+    "checks": [
+      "original 116 items and evidence graph 105/335/1121 intact",
+      "actual evidence recall and unchanged native plan receipt",
+      "evidence invalid source/origin refused without job",
+      "3 native crops and 3 associated 1200 representations, idempotent, no extra items",
+      "true hybrid OCR results 3/3, exact region/palette/composition, native OCR preserved",
+      "all original 116 source entries and original graph evidence unchanged; only QA job added"
+    ],
+    "results": [
+      {
+        "native_regions": 20,
+        "native_ocr": 6,
+        "assisted_ocr": 9,
+        "same_native_geometry": true,
+        "same_assisted_ocr": true
+      },
+      {
+        "native_regions": 36,
+        "native_ocr": 29,
+        "assisted_ocr": 64,
+        "same_native_geometry": true,
+        "same_assisted_ocr": true
+      },
+      {
+        "native_regions": 24,
+        "native_ocr": 3,
+        "assisted_ocr": 45,
+        "same_native_geometry": true,
+        "same_assisted_ocr": true
+      }
+    ],
+    "native_status": {
+      "items": 119,
+      "counts": {
+        "pending": 0,
+        "running": 0,
+        "done": 112,
+        "error": 0
+      },
+      "quarantined": 7
+    }
+  },
+  "sanitized_checkout_reexecution": {
+    "node": 17,
+    "synthetic_provenance_python": 1,
+    "scope": "actual source-board and OCR representation registration/replay/identity; no OCR text inference in this synthetic test"
+  }
+}

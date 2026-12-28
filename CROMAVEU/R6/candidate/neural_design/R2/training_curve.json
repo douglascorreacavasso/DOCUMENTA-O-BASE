@@ -1,0 +1,80 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 4.657720739025879,
+    "threshold": 0.6,
+    "validation": {
+      "intent_accuracy": 0.8822,
+      "constraint_micro_f1": 0.90782,
+      "constraint_macro_f1": 0.838,
+      "constraint_exact": 0.6293,
+      "critical_min_recall": 0.98892
+    },
+    "seconds": 3.997
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.6395010545736161,
+    "threshold": 0.6,
+    "validation": {
+      "intent_accuracy": 0.8879,
+      "constraint_micro_f1": 0.93298,
+      "constraint_macro_f1": 0.94541,
+      "constraint_exact": 0.6897,
+      "critical_min_recall": 0.99926
+    },
+    "seconds": 4.417
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.2565673003536858,
+    "threshold": 0.6,
+    "validation": {
+      "intent_accuracy": 0.8897,
+      "constraint_micro_f1": 0.93493,
+      "constraint_macro_f1": 0.95337,
+      "constraint_exact": 0.6933,
+      "critical_min_recall": 0.99963
+    },
+    "seconds": 4.03
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.16300878682719855,
+    "threshold": 0.6,
+    "validation": {
+      "intent_accuracy": 0.8899,
+      "constraint_micro_f1": 0.93451,
+      "constraint_macro_f1": 0.95463,
+      "constraint_exact": 0.6901,
+      "critical_min_recall": 0.99963
+    },
+    "seconds": 3.898
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.12291528300743423,
+    "threshold": 0.6,
+    "validation": {
+      "intent_accuracy": 0.89,
+      "constraint_micro_f1": 0.93467,
+      "constraint_macro_f1": 0.95583,
+      "constraint_exact": 0.6902,
+      "critical_min_recall": 0.99963
+    },
+    "seconds": 4.142
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.10126021771233988,
+    "threshold": 0.6,
+    "validation": {
+      "intent_accuracy": 0.8906,
+      "constraint_micro_f1": 0.93505,
+      "constraint_macro_f1": 0.95719,
+      "constraint_exact": 0.6908,
+      "critical_min_recall": 0.99963
+    },
+    "seconds": 4.432
+  }
+]

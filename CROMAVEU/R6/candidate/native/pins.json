@@ -1,0 +1,37 @@
+[
+  {
+    "repo": "OTA",
+    "commit": "55d09ce06ac8b84c5ff1eaeee28d326f32bd8bb6",
+    "path": "ota/material_appearance.py",
+    "vendor": "ota/material_appearance.py",
+    "git_blob_sha": "7e9f6f811d03604829a79748dc14f1a4c0b8708a"
+  },
+  {
+    "repo": "OTA",
+    "commit": "55d09ce06ac8b84c5ff1eaeee28d326f32bd8bb6",
+    "path": "ota/visao3d.py",
+    "vendor": "ota/visao3d.py",
+    "git_blob_sha": "d11ef5f48809f786858db5e317e92ba3dec92a1b"
+  },
+  {
+    "repo": "OTA",
+    "commit": "a2bfe049d9244615f609181a19224dbeae1f79bc",
+    "path": "modulos/iris/iris/core.py",
+    "vendor": "iris/core.py",
+    "git_blob_sha": "12401955efff94e1274a5de423c6472c05134983"
+  },
+  {
+    "repo": "OCROTA",
+    "commit": "d89f0a78c65aad33ceed3054f2d62455075527cb",
+    "path": "programa/motores/ocr_camadas.py",
+    "vendor": "ocrota/ocr_camadas.py",
+    "git_blob_sha": "6dddd281bf35326f5acbc843ad920f5780df68fe"
+  },
+  {
+    "repo": "VOTRA-Vis-o-ptica-Tridimensional-em-Rob-s-e-Ambientes",
+    "commit": "bdf7795cc80e3a94324a7828f9b6161d667f8ae0",
+    "path": "votra/motriz_layers/seg_cpu.py",
+    "vendor": "votra/motriz_layers/seg_cpu.py",
+    "git_blob_sha": "86a48f98d2b3e03b88047e432661323ec501c8c3"
+  }
+]

@@ -1,0 +1,17 @@
+/* Extension R2: preserve original R0.39 static visual and native CIS creation.
+   Ordinary desks are five independent CSS path transforms. */
+.cosmic-bg .wander-layer{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity 1.1s ease;overflow:visible}
+.cosmic-bg .wander-orb{display:block;position:absolute;left:50%;top:50%;margin:0;pointer-events:none;transform-origin:center;will-change:transform;background:none!important;border:0!important}
+.cosmic-bg .wander-surface{display:block;position:absolute;inset:0;background-size:100% 100%;background-repeat:no-repeat;border-radius:50%;mask-image:radial-gradient(ellipse closest-side at 50% 50%,#000 0 75%,rgba(0,0,0,.75) 88%,transparent 100%);filter:blur(.8cqh) saturate(1.04);animation:cw-spectrum var(--spectrum-duration,91s) ease-in-out var(--spectrum-delay,0s) infinite}
+@keyframes cw-spectrum{0%,100%{filter:blur(.8cqh) saturate(1.04) hue-rotate(0deg)}35%{filter:blur(.8cqh) saturate(1.12) hue-rotate(12deg)}70%{filter:blur(.8cqh) saturate(1.06) hue-rotate(-8deg)}}
+.cosmic-bg.cis-live[data-motion-kind="wander"] .wander-layer{opacity:1!important}
+.cosmic-bg.cis-live[data-motion-kind="wander"] .motion-layer,.cosmic-bg.cis-live[data-motion-kind="wander"] .ref-layer{opacity:0!important}
+.cosmic-bg.cis-live[data-motion-kind="creation"] .motion-layer{opacity:1!important;transition:opacity 1.1s ease}
+.cosmic-bg.cis-live[data-motion-kind="static"] .wander-layer,.cosmic-bg.cis-live[data-reduced="true"] .wander-layer{opacity:0!important}
+.cosmic-bg:not([data-motion-kind="wander"]) .wander-surface{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.cosmic-bg .wander-layer{opacity:0!important;transition:none!important}.cosmic-bg .wander-orb,.cosmic-bg .wander-surface{animation-play-state:paused!important;transition:none!important}}
+/* Keep static poster resident behind the moving CIS base, and fade instead of
+   removing a background URL when switching. Reference pixels unchanged. */
+.cosmic-bg.cis-live{background:#312143 url(assets/poster-no-stars.jpg) center/100% 100% no-repeat!important}
+.cosmic-bg.cis-live::before{background:url(assets/cis-base.jpg) center/100% 100% no-repeat!important;transition:opacity 1.1s ease}
+.cosmic-bg.cis-live[data-state="reference"]::before,.cosmic-bg.cis-live[data-reduced="true"]::before{background:url(assets/cis-base.jpg) center/100% 100% no-repeat!important;opacity:0!important}
