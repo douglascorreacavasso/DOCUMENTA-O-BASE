@@ -14,3 +14,9 @@
 ## Registro obrigatório de evolução
 Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motivo, autor, provas reais, negativos, regressões, bloqueios, versão candidata, decisão de promoção e rollback. Atualizar README, arquitetura, fluxos, contrato e plano quando afetados. Não declarar homologado a partir de desenho, arquivo ou teste sintético.
 
+
+## 0.1.0-d1.candidate.1 — 28/12/2026
+
+- ADR-006: corte vertical inicial de critérios de leitura, gramática fechada e adaptador POSIX; nenhuma autorização derivada de texto.
+- ADR-007: bases SQLite independentes e recibos vinculados ao escopo, idempotência e hash de evidência; retomada explicitamente autorizada.
+- 24 testes funcionais aprovados localmente. PRs em rascunho e evidência em CHECKPOINT.md. Nenhuma homologação externa.

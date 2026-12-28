@@ -10,3 +10,16 @@ Repositórios individuais localizados na conta douglascorreacavasso, atualizaç�
 
 Total: 57 novos arquivos nos três repositórios. D0 somente desenho e teste de contrato; não é código operacional ou instalação. 3 schemas + 3 fixtures + 7 negativos + 3 hashes por cópia, não 3 motores independentes homologados. Próximos candidatos: Executor R1 read-only Windows/Linux em sandbox, EXEGESE R1 compilador declarativo, ÍMPETO R1 missão persistente com simulação rotulada. A DOCUMENTAÇÃO BASE mantém o índice e os princípios da tríade, com cada repositório como fonte individual autoritativa.
 
+
+
+## D1 — 0.1.0-d1.candidate.1 (28/12/2026)
+
+Primeiro corte vertical da tríade: critério -> ÍMPETO -> EXEGESE -> Executor -> recibo/evidência -> conclusão. Uma ativação, três tarefas de leitura verificadas. Funções locais e três bancos SQLite independentes. Contratos 1.0.0 preservados. Linux x86_64, Python 3.12.16. Regressão D0 nos três repos e 24 testes unittest finais aprovados (4 EXEGESE, 5 Executor, 15 integração). 39 arquivos candidatos conferidos por SHA de blob; 13 arquivos de base preservados por repo, mains intactas.
+
+| Projeto | Candidato | Commit | Evidência |
+|---|---|---|---|
+| -MPETO | [PR #1](https://github.com/douglascorreacavasso/-MPETO/pull/1) | [4dbc8e6af588](https://github.com/douglascorreacavasso/-MPETO/commit/4dbc8e6af5883def7227f111e9e3a2d3ece82c31) | [Prova D1](https://github.com/douglascorreacavasso/-MPETO/blob/4dbc8e6af5883def7227f111e9e3a2d3ece82c31/documentos/VERIFICACAO-D1.md) |
+| EXEGESE | [PR #1](https://github.com/douglascorreacavasso/EXEGESE/pull/1) | [a90d8e27cba2](https://github.com/douglascorreacavasso/EXEGESE/commit/a90d8e27cba2d8001fab89cb98598427fcadee5e) | [Prova D1](https://github.com/douglascorreacavasso/EXEGESE/blob/a90d8e27cba2d8001fab89cb98598427fcadee5e/documentos/VERIFICACAO-D1.md) |
+| EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [60d122473f8e](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/60d122473f8e9a2291c76b3acccfe4dd90aca4e6) | [Prova D1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/60d122473f8e9a2291c76b3acccfe4dd90aca4e6/documentos/VERIFICACAO-D1.md) |
+
+Não homologado: DAG, leases, cancelamento, retries, mecanismos de criatividade ou aprendizado, CAIN/MÉTIS/BIM/Gerente, IPC autenticado, Windows/macOS e instalação física. Recibos são observações locais, não assinaturas criptográficas; nenhuma execução arbitrária ou externa. Próximo corte: fila com dependências e recuperação controlada, interpretação ampliada e adaptadores comprovados em ambientes autorizados.

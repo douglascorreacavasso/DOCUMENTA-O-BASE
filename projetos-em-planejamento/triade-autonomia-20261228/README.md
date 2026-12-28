@@ -1,8 +1,8 @@
 # Tríade da autonomia — ÍMPETO, EXEGESE e EXECUTOR UNIVERSAL
 
 **Direção e idealização:** Douglas Corrêa Cavasso  
-**Revisão:** 0.1.0-draft.1 · 28/12/2026  
-**Estado:** documentação de engenharia inicial — proposta, não software implementado, homologado ou instalado.  
+**Revisão:** 0.1.0-d1.candidate.1 · 28/12/2026  
+**Estado:** piloto local implementado em três candidatos separados; não homologado nem instalado.  
 **Portfólio:** [DOCUMENTAÇÃO BASE](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE); [Protocolo Universal](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PROTOCOLO.md); [PTSA v1](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PTSA_PROTOCOLO_V1.0.md).
 
 ## Decisão de arquitetura
@@ -94,3 +94,7 @@ Os marcos são metas, não percentuais de maturação. Seguir PTSA: cada ciclo v
 ## Checkpoint de publicação
 
 [Commits individuais verificados e evidências D0](CHECKPOINT.md).
+
+## Piloto D1
+
+[Checkpoint atualizado](CHECKPOINT.md#d1--010-d1candidate1-28122026): três candidatos de software, testados em Linux via operações reais de leitura em fixtures. Integrações externas ainda propostas.
