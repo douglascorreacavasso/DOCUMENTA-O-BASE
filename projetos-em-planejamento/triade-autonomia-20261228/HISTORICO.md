@@ -54,3 +54,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-023: quinta capacidade POSIX read_only, contagem LF em UTF-8 e verificação por duas observações, política independente do Executor.
 - ADR-024: adapter CAIN opt-in somente loopback, instância configurada, resposta validada como permutação; double HTTP, sem modelo real. Aprendizado anterior tem prioridade.
 - 140 testes aprovados, três regressões D0. Word com desenhos e fontes DOT por candidato; sem homologação externa, sem merge.
+
+## 0.1.0-d7.candidate.1 — 28/12/2026
+
+- ADR-025: portfólio local durável de missões explicitamente autorizadas, round-robin e quantum; limites separados, serviço indisponível adiado no ciclo de ativação, retomada aprovada.
+- ADR-026: prévia de DAG explícito no EXEGESE, validação de ciclos e dependências; gate ÍMPETO exige aprovação e correspondência integral aos critérios, sem inferir autorização.
+- ADR-027: replanejar apenas cauda do pool de ondas, permutação verificada, hash de decisão e cursor persistidos; estratégia por missão opcional na carteira.
+- ADR-028: sexta capacidade POSIX read_only, contagem de palavras por whitespace Unicode, recibo com evidência. Plano Windows sem adaptador funcional.
+- 161 testes locais aprovados, três regressões D0; Word e fontes DOT atualizados; sem homologação externa ou merge.
