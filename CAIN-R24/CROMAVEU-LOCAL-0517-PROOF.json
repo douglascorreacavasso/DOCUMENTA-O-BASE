@@ -1,0 +1,21 @@
+{
+  "rollback_fixture": 41,
+  "scope": "installed technical workflow/handler tested by genuine WebView2 with isolated fixture workspace, no actual miner/production profile opened; incremental on 0.51.7, not integral release; MLP cold-start remains synthetic lab only",
+  "normal_no_r24": 10,
+  "workflow_checks": 10,
+  "payload_hashes_verified": 41,
+  "old_qa_workers_preserved": 3,
+  "candidate_native_gui_checks": 4,
+  "base_version": "0.51.7",
+  "status": "installed_incremental_and_verified",
+  "hosts_running_after_QA": 0,
+  "double_backup_originals": 5,
+  "schema": "cromaveu-r24-workflow-final/1",
+  "installed_native_gui_checks": 4,
+  "r24_positive": 5,
+  "abstention": 6,
+  "launcher_sha_unchanged": true,
+  "matrix_cases": 21,
+  "protected_hashes_verified": 19,
+  "installed_route_syntax_verified": true
+}

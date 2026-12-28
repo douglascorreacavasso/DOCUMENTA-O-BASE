@@ -1,4 +1,4 @@
-# CROMAVÉU Studio 0.51.7 — CAIN R24 (bancada local, não promovida)
+# CROMAVÉU Studio 0.51.7 — CAIN R24 (bancada local e patch incremental verificado)
 
 ## Estado e escopo
 
@@ -33,3 +33,13 @@ As alternativas R24 são materializadas pelo compositor nativo e avaliadas indep
 A matriz anterior de bancada usava altura 620 para explorar o compositor isolado, fora das alturas aceitas pelo contrato integral. Portanto não constituía prova de workflow. A nova matriz usa altura 640 aceita pelo host: 21/21 projetos válidos, 10 casos com alternativas existentes suficientes, 5 com fallback R24 e duas a três candidatas R24 aprovadas no filtro, 6 abstenções; todos imutáveis durante a geração. Dez provas do workflow real com servidor de fixture HTTP: caminho normal sem chamada R24, fallback, contrato de candidatas, aprovação humana, recibo adulterado recusado, aplicação e reversão em projeto sintético, tela estreita, falha do motor, origem e campos indevidos.
 
 Diff técnico candidato separado da bancada anterior: cinco arquivos existentes alterados e 36 novos, backup de originais e rollback de 41/41 em fixture; 19 hashes dos módulos originais comparados com a instalação 0.51.7 intacta. Não é patch instalado. O servidor de fixture utiliza o handler real candidato, mas não inicia servidor/worker de mineração, GUI nativa ou dados reais. A integração de workflow está demonstrada nessa bancada; QA nativa e pacote/instalação ainda pendentes. A MLP cold-start permanece apenas no perfil sintético separado, sem treino e sem uso de perfil de produção. Sem repositório próprio identificado, nenhum código-fonte foi publicado nesta documentação.
+## Atualização técnica autorizada — 28/12/2026
+
+Depois de confirmação explícita da janela sem mineração ativa, o patch incremental do workflow R24 foi aplicado exclusivamente na instalação existente 0.51.7. Não se criou repositório duplicado nem se inventou uma versão de instalador integral. Os três trabalhadores antigos de QA foram preservados, sem encerramento. Não foram abertos dados de produção, workspace, perfil, projetos ou acervo.
+
+- QA nativa em clone: launcher WebView2 byte-idêntico, perfil/workspace fixture, servidor loopback com handler candidato e sem iniciar minerador. Quatro provas: modo normal/R19 sem disparo R24, fallback com três artboards renderizados, seleção explícita/validação/aprovação/aplicação/reversão sintética, abstenção em tela estreita.
+- Backup duplo dos cinco originais e rollback 41/41 em fixture. Patch aplicado com 41/41 SHA conferidos, 19/19 hashes técnicos protegidos (14 módulos base e 5 R19), launcher original intacto.
+- QA nativa pós-patch usando os módulos efetivamente instalados no mesmo launcher clonado e outro workspace/perfil sintético: quatro provas aprovadas, encerramento normal; rota do entrypoint instalado conferida por análise de sintaxe. Nenhum teste iniciou o servidor real de mineração.
+- A instalação 0.51.7 agora contém o fallback R24 ligado ao botão/workflow criativo. A MLP permanece em cold-start somente no perfil da bancada sintética separada, sem treino ou alegação de aprendizagem de produção. Não se afirma homologação de pacote integral, do perfil real ou de todos os usos do programa.
+
+[Recibo sanitizado de implantação](CROMAVEU-LOCAL-0517-PROOF.json).
