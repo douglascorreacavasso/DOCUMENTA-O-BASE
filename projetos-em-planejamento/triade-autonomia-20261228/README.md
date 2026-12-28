@@ -170,3 +170,15 @@ Candidatos em revisão, não homologados em Windows/BIM/CAIN real.
 | EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [554163b11bc5](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/554163b11bc557fb96d4d17d209199aae00443a5) | [Word com desenhos](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/554163b11bc557fb96d4d17d209199aae00443a5/documentos/ARQUITETURA-D9.docx) | [Prova D9](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/554163b11bc557fb96d4d17d209199aae00443a5/documentos/VERIFICACAO-D9.md) |
 
 Candidatos em revisão; Windows não homologado, BIM/CAIN real pendentes.
+
+## Piloto D10
+
+[Checkpoint D10](CHECKPOINT.md): ativação persistente, estimativa observada, escolha explícita de seed, grants estáticos e sonda Windows por missão; 222 testes locais. Word com seis desenhos incorporados e fontes DOT preservadas.
+
+| Projeto | Candidato | Commit | Arquitetura Word | Evidência |
+|---|---|---|---|---|
+| ÍMPETO | [PR #1](https://github.com/douglascorreacavasso/-MPETO/pull/1) | [dbe524412f35](https://github.com/douglascorreacavasso/-MPETO/commit/dbe524412f3508c1a75e1366103db0fb962e0076) | [Word com desenhos](https://github.com/douglascorreacavasso/-MPETO/blob/dbe524412f3508c1a75e1366103db0fb962e0076/documentos/ARQUITETURA-D10.docx) | [Prova D10](https://github.com/douglascorreacavasso/-MPETO/blob/dbe524412f3508c1a75e1366103db0fb962e0076/documentos/VERIFICACAO-D10.md) |
+| EXEGESE | [PR #1](https://github.com/douglascorreacavasso/EXEGESE/pull/1) | [f2fb78e380da](https://github.com/douglascorreacavasso/EXEGESE/commit/f2fb78e380daae1424797a111107865075eb0e53) | [Word com desenhos](https://github.com/douglascorreacavasso/EXEGESE/blob/f2fb78e380daae1424797a111107865075eb0e53/documentos/ARQUITETURA-D10.docx) | [Prova D10](https://github.com/douglascorreacavasso/EXEGESE/blob/f2fb78e380daae1424797a111107865075eb0e53/documentos/VERIFICACAO-D10.md) |
+| EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [eecca416e19f](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/eecca416e19ff865127bcd75d851378f8f8abdd7) | [Word com desenhos](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/eecca416e19ff865127bcd75d851378f8f8abdd7/documentos/ARQUITETURA-D10.docx) | [Prova D10](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/eecca416e19ff865127bcd75d851378f8f8abdd7/documentos/VERIFICACAO-D10.md) |
+
+Candidatos em revisão; Windows não homologado, BIM/CAIN real pendentes.

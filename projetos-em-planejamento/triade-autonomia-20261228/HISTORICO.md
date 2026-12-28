@@ -78,3 +78,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-035: diagnóstico estático de slots correlacionado, sem comando, mutação ou autoridade; prévia D8 e gate separados.
 - ADR-036: sonda Windows candidata relativa a handle de raiz confiável, separada de catálogo e RPC; double não comprova funcionamento nativo. Gate explícito e ensaio opt-in.
 - 201 testes locais aprovados, 20 novos, três regressões D0. Word D9 e fontes DOT em todos os repositórios; sem merge ou homologação externa.
+
+## 0.1.0-d10.candidate.1 — 28/12/2026
+
+- ADR-037: ativação identificada e cota de ticks persistente, consumo atômico com reserva D8; retomada e fechamento explícitos, sem reembolso ou daemon.
+- ADR-038: duração descritiva por escopo/capacidade a partir de recibos revalidados, deduplicação, p75 empírico e fallback; somente prioridade, sem autoridade ou garantia.
+- ADR-039: critérios SHA esperado e tamanho máximo, alternativas de listagem e seed escolhido explicitamente, sem inferência de autoridade.
+- ADR-040: autorização estática opt-in do Executor por ID e inputs, binding de perfil, verificador do critério independente; sonda Windows por missão isolada sem recibo/catálogo.
+- 222 testes locais aprovados, 21 novos, três regressões D0, três documentos Word com seis desenhos; sem merge ou homologação externa.
