@@ -23,3 +23,18 @@ Primeiro corte vertical da tríade: critério -> ÍMPETO -> EXEGESE -> Executor 
 | EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [60d122473f8e](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/60d122473f8e9a2291c76b3acccfe4dd90aca4e6) | [Prova D1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/60d122473f8e9a2291c76b3acccfe4dd90aca4e6/documentos/VERIFICACAO-D1.md) |
 
 Não homologado: DAG, leases, cancelamento, retries, mecanismos de criatividade ou aprendizado, CAIN/MÉTIS/BIM/Gerente, IPC autenticado, Windows/macOS e instalação física. Recibos são observações locais, não assinaturas criptográficas; nenhuma execução arbitrária ou externa. Próximo corte: fila com dependências e recuperação controlada, interpretação ampliada e adaptadores comprovados em ambientes autorizados.
+
+
+## D2 — 0.1.0-d2.candidate.1 (28/12/2026)
+
+DAG, dependências/prioridade persistidas, lease SQLite e token de confirmação, journal pré-despacho, consulta de recibos, tentativa limitada e cancelamento cooperativo em ÍMPETO. EXEGESE: catálogo e interseção de autorização/disponibilidade, gramática fechada ampliada. Executor: leitura de tamanho, dependências verificadas por recibo local, catálogo, lookup, associação única de tarefa/chave. Três bancos separados, nenhum schema 1.0.0 alterado.
+
+52 testes unittest aprovados: 24 D1 preservados + 28 D2 (10 EXEGESE, 12 Executor, 30 integração); regressões contratuais D0 nos três OK. Dois encerramentos reais de subprocessos antes/depois do recibo; lease antecipado na fixture para simular 60s; retomada explícita e contagem de recibos verificada. 33 arquivos publicados e comparados por SHA; 18 blobs anteriores preservados por repo; main intacta.
+
+| Projeto | Candidato | Commit | Evidência |
+|---|---|---|---|
+| -MPETO | [PR #1](https://github.com/douglascorreacavasso/-MPETO/pull/1) | [358831b2d85e](https://github.com/douglascorreacavasso/-MPETO/commit/358831b2d85e45a03e2a706b8f109d8aefa663f4) | [Prova D2](https://github.com/douglascorreacavasso/-MPETO/blob/358831b2d85e45a03e2a706b8f109d8aefa663f4/documentos/VERIFICACAO-D2.md) |
+| EXEGESE | [PR #1](https://github.com/douglascorreacavasso/EXEGESE/pull/1) | [3badbbb177ab](https://github.com/douglascorreacavasso/EXEGESE/commit/3badbbb177ab6673aead3f02be2503e224af9c2f) | [Prova D2](https://github.com/douglascorreacavasso/EXEGESE/blob/3badbbb177ab6673aead3f02be2503e224af9c2f/documentos/VERIFICACAO-D2.md) |
+| EXECUTOR-UNIVERSAL | [PR #1](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/1) | [86fd7673cf13](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/86fd7673cf13ec39e3ee3834d3294d13f61d01a7) | [Prova D2](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/86fd7673cf13ec39e3ee3834d3294d13f61d01a7/documentos/VERIFICACAO-D2.md) |
+
+Limitações: somente laboratório Linux de leitura, callbacks locais confiáveis, lease local, deadline cooperativo; sem integração CAIN/MÉTIS/BIM/Gerente, modelos locais, Windows, CI, instalação física ou homologação. Próxima rodada: descoberta de tarefas/alternativas dentro do escopo; adaptador Windows somente com validação real; interfaces formais aos existentes sem fundir aprendizado.

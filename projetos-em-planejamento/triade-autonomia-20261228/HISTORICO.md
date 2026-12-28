@@ -20,3 +20,9 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-006: corte vertical inicial de critérios de leitura, gramática fechada e adaptador POSIX; nenhuma autorização derivada de texto.
 - ADR-007: bases SQLite independentes e recibos vinculados ao escopo, idempotência e hash de evidência; retomada explicitamente autorizada.
 - 24 testes funcionais aprovados localmente. PRs em rascunho e evidência em CHECKPOINT.md. Nenhuma homologação externa.
+
+## 0.1.0-d2.candidate.1 — 28/12/2026
+
+- ADR-008: DAG explícito imutável, prioridade local, lease SQLite e journal pré-despacho; estados de incerteza sem falso sucesso.
+- ADR-009: consulta de recibos históricos e replay limitado do mesmo comando read-only, sem repetir depois de confirmação.
+- ADR-010: catálogo é interseção de autorização e capacidade disponível; não concede privilégio. 52 testes unitários/integrados aprovados no laboratório Linux.
