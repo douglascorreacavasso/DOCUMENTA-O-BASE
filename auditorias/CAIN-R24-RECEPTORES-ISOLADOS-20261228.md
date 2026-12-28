@@ -200,3 +200,11 @@ Inventário ativo `e61bf414f04bf857b17e494dc43333eeaa8c9e57c8b608922daf2646dd63d
 [Branch ORIGAMI R24 papel virtual](https://github.com/douglascorreacavasso/ORIGAMI/tree/candidate/cain-r24-papel-virtual-20261228), 87bb4b25cddf5e70f1c4cd51533d7b4aa2e52af7; CI 52340463783 verde, sete blobs conferidos. 39/39 provas, cinco contornos sintéticos, 15 propostas decorativas inéditas após esgotamento/revisão de R19, área/contorno/estado preservados, negativa e abstenção. MLP em partida fria, sem superioridade universal ou treinamento. Instalação 0.1.1 segue aberta e preservada; atualização somente após janela de encerramento normal, sem descartar trabalho.
 
 Inventário ativo SHA-256 `59ee57463ca8cad48304124981227b267f6929ef71aa3de327bcba8ffe415cf8`: 64 registros, 18 atualizações físicas, 19 candidatos CI aprovados e 3 candidatos CI aprovados com instalação bloqueada. ORIGAMI foi movido do bloqueio de app em uso para este último grupo. Nenhum projeto excluído reintroduzido.
+
+### Rechecagem de compatibilidade e sessões ativas — 15h05
+
+- ORIGAMI: encerramento normal autorizado e tentado; aplicativo e servidor de segundo plano não apresentaram janela própria nem mecanismo normal de saída disponível. A sessão permanece preservada, sem encerramento forçado ou substituição da instalação.
+- ORFEU: instalação atual 1.0.41 em execução, não equivalente à fonte 1.0.39 do candidato [PR2](https://github.com/douglascorreacavasso/ORFEU/pull/2). CI do diagnóstico numérico não musical aprovado, mas comparador robusto MAD fixo e R24 ambos 16/16. Fonte correspondente à versão atual não localizada; nenhuma promoção ou alteração do acervo.
+- MOTRIZ: permanece em execução; não houve encerramento, migração ou alteração.
+
+Novo inventário ativo SHA-256 `663a01d19ee9f682c09994a0d756e7bf5dde523a95998aaff6d3fd37d2ba7afe`: mantém 64 registros, 18 atualizações físicas, 19 candidatos CI validados e três CI validados bloqueados para instalação. Nenhuma mudança de escopo, nenhum novo ganho neural demonstrado.
