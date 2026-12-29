@@ -110,3 +110,10 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-051: rollback em grupo com prévia hash/ordem/escopo, revalidação por item, parada em erro e resultado parcial, não atômico.
 - ADR-052: ensaios de interrupção real de subprocesso em laboratório temporário para serviço, escrita e rollback; não equiparar a falha elétrica ou homologação.
 - 289 testes aprovados, 20 novos, três verificações D0, Word D13 com seis desenhos, DOT/Mermaid e versões anteriores preservadas.
+
+## D14-design.1 — 28/12/2026 (somente documentação)
+
+- ADR-053: congelar a expansão funcional; separar revisão documental e runtime D13. Formalizar especialidades, decisões, prova e lacunas lógicas antes de adicionar capacidades.
+- ADR-054: consolidar interface em três áreas por programa com painel lateral; 12 maquetes estáticas e 12 diagramas embutidos em três documentos Word (16 páginas cada), com fontes individuais; não declarar implementação de GUI.
+- ADR-055: EXEGESE compila contratos; ÍMPETO decide missão; Executor aplica política e adapta execução. CAIN/modelo local é fonte de propostas, sem autoridade. Preservar bancos e escopo.
+- Regressão D13: 289/289 + três D0; nenhuma alteração no runtime ou VERSION; sem merge.
