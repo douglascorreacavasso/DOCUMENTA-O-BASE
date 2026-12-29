@@ -1,0 +1,26 @@
+{
+  "base_version": "0.51.7 R24 incremental",
+  "changes": [
+    "entry_final.py",
+    "candidate/planner-view.mjs"
+  ],
+  "new_files": [
+    "candidate/motriz_visual_api.py",
+    "candidate/motriz_estilo.py",
+    "candidate/motriz_harmonia.py"
+  ],
+  "base": {
+    "entry_final.py": "951f0719a7a001790c9b77989407705928d45b3c85018c321a29f4bfdd117fef",
+    "candidate/planner-view.mjs": "b859ed36694a2020d378a80fe21caccd64a259fcf0809452dce7f309c7bb0e84",
+    "candidate/core.mjs": "e5e515d015d0855ac05ebf3ba29003f621bbce2a46a72de220c500d81e7f1c9c"
+  },
+  "payload": {
+    "entry_final.py": "876a3a9fb6095960a4005f8e40acb5b40919cf6bb40b5f0470fe930bd3fa2c3a",
+    "candidate/planner-view.mjs": "7c20630716b342ef93afcd11631e7856b7a79ee91492f7319df3be4fcbd69b35",
+    "candidate/motriz_visual_api.py": "4d485bad5fa98190ed0890260cc977b9bae3d197f33a4b9c1236e6bf3ab87bd8",
+    "candidate/motriz_estilo.py": "b45507d4727bca3bbfad1016a1d135e27b8c1459543e6df10cc2c5cb4c62a158",
+    "candidate/motriz_harmonia.py": "269ccd91dcd00f74c4cb8c080d0b50cb5da1961bf44927a8d0440b1da6b2023d"
+  },
+  "installed_unchanged": true,
+  "scope": "technical overlay; never copy candidate tree; backup and apply only five files after serial QA and exact base match"
+}

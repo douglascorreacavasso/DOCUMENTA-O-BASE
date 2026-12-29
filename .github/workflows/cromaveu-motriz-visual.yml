@@ -1,0 +1,25 @@
+name: CROMAVEU MOTRIZ visual overlay
+on:
+  push:
+    branches: [candidate/cromaveu-motriz-visual-r8]
+    paths: ['CROMAVEU/R8-MOTRIZ-VISUAL/**','.github/workflows/cromaveu-motriz-visual.yml']
+  pull_request:
+    paths: ['CROMAVEU/R8-MOTRIZ-VISUAL/**','.github/workflows/cromaveu-motriz-visual.yml']
+permissions:
+  contents: read
+jobs:
+  isolated:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python test_visual_route.py -v
+        working-directory: CROMAVEU/R8-MOTRIZ-VISUAL
+      - run: node --check candidate/planner-view.mjs
+        working-directory: CROMAVEU/R8-MOTRIZ-VISUAL
+

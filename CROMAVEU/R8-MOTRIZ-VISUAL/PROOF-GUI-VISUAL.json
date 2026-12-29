@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "checks": [
+    "Alternativa triadico",
+    "Corrija o contraste"
+  ],
+  "project_unchanged": true,
+  "scope": "Headless Microsoft Edge Chromium actual plannerPanel; isolated candidate route; not installed WebView2"
+}
