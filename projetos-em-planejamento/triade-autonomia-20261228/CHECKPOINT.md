@@ -435,3 +435,30 @@ Em cada ambiente: 8 critérios, 6 capacidades (SHA-256, tamanho, ocorrências, l
 Por ambiente: 17 critérios autorizados; 15 traduções, recibos e reservas, 17 registros de journal, duas tarefas canceladas, arquivos intactos, nenhuma reexecução. Revogação não equivale a interrupção imediata nem cancela a missão. Reserva pendente/proprietário impedem fechamento automático; sem reembolso. Origem de sinal é rótulo local autorizado, não autenticação de rede. Escopo de ensaio somente leitura, não homologado.
 
 **Próximo gate D24:** transformar as maquetes D14 em painéis operacionais mínimos ligados ao estado e os controles existentes: supervisão de ÍMPETO, interpretação de EXEGESE e recibos do Executor, sem ampliar capacidades. Pendente validação no PC do usuário, macOS, BIM/CAIN/Gerente e homologação de produção. Sem instalação, migração ou merge.
+
+
+## D24 — painéis desktop operacionais ligados aos motores — 29/12/2026
+
+| Projeto | Commit fixado | Testes locais | Novos | Word |
+|---|---|---:|---:|---|
+| ÍMPETO | [09383b1](https://github.com/douglascorreacavasso/-MPETO/commit/09383b1c387c465ff162619a10f48795939937de) | 198/198 | 4 | [ARQUITETURA-D24.docx](https://github.com/douglascorreacavasso/-MPETO/blob/09383b1c387c465ff162619a10f48795939937de/documentos/ARQUITETURA-D24.docx) (2 páginas, 2 desenhos) |
+| EXEGESE | [094426c](https://github.com/douglascorreacavasso/EXEGESE/commit/094426ca3655367cee72494a88065dcf016b0f2d) | 105/105 | 4 | [ARQUITETURA-D24.docx](https://github.com/douglascorreacavasso/EXEGESE/blob/094426ca3655367cee72494a88065dcf016b0f2d/documentos/ARQUITETURA-D24.docx) (2 páginas, 2 desenhos) |
+| Executor Universal | [54c5ef9](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/54c5ef9072feaf7e4761273f2b8783a7662939cb) | 132/132 | 4 | [ARQUITETURA-D24.docx](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/54c5ef9072feaf7e4761273f2b8783a7662939cb/documentos/ARQUITETURA-D24.docx) (2 páginas, 2 desenhos) |
+
+**435/435 testes locais (423 anteriores + 12 novos), três verificações D0.** Três módulos desktop independentes, com Tkinter/ttk e componentes de apresentação locais; três abas por projeto, nove no total. Workers anteriores, schemas e provas comuns preservados. Somente núcleo Executor e adaptador Windows recebem parâmetro opt-in de consulta read-only, sem mudança de comportamento padrão. Seis páginas Word, seis desenhos incorporados, fontes DOT/Mermaid e renderização conferida.
+
+| Projeto | Áreas ligadas ao motor | Limite |
+|---|---|---|
+| ÍMPETO | Central de missão (fila, estado, eventos, polls e reserva, pausa CAS), Mesa lógica (tarefas/tentativas e supervisão), Provas e controles (recibos e auditoria). | Somente pausa cooperativa com confirmação e revisão exibida; leitura por banco, não snapshot distribuído. Início, retomada, cancelamento, revogação e recuperação no host. |
+| EXEGESE | Mesa de interpretação (prévia tipada/cópia), Comandos e referências (catálogo declarado filtrado e diagnóstico), Histórico (traduções persistidas do digest/escopo configurado). | Prévia sem persistir, sem aliases aprendidos, sem despachar, ensinar ou resolver referências automaticamente. |
+| Executor Universal | Ambiente e capacidades (perfil/catalog), Execuções e comando (JSON emitido/lookup), Recibos e recuperação (resultado e prova). | Adaptador explícito, binding existente, SQLite mode=ro; execute recusado. Perfil learning_db e sandbox/rollback fora do console. |
+
+### Evidência integrada
+
+[CI Windows D24 aprovada](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52596980031), job 162752759977. Commits de código fixados: ÍMPETO `5678a8bb0504fdda1692e02977bdb0f49094c900`; EXEGESE `d856f22925ef8181c1c34f1fe995cf0f5c41fbc6`; Executor Universal `48029f07d9440ed2e5b003162fe70581291bb62a`. [D23 Windows aprovada](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52596979792) (15 recibos, quatro cenários) e [D22 Windows aprovada](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52596979886) (oito recibos, dez ticks, recuperação por lookup). [JSON Windows](https://github.com/douglascorreacavasso/-MPETO/blob/09383b1c387c465ff162619a10f48795939937de/documentos/evidencias/D24-windows.json), [JSON POSIX](https://github.com/douglascorreacavasso/-MPETO/blob/09383b1c387c465ff162619a10f48795939937de/documentos/evidencias/D24-posix.json).
+
+- POSIX: modelos de apresentação e workers reais, 3 critérios, 3 traduções, 3 recibos, 3 reservas, sem reexecução. Sem display local; nenhum teste de widgets reivindicado no POSIX.
+- Windows real: nove abas exercitadas, controles mapeados e callbacks sem erro; prévia não grava, catálogo e lookup sem reexecução; confirmação negativa não pausa; revisão obsoleta recusada; pausa gráfica após primeiro recibo, host retoma e conclui as três tarefas; painel terminal bloqueia nova pausa. Comando alterado/inválido limpa recibo anterior; histórico isolado; arquivos intactos.
+- Não houve screenshot real, inspeção visual de pixels, homologação de acessibilidade ou teste no PC do usuário. Mapas e fluxos no Word são desenhos lógicos, não capturas de execução. Os controles que não constam da matriz D24 permanecem no host ou em planejamento D14.
+
+**Próximo gate D25:** testar ligação de configuração e ciclo de vida com host BIM/Gerente, via fábrica confiável e autorizações existentes, sem criar novos motores ou capacidades. Integração CAIN, macOS, instalação e homologação pendentes. Sem migração ou merge.

@@ -187,3 +187,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-081: reconciliar sessões de eventos apenas quando não houver reserva inflight nem owner; missão terminal, orçamento esgotado ou regra revogada fecham metadados correspondentes, sem modificar recibos ou tarefas. Serviço observa e resolve terminal sem poll adicional.
 - ADR-082: executar quatro cenários com trabalhadores reais em POSIX e Windows; 17 critérios, 15 recibos/traduções/reservas, duas tarefas canceladas sem reexecução. [CI D23](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52585636131); [regressão D22](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52585635905).
 - 423 testes locais aprovados, sete novos (quatro reproduzem falhas D22), três verificações D0, seis páginas Word, três diagramas. Somente núcleo ÍMPETO alterado; schemas e pares preservados. D24: ligar controles/estado existentes às maquetes; sem homologação, instalação, migração ou merge.
+
+
+## 0.1.0-d24.candidate.1 — 29/12/2026
+
+- ADR-083: separar interface e modelo de apresentação de cada motor; três aplicativos Tk/ttk, nove abas, fila de trabalho fora do thread gráfico. Sem novo serviço de rede nem autoridade por widget.
+- ADR-084: ÍMPETO lê bancos existentes em modo somente leitura, com relatórios do domínio; pause usa confirmação e CAS do ServicePanel. EXEGESE gera prévias sem persistência e restringe histórico por digest/escopo; limpar resultado obsoleto.
+- ADR-085: Executor admite modo read_only opt-in na abertura do adaptador base/Windows, valida binding e proíbe execute; usar lookup do núcleo para verificar recibos. Perfil padrão e schemas preservados.
+- 435 testes locais aprovados, 12 novos, três verificações D0; bancada POSIX de modelos e [Windows com nove abas](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52596980031) aprovadas, três critérios/recibos, sem reexecução. [D23](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52596979792) e [D22](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52596979886) regressões aprovadas. Seis páginas Word e seis diagramas; não são screenshots de UI. D25: ensaio de host BIM/Gerente, sem novas capacidades. Sem homologação, instalação ou merge.
