@@ -171,3 +171,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 
 
 **Resultado nativo confirmado:** [CI 52572130049](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/actions/runs/52572130049), Windows real, Python 3.12, commit `a85e14c82a462f5e814e0ca5f634722b221cd4f3`. Log: executed=true, criteria=8, capabilities=6, receipts=8, hardlink_refused=true, replay_unchanged=true, root_mismatch_denied=true, homologated=false. [Primeiro ensaio](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/actions/runs/52571641639) recusou caminho final divergente da pasta temporária; [segundo](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/actions/runs/52571930105) falhou na limpeza por conexão SQLite aberta. Corrigidos somente os preparativos (resolução do caminho físico) e encerramento da bancada (fechamento explícito SQLite); regras do Executor intocadas. 128/128 testes locais do Executor reexecutados com sucesso. Três documentos Word atualizados e novamente renderizados, seis páginas. O commit documental posterior não alterou código testado.
+
+
+## 0.1.0-d22.candidate.1 — 29/12/2026
+
+- ADR-077: bancada compartilhada com três processos reais e pares fixados por commit, plataforma escolhida explicitamente; executar oito critérios estáticos, sem expansão de núcleo ou contratos.
+- ADR-078: queda do coordenador após commit real do Executor; recuperar reserva somente após parada confirmada e expiração real do lease, sem reembolso. Lookup indisponível preserva despacho e tentativa; consulta válida não reexecuta.
+- ADR-079: oito provas e histórico de três registros anteriores preservados em Linux/POSIX e Windows real, 10 reservas em ambos. Separar resultado de laboratório e homologação de produção. [CI 52577969251](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52577969251).
+- 416 testes locais aprovados, quatro novos, três verificações D0, seis páginas Word e três diagramas. Sem alteração de núcleo, schemas, maquetes, migração, instalação ou merge.

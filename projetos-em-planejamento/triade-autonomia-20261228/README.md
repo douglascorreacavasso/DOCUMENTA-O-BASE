@@ -1,7 +1,7 @@
 # Tríade da autonomia — ÍMPETO, EXEGESE e EXECUTOR UNIVERSAL
 
 **Direção e idealização:** Douglas Corrêa Cavasso  
-**Revisão:** 0.1.0-d21.candidate.1 · 29/12/2026  
+**Revisão:** 0.1.0-d22.candidate.1 · 29/12/2026  
 **Estado:** piloto local implementado em três candidatos separados; não homologado nem instalado.  
 **Portfólio:** [DOCUMENTAÇÃO BASE](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE); [Protocolo Universal](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PROTOCOLO.md); [PTSA v1](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PTSA_PROTOCOLO_V1.0.md).
 
@@ -393,3 +393,33 @@ Sem nova capacidade, efeitos, schemas, telas, migração ou modificação de his
 
 
 **Resultado nativo confirmado:** [CI 52572130049](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/actions/runs/52572130049), Windows real, Python 3.12, commit `a85e14c82a462f5e814e0ca5f634722b221cd4f3`. Log: executed=true, criteria=8, capabilities=6, receipts=8, hardlink_refused=true, replay_unchanged=true, root_mismatch_denied=true, homologated=false. [Primeiro ensaio](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/actions/runs/52571641639) recusou caminho final divergente da pasta temporária; [segundo](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/actions/runs/52571930105) falhou na limpeza por conexão SQLite aberta. Corrigidos somente os preparativos (resolução do caminho físico) e encerramento da bancada (fechamento explícito SQLite); regras do Executor intocadas. 128/128 testes locais do Executor reexecutados com sucesso. Três documentos Word atualizados e novamente renderizados, seis páginas. O commit documental posterior não alterou código testado.
+
+
+## D22 — integração nativa e recuperação após interrupção (29/12/2026)
+
+**Revisão 0.1.0-d22.candidate.1.**
+
+| Programa | Commit documental fixado | Testes locais | Novos | Word |
+|---|---|---:|---:|---|
+| ÍMPETO | [17ad6e0](https://github.com/douglascorreacavasso/-MPETO/commit/17ad6e007035ccba6a49685d913c17eefada20fd) | 187/187 | 4 | [ARQUITETURA-D22.docx](https://github.com/douglascorreacavasso/-MPETO/blob/17ad6e007035ccba6a49685d913c17eefada20fd/documentos/ARQUITETURA-D22.docx) (2 páginas, 1 desenho) |
+| EXEGESE | [3e673ae](https://github.com/douglascorreacavasso/EXEGESE/commit/3e673aeb1e44ba7d2188605eb0655da645235c5c) | 101/101 | 0 | [ARQUITETURA-D22.docx](https://github.com/douglascorreacavasso/EXEGESE/blob/3e673aeb1e44ba7d2188605eb0655da645235c5c/documentos/ARQUITETURA-D22.docx) (2 páginas, 1 desenho) |
+| Executor Universal | [72f6e0a](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/72f6e0a68236e285b4d52f2b8eacba8b4c224cdb) | 128/128 | 0 | [ARQUITETURA-D22.docx](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/72f6e0a68236e285b4d52f2b8eacba8b4c224cdb/documentos/ARQUITETURA-D22.docx) (2 páginas, 1 desenho) |
+
+**416/416 testes locais (412 D21 + quatro novos), três verificações D0 de formato. Seis páginas Word, três fluxogramas incorporados, fontes DOT/Mermaid, revisão visual.** Nenhum arquivo de núcleo, schema, prova comum, lógica de critérios, maquete ou teste anterior modificado. O código novo é somente a bancada D22, quatro testes e workflow isolado de Windows.
+
+### Comprovação integrada
+
+[CI Windows nativa aprovada](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52577969251), job 162687093764, Python 3.12. Commit de código ÍMPETO `15d9af7423dbf49cb8c5b4335a05e2cb2e56c043`, EXEGESE `49231e8f723c7f94d8e74f68b6fac600c7d00434`, Executor `f3e32957fd84d12eece4b5bf226f49f2b0311555`, fixados no workflow; os commits documentais posteriores preservam esse código. Ensaio POSIX local também aprovado, com o mesmo roteiro e seleção explícita sem fallback. [Evidência Windows JSON](https://github.com/douglascorreacavasso/-MPETO/blob/17ad6e007035ccba6a49685d913c17eefada20fd/documentos/evidencias/D22-windows.json); [evidência POSIX JSON](https://github.com/douglascorreacavasso/-MPETO/blob/17ad6e007035ccba6a49685d913c17eefada20fd/documentos/evidencias/D22-posix.json).
+
+| Fase | Estado observado nos dois ambientes |
+|---|---|
+| Gate | Diagnóstico, prévia automática e DAG em cadeia de oito tarefas; nenhuma tradução persistida nem recibo antes da autorização. |
+| Ticks 1–2 | Duas tarefas succeeded; pausa e saída do coordenador. |
+| Tick 3 | Worker real confirma recibo da tarefa 3; coordenador sai abruptamente com exit 73 antes de registrar a prova; estado dispatching, cinco dependentes pending, reserva inflight. |
+| Recuperação | Confirmar processo parado; tentativa precoce recusada; aguardar lease real de 60 s; reserva 3 abandonada sem reembolso. |
+| Tick 4 | Injetar indisponibilidade de lookup; manter despacho/tentativa e não traduzir ou executar o comando novamente. Reserva deferred. |
+| Ticks 5–10 | Lookup real recupera exatamente o recibo já existente; executar apenas tarefas 4–8; carteira completed, ativação closed, uma tentativa por tarefa. |
+
+Em cada ambiente: 8 critérios, 6 capacidades (SHA-256, tamanho, ocorrências, linhas, palavras, estatísticas), 8 traduções, 8 recibos, 8 registros de journal, 10 ticks, 8 reservas settled, 1 abandoned, 1 deferred. Nenhuma reexecução, nenhuma alteração nas linhas anteriores, arquivos da fixture intactos. Sem listagem, busca dinâmica, escrita, shell, rede operacional ou novo efeito. Queda real do processo; indisponibilidade de lookup é injeção deliberada, e não falha real do worker. A bancada não prova tolerância a falta de energia ou corrupção SQLite.
+
+**Pendente:** homologação de produção, ensaio no PC do usuário, macOS, integração BIM/CAIN/Gerente e GUI funcional. Próximo gate D23: conectar a supervisão de eventos/ativação já existente à tríade no Windows; verificar pausa, revogação e cancelamento com recibos e reservas preservados, sem adicionar capacidades. Sem instalação, merge ou migração.
