@@ -327,3 +327,31 @@ Candidato `0.1.0-d16.candidate.1`. Revisão lógica sem ampliar catálogo, esque
 **Limites:** sem migração/reabertura de registros terminais ou correção automática do histórico; cronologia interna não autentica relógio, não garante sincronização, prazo físico ou ausência de efeito. Sem nova tela, API, efeito ou capacidade, sem homologação Windows/BIM/CAIN. Branches candidatas verificadas; sem merge.
 
 **Prioridade seguinte:** fechar pendências de consistência e preparar matriz de homologação dos perfis já projetados, em vez de ampliar o escopo.
+
+
+## D20 — validação integrada e matriz de homologação
+
+29/12/2026. Candidato 0.1.0-d20.candidate.1, baseline D19 preservada. Correção de lógica existente, sem ampliar capacidades.
+
+| Programa | Commit candidato | Testes | Novos | Word |
+|---|---|---:|---:|---|
+| ÍMPETO | [3b588bc365d7](https://github.com/douglascorreacavasso/-MPETO/commit/3b588bc365d73b1254f1e6e56470cc48248e8a1a) | 182/182 | 5 | [ARQUITETURA-D20.docx](https://github.com/douglascorreacavasso/-MPETO/blob/3b588bc365d73b1254f1e6e56470cc48248e8a1a/documentos/ARQUITETURA-D20.docx) (2 páginas, 1 desenho) |
+| EXEGESE | [fae72b727fb8](https://github.com/douglascorreacavasso/EXEGESE/commit/fae72b727fb857876af585a8d6aa5c07ab242a66) | 99/99 | 3 | [ARQUITETURA-D20.docx](https://github.com/douglascorreacavasso/EXEGESE/blob/fae72b727fb857876af585a8d6aa5c07ab242a66/documentos/ARQUITETURA-D20.docx) (2 páginas, 1 desenho) |
+| Executor Universal | [ad48eaab67f7](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/ad48eaab67f7fcfd4901749b0996ea1778f4c293) | 116/116 | 5 | [ARQUITETURA-D20.docx](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/ad48eaab67f7fcfd4901749b0996ea1778f4c293/documentos/ARQUITETURA-D20.docx) (2 páginas, 1 desenho) |
+
+**397/397 testes locais (384 anteriores + 13 novos), três verificações D0.** Dez dos treze novos casos não passavam na D19. Seis páginas Word, três fluxogramas incorporados, fontes DOT/Mermaid e revisão visual. Schemas, proof.py, goal_logic.py, testes/maquetes anteriores e bases independentes preservados.
+
+- ÍMPETO: validar prévia contra o plano local (capacidade, inputs, condições, verificador, versão, timeout, escopo e dependências); proposta não concede autoridade.
+- EXEGESE e Executor: erro de validação de schema responde invalid em vez de unavailable. Recusa de política e indisponibilidade conservam significado anterior.
+- Executor strict_static: predecessor exige prova coerente com capacidade, entradas e critério da política local; rejeitar prova re-hasheada que viola caminho, tamanho ou limite físico do literal. Perfil legado mantém validação conservadora. Não constitui defesa contra adulteração arbitrária do banco.
+- Ensaio real com workers separados: 9 critérios estáticos, 7 capacidades de leitura, aprovação, 3 ticks até pausa e reabertura SQLite, 6 ticks até conclusão, 9 traduções/recibos/journal; retomada não repete trabalho e arquivo permanece intacto. Serviço D12 por relógio: finished, 1 poll, completed, 1 passo reservado.
+
+| Perfil | Estado comprovado |
+|---|---|
+| Linux/POSIX read-only | Laboratório local integrado, sem instalação de daemon |
+| Windows nativo / macOS | Não homologado; sonda Windows recusada em Linux (exit 2, executed=false, homologated=false) |
+| BIM / CAIN / Gerente reais | Integrações não homologadas |
+| Telas D14 | Quatro áreas por programa mapeadas à lógica existente, maquetes estáticas, GUI não implementada |
+| Sandbox | API separada, não disponível como operação RPC |
+
+Sem nova capacidade, efeitos, schemas, telas, migração ou modificação de históricos terminais. Branches candidatas, sem merge. Próximo gate: ensaio Windows nativo quando houver ambiente autorizado; sondas não equivalem a homologar o Executor.

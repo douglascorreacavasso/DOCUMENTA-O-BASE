@@ -152,3 +152,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-069: ÍMPETO valida prova no IPC/decisão; EXEGESE reaproveita verificador comum para ensino, referência e fingerprint. Recibo incoerente não libera dependência, aprendizado ou referência.
 - ADR-070: Executor não persiste cronologia invertida, não reexecuta para reparar prova e não usa incerteza/observação inválida como amostra de telemetria.
 - 384 testes aprovados, 15 novos (12 falharam na D18), três D0, seis páginas Word e três desenhos; prova comum versionada. Sem migração, nova capacidade, homologação ou merge.
+
+
+## 0.1.0-d20.candidate.1 — 29/12/2026
+
+- ADR-071: conferir prévia estática pelo plano e command_matches locais antes de apresentá-la; preservar gate explícito de aprovação.
+- ADR-072: nos workers, ValidationError retorna invalid, sem dados; não mascarar argumento inválido como falha de transporte.
+- ADR-073: predecessor strict_static exige capacidade, inputs e critério da concessão local; hash não autentica o banco. Perfil legado sem ampliação.
+- 397 testes (13 novos; dez falhavam na D19), três verificações D0, nove tarefas reais no IPC com retomada 3+6, serviço local por relógio, seis páginas Word e três diagramas. Windows/BIM/CAIN e GUI pendentes; sem merge.
