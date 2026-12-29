@@ -131,3 +131,10 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-060: quantum limita passos de tarefa; reduzir bloqueios transitivos e decidir a descoberta mesmo na fronteira do quantum. Encerrar por prova existente antes do stop; não despachar ou materializar novas ondas depois do prazo/cancelamento.
 - ADR-061: fase da descoberta ainda não reduzida permanece paused, retomada requer autorização e não repete observação; lista vazia comprovada depois do prazo não basta para esgotamento timely. Sem migração histórica ou mudança de carteira.
 - 331 testes aprovados, 20 novos, três verificações D0. Sete páginas Word com quatro desenhos e fontes; D14/D15 preservados; main intocada.
+
+## 0.1.0-d17.candidate.1 — 28/12/2026
+
+- ADR-062: tradução indisponível conserva pending sem consumir tentativa de execução. Lookup indisponível conserva dispatching sem autorizar replay; ausência confirmada e falha de consulta são resultados distintos. Recusa do replay ou ausência de comando persistido não provam que tentativa anterior não teve efeito.
+- ADR-063: carteira defere missão até nova invocação autorizada; preserva reserva D8 consumida e avança para missões independentes. Não altera orçamento, política ou contrato.
+- ADR-064: acesso a recurso do SO indisponível não equivale a recusa explícita. Cliente preserva diagnósticos D16 coerentes; valida dependências e correlação. Quatro schemas e módulos compartilhados preservados.
+- 353 testes aprovados, 22 novos (17 falharam inicialmente na D16), três verificações D0. Sete páginas Word com quatro desenhos e fontes. Sem migração, nova tela, homologação Windows/BIM/CAIN ou merge.

@@ -263,3 +263,24 @@ Candidato `0.1.0-d16.candidate.1`. Revisão lógica sem ampliar catálogo, esque
 **331/331 testes locais aprovados:** 311 regressões + 20 novos; 17 dos 20 novos falharam na baseline D15; três verificações D0 adicionais. Sete páginas Word renderizadas no LibreOffice, quatro novos diagramas e fontes DOT/Mermaid. Histórico D15, maquetes D14 e contratos anteriores byte a byte preservados. Sem migração de registros; replanejar critérios antigos incompatíveis será recusado. O cancelamento da carteira usa protocolo próprio. Sem homologação Windows/BIM/CAIN e sem merge em main.
 
 **Prioridade seguinte:** reforçar invariantes da seleção e retomada de tarefas, incluindo estados de recuperação e consistência dos relatórios no limite entre missão e carteira; não ampliar capacidades.
+
+## D17 — continuidade, recuperação e reconciliação de indisponibilidade
+
+28/12/2026. Candidato 0.1.0-d17.candidate.1. Baseline D16 preservada. A rodada corrige lógica existente, sem ampliar escopo.
+
+| Programa | Commit candidato | Testes | Novos | Word |
+|---|---|---:|---:|---|
+| ÍMPETO | [1d5fa85d806f](https://github.com/douglascorreacavasso/-MPETO/commit/1d5fa85d806fcd0defdaea0b0b0bcd4104b8227c) | 164/164 | 16 | [ARQUITETURA-D17.docx](https://github.com/douglascorreacavasso/-MPETO/blob/1d5fa85d806fcd0defdaea0b0b0bcd4104b8227c/documentos/ARQUITETURA-D17.docx) (3 páginas, 2 desenhos) |
+| EXEGESE | [16060db65a2a](https://github.com/douglascorreacavasso/EXEGESE/commit/16060db65a2a99bf70316ebb06dc3df362a04ec1) | 89/89 | 3 | [ARQUITETURA-D17.docx](https://github.com/douglascorreacavasso/EXEGESE/blob/16060db65a2a99bf70316ebb06dc3df362a04ec1/documentos/ARQUITETURA-D17.docx) (2 páginas, 1 desenhos) |
+| Executor Universal | [1e9f73e4313b](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/1e9f73e4313b68aabad83ff475a7229e986fee73) | 100/100 | 3 | [ARQUITETURA-D17.docx](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/1e9f73e4313b68aabad83ff475a7229e986fee73/documentos/ARQUITETURA-D17.docx) (2 páginas, 1 desenhos) |
+
+**353/353 testes locais aprovados (331 regressões + 22 novos); três verificações D0 adicionais.** 17 dos 22 novos casos falharam contra a baseline D16. Word: sete páginas e quatro desenhos incorporados, com fontes DOT/Mermaid e verificação visual.
+
+- ÍMPETO: indisponibilidade de tradução preserva pending, sem tentativa de execução; outras tarefas aptas continuam. Lookup indisponível conserva dispatching e comando original, não equivale a ausência confirmada de recibo; não há reexecução automática nesse caso, inclusive no limite de tentativas. Recusa no replay não demonstra ausência de efeito anterior; despacho sem comando persistido permanece uncertain.
+- Carteira: reserva D8 deferida não reembolsa saldo; outras missões podem seguir. A missão deferida espera nova invocação autorizada (mesmo que outra tarefa dela esteja pronta fora do quantum). Sem reserva, fluxo legado também evita repetir imediatamente a missão.
+- EXEGESE e Executor: falha de acesso do SO que escapa da operação é unavailable, não denied. Recusa explícita permanece denied. D16 contradictory_criteria chega corretamente ao cliente; índices são revalidados e dependências não são convertidas de strings em listas de caracteres.
+- Ensaio integrado com subprocesso real: banco do EXEGESE inacessível, tarefas pendentes preservadas; após restauro, missão conclui mediante retomada autorizada. Outros casos verificam consulta indisponível, identidade do recibo, limites e orçamento.
+
+**Limites:** quatro schemas, prova D15, lógica D16, telas/maquetes D14 e testes anteriores preservados. Sem migração, nova capacidade, tela, adaptador, daemon ou autorização adicional. Sem garantia de recuperação de infraestrutura; não homologado no Windows, BIM ou CAIN. Main preservada; PRs candidatas abertas, sem merge.
+
+**Prioridade seguinte:** revisar invariantes e relatórios em interrupções abruptas, sem ampliar funcionalidades.
