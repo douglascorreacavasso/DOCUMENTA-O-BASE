@@ -1,7 +1,7 @@
 # Tríade da autonomia — ÍMPETO, EXEGESE e EXECUTOR UNIVERSAL
 
 **Direção e idealização:** Douglas Corrêa Cavasso  
-**Revisão:** 0.1.0-d24.candidate.1 · 29/12/2026  
+**Revisão:** 0.1.0-d26.candidate.1 · 29/12/2026  
 **Estado:** piloto local implementado em três candidatos separados; não homologado nem instalado.  
 **Portfólio:** [DOCUMENTAÇÃO BASE](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE); [Protocolo Universal](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PROTOCOLO.md); [PTSA v1](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PTSA_PROTOCOLO_V1.0.md).
 
@@ -486,3 +486,15 @@ Por ambiente: 17 critérios autorizados; 15 traduções, recibos e reservas, 17 
 - Documentos Word, seis páginas e seis diagramas (renderizados e conferidos): [ÍMPETO Word](https://github.com/douglascorreacavasso/-MPETO/blob/7c6bfa56b9fb40785353e09cc29ba99f992c68ea/documentos/ARQUITETURA-D25.docx) · [EXEGESE Word](https://github.com/douglascorreacavasso/EXEGESE/blob/5d1489bfecd0cce462cc25662de971194d08bbee/documentos/ARQUITETURA-D25.docx) · [Executor Universal Word](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/2dd3ddf7a239d3dab62a7f2ad6c416fa671e4fbd/documentos/ARQUITETURA-D25.docx). [POSIX](https://github.com/douglascorreacavasso/-MPETO/blob/7c6bfa56b9fb40785353e09cc29ba99f992c68ea/documentos/evidencias/D25-posix.json) e [Windows](https://github.com/douglascorreacavasso/-MPETO/blob/7c6bfa56b9fb40785353e09cc29ba99f992c68ea/documentos/evidencias/D25-windows.json). Nove abas D24 preservadas.
 
 **Próximo gate D26:** ligar a confirmação real do BIM ao adaptador em candidato do host e testar configuração, mapeamento explícito de missão, autorização e devolução do estado; investigar intermitência D23. CAIN após validar a ligação. macOS, instalação, homologação e merge pendentes.
+
+## 0.1.0-d26.candidate.1 — 29/12/2026
+
+**Confirmação real do Gerente ligada ao ÍMPETO.** [BIM PR 3](https://github.com/douglascorreacavasso/BIM---o-Jarvis/pull/3) candidato opt-in, com `GerenteHost` provisionado pelo host confiável e missão única pré-aprovada somente leitura. `impeto iniciar` apresenta revisão, `confirmo impeto` consome confirmação específica atomicamente (mínimo 2 s, TTL 180 s), `impeto status` observa estado. Confirmação genérica, ambígua, imediata, cancelada ou expirada não admite evento. O broker D25 e serviço D12 preservam uma ativação, orçamento, journals e recuperação explícita; fila do Triângulo e nove abas D24 intactas. EXEGESE e Executor mantêm seus motores e contratos.
+
+- ADR-089: sessão explícita provisionada; vincular revisão de missão, regra, carteiras, journals e configuração; nenhuma autoridade derivada de texto ou modelo.
+- ADR-090: confirmação específica, consumo atômico e início condicionado ao serviço configurado; não duplicar evento, nem retomar automaticamente serviço pausado/falho.
+- ADR-091: código real do Gerente, classificador e fala por texto; 448/448 testes locais (211 ÍMPETO, 105 EXEGESE, 132 Executor), POSIX e [Windows D26](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52623848815) aprovados (job 162844868886). Três traduções, três recibos e três reservas; pausa e retomada sem reexecução. Cinco repetições POSIX e cinco Windows de revogação D23 aprovaram; a causa da falha intermitente anterior não foi isolada. Regressões [D22](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52623848465), [D23](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52623848427), [D25](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52623848430) aprovadas.
+- Código testado: ÍMPETO `81e457b33e16555cd6af5d4b15b69847784cf64b`, EXEGESE `5d1489bfecd0cce462cc25662de971194d08bbee`, Executor `2dd3ddf7a239d3dab62a7f2ad6c416fa671e4fbd`, BIM `cd13ac2ff1d264542b6c9f92df2fb2ae3e70a26b`.
+- Word: seis páginas e seis diagramas renderizados e conferidos: [ÍMPETO Word](https://github.com/douglascorreacavasso/-MPETO/blob/906075fc53b2cae801d4887cabcbe023398e084f/documentos/ARQUITETURA-D26.docx) · [EXEGESE Word](https://github.com/douglascorreacavasso/EXEGESE/blob/0363a2aa0741ff863a2ef3d8fb3c1b16cb58b0de/documentos/ARQUITETURA-D26.docx) · [Executor Universal Word](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/a3692370192fcf86b0f421dc446fa1cacf390dee/documentos/ARQUITETURA-D26.docx). [POSIX](https://github.com/douglascorreacavasso/-MPETO/blob/906075fc53b2cae801d4887cabcbe023398e084f/documentos/evidencias/D26-posix.json) · [Windows](https://github.com/douglascorreacavasso/-MPETO/blob/906075fc53b2cae801d4887cabcbe023398e084f/documentos/evidencias/D26-windows.json).
+
+**Próximo gate D27:** CAIN como proponente criativo controlado, não executor ou autorizador; validar bootstrap real do host e configuração local. Microfone, autenticação de voz, UI no desktop instalado, macOS e homologação permanecem pendentes. Sem instalação, migração ou merge.
