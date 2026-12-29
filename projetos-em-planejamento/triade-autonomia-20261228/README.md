@@ -1,7 +1,7 @@
 # Tríade da autonomia — ÍMPETO, EXEGESE e EXECUTOR UNIVERSAL
 
 **Direção e idealização:** Douglas Corrêa Cavasso  
-**Revisão:** 0.1.0-d22.candidate.1 · 29/12/2026  
+**Revisão:** 0.1.0-d23.candidate.1 · 29/12/2026  
 **Estado:** piloto local implementado em três candidatos separados; não homologado nem instalado.  
 **Portfólio:** [DOCUMENTAÇÃO BASE](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE); [Protocolo Universal](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PROTOCOLO.md); [PTSA v1](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PTSA_PROTOCOLO_V1.0.md).
 
@@ -423,3 +423,29 @@ Sem nova capacidade, efeitos, schemas, telas, migração ou modificação de his
 Em cada ambiente: 8 critérios, 6 capacidades (SHA-256, tamanho, ocorrências, linhas, palavras, estatísticas), 8 traduções, 8 recibos, 8 registros de journal, 10 ticks, 8 reservas settled, 1 abandoned, 1 deferred. Nenhuma reexecução, nenhuma alteração nas linhas anteriores, arquivos da fixture intactos. Sem listagem, busca dinâmica, escrita, shell, rede operacional ou novo efeito. Queda real do processo; indisponibilidade de lookup é injeção deliberada, e não falha real do worker. A bancada não prova tolerância a falta de energia ou corrupção SQLite.
 
 **Pendente:** homologação de produção, ensaio no PC do usuário, macOS, integração BIM/CAIN/Gerente e GUI funcional. Próximo gate D23: conectar a supervisão de eventos/ativação já existente à tríade no Windows; verificar pausa, revogação e cancelamento com recibos e reservas preservados, sem adicionar capacidades. Sem instalação, merge ou migração.
+
+
+## D23 — proatividade por eventos e supervisão — 29/12/2026
+
+| Projeto | Commit fixado | Testes locais | Novos | Word |
+|---|---|---:|---:|---|
+| ÍMPETO | [403dd5b](https://github.com/douglascorreacavasso/-MPETO/commit/403dd5b6552699b6e3deceb7ce5940fe4aff8bb9) | 194/194 | 7 | [ARQUITETURA-D23.docx](https://github.com/douglascorreacavasso/-MPETO/blob/403dd5b6552699b6e3deceb7ce5940fe4aff8bb9/documentos/ARQUITETURA-D23.docx) (2 páginas, 1 desenho) |
+| EXEGESE | [f397b63](https://github.com/douglascorreacavasso/EXEGESE/commit/f397b63075e6aaba5d7c4d484ac304aecd6ed24e) | 101/101 | 0 | [ARQUITETURA-D23.docx](https://github.com/douglascorreacavasso/EXEGESE/blob/f397b63075e6aaba5d7c4d484ac304aecd6ed24e/documentos/ARQUITETURA-D23.docx) (2 páginas, 1 desenho) |
+| Executor Universal | [be8ccf7](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/be8ccf77192a2e02e9e32fdf56436224bfb3e551) | 128/128 | 0 | [ARQUITETURA-D23.docx](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/be8ccf77192a2e02e9e32fdf56436224bfb3e551/documentos/ARQUITETURA-D23.docx) (2 páginas, 1 desenho) |
+
+**423/423 testes locais, sete novos no ÍMPETO; três verificações D0.** Quatro falhas reproduzidas em D22 antes da correção: ativação ociosa após revogação, evento running após resolução de reserva revogada, admissões extras sob regra revogada em um chunk e evento aberto após cancelamento. Alterações no núcleo somente em `events.py`, `budget.py`, `local_service.py`. Núcleos de EXEGESE e Executor, contratos, schemas e recibos preservados. Seis páginas Word, três fluxogramas incorporados e fontes DOT/Mermaid; renderização e revisão visual concluídas.
+
+### Evidência da tríade
+
+[CI nativa Windows D23 aprovada](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52585636131), job 162713664722, commit testado ÍMPETO `125b83147719b3c83f4ce85ad28a641c7c263bf9`, pares D22 fixados `3e673aeb1e44ba7d2188605eb0655da645235c5c` e `72f6e0a68236e285b4d52f2b8eacba8b4c224cdb`. POSIX local aprovado. [Regressão D22 Windows aprovada](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52585635905), oito recibos, dez ticks e recuperação por lookup sem reexecução. [Windows JSON](https://github.com/douglascorreacavasso/-MPETO/blob/403dd5b6552699b6e3deceb7ce5940fe4aff8bb9/documentos/evidencias/D23-windows.json), [POSIX JSON](https://github.com/douglascorreacavasso/-MPETO/blob/403dd5b6552699b6e3deceb7ce5940fe4aff8bb9/documentos/evidencias/D23-posix.json).
+
+| Cenário | Resultado em ambos os ambientes |
+|---|---|
+| Sinal autorizado e pausa/retomada | Duplicata descartada, fonte/tipo/cota inválidos recusados; painel para após primeiro recibo, CAS protege revisão; reabrir serviço e retomar mesma ativação. 8 recibos e 8 reservas; evento terminal em fila encerrado. |
+| Relógio | Disparo único no momento autorizado, 3 recibos e 3 reservas. |
+| Revogação | Preserva o quantum já admitido e bloqueia novas reservas; dois eventos revogados. Nova regra explícita conclui 2 tarefas restantes, 3 recibos ao total. |
+| Cancelamento | Um recibo comprovado preservado e 2 tarefas pendentes canceladas; evento e ativação encerrados sem despacho adicional. |
+
+Por ambiente: 17 critérios autorizados; 15 traduções, recibos e reservas, 17 registros de journal, duas tarefas canceladas, arquivos intactos, nenhuma reexecução. Revogação não equivale a interrupção imediata nem cancela a missão. Reserva pendente/proprietário impedem fechamento automático; sem reembolso. Origem de sinal é rótulo local autorizado, não autenticação de rede. Escopo de ensaio somente leitura, não homologado.
+
+**Próximo gate D24:** transformar as maquetes D14 em painéis operacionais mínimos ligados ao estado e os controles existentes: supervisão de ÍMPETO, interpretação de EXEGESE e recibos do Executor, sem ampliar capacidades. Pendente validação no PC do usuário, macOS, BIM/CAIN/Gerente e homologação de produção. Sem instalação, migração ou merge.

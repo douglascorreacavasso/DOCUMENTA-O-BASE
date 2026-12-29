@@ -179,3 +179,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-078: queda do coordenador após commit real do Executor; recuperar reserva somente após parada confirmada e expiração real do lease, sem reembolso. Lookup indisponível preserva despacho e tentativa; consulta válida não reexecuta.
 - ADR-079: oito provas e histórico de três registros anteriores preservados em Linux/POSIX e Windows real, 10 reservas em ambos. Separar resultado de laboratório e homologação de produção. [CI 52577969251](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52577969251).
 - 416 testes locais aprovados, quatro novos, três verificações D0, seis páginas Word e três diagramas. Sem alteração de núcleo, schemas, maquetes, migração, instalação ou merge.
+
+
+## 0.1.0-d23.candidate.1 — 29/12/2026
+
+- ADR-080: verificar a regra habilitada e evento running dentro da transação de cada reserva; revogar bloqueia novas admissões, preserva quantum já admitido e orçamento.
+- ADR-081: reconciliar sessões de eventos apenas quando não houver reserva inflight nem owner; missão terminal, orçamento esgotado ou regra revogada fecham metadados correspondentes, sem modificar recibos ou tarefas. Serviço observa e resolve terminal sem poll adicional.
+- ADR-082: executar quatro cenários com trabalhadores reais em POSIX e Windows; 17 critérios, 15 recibos/traduções/reservas, duas tarefas canceladas sem reexecução. [CI D23](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52585636131); [regressão D22](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52585635905).
+- 423 testes locais aprovados, sete novos (quatro reproduzem falhas D22), três verificações D0, seis páginas Word, três diagramas. Somente núcleo ÍMPETO alterado; schemas e pares preservados. D24: ligar controles/estado existentes às maquetes; sem homologação, instalação, migração ou merge.
