@@ -1,7 +1,7 @@
 # Tríade da autonomia — ÍMPETO, EXEGESE e EXECUTOR UNIVERSAL
 
 **Direção e idealização:** Douglas Corrêa Cavasso  
-**Revisão:** 0.1.0-d17.candidate.1 · 28/12/2026  
+**Revisão:** 0.1.0-d18.candidate.1 · 28/12/2026  
 **Estado:** piloto local implementado em três candidatos separados; não homologado nem instalado.  
 **Portfólio:** [DOCUMENTAÇÃO BASE](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE); [Protocolo Universal](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PROTOCOLO.md); [PTSA v1](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PTSA_PROTOCOLO_V1.0.md).
 
@@ -298,3 +298,24 @@ Candidato `0.1.0-d16.candidate.1`. Revisão lógica sem ampliar catálogo, esque
 **Limites:** quatro schemas, prova D15, lógica D16, telas/maquetes D14 e testes anteriores preservados. Sem migração, nova capacidade, tela, adaptador, daemon ou autorização adicional. Sem garantia de recuperação de infraestrutura; não homologado no Windows, BIM ou CAIN. Main preservada; PRs candidatas abertas, sem merge.
 
 **Prioridade seguinte:** revisar invariantes e relatórios em interrupções abruptas, sem ampliar funcionalidades.
+
+## D18 — consistência de prova, identidade e recuperação
+
+28/12/2026. Candidato 0.1.0-d18.candidate.1; publicado em 29/12/2026. Baseline D17 preservada. Correção de lógica existente.
+
+| Programa | Commit candidato | Testes | Novos | Word |
+|---|---|---:|---:|---|
+| ÍMPETO | [3ddfce75b774](https://github.com/douglascorreacavasso/-MPETO/commit/3ddfce75b774280e83ae310f6df887571659b948) | 172/172 | 8 | [ARQUITETURA-D18.docx](https://github.com/douglascorreacavasso/-MPETO/blob/3ddfce75b774280e83ae310f6df887571659b948/documentos/ARQUITETURA-D18.docx) (3 páginas, 2 desenhos) |
+| EXEGESE | [5b24ab0d6751](https://github.com/douglascorreacavasso/EXEGESE/commit/5b24ab0d6751451ee2b3ba0f888d9fb3dbda47b8) | 92/92 | 3 | [ARQUITETURA-D18.docx](https://github.com/douglascorreacavasso/EXEGESE/blob/5b24ab0d6751451ee2b3ba0f888d9fb3dbda47b8/documentos/ARQUITETURA-D18.docx) (2 páginas, 1 desenhos) |
+| Executor Universal | [232fd8eca38b](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/232fd8eca38b09c80713903bd38338c589325a74) | 105/105 | 5 | [ARQUITETURA-D18.docx](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/232fd8eca38b09c80713903bd38338c589325a74/documentos/ARQUITETURA-D18.docx) (2 páginas, 1 desenhos) |
+
+**369/369 testes locais (353 regressões + 16 novos); três verificações D0.** 11 dos 16 novos falharam na D17. Sete páginas Word, quatro desenhos incorporados; fontes DOT/Mermaid e conferência visual.
+
+- ÍMPETO: reduzir match, esgotamento ou bloqueio por prova já persistida antes de cancelar missão ociosa, sem abrir novas ondas. Proprietário deve liberar ou ter encerramento explicitamente confirmado e lease expirada. Snapshot SQLite por missão; não há snapshot entre bancos. Ocultar deferimento antigo em missão terminal sem reembolsar reserva.
+- EXEGESE: INSERT OR IGNORE e leitura do vencedor na mesma transação de ensino confirmado; recusa conflito, preserva primeira prova se instrução idêntica.
+- Executor: lookup None somente na ausência da chave e de recibo da tarefa; identidade divergente ou duplicada é invalid. Replay ambíguo recusado; múltiplos recibos válidos de predecessor não habilitam dependente.
+- Ensaio: encerramento abrupto de subprocesso real após commit de match, confirmação de encerramento, relógio simulado para expirar lease, redução sem novo despacho. Duas conexões WAL demonstraram snapshot consistente; trigger e duplicidade injetada em testes negativos.
+
+**Limites:** schemas, provas D15, lógica D16, telas D14 e artefatos D14–D17 intactos. Sem migração, reparo de registros históricos, nova capacidade, API, tela ou homologação Windows/BIM/CAIN. Branches candidatas, sem merge. Main da documentação recebeu alterações independentes de MOTRIZ/MRC, não conflitantes com a tríade e não alteradas por D18.
+
+**Prioridade seguinte:** revisar coerência de recibos e evidência entre operação, aprendizagem e decisão temporal sem ampliar o escopo.

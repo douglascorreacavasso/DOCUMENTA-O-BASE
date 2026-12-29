@@ -138,3 +138,10 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-063: carteira defere missão até nova invocação autorizada; preserva reserva D8 consumida e avança para missões independentes. Não altera orçamento, política ou contrato.
 - ADR-064: acesso a recurso do SO indisponível não equivale a recusa explícita. Cliente preserva diagnósticos D16 coerentes; valida dependências e correlação. Quatro schemas e módulos compartilhados preservados.
 - 353 testes aprovados, 22 novos (17 falharam inicialmente na D16), três verificações D0. Sete páginas Word com quatro desenhos e fontes. Sem migração, nova tela, homologação Windows/BIM/CAIN ou merge.
+
+## 0.1.0-d18.candidate.1 — 28/12/2026 (publicado em 29/12)
+
+- ADR-065: reduzir prova durável antes de cancelamento ocioso da carteira, com mesmo redutor do loop; fases terminais preservadas, sem materializar novas ondas.
+- ADR-066: snapshot SQLite por relatório de missão; deferimento histórico não é espera de missão terminal. Preservar reservas, sem snapshot global.
+- ADR-067: ensino confirmado verifica instrução vencedora na mesma transação; lookup não confunde chave divergente com ausência da tarefa, recusa múltiplas provas válidas de predecessor.
+- 369 testes aprovados, 16 novos (11 falharam primeiro na D17), três D0, sete páginas Word e quatro diagramas. Sem capacidade nova, migração, homologação ou merge.
