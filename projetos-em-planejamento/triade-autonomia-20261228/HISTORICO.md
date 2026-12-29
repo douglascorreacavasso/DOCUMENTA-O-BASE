@@ -117,3 +117,10 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-054: consolidar interface em três áreas por programa com painel lateral; 12 maquetes estáticas e 12 diagramas embutidos em três documentos Word (16 páginas cada), com fontes individuais; não declarar implementação de GUI.
 - ADR-055: EXEGESE compila contratos; ÍMPETO decide missão; Executor aplica política e adapta execução. CAIN/modelo local é fonte de propostas, sem autoridade. Preservar bancos e escopo.
 - Regressão D13: 289/289 + três D0; nenhuma alteração no runtime ou VERSION; sem merge.
+
+## 0.1.0-d15.candidate.1 — 28/12/2026
+
+- ADR-056: separar observação verificada e objetivo atingido; preservar evidência negativa válida e distinguir busca esgotada de incompleta.
+- ADR-057: ensinar alias só a partir de comando recompilado e prova semântica válida; dependências são lista/tupla explícita de IDs, catálogo copiado único.
+- ADR-058: revalidar recibos novos e persistidos, dependências e semântica da prova; recusar divergência sem repetir ação. Hash não autentica origem; predecessor histórico sem inputs completos tem validação limitada.
+- 311 testes locais aprovados, 22 novos; três verificações D0. Três Word de três páginas com diagrama e fonte DOT/Mermaid. Sem extensão de capacidade, schema ou tela; D14 preservado; main intocada.

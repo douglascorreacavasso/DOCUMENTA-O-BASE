@@ -1,7 +1,7 @@
 # Tríade da autonomia — ÍMPETO, EXEGESE e EXECUTOR UNIVERSAL
 
 **Direção e idealização:** Douglas Corrêa Cavasso  
-**Revisão:** 0.1.0-d4.candidate.1 · 28/12/2026  
+**Revisão:** 0.1.0-d15.candidate.1 · 28/12/2026  
 **Estado:** piloto local implementado em três candidatos separados; não homologado nem instalado.  
 **Portfólio:** [DOCUMENTAÇÃO BASE](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE); [Protocolo Universal](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PROTOCOLO.md); [PTSA v1](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PTSA_PROTOCOLO_V1.0.md).
 
@@ -241,3 +241,21 @@ Douglas solicitou interromper a expansão funcional e concentrar o trabalho na l
 A documentação consolida os papéis, entradas e saídas, algoritmo, fluxo de decisão, estados, dependências, persistência, aprendizado e encerramento por provas. A arquitetura-alvo está explicitamente separada das regras D13. Cada programa tem três áreas principais e painel lateral de configuração/controle; 12 maquetes estáticas no total, não GUI implementada. 12 diagramas embutidos (3 representam o mesmo fluxo conjunto), fontes DOT/Mermaid; 48 páginas Word renderizadas. 289 testes D13 repetidos com sucesso (76 EXEGESE, 87 Executor, 126 ÍMPETO), três verificações D0 adicionais. Sem homologação Windows/BIM/CAIN real ou instalação.
 
 **Prioridade seguinte:** revisar lacunas lógicas e critérios de aceite A1–A5, formalizar decisão e provar cenários de falha/retomada antes de estender capacidades ou implementar interfaces. Nenhum merge em main.
+
+## D15 — revisão da lógica operacional (28/12/2026)
+
+Candidato `0.1.0-d15.candidate.1`, sucessor operacional D13 e documental D14. Sem aumento do catálogo, API, schema, banco ou telas; as maquetes D14 permanecem intactas.
+
+| Programa | Commit fixado | Suplemento Word | Regra de decisão | Evidência |
+|---|---|---|---|---|
+| ÍMPETO | [16b7b28d3696](https://github.com/douglascorreacavasso/-MPETO/commit/16b7b28d3696041791ec6b8929f97bb27d2a23e5) | [Word (3 páginas, 1 desenho)](https://github.com/douglascorreacavasso/-MPETO/blob/16b7b28d3696041791ec6b8929f97bb27d2a23e5/documentos/ARQUITETURA-D15.docx) | [Lógica](https://github.com/douglascorreacavasso/-MPETO/blob/16b7b28d3696041791ec6b8929f97bb27d2a23e5/documentos/ARQUITETURA-LOGICA-D15.md) | [134/134, 8 novos](https://github.com/douglascorreacavasso/-MPETO/blob/16b7b28d3696041791ec6b8929f97bb27d2a23e5/documentos/VERIFICACAO-D15.md) |
+| EXEGESE | [85b7c7f67562](https://github.com/douglascorreacavasso/EXEGESE/commit/85b7c7f67562d2ced54b3c09796e3210fada60ef) | [Word (3 páginas, 1 desenho)](https://github.com/douglascorreacavasso/EXEGESE/blob/85b7c7f67562d2ced54b3c09796e3210fada60ef/documentos/ARQUITETURA-D15.docx) | [Lógica](https://github.com/douglascorreacavasso/EXEGESE/blob/85b7c7f67562d2ced54b3c09796e3210fada60ef/documentos/ARQUITETURA-LOGICA-D15.md) | [83/83, 7 novos](https://github.com/douglascorreacavasso/EXEGESE/blob/85b7c7f67562d2ced54b3c09796e3210fada60ef/documentos/VERIFICACAO-D15.md) |
+| Executor Universal | [8d50c9671376](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/8d50c967137672ce29372d2a19f76ebac886819f) | [Word (3 páginas, 1 desenho)](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/8d50c967137672ce29372d2a19f76ebac886819f/documentos/ARQUITETURA-D15.docx) | [Lógica](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/8d50c967137672ce29372d2a19f76ebac886819f/documentos/ARQUITETURA-LOGICA-D15.md) | [94/94, 7 novos](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/8d50c967137672ce29372d2a19f76ebac886819f/documentos/VERIFICACAO-D15.md) |
+
+- ÍMPETO distingue observação válida de meta atingida, mantém prova negativa válida e não declara busca esgotada enquanto há candidatos selecionados não observados. Descendentes bloqueiam; independentes podem continuar.
+- EXEGESE recusa dependências com tipo inadequado e só ensina alias explicitamente confirmado com prova semântica compatível com o comando recompilado e catálogo copiado.
+- Executor revalida recibos persistidos, predecessores e observações novas; não repete I/O para reparar recibo divergente. Predecessores armazenados não guardam todos os inputs originais; hash não autentica origem.
+
+**311/311 testes locais aprovados:** 289 anteriores + 22 D15; três verificações D0 adicionais. Quatro schemas 1.0.0 mantidos e o mesmo validador puro replicado nos três programas. Três Word renderizados, nove páginas e três diagramas novos com fontes DOT/Mermaid. Histórico D13 e documentos D14 preservados. Sem migração retroativa, GUI construída, homologação Windows/BIM/CAIN real ou instalação. Nenhum merge em main.
+
+**Prioridade seguinte:** aprofundar decomposição de objetivos e invariantes da fila de missão, verificar contradições, dependências e término com provas; não expandir capacidades.
