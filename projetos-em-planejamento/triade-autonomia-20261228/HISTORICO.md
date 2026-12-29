@@ -102,3 +102,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-047: registrar identidade após criação exclusiva antes dos bytes; reconciliar somente identidade/hash comprovados ou ausência observada, sob confirmação de parada; nunca adotar incógnita.
 - ADR-048: bancada Windows opt-in de duas sondas fixas isoladas; recusa em Linux, sem homologação ou rota de escrita.
 - 269 testes aprovados, 23 novos, três verificações D0; Word D12 com seis desenhos, DOT e Mermaid, versões anteriores preservadas.
+
+## 0.1.0-d13.candidate.1 — 28/12/2026
+
+- ADR-049: painel local CLI/JSON, revisão de geração para controles CAS, stop cooperativo, recover confirmado e auditoria; recuperação D8 separada.
+- ADR-050: comparar fingerprints de conteúdo por provas SHA-256 independentes e mesmo escopo, sem inferir identidade física ou autorização.
+- ADR-051: rollback em grupo com prévia hash/ordem/escopo, revalidação por item, parada em erro e resultado parcial, não atômico.
+- ADR-052: ensaios de interrupção real de subprocesso em laboratório temporário para serviço, escrita e rollback; não equiparar a falha elétrica ou homologação.
+- 289 testes aprovados, 20 novos, três verificações D0, Word D13 com seis desenhos, DOT/Mermaid e versões anteriores preservadas.
