@@ -195,3 +195,9 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-084: ÍMPETO lê bancos existentes em modo somente leitura, com relatórios do domínio; pause usa confirmação e CAS do ServicePanel. EXEGESE gera prévias sem persistência e restringe histórico por digest/escopo; limpar resultado obsoleto.
 - ADR-085: Executor admite modo read_only opt-in na abertura do adaptador base/Windows, valida binding e proíbe execute; usar lookup do núcleo para verificar recibos. Perfil padrão e schemas preservados.
 - 435 testes locais aprovados, 12 novos, três verificações D0; bancada POSIX de modelos e [Windows com nove abas](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52596980031) aprovadas, três critérios/recibos, sem reexecução. [D23](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52596979792) e [D22](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52596979886) regressões aprovadas. Seis páginas Word e seis diagramas; não são screenshots de UI. D25: ensaio de host BIM/Gerente, sem novas capacidades. Sem homologação, instalação ou merge.
+
+## 0.1.0-d25.candidate.1 — 29/12/2026
+
+- ADR-086: integrar ficha do Gerente real por adaptador fino; registro de missão explícito e aprovação da revisão, não interpretar texto como autorização; manter fila do Triângulo separada.
+- ADR-087: reutilizar broker, orçamento, serviço, EXEGESE e Executor; somente leitura e quota de um evento, sem duplicar estado ou autoridade.
+- ADR-088: ensaio fixado por commit e blob, modelo e dependências isolados; regressão 442/442 local, Windows D25/D22 aprovadas; D23 falhou uma vez em revogação, passou na repetição, causa não determinada. Candidato não homologado; D26 conecta host real.
