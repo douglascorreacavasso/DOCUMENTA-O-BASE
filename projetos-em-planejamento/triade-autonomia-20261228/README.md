@@ -1,7 +1,7 @@
 # Tríade da autonomia — ÍMPETO, EXEGESE e EXECUTOR UNIVERSAL
 
 **Direção e idealização:** Douglas Corrêa Cavasso  
-**Revisão:** 0.1.0-d18.candidate.1 · 28/12/2026  
+**Revisão:** 0.1.0-d19.candidate.1 · 29/12/2026  
 **Estado:** piloto local implementado em três candidatos separados; não homologado nem instalado.  
 **Portfólio:** [DOCUMENTAÇÃO BASE](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE); [Protocolo Universal](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PROTOCOLO.md); [PTSA v1](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PTSA_PROTOCOLO_V1.0.md).
 
@@ -319,3 +319,25 @@ Candidato `0.1.0-d16.candidate.1`. Revisão lógica sem ampliar catálogo, esque
 **Limites:** schemas, provas D15, lógica D16, telas D14 e artefatos D14–D17 intactos. Sem migração, reparo de registros históricos, nova capacidade, API, tela ou homologação Windows/BIM/CAIN. Branches candidatas, sem merge. Main da documentação recebeu alterações independentes de MOTRIZ/MRC, não conflitantes com a tríade e não alteradas por D18.
 
 **Prioridade seguinte:** revisar coerência de recibos e evidência entre operação, aprendizagem e decisão temporal sem ampliar o escopo.
+
+## D19 — coerência de prova entre execução, aprendizagem e decisão
+
+29/12/2026. Candidato 0.1.0-d19.candidate.1. Baseline D18 preservada. Correção de lógica existente.
+
+| Programa | Commit candidato | Testes | Novos | Word |
+|---|---|---:|---:|---|
+| ÍMPETO | [fdb77758f5c4](https://github.com/douglascorreacavasso/-MPETO/commit/fdb77758f5c412454f302eeea315a6a7b658f433) | 177/177 | 5 | [ARQUITETURA-D19.docx](https://github.com/douglascorreacavasso/-MPETO/blob/fdb77758f5c412454f302eeea315a6a7b658f433/documentos/ARQUITETURA-D19.docx) (2 páginas, 1 desenho) |
+| EXEGESE | [a40d51c3a18a](https://github.com/douglascorreacavasso/EXEGESE/commit/a40d51c3a18afa3fe8ea15f7e0fa0b25b44c5dbc) | 96/96 | 4 | [ARQUITETURA-D19.docx](https://github.com/douglascorreacavasso/EXEGESE/blob/a40d51c3a18afa3fe8ea15f7e0fa0b25b44c5dbc/documentos/ARQUITETURA-D19.docx) (2 páginas, 1 desenho) |
+| Executor Universal | [f3d25c05d39d](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/f3d25c05d39da1807d9c8d9e39bd32a31927b388) | 111/111 | 6 | [ARQUITETURA-D19.docx](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/f3d25c05d39da1807d9c8d9e39bd32a31927b388/documentos/ARQUITETURA-D19.docx) (2 páginas, 1 desenho) |
+
+**384/384 testes locais (369 regressões + 15 novos); três verificações D0.** 12 dos 15 novos falharam na D18. Seis páginas Word, três desenhos incorporados e fontes DOT/Mermaid; conferência visual.
+
+- Validador compartilhado proof.py D15/D19: cronologia declarada started_at ≤ ended_at, com fuso e fração decimal integral; recibo sem prova no piloto não pode carregar hash, checks ou efeito verificado. Schema e goal_logic D16 mantidos; SHA-256 da nova prova comum: 678f1b0887bc8ffef3bafbb1cc830007fb5f75e5fdcfb4f2a5da8c88963589f3.
+- ÍMPETO: validar prova no IPC e na classificação do resultado. Recibo incoerente é uncertain sem prova aceita, dependentes não liberadas. Falha conhecida coerente permanece failed. Prazo da missão ainda é controlado localmente, não pelo horário alegado do recibo.
+- EXEGESE: validação comum no ensino, referência e fingerprint; não aprende de cronologia contraditória nem confunde correlação com identidade física. Contexto, critérios e aprovação anteriores preservados.
+- Executor: recusa persistir novo recibo cronologicamente invertido; lookup/replay/predecessor não aceitam recibo incoerente. A telemetria exige prova positiva integral ou falha conhecida sem prova; não contabiliza incerteza como falha.
+- Casos novos com observações locais reais, recibos sintéticos/modificados, clock civil simulado, fusos e fração submicrossegundo. Regressão inclui subprocessos reais D18.
+
+**Limites:** sem migração/reabertura de registros terminais ou correção automática do histórico; cronologia interna não autentica relógio, não garante sincronização, prazo físico ou ausência de efeito. Sem nova tela, API, efeito ou capacidade, sem homologação Windows/BIM/CAIN. Branches candidatas verificadas; sem merge.
+
+**Prioridade seguinte:** fechar pendências de consistência e preparar matriz de homologação dos perfis já projetados, em vez de ampliar o escopo.

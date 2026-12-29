@@ -145,3 +145,10 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-066: snapshot SQLite por relatório de missão; deferimento histórico não é espera de missão terminal. Preservar reservas, sem snapshot global.
 - ADR-067: ensino confirmado verifica instrução vencedora na mesma transação; lookup não confunde chave divergente com ausência da tarefa, recusa múltiplas provas válidas de predecessor.
 - 369 testes aprovados, 16 novos (11 falharam primeiro na D17), três D0, sete páginas Word e quatro diagramas. Sem capacidade nova, migração, homologação ou merge.
+
+## 0.1.0-d19.candidate.1 — 29/12/2026
+
+- ADR-068: prova comum verifica ordem dos instantes com fuso e fração decimal integral; no perfil sem evidência, nenhum hash/check ou efeito verificado. Não autentica relógio nem modifica prazo local.
+- ADR-069: ÍMPETO valida prova no IPC/decisão; EXEGESE reaproveita verificador comum para ensino, referência e fingerprint. Recibo incoerente não libera dependência, aprendizado ou referência.
+- ADR-070: Executor não persiste cronologia invertida, não reexecuta para reparar prova e não usa incerteza/observação inválida como amostra de telemetria.
+- 384 testes aprovados, 15 novos (12 falharam na D18), três D0, seis páginas Word e três desenhos; prova comum versionada. Sem migração, nova capacidade, homologação ou merge.
