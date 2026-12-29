@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "checks": [
+    "normal R19/normal first, no R24 when sufficient",
+    "real workflow R24 fallback via local HTTP fixed catalog",
+    "2-3 candidates, no project mutation",
+    "human selection required, direct bypass refused",
+    "forged receipt refused",
+    "validate approve apply rollback synthetic",
+    "narrow viewport abstention",
+    "offline abstention",
+    "foreign origin refused",
+    "arbitrary project fields refused"
+  ],
+  "scope": "fixture server with candidate handler, actual native workflow modules; no mining server, no browser GUI, no real project"
+}
