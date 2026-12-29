@@ -1,7 +1,7 @@
 # Tríade da autonomia — ÍMPETO, EXEGESE e EXECUTOR UNIVERSAL
 
 **Direção e idealização:** Douglas Corrêa Cavasso  
-**Revisão:** 0.1.0-d20.candidate.1 · 29/12/2026  
+**Revisão:** 0.1.0-d21.candidate.1 · 29/12/2026  
 **Estado:** piloto local implementado em três candidatos separados; não homologado nem instalado.  
 **Portfólio:** [DOCUMENTAÇÃO BASE](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE); [Protocolo Universal](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PROTOCOLO.md); [PTSA v1](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PTSA_PROTOCOLO_V1.0.md).
 
@@ -369,3 +369,24 @@ Candidato `0.1.0-d16.candidate.1`. Revisão lógica sem ampliar catálogo, esque
 | Sandbox | API separada, não disponível como operação RPC |
 
 Sem nova capacidade, efeitos, schemas, telas, migração ou modificação de históricos terminais. Branches candidatas, sem merge. Próximo gate: ensaio Windows nativo quando houver ambiente autorizado; sondas não equivalem a homologar o Executor.
+
+
+## D21 — perfil Windows candidato (29/12/2026)
+
+**Revisão 0.1.0-d21.candidate.1.**
+
+| Programa | Commit fixado | Testes | Novos | Word |
+|---|---|---:|---:|---|
+| ÍMPETO | [2f73351](https://github.com/douglascorreacavasso/-MPETO/commit/2f73351cbef9050ac66c3a8dc849ec83b40cba45) | 183/183 | 1 | [ARQUITETURA-D21.docx](https://github.com/douglascorreacavasso/-MPETO/blob/2f73351cbef9050ac66c3a8dc849ec83b40cba45/documentos/ARQUITETURA-D21.docx) (2 páginas, 1 desenho) |
+| EXEGESE | [79c1980](https://github.com/douglascorreacavasso/EXEGESE/commit/79c1980331e273f030007194c12e0e46bf21bb4a) | 101/101 | 2 | [ARQUITETURA-D21.docx](https://github.com/douglascorreacavasso/EXEGESE/blob/79c1980331e273f030007194c12e0e46bf21bb4a/documentos/ARQUITETURA-D21.docx) (2 páginas, 1 desenho) |
+| Executor Universal | [d26bf43](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/d26bf4371eb55412f312ae1932aa993fcd186616) | 128/128 | 12 | [ARQUITETURA-D21.docx](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/d26bf4371eb55412f312ae1932aa993fcd186616/documentos/ARQUITETURA-D21.docx) (2 páginas, 1 desenho) |
+
+**412/412 testes locais (397 anteriores + 15 novos), três verificações D0.** Seis páginas Word com três desenhos incorporados, fontes DOT/Mermaid e revisão visual. Contratos 1.0.0, verificadores comuns, provas, histórico, maquetes estáticas e comportamento POSIX preservados.
+
+- Executor: adaptador Windows candidato integrado ao núcleo de recibos, idempotência, dependências, escopo e orçamento; selecionado explicitamente em configuração local. Raiz fixa NTFS e identidade de volume/arquivo; leitura estática por handles, duas observações coerentes, sem fallback para POSIX. Seis capacidades existentes (SHA-256, tamanho, ocorrências, linhas, palavras, estatísticas) e oito critérios; sem listagem, busca dinâmica, escrita, shell, rede ou aprendizagem Windows. Banco candidato tem vínculo independente; o histórico POSIX permanece inalterado.
+- EXEGESE: catálogo reduzido é interpretado com a mesma gramática e verificadores; capacidade indisponível não se torna proposta executável. Núcleo inalterado.
+- ÍMPETO: indisponibilidade do worker escolhido no Linux conserva despacho recuperável e dependente pendente; nenhuma troca automática de ambiente. Núcleo inalterado.
+- Ensaio `python exemplos/windows_d21_lab.py --allow-native`: script de fixtures temporárias com RPC, oito critérios e seis capacidades planejadas, prova, replay/lookup, recusa de caminho fora da concessão, hardlink e raiz divergente. Neste host Linux o script recusou execução com exit 2, executed=false, homologated=false. Os testes com doubles da API não provam execução Win32.
+- CI: [workflow candidato de teste Windows](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/d26bf4371eb55412f312ae1932aa993fcd186616/.github/workflows/windows-d21.yml) publicado na branch candidata, runner Windows, permissões somente leitura, timeout de 8 minutos. Sem resultado nativo confirmado no fechamento desta revisão documental; mesmo aprovação do laboratório não é homologação de produção.
+
+**Pendente:** comprovar o ensaio real em Windows, revisar eventuais diferenças com o Windows do usuário e repetir integração completa da tríade. macOS, BIM/CAIN/Gerente reais, GUI funcional, aprendizagem Windows e efeitos de escrita não homologados. Sem instalação, merge, migração ou nova capacidade.

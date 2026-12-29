@@ -160,3 +160,11 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-072: nos workers, ValidationError retorna invalid, sem dados; não mascarar argumento inválido como falha de transporte.
 - ADR-073: predecessor strict_static exige capacidade, inputs e critério da concessão local; hash não autentica o banco. Perfil legado sem ampliação.
 - 397 testes (13 novos; dez falhavam na D19), três verificações D0, nove tarefas reais no IPC com retomada 3+6, serviço local por relógio, seis páginas Word e três diagramas. Windows/BIM/CAIN e GUI pendentes; sem merge.
+
+
+## 0.1.0-d21.candidate.1 — 29/12/2026
+
+- ADR-074: aproveitar núcleo de execução validado com adaptador Windows read-only candidato ativado em configuração local explícita; raiz NTFS fixa por identificador e vínculo de recibo distinto; preservar POSIX e schemas.
+- ADR-075: interpretação usa somente catálogo e concessão existentes; ÍMPETO conserva missão recuperável se worker escolhido estiver indisponível; nenhuma migração automática de ambiente.
+- ADR-076: separar testes locais/doubles de ensaio Windows nativo, e ensaio nativo de homologação de produção. CI isolada publicada, resultado não confirmado.
+- 412 testes locais aprovados, 15 novos, três verificações D0, seis páginas Word e três diagramas. Sem expansão de capacidades, instalação, migração ou merge.
