@@ -124,3 +124,10 @@ Para cada rodada: data, versão base/commit, objetivo e escopo, mudanças, motiv
 - ADR-057: ensinar alias só a partir de comando recompilado e prova semântica válida; dependências são lista/tupla explícita de IDs, catálogo copiado único.
 - ADR-058: revalidar recibos novos e persistidos, dependências e semântica da prova; recusar divergência sem repetir ação. Hash não autentica origem; predecessor histórico sem inputs completos tem validação limitada.
 - 311 testes locais aprovados, 22 novos; três verificações D0. Três Word de três páginas com diagrama e fonte DOT/Mermaid. Sem extensão de capacidade, schema ou tela; D14 preservado; main intocada.
+
+## 0.1.0-d16.candidate.1 — 28/12/2026
+
+- ADR-059: critérios estáticos são conjuntivos; validar contradições necessárias por caminho, sem fundir IDs, sem solver geral e sem inferir autoridade. Validador puro compartilhado; preview/diagnóstico EXEGESE, plan ÍMPETO e StaticGrants opt-in Executor.
+- ADR-060: quantum limita passos de tarefa; reduzir bloqueios transitivos e decidir a descoberta mesmo na fronteira do quantum. Encerrar por prova existente antes do stop; não despachar ou materializar novas ondas depois do prazo/cancelamento.
+- ADR-061: fase da descoberta ainda não reduzida permanece paused, retomada requer autorização e não repete observação; lista vazia comprovada depois do prazo não basta para esgotamento timely. Sem migração histórica ou mudança de carteira.
+- 331 testes aprovados, 20 novos, três verificações D0. Sete páginas Word com quatro desenhos e fontes; D14/D15 preservados; main intocada.

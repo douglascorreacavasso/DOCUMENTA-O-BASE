@@ -1,7 +1,7 @@
 # Tríade da autonomia — ÍMPETO, EXEGESE e EXECUTOR UNIVERSAL
 
 **Direção e idealização:** Douglas Corrêa Cavasso  
-**Revisão:** 0.1.0-d15.candidate.1 · 28/12/2026  
+**Revisão:** 0.1.0-d16.candidate.1 · 28/12/2026  
 **Estado:** piloto local implementado em três candidatos separados; não homologado nem instalado.  
 **Portfólio:** [DOCUMENTAÇÃO BASE](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE); [Protocolo Universal](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PROTOCOLO.md); [PTSA v1](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PTSA_PROTOCOLO_V1.0.md).
 
@@ -259,3 +259,21 @@ Candidato `0.1.0-d15.candidate.1`, sucessor operacional D13 e documental D14. Se
 **311/311 testes locais aprovados:** 289 anteriores + 22 D15; três verificações D0 adicionais. Quatro schemas 1.0.0 mantidos e o mesmo validador puro replicado nos três programas. Três Word renderizados, nove páginas e três diagramas novos com fontes DOT/Mermaid. Histórico D13 e documentos D14 preservados. Sem migração retroativa, GUI construída, homologação Windows/BIM/CAIN real ou instalação. Nenhum merge em main.
 
 **Prioridade seguinte:** aprofundar decomposição de objetivos e invariantes da fila de missão, verificar contradições, dependências e término com provas; não expandir capacidades.
+
+## D16 — coerência de critérios e término da fila (28/12/2026)
+
+Candidato `0.1.0-d16.candidate.1`. Revisão lógica sem ampliar catálogo, esquema, armazenamento, API ou maquetes D14. Validador de provas D15 inalterado.
+
+| Programa | Commit fixado | Suplemento Word | Regra lógica | Evidência |
+|---|---|---|---|---|
+| ÍMPETO | [24a76336acd9](https://github.com/douglascorreacavasso/-MPETO/commit/24a76336acd9776dcfd1889211ac366acee24401) | [Word (3 páginas, 2 desenho(s))](https://github.com/douglascorreacavasso/-MPETO/blob/24a76336acd9776dcfd1889211ac366acee24401/documentos/ARQUITETURA-D16.docx) | [Lógica](https://github.com/douglascorreacavasso/-MPETO/blob/24a76336acd9776dcfd1889211ac366acee24401/documentos/ARQUITETURA-LOGICA-D16.md) | [148/148, 14 novos](https://github.com/douglascorreacavasso/-MPETO/blob/24a76336acd9776dcfd1889211ac366acee24401/documentos/VERIFICACAO-D16.md) |
+| EXEGESE | [e69aa9bd50eb](https://github.com/douglascorreacavasso/EXEGESE/commit/e69aa9bd50eb84eec3fbcf027ede9086c30d42cf) | [Word (2 páginas, 1 desenho(s))](https://github.com/douglascorreacavasso/EXEGESE/blob/e69aa9bd50eb84eec3fbcf027ede9086c30d42cf/documentos/ARQUITETURA-D16.docx) | [Lógica](https://github.com/douglascorreacavasso/EXEGESE/blob/e69aa9bd50eb84eec3fbcf027ede9086c30d42cf/documentos/ARQUITETURA-LOGICA-D16.md) | [86/86, 3 novos](https://github.com/douglascorreacavasso/EXEGESE/blob/e69aa9bd50eb84eec3fbcf027ede9086c30d42cf/documentos/VERIFICACAO-D16.md) |
+| Executor Universal | [61ebeb55a650](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/61ebeb55a650a2a7de788395784d8c7897274afd) | [Word (2 páginas, 1 desenho(s))](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/61ebeb55a650a2a7de788395784d8c7897274afd/documentos/ARQUITETURA-D16.docx) | [Lógica](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/61ebeb55a650a2a7de788395784d8c7897274afd/documentos/ARQUITETURA-LOGICA-D16.md) | [97/97, 3 novos](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/61ebeb55a650a2a7de788395784d8c7897274afd/documentos/VERIFICACAO-D16.md) |
+
+- Critérios estáticos do contrato 1.0.0 são conjuntivos. Verificador puro replicado: tamanho exato/limites, SHA-256 incompatíveis e mínimos conservadores de bytes por contagem. Caminhos distintos continuam independentes; ordem e IDs não mudam. Compatibilidade não garante satisfatibilidade ou snapshot comum.
+- ÍMPETO recusa antes de registro e reduz bloqueios em cadeia até ponto fixo; o quantum limita trabalho de tarefa, não transições internas. Prova de match/exhausted observada no prazo mantém resultado quando o loop recebe stop; novas ondas não são materializadas depois do stop/prazo. Retomada resolve descoberta entre commit e atualização de fase; lista vazia tardia não prova esgotamento no prazo.
+- EXEGESE diagnostica `contradictory_criteria` e recusa a prévia estática sem reescrever objetivo. Executor aplica recusa independente em `StaticGrants` opt-in antes de abrir raiz/banco; perfil não estrito mantém regras anteriores.
+
+**331/331 testes locais aprovados:** 311 regressões + 20 novos; 17 dos 20 novos falharam na baseline D15; três verificações D0 adicionais. Sete páginas Word renderizadas no LibreOffice, quatro novos diagramas e fontes DOT/Mermaid. Histórico D15, maquetes D14 e contratos anteriores byte a byte preservados. Sem migração de registros; replanejar critérios antigos incompatíveis será recusado. O cancelamento da carteira usa protocolo próprio. Sem homologação Windows/BIM/CAIN e sem merge em main.
+
+**Prioridade seguinte:** reforçar invariantes da seleção e retomada de tarefas, incluindo estados de recuperação e consistência dos relatórios no limite entre missão e carteira; não ampliar capacidades.
