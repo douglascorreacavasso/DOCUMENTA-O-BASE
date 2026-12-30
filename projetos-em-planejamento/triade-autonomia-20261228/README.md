@@ -1,7 +1,7 @@
 # Tríade da autonomia — ÍMPETO, EXEGESE e EXECUTOR UNIVERSAL
 
 **Direção e idealização:** Douglas Corrêa Cavasso  
-**Revisão:** 0.1.0-d27.candidate.1 · 29/12/2026  
+**Revisão:** 0.1.0-d28.candidate.1 · 29/12/2026  
 **Estado:** piloto local implementado em três candidatos separados; não homologado nem instalado.  
 **Portfólio:** [DOCUMENTAÇÃO BASE](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE); [Protocolo Universal](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PROTOCOLO.md); [PTSA v1](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/PTSA_PROTOCOLO_V1.0.md).
 
@@ -514,3 +514,21 @@ Por ambiente: 17 critérios autorizados; 15 traduções, recibos e reservas, 17 
 **Documentos Word com diagramas:** [ÍMPETO Word](https://github.com/douglascorreacavasso/-MPETO/blob/f9280b5af26450f519c609f99c21edcd8af2751f/documentos/ARQUITETURA-D27.docx) · [EXEGESE Word](https://github.com/douglascorreacavasso/EXEGESE/blob/85a42119e7726d812fea6f715109df05084db920/documentos/ARQUITETURA-D27.docx) · [Executor Universal Word](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/9454ce6a59f6296c5d7202586d5c15eddfd7f32f/documentos/ARQUITETURA-D27.docx). [Evidências D27](https://github.com/douglascorreacavasso/-MPETO/tree/f9280b5af26450f519c609f99c21edcd8af2751f/documentos/evidencias).
 
 **Próximo gate D28:** listagem dinâmica e dependências no adaptador Windows nativo com identidade de raiz, vínculo de escopo, recibos e recusa segura; não simular capacidade indisponível. Depois: bootstrap real BIM, provisionamento CAIN e modelo Ollama real. Windows dinâmico, macOS e homologação continuam pendentes. Sem instalação, migração ou merge; main preservada.
+
+## D28 — Busca dinâmica Windows NTFS (29/12/2026)
+
+**Estado:** candidato 0.1.0-d28.candidate.1. O Executor Universal agora possui perfil nativo D28 explícito e limitado a busca por linhas, literal e SHA-256. ÍMPETO e EXEGESE preservam lógica e schemas. CAIN e BIM permanecem inalterados; a bancada inicia GerenteHost, serviço contínuo, workers e HTTP CAIN real com Ollama simulado.
+
+- ADR-095: manter D21 estático; selecionar D28 exclusivamente mediante configuração local `windows_candidate.profile = "dynamic-d28"`, `approved = true`, identidade NTFS de raiz explicitamente concedida. Banco vinculado a missão, identidade, criação e perfil; sem promoção por RPC ou fallback.
+- ADR-096: enumeração relativa ao handle aberto, GetFileInformationByHandleEx (classes 11 e 10), duas observações equivalentes, limite total de 50 entradas, filtro de nomes, casefold, diretórios, reparse points, offline, tamanho e hardlinks; recusar mudança de identidade/metadados e excesso. Não afirmar snapshot atômico nem identidade de arquivo fixa entre passos.
+- ADR-097: prova durável task-001, nome exato dentro do resultado, candidato limitado por missão/orçamento; duas leituras verificadas e idempotência. Apenas leitura em NTFS local, sem recursão, escrita, shell ou outras capacidades indiscriminadas. CAIN não ganha autoridade.
+
+**Código:** [Executor D28](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/commit/0fbe170d9f2fbb1caa74537f67f2eae8294d8ae4); [bancada ÍMPETO D28](https://github.com/douglascorreacavasso/-MPETO/commit/74e793251ca602edef0d67dc782e6d7572f05ee7). EXEGESE continua no código existente e CAIN permanece `98346ff39b085ac3a330559a832c376478271951`.
+
+**Evidência:** 469/469 testes locais (219 ÍMPETO, 105 EXEGESE, 145 Executor, 13 novos D28). [CI Executor Windows D28](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/actions/runs/52648846054) aprovado: três buscas nativas NTFS, seis recibos, lookup/replay, dependências e nomes não listados recusados, symlink real e hardlinks excluídos, raiz divergente e limite de entradas recusados; D21 estático com oito recibos também aprovado. [CI D21](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/actions/runs/52648845944) aprovado.
+
+[CI tríade e CAIN em Windows](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52648998169) aprovado: cinco missões concluídas, 19 traduções/recibos/reservas, três etapas com proposta válida e quatro nos cenários inválido, ocupado, instância divergente e desligado; pausa/retomada sem nova ativação ou reexecução. Servidor HTTP real; Ollama simulado; arquivos e memória CAIN intactos. [Regressão D27](https://github.com/douglascorreacavasso/-MPETO/actions/runs/52648997897) aprovada Linux e transporte Windows.
+
+**Documentos Word:** [ÍMPETO Word](https://github.com/douglascorreacavasso/-MPETO/blob/0760bb6e72e8721d6603466fb85ddcbed709ebd7/documentos/ARQUITETURA-D28.docx) · [EXEGESE Word](https://github.com/douglascorreacavasso/EXEGESE/blob/db22548cb1d124191d5e4c174feed0df36417a8b/documentos/ARQUITETURA-D28.docx) · [Executor Universal Word](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/34aa0c3ab208afc69506f96478467e46c6148393/documentos/ARQUITETURA-D28.docx). [Evidência nativa direta](https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/blob/34aa0c3ab208afc69506f96478467e46c6148393/documentos/evidencias/D28-windows-native.json), [evidência integrada](https://github.com/douglascorreacavasso/-MPETO/blob/0760bb6e72e8721d6603466fb85ddcbed709ebd7/documentos/evidencias/D28-windows-integrado.json).
+
+**Próximo gate D29:** validar provisionamento real do host BIM e CAIN com modelo Ollama real em ambiente autorizado. Sem instalar ou ativar automaticamente; macOS, capacidades gerais, homologação e execução no computador de Douglas não demonstrados. Sem migração ou merge; main preservada.
