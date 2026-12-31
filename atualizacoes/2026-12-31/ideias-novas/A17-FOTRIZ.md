@@ -24,7 +24,7 @@ Arquivo ZIP candidato original verificado por SHA256; seleção não destrutiva 
 
 Esta seleção preserva apenas fontes textuais próprias revisadas, testes e fixtures sintéticas identificadas. Exclui executáveis, imagens, dados privados, capturas, provas locais, backups e fornecedores com aprovação pública pendente. Não equivale ao pacote executável completo; executar apenas em ambiente de desenvolvimento auditado. Nenhuma nova suíte foi executada nesta triagem.
 
-- Arquivo R3 protegido/inacessível na leitura; nenhuma tentativa de contornar proteção.
+- Fonte R3 lida por acesso autorizado, SHA256 confirmado; nenhum programa ou arquivo binário executado.
 
 
 ## Estado da publicação pública
