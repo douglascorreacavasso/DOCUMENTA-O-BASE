@@ -1,0 +1,106 @@
+{
+  "title": "Research dataset records v1",
+  "description": "No training or live import. Provenance is retained; source report is not independently verified fact.",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "source_ids",
+        "provenance"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "source",
+            "claim",
+            "concept",
+            "hypothesis",
+            "test",
+            "project",
+            "document"
+          ]
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "provenance": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "round",
+              "doc"
+            ]
+          }
+        },
+        "evidence_status": {
+          "enum": [
+            "source_report",
+            "source_reference",
+            "hypothesis_not_validated",
+            "not_run",
+            "mapping_not_validated",
+            "metadata"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "id",
+        "source",
+        "target",
+        "relation",
+        "evidence_source_ids",
+        "evidence_status",
+        "provenance"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        },
+        "relation": {
+          "type": "string"
+        },
+        "evidence_source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_status": {
+          "enum": [
+            "source_report",
+            "source_reference",
+            "hypothesis_not_validated",
+            "not_run",
+            "mapping_not_validated",
+            "metadata"
+          ]
+        },
+        "provenance": {
+          "type": "array",
+          "minItems": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"id":"work_group:6be19b65fd688ffd7efff09f","policy":"publisher+co-citation+explicit aliases+unordered endpoints","source_ids":["source:c673cef055c36d2c80b9a00c"],"split":"development"}
+{"id":"work_group:a33cb2dd5f08e73aea1822da","policy":"publisher+co-citation+explicit aliases+unordered endpoints","source_ids":["source:46e9d5f3c55ede49ae301b95"],"split":"evaluation"}
+{"id":"work_group:eb7785dab77e1dc3b402ed2e","policy":"publisher+co-citation+explicit aliases+unordered endpoints","source_ids":["source:4ae564a6ee3e67fc89917dd2","source:8ee4e77ee19658151fd14508"],"split":"development"}
+{"id":"work_group:f35d873a97482dae7694f9ef","policy":"publisher+co-citation+explicit aliases+unordered endpoints","source_ids":["source:47cd621f0d32f3b1cb4106c1"],"split":"development"}

@@ -1,0 +1,6 @@
+{"id":"work_group:0d1d9a80bc6880e38f632388","policy":"publisher+co-citation+explicit aliases+unordered endpoints","source_ids":["source:5505f3acb6c7e974a48e5422","source:ca4567a66e01de264ed19684"],"split":"development"}
+{"id":"work_group:192603307dacd64d775aee2e","policy":"publisher+co-citation+explicit aliases+unordered endpoints","source_ids":["source:c79fb6b68123624127b1d0fc"],"split":"development"}
+{"id":"work_group:7f29e88cfd9d13c3fd069256","policy":"publisher+co-citation+explicit aliases+unordered endpoints","source_ids":["source:63804c21c767fcc0878f7c1d"],"split":"development"}
+{"id":"work_group:84a3f7e968cff483446e6f61","policy":"publisher+co-citation+explicit aliases+unordered endpoints","source_ids":["source:915e7bbc860fcb26569689e1","source:ae7e6c9c9d1d28221009f7d4"],"split":"evaluation"}
+{"id":"work_group:c781ee05c6dd9709c21911a5","policy":"publisher+co-citation+explicit aliases+unordered endpoints","source_ids":["source:206685347099baff4b3634b8"],"split":"development"}
+{"id":"work_group:ea3ea890499a95fd3df2d5be","policy":"publisher+co-citation+explicit aliases+unordered endpoints","source_ids":["source:b4f859b9d26c080e5f639b56"],"split":"development"}

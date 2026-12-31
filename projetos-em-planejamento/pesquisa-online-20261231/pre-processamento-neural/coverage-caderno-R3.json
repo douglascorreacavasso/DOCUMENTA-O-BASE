@@ -1,0 +1,919 @@
+{
+  "revision": "R3",
+  "caderno_git_blob": "2e48619bb29cdf492bc5c7e1a802d80f1b0ed570",
+  "research_commit": "88eb8f86281f2930cf9df1a3e0cb710396998d2b",
+  "original_title_count": 43,
+  "additional_r2_count": 6,
+  "meaning": "Cobertura temática de pesquisa, não cobertura integral das funcionalidades, programa instalado ou teste executado. Direct indica nota dirigida à identidade ou competência; cross indica analogia contextual explicitamente não validada; gap indica nenhuma nota especificamente justificável.",
+  "counts": {
+    "direct": 33,
+    "cross": 16
+  },
+  "rows": [
+    {
+      "id": "P01",
+      "title": "FINANCEIRO",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/FINANCEIRO/pesquisa-online-20261231/rodada-10.md",
+          "git_blob_sha": "fa171361e7e42381c7bd092979351789b98e7367"
+        }
+      ],
+      "limit": "Contabilidade local e integridade; não integração ou movimentação.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P02",
+      "title": "IMPOSTOS",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/IMPOSTOS/pesquisa-online-20261231/rodada-15.md",
+          "git_blob_sha": "788a987acfdcdcaa6641c2b56dfe8794a0c00d40"
+        }
+      ],
+      "limit": "Documentos contábeis e versões de competência; não regras/fórmulas tributárias validadas.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P03",
+      "title": "VISAMOVI",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/VISAMOVI/pesquisa-online-20261231/rodada-13.md",
+          "git_blob_sha": "3da7d9b86cfe56cd93268cf24907a91c7ffaea5d"
+        }
+      ],
+      "limit": "Referência de marcos e registros de movimentos sintéticos; nenhuma captura real.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P04",
+      "title": "OLHO DE DEUS",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/VISAMOVI/pesquisa-online-20261231/rodada-13.md",
+          "git_blob_sha": "3da7d9b86cfe56cd93268cf24907a91c7ffaea5d"
+        },
+        {
+          "path": "programas/QUÍRON/pesquisa-online-20261231/rodada-13.md",
+          "git_blob_sha": "ce1c97e7f164441dac1d650e83f6f92daa124d4c"
+        }
+      ],
+      "limit": "Percepção de movimento relacionada; não pesquisa específica de observação multitela/OLHO DE DEUS nem autorização de captura.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P05",
+      "title": "OFICINA",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/ROBOFICINA/pesquisa-online-20261231/rodada-02.md",
+          "git_blob_sha": "c716c621e39714dd46a16853dbb6bbbea07ee90d"
+        },
+        {
+          "path": "programas/ROBOFICINA/pesquisa-online-20261231/rodada-03.md",
+          "git_blob_sha": "cb10410751a52bedc992725ab79849da364850f6"
+        },
+        {
+          "path": "programas/ROBOFICINA/pesquisa-online-20261231/rodada-04.md",
+          "git_blob_sha": "5da7a8e4dd17befe7458fe28f5b8cefa4cb1e0a4"
+        },
+        {
+          "path": "programas/EDIFICA-STUDIO/pesquisa-online-20261231/rodada-10.md",
+          "git_blob_sha": "42db69d73bba7c8c719b7c61ec98d28b5f244f53"
+        }
+      ],
+      "limit": "Mecanismos/árvore de geometria civil correlatos; ECONSTRUTOR como projeto de engenharia tem lacunas próprias.",
+      "implementation_claim": false,
+      "title_original": "ECONSTRUTOR",
+      "identity_status": "confirmed_user_name; legacy research references preserved",
+      "not_same_as": [
+        "ROBOFICINA",
+        "OFICINA DE FÁBRICAS"
+      ]
+    },
+    {
+      "id": "P06",
+      "title": "OFICINA DE FÁBRICAS",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/FCONSTRUTOR/pesquisa-online-20261231/rodada-10.md",
+          "git_blob_sha": "dd5f5741347310fe88bcbb3602360a19a3f8d5e4"
+        }
+      ],
+      "limit": "Simulação discreta civil, sem desempenho físico demonstrado.",
+      "implementation_claim": false,
+      "title_original": "FCONSTRUTOR",
+      "identity_status": "confirmed_user_name; legacy research references preserved",
+      "not_same_as": [
+        "ROBOFICINA",
+        "OFICINA"
+      ]
+    },
+    {
+      "id": "P07",
+      "title": "PROFDIGITAL",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/PROFDIGITAL/pesquisa-online-20261231/rodada-10.md",
+          "git_blob_sha": "647c68bb5247b0279d531818ce5fb19167c30a64"
+        }
+      ],
+      "limit": "Autoria e acessibilidade; não eficácia de aula validada.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P08",
+      "title": "BIM V3",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/BIM/pesquisa-online-20261231/rodada-05.md",
+          "git_blob_sha": "230a0dcbf8e3cbd23bc296b884ffa461108162b6"
+        },
+        {
+          "path": "programas/BIM/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "41d9f8624a4fbeebe6ccbc4104fd719a7b31847c"
+        }
+      ],
+      "limit": "Aprendizagem e coordenação de fila, não versão V3 instalada.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P09",
+      "title": "PLAYER Pixel Art",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/PLAYER/pesquisa-online-20261231/rodada-01.md",
+          "git_blob_sha": "0a1b20bfee3f78ae925b565e2af08c1582774cb7"
+        },
+        {
+          "path": "programas/PLAYER/pesquisa-online-20261231/rodada-08.md",
+          "git_blob_sha": "eff3dcf743e1983be5f92db9337be85546107d6e"
+        }
+      ],
+      "limit": "Texturas, material, sprite-sheet, UV; faltam provas de ferramenta Pixel Art.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P10",
+      "title": "PLAYER Vetorial 2D",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/CROMAVEU/pesquisa-online-20261231/rodada-18.md",
+          "git_blob_sha": "29648647e72e6e1ca496d96d5db3e8675df79d59"
+        },
+        {
+          "path": "programas/PLAYER/pesquisa-online-20261231/rodada-08.md",
+          "git_blob_sha": "eff3dcf743e1983be5f92db9337be85546107d6e"
+        }
+      ],
+      "limit": "Vetorização/mascaramento e atlas correlatos, não mesa vetorial do PLAYER comprovada.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P11",
+      "title": "Especialistas visuais",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/FOTON/pesquisa-online-20261231/rodada-09.md",
+          "git_blob_sha": "748b2cc7cca4ce55a2ccff0acf80142ffc5ac158"
+        },
+        {
+          "path": "programas/CROMAVEU/pesquisa-online-20261231/rodada-09.md",
+          "git_blob_sha": "4662cd74f7ea6158d6ca3e3c9225fe0725b7c129"
+        },
+        {
+          "path": "programas/PLAYER/pesquisa-online-20261231/rodada-09.md",
+          "git_blob_sha": "42f1de5e33ca26a109b1b632e5bc0522a3235339"
+        }
+      ],
+      "limit": "Ciência de visual/composição aplicável, não catálogo especialista por competência.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P12",
+      "title": "VIZI",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/VIZI/pesquisa-online-20261231/rodada-14.md",
+          "git_blob_sha": "aff578b0868de999d3be86bd7b0a201f44399fc1"
+        }
+      ],
+      "limit": "Hash visual, vídeo, OCR e integridade.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P13",
+      "title": "Recorte e fundo",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/CROMAVEU/pesquisa-online-20261231/rodada-18.md",
+          "git_blob_sha": "29648647e72e6e1ca496d96d5db3e8675df79d59"
+        }
+      ],
+      "limit": "Recorte e máscara graduada com evidência; não edição de assets reais.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P14",
+      "title": "EDIFICA",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/EDIFICA-STUDIO/pesquisa-online-20261231/rodada-10.md",
+          "git_blob_sha": "42db69d73bba7c8c719b7c61ec98d28b5f244f53"
+        }
+      ],
+      "limit": "Modelo semântico paramétrico/IFC; EDIFICA título R3, EDIFICA-STUDIO namespace da pesquisa, não equivalência de binário.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P15",
+      "title": "Pixel ↔ vetor",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/CROMAVEU/pesquisa-online-20261231/rodada-18.md",
+          "git_blob_sha": "29648647e72e6e1ca496d96d5db3e8675df79d59"
+        }
+      ],
+      "limit": "Traçado bitmap-vetor, contorno/linha central; critérios de perda propostos.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P16",
+      "title": "Mimetismo funcional Canva/Canvas",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/CROMAVEU/pesquisa-online-20261231/rodada-18-complemento.md",
+          "git_blob_sha": "7bdb8cfea25781e17b55fa54a26dfa85b7c113d7",
+          "publication_status": "published",
+          "publication_commit": "88eb8f86281f2930cf9df1a3e0cb710396998d2b"
+        }
+      ],
+      "limit": "Complemento de referência direta; capacidades de editor próprio e composição, sem reproduzir marca, código ou assets Canva.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P17",
+      "title": "Estúdio de comerciais",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/CRIADOR-DE-CONTEUDO/pesquisa-online-20261231/rodada-18.md",
+          "git_blob_sha": "e7154609144af17c3ee27ff7dcf27040d9b70733"
+        }
+      ],
+      "limit": "Storyboard, timeline e composição; título funcional e pasta de pesquisa, não identidade de executável confirmada.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P18",
+      "title": "PLAYER consolidação",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/PLAYER/pesquisa-online-20261231/rodada-07.md",
+          "git_blob_sha": "3dd2eae0d446fa973f0e174687490409f48ac69e"
+        },
+        {
+          "path": "programas/PLAYER/pesquisa-online-20261231/rodada-08.md",
+          "git_blob_sha": "eff3dcf743e1983be5f92db9337be85546107d6e"
+        }
+      ],
+      "limit": "Reuso da engine, mesas e hierarquia; não conciliação completa de código/duplicatas.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P19",
+      "title": "PLAYER execução simultânea",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/BIM/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "41d9f8624a4fbeebe6ccbc4104fd719a7b31847c"
+        },
+        {
+          "path": "programas/RIP/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "ac6aedcb3feec6c2749cac4e18fbdb1b9844013b"
+        },
+        {
+          "path": "programas/PLAYER/pesquisa-online-20261231/rodada-07.md",
+          "git_blob_sha": "3dd2eae0d446fa973f0e174687490409f48ac69e"
+        }
+      ],
+      "limit": "Fila e arquitetura de eventos correlatas; execução simultânea no PLAYER ainda requer pesquisa específica.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P20",
+      "title": "LACUNA",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/MOTRIZ/pesquisa-online-20261231/rodada-19.md",
+          "git_blob_sha": "9f0113c394783bb3ac5a65237fed95a6ac02d48e"
+        },
+        {
+          "path": "programas/SINAPSE/pesquisa-online-20261231/rodada-19.md",
+          "git_blob_sha": "9e1d7f93ce02d5882c0a97908a785d80292af298"
+        },
+        {
+          "path": "programas/RIP/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "ac6aedcb3feec6c2749cac4e18fbdb1b9844013b"
+        }
+      ],
+      "limit": "Evidência/contrato e recibos como base da consulta de lacuna; não implementar catálogo duplicado.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P21",
+      "title": "ARQUÉ",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/ARQUE/pesquisa-online-20261231/rodada-11.md",
+          "git_blob_sha": "00e922923d4c3ac8148e7237e7f23932f4e87283"
+        }
+      ],
+      "limit": "Equivalências e invariantes; sem inferir competência já instalada.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P22",
+      "title": "PROMETEU",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/MOTRIZ/pesquisa-online-20261231/rodada-19.md",
+          "git_blob_sha": "9f0113c394783bb3ac5a65237fed95a6ac02d48e"
+        },
+        {
+          "path": "programas/FOTRIZ/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "3a1fac81f29e6d7ee41a8bd154920bf833f01371"
+        },
+        {
+          "path": "programas/RIP/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "ac6aedcb3feec6c2749cac4e18fbdb1b9844013b"
+        }
+      ],
+      "limit": "Reuso e contratos/fila; não inventar ferramenta com prova apenas documental.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P23",
+      "title": "ÍTACA",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/BIM/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "41d9f8624a4fbeebe6ccbc4104fd719a7b31847c"
+        },
+        {
+          "path": "programas/RIP/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "ac6aedcb3feec6c2749cac4e18fbdb1b9844013b"
+        }
+      ],
+      "limit": "Fila, retomada e idempotência; falta plano de longo prazo com condições.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P24",
+      "title": "JANUS causal",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/JANUS-CAUSAL/pesquisa-online-20261231/rodada-11.md",
+          "git_blob_sha": "88e3f0d6f8bda6cf92231a2895597fc3e2950f80"
+        }
+      ],
+      "limit": "Não confundir JANUS causal com motor JANUS de UI.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P25",
+      "title": "QUÍRON",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/QUÍRON/pesquisa-online-20261231/rodada-13.md",
+          "git_blob_sha": "ce1c97e7f164441dac1d650e83f6f92daa124d4c"
+        },
+        {
+          "path": "programas/PROFDIGITAL/pesquisa-online-20261231/rodada-10.md",
+          "git_blob_sha": "647c68bb5247b0279d531818ce5fb19167c30a64"
+        }
+      ],
+      "limit": "Estratégia didática adaptativa em fixtures sintéticas; sem inferência clínica.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P26",
+      "title": "SINERGIA",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/SINERGIA/pesquisa-online-20261231/rodada-11.md",
+          "git_blob_sha": "84114200889d96e11b959c993f8526c36db1a9dc"
+        }
+      ],
+      "limit": "Desenho fatorial e interação; efeito em dados reais não demonstrado.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P27",
+      "title": "ESPECTRO",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/ESPECTRO/pesquisa-online-20261231/rodada-12.md",
+          "git_blob_sha": "7e231acc59d2e9b46709f17580148fb6cf777ea6"
+        }
+      ],
+      "limit": "Análise de sinal passiva/offline.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P28",
+      "title": "METRON metrologia",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/METRON-METROLOGIA/pesquisa-online-20261231/rodada-12.md",
+          "git_blob_sha": "b0789b388c61c69f0c63cbb3aedda385b991ed70"
+        }
+      ],
+      "limit": "METRON metrologia distinto do MÉTRON normalizador, sem certificação.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P29",
+      "title": "AXIOMA",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/AXIOMA/pesquisa-online-20261231/rodada-11.md",
+          "git_blob_sha": "c8bd9c5a443b533c14c57538ed30ad3e59c6a73d"
+        }
+      ],
+      "limit": "Proveniência, condições e resolução de fatos; não validador integral.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P30",
+      "title": "MIRAGEM",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/FOTON/pesquisa-online-20261231/rodada-09.md",
+          "git_blob_sha": "748b2cc7cca4ce55a2ccff0acf80142ffc5ac158"
+        },
+        {
+          "path": "programas/CROMAVEU/pesquisa-online-20261231/rodada-09.md",
+          "git_blob_sha": "4662cd74f7ea6158d6ca3e3c9225fe0725b7c129"
+        }
+      ],
+      "limit": "Pesquisa de preferências/composição perceptual é adjacente; não programa MIRAGEM nem estudo de relatos perceptivos específico.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P31",
+      "title": "NEUROSCAN",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/NEUROSCAN/pesquisa-online-20261231/rodada-12.md",
+          "git_blob_sha": "5a43ab3d7b27061b71721f8c3a5836bfb07ca0f2"
+        }
+      ],
+      "limit": "Qualidade de dados offline, sem diagnóstico/estimulação.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P32",
+      "title": "TÁTIL",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/TATIL/pesquisa-online-20261231/rodada-12.md",
+          "git_blob_sha": "568e89caec312536df02bb2b0c9fdb02b401d1b4"
+        }
+      ],
+      "limit": "Replay virtual de dados de sensor sintéticos/passivos.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P33",
+      "title": "OFÍCIO habilidades",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/OFÍCIO/pesquisa-online-20261231/rodada-13.md",
+          "git_blob_sha": "5c7ef2b394f4a2d9358a6631b299a87cea5fbf48"
+        }
+      ],
+      "limit": "OFÍCIO habilidades, namespace canônico oficio-habilidades; não OFÍCIO DE DADOS.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P34",
+      "title": "Anatomia industrial",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/ROBOFICINA/pesquisa-online-20261231/rodada-02.md",
+          "git_blob_sha": "c716c621e39714dd46a16853dbb6bbbea07ee90d"
+        },
+        {
+          "path": "programas/ROBOFICINA/pesquisa-online-20261231/rodada-03.md",
+          "git_blob_sha": "cb10410751a52bedc992725ab79849da364850f6"
+        },
+        {
+          "path": "programas/ROBOFICINA/pesquisa-online-20261231/rodada-04.md",
+          "git_blob_sha": "5da7a8e4dd17befe7458fe28f5b8cefa4cb1e0a4"
+        },
+        {
+          "path": "programas/EDIFICA-STUDIO/pesquisa-online-20261231/rodada-10.md",
+          "git_blob_sha": "42db69d73bba7c8c719b7c61ec98d28b5f244f53"
+        }
+      ],
+      "limit": "Catálogo mecânico/semântica de elementos conexos; inventário de peça industrial não validado.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P35",
+      "title": "GARIMPEIRO",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/GARIMPEIRO/pesquisa-online-20261231/rodada-15.md",
+          "git_blob_sha": "4e41622014227c489b807a01546e02a2b61e8875"
+        }
+      ],
+      "limit": "Dados de comércio/economia retrospectiva; análise de feedback de consumidores ainda não estudada diretamente.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P36",
+      "title": "ALQUIMISTA",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/GARIMPEIRO/pesquisa-online-20261231/rodada-15.md",
+          "git_blob_sha": "4e41622014227c489b807a01546e02a2b61e8875"
+        },
+        {
+          "path": "programas/EDIFICA-STUDIO/pesquisa-online-20261231/rodada-10.md",
+          "git_blob_sha": "42db69d73bba7c8c719b7c61ec98d28b5f244f53"
+        },
+        {
+          "path": "programas/FCONSTRUTOR/pesquisa-online-20261231/rodada-10.md",
+          "git_blob_sha": "dd5f5741347310fe88bcbb3602360a19a3f8d5e4"
+        }
+      ],
+      "limit": "Referências econômicas/protótipo digital correlatas; não método completo de ALQUIMISTA.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P37",
+      "title": "ARENA",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/ARENA/pesquisa-online-20261231/rodada-15.md",
+          "git_blob_sha": "d3540fe7b8da79d399daf5236dede2509a572944"
+        }
+      ],
+      "limit": "Simulação financeira fictícia, corte temporal; sem ordem real.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P38",
+      "title": "ECONOMISTA",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/ECONOMISTA/pesquisa-online-20261231/rodada-15.md",
+          "git_blob_sha": "2553b28c09d0ad3d5a1f8672dc395d6c46aecd13"
+        }
+      ],
+      "limit": "Séries e revisões retrospectivas; sem recomendação ou causalidade automática.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P39",
+      "title": "Professor de Bolsa",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/ARENA/pesquisa-online-20261231/rodada-15.md",
+          "git_blob_sha": "d3540fe7b8da79d399daf5236dede2509a572944"
+        },
+        {
+          "path": "programas/PROFDIGITAL/pesquisa-online-20261231/rodada-10.md",
+          "git_blob_sha": "647c68bb5247b0279d531818ce5fb19167c30a64"
+        },
+        {
+          "path": "programas/QUÍRON/pesquisa-online-20261231/rodada-13.md",
+          "git_blob_sha": "ce1c97e7f164441dac1d650e83f6f92daa124d4c"
+        }
+      ],
+      "limit": "Educação e simulação fictícia adjacentes; sem modo aula bolsa implementado.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P40",
+      "title": "Tradutor universal de domínios",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/ARQUE/pesquisa-online-20261231/rodada-11.md",
+          "git_blob_sha": "00e922923d4c3ac8148e7237e7f23932f4e87283"
+        },
+        {
+          "path": "programas/AXIOMA/pesquisa-online-20261231/rodada-11.md",
+          "git_blob_sha": "c8bd9c5a443b533c14c57538ed30ad3e59c6a73d"
+        },
+        {
+          "path": "programas/SINAPSE/pesquisa-online-20261231/rodada-19.md",
+          "git_blob_sha": "9e1d7f93ce02d5882c0a97908a785d80292af298"
+        },
+        {
+          "path": "programas/FOTRIZ/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "3a1fac81f29e6d7ee41a8bd154920bf833f01371"
+        }
+      ],
+      "limit": "Unidades, ontologia, adaptadores e contratos relacionados; operação universal entre domínios não demonstrada.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P41",
+      "title": "INCUBADORA",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/BIM/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "41d9f8624a4fbeebe6ccbc4104fd719a7b31847c"
+        },
+        {
+          "path": "programas/RIP/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "ac6aedcb3feec6c2749cac4e18fbdb1b9844013b"
+        }
+      ],
+      "limit": "Retomada/recibos e estado correlatos, não incubação automática.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P42",
+      "title": "ACASO",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/ACASO/pesquisa-online-20261231/rodada-11.md",
+          "git_blob_sha": "acd68adb5e56a1bb59e3fc846fd3f40646da910f"
+        }
+      ],
+      "limit": "Descobertas exploratórias, falsos positivos e replicação.",
+      "implementation_claim": false
+    },
+    {
+      "id": "P43",
+      "title": "CIVILIZAÇÃO",
+      "coverage": "cross",
+      "document_refs": [
+        {
+          "path": "programas/BIM/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "41d9f8624a4fbeebe6ccbc4104fd719a7b31847c"
+        },
+        {
+          "path": "programas/MOTRIZ/pesquisa-online-20261231/rodada-19.md",
+          "git_blob_sha": "9f0113c394783bb3ac5a65237fed95a6ac02d48e"
+        },
+        {
+          "path": "programas/SINAPSE/pesquisa-online-20261231/rodada-19.md",
+          "git_blob_sha": "9e1d7f93ce02d5882c0a97908a785d80292af298"
+        }
+      ],
+      "limit": "Consulta de portfolio, registro e grafo relacionados, não gerenciador separado.",
+      "implementation_claim": false
+    },
+    {
+      "id": "A12",
+      "title": "Meta4/NexSQL",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/ESTUDIO-META4/pesquisa-online-20261231/rodada-17.md",
+          "git_blob_sha": "d291ac39e146b20610fb7f99c725d22bf25c0fe9"
+        },
+        {
+          "path": "programas/NexSQL/pesquisa-online-20261231/rodada-17.md",
+          "git_blob_sha": "1a3954670f6ae76096941e30e1f6728eafc4bb82"
+        }
+      ],
+      "limit": "Relatórios e SQL de outras plataformas como referências; sem objetos de clientes e sem equivalência Meta4 comprovada.",
+      "implementation_claim": false
+    },
+    {
+      "id": "A13",
+      "title": "MÃOS",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/MAOS/pesquisa-online-20261231/rodada-16-complemento.md",
+          "git_blob_sha": "765530adb244b9b8a840ca5478a644c99156a913",
+          "publication_status": "published",
+          "publication_commit": "88eb8f86281f2930cf9df1a3e0cb710396998d2b"
+        }
+      ],
+      "limit": "Complemento de referência direta; somente interface sintética autorizada; não uso em desktop, serviços ou pessoas reais.",
+      "implementation_claim": false
+    },
+    {
+      "id": "A14",
+      "title": "DETETIVE",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/DETETIVE/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "36abf1ca1f0df54326ca3b1bc60e3df2889797b0"
+        },
+        {
+          "path": "programas/NexSQL/pesquisa-online-20261231/rodada-17.md",
+          "git_blob_sha": "1a3954670f6ae76096941e30e1f6728eafc4bb82"
+        }
+      ],
+      "limit": "Diagnóstico/idempotência e dependência estática; não prova investigação em cliente real.",
+      "implementation_claim": false
+    },
+    {
+      "id": "A15",
+      "title": "gestor de abas",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/GESTOR-DE-ABAS/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "fe8152ef6de0851a3be01eaeb763df30cce21113"
+        }
+      ],
+      "limit": "Contexto de navegador simulado e abas; sem sessões reais.",
+      "implementation_claim": false
+    },
+    {
+      "id": "A16",
+      "title": "animação geométrica",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/FOTON/pesquisa-online-20261231/rodada-18.md",
+          "git_blob_sha": "124c870e81aaf4149bb8ac9ed16283408c3d40e4"
+        }
+      ],
+      "limit": "Animação geométrica e modo reduzido; não modelo novo de arte.",
+      "implementation_claim": false
+    },
+    {
+      "id": "A17",
+      "title": "FOTRIZ",
+      "coverage": "direct",
+      "document_refs": [
+        {
+          "path": "programas/FOTRIZ/pesquisa-online-20261231/rodada-16.md",
+          "git_blob_sha": "3a1fac81f29e6d7ee41a8bd154920bf833f01371"
+        }
+      ],
+      "limit": "Contratos/fila de composição de motores; FOTRIZ é distinto de MOTRIZ.",
+      "implementation_claim": false
+    }
+  ],
+  "actual_research_documents": 63,
+  "actual_research_namespaces": [
+    "ACASO",
+    "ARCH-NEURAL",
+    "ARENA",
+    "ARQUE",
+    "AXIOMA",
+    "BIM",
+    "CRIADOR-DE-CONTEUDO",
+    "CROMAVEU",
+    "DETETIVE",
+    "ECONOMISTA",
+    "EDIFICA-STUDIO",
+    "ESPECTRO",
+    "ESTUDIO-META4",
+    "FCONSTRUTOR",
+    "FINANCEIRO",
+    "FOTON",
+    "FOTRIZ",
+    "GARIMPEIRO",
+    "GESTOR-DE-ABAS",
+    "IMPOSTOS",
+    "JANUS-CAUSAL",
+    "MAOS",
+    "METRON-METROLOGIA",
+    "MNEMOS",
+    "MOTRIZ",
+    "NEUROSCAN",
+    "NexSQL",
+    "OFÍCIO",
+    "PLAYER",
+    "PROFDIGITAL",
+    "QUÍRON",
+    "RIP",
+    "ROBOFICINA",
+    "SINAPSE",
+    "SINERGIA",
+    "TATIL",
+    "VISAMOVI",
+    "VIZI"
+  ],
+  "alias_rules": [
+    [
+      "BIM V3",
+      "BIM",
+      "escopo/competência; versão V3 não probada"
+    ],
+    [
+      "EDIFICA",
+      "EDIFICA-STUDIO",
+      "namespace de pesquisa, sem identidade de binário"
+    ],
+    [
+      "CRIADOR-DE-CONTEUDO",
+      "Estúdio de comerciais",
+      "competência funcional, não alias de executável"
+    ],
+    [
+      "Ofício habilidades",
+      "OFÍCIO",
+      "apenas o título P33; excluir OFÍCIO DE DADOS"
+    ],
+    [
+      "NexSQL",
+      "Meta4/NexSQL",
+      "programas/conjuntos relacionados, não fundir Estúdio Meta4 e NexSQL"
+    ],
+    [
+      "METRON metrologia",
+      "METRON-METROLOGIA",
+      "não MÉTRON normalizador"
+    ],
+    [
+      "JANUS causal",
+      "JANUS-CAUSAL",
+      "não JANUS UI"
+    ],
+    [
+      "GARIMPEIRO",
+      "GARIMPEIRO",
+      "não GARIMPO HTML"
+    ],
+    [
+      "FOTRIZ",
+      "FOTRIZ",
+      "não MOTRIZ"
+    ],
+    [
+      "PLAYER modos",
+      "PLAYER",
+      "P09/P10/P18/P19 são capacidades dentro do programa, não novos programas"
+    ],
+    [
+      "ECONSTRUTOR (P05)",
+      "OFICINA",
+      "nome confirmado; cruzamento, sem novo nó"
+    ],
+    [
+      "FCONSTRUTOR (P06)",
+      "OFICINA DE FÁBRICAS",
+      "nome confirmado; project:fconstrutor e pasta histórica preservados"
+    ],
+    [
+      "ROBOFICINA",
+      "ROBOFICINA",
+      "projeto distinto das duas Oficinas"
+    ]
+  ],
+  "published_source_total": 184,
+  "note": "33 temas diretamente pesquisados, 16 cruzamentos referenciados; vínculos cruzados não equivalem a pesquisa independente de todos os módulos. Não há lacuna temática sem referência, mas existem lacunas de pesquisa específica, implementação, integração, teste e homologação.",
+  "identity_correction": {
+    "basis": "nomes confirmados no R3 pelo coordenador e correção do usuário",
+    "P05": "OFICINA (antigo ECONSTRUTOR); pesquisa cruzada, não novo namespace",
+    "P06": "OFICINA DE FÁBRICAS (antigo FCONSTRUTOR); ID de pesquisa preservado",
+    "ROBOFICINA": "distinto"
+  }
+}

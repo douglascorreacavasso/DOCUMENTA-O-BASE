@@ -1,0 +1,35 @@
+{
+  "source_index_commit": "88eb8f86281f2930cf9df1a3e0cb710396998d2b",
+  "input_sha256": {
+    "owned/entities.jsonl": "cf089770b2ffa8745ce5724ea6af74ac3f452f88671383706b1632f3083fe263",
+    "owned/edges.jsonl": "1a108547e754290c1eddac5afbdfff4bfb69b3cce7d5eb12f207cada4619ea6e",
+    "../reconcile-neural/owned/entities.jsonl": "9a71d3717dcefc17704acc256cb7bb1303c6a50787aa75ac76d4b00b91e835f9",
+    "../reconcile-neural/owned/edges.jsonl": "11f6c91eb77ab1f38b6d7db9dfdc56cdaab6dc743e2db288ae2366f64d1bd8ba",
+    "../reconcile-neural/supplement/entities.jsonl": "ced2818639d54b1f5d5d394ddfa5b1269487a82456f80006fb5676c809e08bc5",
+    "../reconcile-neural/supplement/edges.jsonl": "5fbb4c493cd6fba445aad6ff437f4795fd2f2486c45677370edf1e785d7dc291",
+    "../reconcile-neural/coverage.json": "9cf4e40799db56d4e3472335312a887b4cbeedbb8687e76259c61af944f8d155"
+  },
+  "note": "relative build paths, inputs research-only; original Git notes intact",
+  "identity_overlay": {
+    "project:fconstrutor": {
+      "canonical_label": "Oficina de Fábricas",
+      "canonical_identity_label": "oficina-de-fabricas",
+      "legacy_label": "FCONSTRUTOR",
+      "legacy_id": "project:fconstrutor",
+      "legacy_research_path": "programas/FCONSTRUTOR/pesquisa-online-20261231/",
+      "basis": "correção explícita do usuário comunicada pelo agente coordenador",
+      "status": "confirmed_name_mapping_only",
+      "not_same_as": [
+        "ECONSTRUTOR"
+      ],
+      "preserve_original_notes": true,
+      "creates_new_project": false
+    },
+    "P05": {
+      "canonical_label": "OFICINA",
+      "legacy_label": "ECONSTRUTOR",
+      "coverage": "cross",
+      "new_node": false
+    }
+  }
+}
