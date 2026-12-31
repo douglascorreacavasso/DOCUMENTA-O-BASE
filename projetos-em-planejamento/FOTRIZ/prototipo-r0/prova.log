@@ -1,0 +1,23 @@
+test_100_jobs (test_fotriz_core.Fotriz.test_100_jobs) ... ok
+test_budget (test_fotriz_core.Fotriz.test_budget) ... ok
+test_checkpoint_tampered (test_fotriz_core.Fotriz.test_checkpoint_tampered) ... ok
+test_cycle (test_fotriz_core.Fotriz.test_cycle) ... ok
+test_external_denied (test_fotriz_core.Fotriz.test_external_denied) ... ok
+test_failed_parent (test_fotriz_core.Fotriz.test_failed_parent) ... ok
+test_gate (test_fotriz_core.Fotriz.test_gate) ... ok
+test_missing_cap (test_fotriz_core.Fotriz.test_missing_cap) ... ok
+test_missing_proof (test_fotriz_core.Fotriz.test_missing_proof) ... ok
+test_parallel_and_sequential (test_fotriz_core.Fotriz.test_parallel_and_sequential) ... ok
+test_plan_tamper_resume (test_fotriz_core.Fotriz.test_plan_tamper_resume) ... ok
+test_resume (test_fotriz_core.Fotriz.test_resume) ... ok
+test_retry (test_fotriz_core.Fotriz.test_retry) ... ok
+test_timeout (test_fotriz_core.Fotriz.test_timeout) ... ok
+test_type_mismatch (test_fotriz_core.Fotriz.test_type_mismatch) ... ok
+test_unsafe_retry (test_fotriz_core.Fotriz.test_unsafe_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.165s
+
+OK
+SIMULATED_100 {'parallel_ticks': 77, 'serial_ticks': 300, 'peak': {'workers': 4, 'cpu': 4, 'ram_mb': 1024, 'vram_mb': 0}}
+SIMULATED {'parallel_ticks': 12, 'serial_ticks': 18, 'peak': {'workers': 2, 'cpu': 2, 'ram_mb': 512, 'vram_mb': 0}, 'cache_hits': 1}
