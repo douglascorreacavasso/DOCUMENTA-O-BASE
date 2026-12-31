@@ -1,0 +1,209 @@
+{
+  "schema": {
+    "schema": "roboficina.civil-validation-evidence/1",
+    "required": [
+      "id",
+      "source",
+      "quantity",
+      "value",
+      "unit",
+      "kind",
+      "context",
+      "uncertainty",
+      "transfer_permitted"
+    ],
+    "kinds": [
+      "nominal",
+      "extrapolated",
+      "published_aggregate",
+      "metadata",
+      "local_measurement",
+      "synthetic_fixture"
+    ],
+    "rules": [
+      "nominal/extrapolated ≠ local measurement; no defaults from unknown",
+      "uncertainty null means unavailable, not zero",
+      "A measured observation requires exact part+batch, instrument/calibration provenance, independent reference, conditions, sample count, raw SHA and uncertainty; do not auto-promote",
+      "Keep training/calibration groups distinct from validation by equipment/configuration/run; not row-random",
+      "Frame, units, sign, timing, model version, environment, solver parameters and state definitions mandatory for comparisons",
+      "No actual hardware, controls, executable, weapon-specific model or optimization"
+    ],
+    "local_measurement_fields": [
+      "equipment_id",
+      "batch_id",
+      "instrument_id",
+      "calibration_sha",
+      "reference_id",
+      "conditions",
+      "sample_count",
+      "raw_sha",
+      "unit",
+      "uncertainty",
+      "operator_review",
+      "timestamp"
+    ],
+    "unit_map": {
+      "1": "1",
+      "um": "m",
+      "urad": "rad",
+      "rpm": "rad/s",
+      "kgf.cm": "N.m",
+      "V": "V",
+      "A": "A",
+      "count": "count"
+    },
+    "no_automatic_transfer": true,
+    "hardware_actuation": false
+  },
+  "records": [
+    {
+      "id": "ref-voltage",
+      "source": "pololu_ref",
+      "quantity": "voltage",
+      "value": 6,
+      "unit": "V",
+      "kind": "nominal",
+      "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+      "uncertainty": null,
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-no-load-speed",
+      "source": "pololu_ref",
+      "quantity": "angular_speed",
+      "value": 220,
+      "unit": "rpm",
+      "kind": "nominal",
+      "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+      "uncertainty": {
+        "type": "vendor_typical_relative_range",
+        "fraction": 0.2
+      },
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-no-load-current",
+      "source": "pololu_ref",
+      "quantity": "current",
+      "value": 0.07,
+      "unit": "A",
+      "kind": "nominal",
+      "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+      "uncertainty": {
+        "type": "vendor_typical_relative_range",
+        "fraction": 0.5
+      },
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-ratio",
+      "source": "pololu_ref",
+      "quantity": "ratio",
+      "value": 100.37,
+      "unit": "1",
+      "kind": "nominal",
+      "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+      "uncertainty": null,
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-stall-torque",
+      "source": "pololu_ref",
+      "quantity": "torque",
+      "value": 0.94,
+      "unit": "kgf.cm",
+      "kind": "extrapolated",
+      "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+      "uncertainty": null,
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-stall-current",
+      "source": "pololu_ref",
+      "quantity": "current",
+      "value": 0.67,
+      "unit": "A",
+      "kind": "extrapolated",
+      "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+      "uncertainty": null,
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-hybrid-pos",
+      "source": "nist_hybrid",
+      "quantity": "position_rms",
+      "value": 91.1,
+      "unit": "um",
+      "kind": "published_aggregate",
+      "context": "NIST 2021, manipulador híbrido de componentes industriais de precisão, métrica após calibração",
+      "uncertainty": null,
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-hybrid-rot",
+      "source": "nist_hybrid",
+      "quantity": "orientation_rms",
+      "value": 71.2,
+      "unit": "urad",
+      "kind": "published_aggregate",
+      "context": "NIST 2021, manipulador híbrido de componentes industriais de precisão, métrica após calibração",
+      "uncertainty": null,
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-nist-data-pos",
+      "source": "nist_data",
+      "quantity": "position_error",
+      "value": 6.4,
+      "unit": "um",
+      "kind": "published_aggregate",
+      "context": "NIST mds2-3049, valor publicado no resumo do dataset; sem dados raw examinados",
+      "uncertainty": null,
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-nist-data-rot",
+      "source": "nist_data",
+      "quantity": "rotation_error",
+      "value": 70.8,
+      "unit": "urad",
+      "kind": "published_aggregate",
+      "context": "NIST mds2-3049, valor publicado no resumo do dataset; sem dados raw examinados",
+      "uncertainty": null,
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-franka-conditions",
+      "source": "franka",
+      "quantity": "count_conditions",
+      "value": 315,
+      "unit": "count",
+      "kind": "metadata",
+      "context": "Franka Panda, corpus de submissão RO-MAN 2026, valores do README; sem leitura dos CSVs",
+      "uncertainty": null,
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-franka-calibration",
+      "source": "franka",
+      "quantity": "count_trajectories",
+      "value": 420,
+      "unit": "count",
+      "kind": "metadata",
+      "context": "Franka Panda, corpus de submissão RO-MAN 2026, valores do README; sem leitura dos CSVs",
+      "uncertainty": null,
+      "transfer_permitted": false
+    },
+    {
+      "id": "ref-franka-validation",
+      "source": "franka",
+      "quantity": "count_trajectories",
+      "value": 105,
+      "unit": "count",
+      "kind": "metadata",
+      "context": "Franka Panda, corpus de submissão RO-MAN 2026, valores do README; sem leitura dos CSVs",
+      "uncertainty": null,
+      "transfer_permitted": false
+    }
+  ]
+}
