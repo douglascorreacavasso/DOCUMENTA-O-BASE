@@ -1,0 +1,225 @@
+{
+  "schema": "fdm-observation-aggregate-v1",
+  "scope": "civil_material_metrology_reference_only",
+  "source": {
+    "id": "doi:10.3390/jmmp3010006",
+    "url": "https://www.mdpi.com/2504-4494/3/1/6",
+    "authors": [
+      "Sherri L. Messimer",
+      "Tais Rocha Pereira",
+      "Albert E. Patterson",
+      "Maliha Lubna",
+      "Fabiano O. Drozda"
+    ],
+    "year": 2019,
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "data_kind": "published_aggregate_not_raw",
+    "raw_file_sha256": null,
+    "raw_access": "HTTP403 in cloud; no bypass",
+    "source_tables": "2-13",
+    "source_count_specimens_reported": 2310,
+    "source_count_measurements_reported": 6930,
+    "normalized_web_table_lines_sha256": "d9f4a5ed729a4d5fa8b2bb802803a1830a62cd173f2e407e9f5b54b4c5b10e1b",
+    "normalized_web_representation_only": true,
+    "access_method": "public article HTML rendered by web lookup"
+  },
+  "common_process": {
+    "infill_pct": 100,
+    "pattern": "rectilinear",
+    "layer_mm": 0.2,
+    "ambient_degC": 23,
+    "ambient_variation_degC": 2,
+    "relative_humidity_pct": 50,
+    "relative_humidity_variation_pct": 5,
+    "measure_after_hours_at_least": 40,
+    "measurement_resolution_mm": 0.01,
+    "calibration_uncertainty_mm": null,
+    "instrument": "Vernier caliper; Neiko 01407A",
+    "geometry": "nominal impact-test coupon",
+    "nominal_axes_mm": {
+      "Z": 3.25,
+      "C": 63.5,
+      "E": 12.7
+    },
+    "replicates": "10 distinct specimens per condition, three axes same specimen; no raw pairing available",
+    "orientation": {
+      "F": "flat",
+      "H": "horizontal",
+      "V": "vertical"
+    }
+  },
+  "process_profiles": [
+    {
+      "material": "ABS",
+      "velocity_mm_s": 50,
+      "jerk_mm_s": 8,
+      "extruder_degC": 225,
+      "bed_degC": 90,
+      "nozzle_diameter_mm": 0.4,
+      "nozzle_material": "Brass",
+      "environment_printer": "Enclosed (XYZ)",
+      "source_table": 13,
+      "context_only": true
+    },
+    {
+      "material": "PLA",
+      "velocity_mm_s": 60,
+      "jerk_mm_s": 8,
+      "extruder_degC": 200,
+      "bed_degC": 50,
+      "nozzle_diameter_mm": 0.4,
+      "nozzle_material": "Steel",
+      "environment_printer": "Open (Prusa)",
+      "source_table": 13,
+      "context_only": true
+    },
+    {
+      "material": "HTPLA",
+      "velocity_mm_s": 60,
+      "jerk_mm_s": 8,
+      "extruder_degC": 245,
+      "bed_degC": 50,
+      "nozzle_diameter_mm": 0.4,
+      "nozzle_material": "Steel",
+      "environment_printer": "Open (Prusa)",
+      "source_table": 13,
+      "context_only": true
+    },
+    {
+      "material": "HIPS",
+      "velocity_mm_s": 60,
+      "jerk_mm_s": 8,
+      "extruder_degC": 240,
+      "bed_degC": 90,
+      "nozzle_diameter_mm": 0.4,
+      "nozzle_material": "Brass",
+      "environment_printer": "Enclosed (XYZ)",
+      "source_table": 13,
+      "context_only": true
+    },
+    {
+      "material": "Nylon",
+      "velocity_mm_s": 50,
+      "jerk_mm_s": 8,
+      "extruder_degC": 250,
+      "bed_degC": 70,
+      "nozzle_diameter_mm": 0.4,
+      "nozzle_material": "Brass",
+      "environment_printer": "Enclosed (XYZ)",
+      "source_table": 13,
+      "context_only": true
+    },
+    {
+      "material": "PETG",
+      "velocity_mm_s": 60,
+      "jerk_mm_s": 8,
+      "extruder_degC": 240,
+      "bed_degC": 80,
+      "nozzle_diameter_mm": 0.4,
+      "nozzle_material": "Steel",
+      "environment_printer": "Open (Prusa)",
+      "source_table": 13,
+      "context_only": true
+    },
+    {
+      "material": "PC",
+      "velocity_mm_s": 30,
+      "jerk_mm_s": 8,
+      "extruder_degC": 260,
+      "bed_degC": 90,
+      "nozzle_diameter_mm": 0.4,
+      "nozzle_material": "Brass",
+      "environment_printer": "Enclosed (XYZ)",
+      "source_table": 13,
+      "context_only": true
+    },
+    {
+      "material": "APLA",
+      "velocity_mm_s": 60,
+      "jerk_mm_s": 8,
+      "extruder_degC": 200,
+      "bed_degC": 50,
+      "nozzle_diameter_mm": 0.4,
+      "nozzle_material": "Steel",
+      "environment_printer": "Open (Prusa)",
+      "source_table": 13,
+      "context_only": true
+    },
+    {
+      "material": "CPLA",
+      "velocity_mm_s": 60,
+      "jerk_mm_s": 8,
+      "extruder_degC": 205,
+      "bed_degC": 50,
+      "nozzle_diameter_mm": 0.4,
+      "nozzle_material": "Steel",
+      "environment_printer": "Open (Prusa)",
+      "source_table": 13,
+      "context_only": true
+    },
+    {
+      "material": "WPLA",
+      "velocity_mm_s": 60,
+      "jerk_mm_s": 8,
+      "extruder_degC": 210,
+      "bed_degC": 50,
+      "nozzle_diameter_mm": 0.4,
+      "nozzle_material": "Steel",
+      "environment_printer": "Open (Prusa)",
+      "source_table": 13,
+      "context_only": true
+    },
+    {
+      "material": "CFPLA",
+      "velocity_mm_s": 40,
+      "jerk_mm_s": 8,
+      "extruder_degC": 200,
+      "bed_degC": 50,
+      "nozzle_diameter_mm": 0.4,
+      "nozzle_material": "Steel",
+      "environment_printer": "Open (Prusa)",
+      "source_table": 13,
+      "context_only": true
+    }
+  ],
+  "graph_contract": {
+    "nodes": [
+      "source (doi)",
+      "process_profile (material)",
+      "condition (id)",
+      "observation (condition id + axis)"
+    ],
+    "edges": [
+      "source -> published condition",
+      "condition -> material/process profile",
+      "condition -> axis observation",
+      "observation -> derived mean deviation and approximate sample SD"
+    ],
+    "admission": "candidate reference only; not a calibration, predictive model, approval or tolerance for user hardware",
+    "blocked": "MPE inconsistent; no raw individual distribution or dimensional correlations, no transfer to holes/shafts/joints/robot materials, no scale extrapolation"
+  },
+  "observations": {
+    "csv": "fdm-observations-r2.csv",
+    "count": 231,
+    "axes": 693,
+    "mpe_status": "hold_inconsistent_source",
+    "replicate_individuals": null,
+    "expanded_uncertainty_mm": null,
+    "physical_approval": false,
+    "source_table_by_material": {
+      "ABS": 2,
+      "PLA": 3,
+      "HTPLA": 4,
+      "HIPS": 5,
+      "Nylon": 6,
+      "PETG": 7,
+      "PC": 8,
+      "APLA": 9,
+      "CPLA": 10,
+      "WPLA": 11,
+      "CFPLA": 12
+    },
+    "sha256": "c8863cbeb3a3e032d414207b9988b0a37f8d1536c54f4bbcbff5470378c83d36"
+  }
+}
