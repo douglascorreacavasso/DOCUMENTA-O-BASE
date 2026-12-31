@@ -1,0 +1,149 @@
+{
+  "checks": [
+    "status gates",
+    "dossier IDs",
+    "file IDs",
+    "source IDs within dossiers",
+    "canonical keys",
+    "rights and source state present",
+    "safe path programas/ROBOFICINA/evidencias/fdm-tolerancias-r1.md",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-tolerancias-r1.md",
+    "safe path programas/ROBOFICINA/evidencias/fdm-sources-r1.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-sources-r1.json",
+    "safe path programas/ROBOFICINA/evidencias/fdm-observations-r2.csv",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-observations-r2.csv",
+    "safe path programas/ROBOFICINA/evidencias/fdm-graph-r2.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-graph-r2.json",
+    "safe path programas/ROBOFICINA/evidencias/fdm-qa-r2.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-qa-r2.json",
+    "safe path programas/ROBOFICINA/evidencias/fdm-dados-reais-r2.md",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-dados-reais-r2.md",
+    "safe path programas/ROBOFICINA/evidencias/fdm-fit-geometry-data-r3.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-fit-geometry-data-r3.json",
+    "safe path programas/ROBOFICINA/evidencias/fdm-fit-geometry-qa-r3.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-fit-geometry-qa-r3.json",
+    "safe path programas/ROBOFICINA/evidencias/fdm-fit-geometry-r3.md",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-fit-geometry-r3.md",
+    "safe path programas/ROBOFICINA/evidencias/fdm-mechanical-data-r4.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-mechanical-data-r4.json",
+    "safe path programas/ROBOFICINA/evidencias/fdm-mechanical-qa-r4.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-mechanical-qa-r4.json",
+    "safe path programas/ROBOFICINA/evidencias/fdm-mechanical-r4.md",
+    "immutable pin programas/ROBOFICINA/evidencias/fdm-mechanical-r4.md",
+    "safe path programas/ROBOFICINA/evidencias/soft-civil-data-r1.json",
+    "immutable pin programas/ROBOFICINA/evidencias/soft-civil-data-r1.json",
+    "safe path programas/ROBOFICINA/evidencias/soft-civil-qa-r1.json",
+    "immutable pin programas/ROBOFICINA/evidencias/soft-civil-qa-r1.json",
+    "safe path programas/ROBOFICINA/evidencias/soft-civil-evidence-r1.md",
+    "immutable pin programas/ROBOFICINA/evidencias/soft-civil-evidence-r1.md",
+    "safe path programas/ROBOFICINA/evidencias/fisica-validacao-civil-r1.md",
+    "immutable pin programas/ROBOFICINA/evidencias/fisica-validacao-civil-r1.md",
+    "safe path programas/ROBOFICINA/evidencias/fisica-validacao-sources-r1.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fisica-validacao-sources-r1.json",
+    "safe path programas/ROBOFICINA/evidencias/fisica-validacao-dados-r1.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fisica-validacao-dados-r1.json",
+    "safe path programas/ROBOFICINA/evidencias/fisica-validacao-grafo-r1.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fisica-validacao-grafo-r1.json",
+    "safe path programas/ROBOFICINA/evidencias/fisica-validacao-qa-r1.mjs",
+    "immutable pin programas/ROBOFICINA/evidencias/fisica-validacao-qa-r1.mjs",
+    "safe path programas/ROBOFICINA/evidencias/fisica-validacao-qa-r1.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fisica-validacao-qa-r1.json",
+    "safe path programas/ROBOFICINA/evidencias/fisica-dados-reais-r2.md",
+    "immutable pin programas/ROBOFICINA/evidencias/fisica-dados-reais-r2.md",
+    "safe path programas/ROBOFICINA/evidencias/fisica-dados-reais-r2.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fisica-dados-reais-r2.json",
+    "safe path programas/ROBOFICINA/evidencias/fisica-dados-reais-r2-copper-qa.py",
+    "immutable pin programas/ROBOFICINA/evidencias/fisica-dados-reais-r2-copper-qa.py",
+    "safe path programas/ROBOFICINA/evidencias/fisica-dados-reais-r2-slosh-qa.py",
+    "immutable pin programas/ROBOFICINA/evidencias/fisica-dados-reais-r2-slosh-qa.py",
+    "safe path programas/ROBOFICINA/evidencias/fisica-dados-reais-r2-grafo.json",
+    "immutable pin programas/ROBOFICINA/evidencias/fisica-dados-reais-r2-grafo.json",
+    "safe path programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/README.md",
+    "immutable pin programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/README.md",
+    "safe path programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/schema.json",
+    "immutable pin programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/schema.json",
+    "safe path programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/template-sessao.json",
+    "immutable pin programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/template-sessao.json",
+    "safe path programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/template-medicoes.csv",
+    "immutable pin programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/template-medicoes.csv",
+    "safe path programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/fixture-sessoes.json",
+    "immutable pin programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/fixture-sessoes.json",
+    "safe path programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/fixture-medicoes.csv",
+    "immutable pin programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/fixture-medicoes.csv",
+    "safe path programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/gate.py",
+    "immutable pin programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/gate.py",
+    "safe path programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/test_gate.py",
+    "immutable pin programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/test_gate.py",
+    "safe path programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/qa.json",
+    "immutable pin programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/qa.json",
+    "data QA linkage fdm-observations-r2.csv",
+    "data QA linkage fdm-graph-r2.json",
+    "data QA linkage fdm-fit-geometry-data-r3.json",
+    "data QA linkage fdm-mechanical-data-r4.json",
+    "data QA linkage soft-civil-data-r1.json",
+    "FDM R2 aggregation and MPE HOLD",
+    "FDM R3 sample unit separation",
+    "FDM R4 distinct observations and HOLD",
+    "Soft zeros, missing, no fake calibration",
+    "Calibration R1 references only",
+    "Calibration R2 paired units",
+    "Calibration R3 synthetic QA not physical"
+  ],
+  "files_checked": 35,
+  "sha_pairs": 5,
+  "errors": [],
+  "passed": true,
+  "negative_tests": [
+    {
+      "name": "physical_promotion",
+      "rejected": true,
+      "errors": [
+        "status gates"
+      ]
+    },
+    {
+      "name": "count_tamper",
+      "rejected": true,
+      "errors": [
+        "file IDs"
+      ]
+    },
+    {
+      "name": "path_traversal",
+      "rejected": true,
+      "errors": [
+        "safe path programas/ROBOFICINA/evidencias/../secret"
+      ]
+    },
+    {
+      "name": "hash_tamper",
+      "rejected": true,
+      "errors": [
+        "immutable pin programas/ROBOFICINA/evidencias/fdm-tolerancias-r1.md"
+      ]
+    },
+    {
+      "name": "blob_tamper",
+      "rejected": true,
+      "errors": [
+        "immutable pin programas/ROBOFICINA/evidencias/fdm-tolerancias-r1.md"
+      ]
+    },
+    {
+      "name": "duplicate_source",
+      "rejected": true,
+      "errors": [
+        "source IDs within dossiers"
+      ]
+    },
+    {
+      "name": "license_erased",
+      "rejected": true,
+      "errors": [
+        "rights and source state present"
+      ]
+    }
+  ],
+  "negative_all_rejected": true,
+  "execution": "Hosted JS verifier core evaluated using SHA256 recomputed from immutable Git fetch content. Node Git-object wrapper not executed (cloud offline)."
+}
