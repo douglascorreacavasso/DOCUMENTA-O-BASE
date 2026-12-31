@@ -1,0 +1,65 @@
+{
+  "schema": "roboficina.measurement-intake/1",
+  "session_id": null,
+  "scope": "declared_civil_local",
+  "source": {
+    "kind": null,
+    "uri": null,
+    "version": null,
+    "rights": null,
+    "artifact_sha256": null,
+    "retrieved_on": null
+  },
+  "equipment_id": null,
+  "part_batch": null,
+  "procedure": {
+    "id": null,
+    "revision": null,
+    "method": null,
+    "sampling": null,
+    "reference_coordinate_frame": null,
+    "uncertainty_method": null,
+    "measured_quantity": null,
+    "acquired_on": null
+  },
+  "condition": {
+    "environment_description": null,
+    "temperature_K": null,
+    "surface_description": null,
+    "load_condition": null,
+    "configuration_family": null
+  },
+  "instrument": {
+    "id": null,
+    "type": null,
+    "calibration_sha256": null,
+    "calibration_scope": null,
+    "calibrated_on": null,
+    "valid_until": null,
+    "resolution": null,
+    "resolution_unit": null
+  },
+  "reference": {
+    "id": null,
+    "independence": null,
+    "method": null,
+    "provenance_sha256": null,
+    "uncertainty": null,
+    "uncertainty_unit": null,
+    "coordinate_frame": null
+  },
+  "drift_policy": {
+    "method": null,
+    "limit": null,
+    "unit": null,
+    "pre_check": null,
+    "post_check": null,
+    "evidence_sha256": null
+  },
+  "split_policy": {
+    "group_key": null,
+    "frozen_before_evaluation": null,
+    "assignment_sha256": null
+  },
+  "rows": []
+}
