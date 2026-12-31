@@ -1,0 +1,180 @@
+{
+  "schema": "roboficina-fdm-source-evidence/1",
+  "date": "2026-12-31",
+  "scope": "civil, benign documentary research only; no weapon/drones or physical operation",
+  "state": "candidate_documentary_only",
+  "raw_datasets_downloaded": 0,
+  "user_data_accessed": false,
+  "material_values_admitted": false,
+  "hardware_actions": 0,
+  "software_modifications": 0,
+  "source_count": 17,
+  "sources": [
+    {
+      "id": "FDM-NIST-ARTIFACT",
+      "uri": "https://www.nist.gov/el/intelligent-systems-division-73500/production-systems-group/nist-additive-manufacturing-test",
+      "related": "https://doi.org/10.6028/jres.119.017",
+      "license": "Public domain per NIST disclaimer; cite source; no warranty",
+      "access": "landing_read_files_not_downloaded",
+      "kind": "CAD/STL/AMF/STEP inspection worksheet",
+      "conditions": "Experimental artifact, measure same machine and record process; not normative",
+      "admission": "reference_only"
+    },
+    {
+      "id": "FDM-DIM-2019",
+      "uri": "https://www.mdpi.com/2504-4494/3/1/6",
+      "doi": "10.3390/jmmp3010006",
+      "license": "Article CC BY 4.0; supplement terms to verify",
+      "access": "article_and_metadata_read_raw_not_downloaded",
+      "kind": "dimension dataset, 6930 measurements",
+      "conditions": "2310 full-density standardized simple bodies, 11 polymers, 3 orientations, 7 rasters, 10 independent bodies per combination, caliper 0.01 mm resolution",
+      "admission": "reference_only"
+    },
+    {
+      "id": "FDM-FIT-2023",
+      "uri": "https://www.mdpi.com/2227-9717/11/10/2810",
+      "doi": "10.3390/pr11102810",
+      "license": "CC BY 4.0 article",
+      "access": "article_read",
+      "kind": "dimensional tolerance experiment",
+      "conditions": "Ender-3 Pro, Cura 5.1.1, PLA, vertical Ø35 nominal, 54 bodies, ten readings per specimen",
+      "conflict": "Hole Horizontal Expansion positive in abstract and negative in discussion; no adopted setting",
+      "admission": "conflict_hold"
+    },
+    {
+      "id": "FDM-ARTIFACT-2021",
+      "uri": "https://pubmed.ncbi.nlm.nih.gov/34522727/",
+      "related": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8427264/pdf/",
+      "doi": "10.1016/j.dib.2021.107286",
+      "license": "Article CC BY-NC-ND 4.0, raw data separate terms not verified",
+      "access": "abstract_PDF_metadata_read_html_blocked",
+      "kind": "16 printed artifacts FDM/SLA dimensional measurements",
+      "conditions": "Separate processes; no data downloaded",
+      "admission": "citation_only"
+    },
+    {
+      "id": "FDM-PC-AMB2018-03",
+      "uri": "https://www.nist.gov/ambench/amb2018-03-description",
+      "related": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=928210",
+      "doi": "10.1007/s40192-020-00188-y",
+      "license": "Article/individual data terms not fully verified; citation and aggregate discussion only",
+      "access": "source_description_and_article_table_read_raw_legacy_links_missing",
+      "kind": "PC coupon anisotropy, mass, voids, dimensions",
+      "conditions": "Fortus 400mc, rasters 0/45/90 relative load, quasi-static tensile measurement",
+      "observations": "90-to-0 tensile strength approx 19%, modulus approx 74%, source only",
+      "conflict": "Layer height narrative conversion inconsistent with Table 1; no parameter imports",
+      "admission": "reference_only"
+    },
+    {
+      "id": "FDM-PC-PLA-AMB2022-06",
+      "uri": "https://www.nist.gov/ambench/direct-am-bench-data-links-and-referencing-guidance",
+      "license": "Reference metadata only",
+      "access": "official_negative_result_availability_confirmed",
+      "kind": "unpublished result",
+      "conditions": "Volumetric flow measurement and stability proved unreliable; results publication not planned",
+      "admission": "conflict_hold",
+      "data_available": false
+    },
+    {
+      "id": "FDM-MENDELEY-2026",
+      "uri": "https://data.mendeley.com/datasets/zd6td6svd6/1",
+      "doi": "10.17632/zd6td6svd6.1",
+      "license": "CC BY 4.0",
+      "access": "record_metadata_read_raw_not_downloaded",
+      "kind": "500 experiments multiple polymers, process & measurements",
+      "conditions": "10 types; process/width/thickness/roughness/Shore/tensile, validate units incl kPa/MPa and scale, material/grade/lot not assumed",
+      "admission": "raw_pending"
+    },
+    {
+      "id": "FDM-PLA-PETG-ZENODO",
+      "uri": "https://zenodo.org/records/19233671",
+      "doi": "10.5281/zenodo.19233671",
+      "license": "CC BY 4.0 record",
+      "access": "record_and_file_list_MD5_read_raw_not_downloaded",
+      "kind": "CAD STL, 3MF, profiles",
+      "conditions": "Bambu Lab A1 study for dissimilar supports PLA/PETG, not our printer profile",
+      "admission": "raw_pending"
+    },
+    {
+      "id": "FDM-RESTRICTED-ZENODO",
+      "uri": "https://zenodo.org/records/21342820",
+      "doi": "10.5281/zenodo.21342820",
+      "license": "CC BY 4.0 metadata but files restricted; newer version inaccessible",
+      "access": "metadata_only_restricted_files",
+      "admission": "citation_only"
+    },
+    {
+      "id": "FDM-TPU-2023",
+      "uri": "https://link.springer.com/article/10.1007/s40964-023-00418-7",
+      "doi": "10.1007/s40964-023-00418-7",
+      "license": "CC BY 4.0 article",
+      "access": "article_read",
+      "kind": "TPU FFF tensile/stress relaxation by infill and contour",
+      "conditions": "Alternating/unidirectional raster comparison; no extrapolation of module to other structures",
+      "admission": "reference_only"
+    },
+    {
+      "id": "FDM-TPU-COF-2026",
+      "uri": "https://www.mdpi.com/2227-7080/14/9/536",
+      "doi": "10.3390/technologies14090536",
+      "license": "CC BY article; supplementary terms check",
+      "access": "article_and_supplement_metadata_read_no_raw",
+      "kind": "TPU95A dry sliding and hardness",
+      "conditions": "Steel E52100 ball diameter 6.5 mm, 5 N, 150 mm/s, 300m, late interval 250–300m, n=3 specimens; wear and indentation not quantified; Shore D measurement separate",
+      "admission": "reference_only"
+    },
+    {
+      "id": "FDM-TPU82A-2021",
+      "uri": "https://www.mdpi.com/2073-4360/13/15/2519",
+      "doi": "10.3390/polym13152519",
+      "license": "Article access verified; no redistribution intended, verify terms before ingestion",
+      "access": "article_read",
+      "kind": "100 compression specimens Filaflex 82A",
+      "conditions": "Two shapes, two directions, infill variation, physical comparison with CAE; manufacturing defects selection",
+      "admission": "citation_only"
+    },
+    {
+      "id": "METRO-JCGM106",
+      "uri": "https://www.bipm.org/en/doi/10.59161/JCGM106-2012",
+      "doi": "10.59161/JCGM106-2012",
+      "license": "Reference only, no standard text copied",
+      "access": "official_summary_read",
+      "kind": "measurement uncertainty/conformity",
+      "admission": "citation_only"
+    },
+    {
+      "id": "GEOM-3MF-CORE",
+      "uri": "https://github.com/3MFConsortium/spec_core",
+      "related": "https://github.com/3MFConsortium/test_suites",
+      "license": "Core specification repo BSD-2-Clause; verify version and sample licences",
+      "access": "official_spec_and_repo_metadata_read",
+      "kind": "format requirements, units and topology; tests 1.4.0 listed",
+      "admission": "citation_only"
+    },
+    {
+      "id": "GEOM-CGAL-PMP",
+      "uri": "https://doc.cgal.org/6.2/Polygon_mesh_processing/index.html",
+      "related": "https://doc.cgal.org/latest/Polygon_mesh_processing/group__PkgPolygonMeshProcessingRef.html",
+      "license": "Package GPL; no code redistributed; licence review before use in suite",
+      "access": "official_documentation_read",
+      "kind": "self-intersection, bounded Hausdorff, geometry checks",
+      "admission": "citation_only"
+    },
+    {
+      "id": "SIM-ASME-VV10",
+      "uri": "https://www.asme.org/codes-standards/find-codes-standards/standard-for-verification-and-validation-in-computational-solid-mechanics/2019",
+      "license": "Commercial standard; only publisher summary consulted",
+      "access": "summary_read",
+      "kind": "V&V framework",
+      "admission": "citation_only"
+    },
+    {
+      "id": "SIM-NIST-AM-METRO",
+      "uri": "https://www.nist.gov/programs-projects/metrology-am-model-validation",
+      "license": "Reference public NIST page, no derived files",
+      "access": "official_summary_read",
+      "kind": "metrology model validation",
+      "admission": "citation_only"
+    }
+  ]
+}
