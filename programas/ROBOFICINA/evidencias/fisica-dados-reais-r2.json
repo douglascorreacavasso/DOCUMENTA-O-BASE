@@ -1,0 +1,941 @@
+{
+  "schema": "roboficina.civil-validation-r2/1",
+  "copper": {
+    "source_url": "https://zenodo.org/records/6364950/files/insertion-dataset.zip?download=1",
+    "archive_sha256": "15e5af2cba6ee3fd559ab7c9c66884e3105e59b7dde49c3430df2ae8327b625c",
+    "license": "CC-BY-4.0",
+    "archive_bytes": 12140514,
+    "trials": 300,
+    "numeric_csv": 1200,
+    "images_not_opened": 300,
+    "paired_trials": 300,
+    "excluded_length_mismatch": 0,
+    "excluded_counts_by_slot": {},
+    "all_slots": {
+      "1": 75,
+      "2": 75,
+      "3": 75,
+      "4": 75
+    },
+    "paired_groups": {
+      "1": [
+        "0",
+        "x+1",
+        "x+2",
+        "x+3",
+        "x-1",
+        "x-2",
+        "x-3",
+        "y+1",
+        "y+2",
+        "y+3",
+        "y-1",
+        "y-2",
+        "y-3"
+      ],
+      "2": [
+        "0",
+        "x+1",
+        "x+2",
+        "x+3",
+        "x-1",
+        "x-2",
+        "x-3",
+        "y+1",
+        "y+2",
+        "y+3",
+        "y-1",
+        "y-2",
+        "y-3"
+      ],
+      "3": [
+        "0",
+        "x+1",
+        "x+2",
+        "x+3",
+        "x-1",
+        "x-2",
+        "x-3",
+        "y+1",
+        "y+2",
+        "y+3",
+        "y-1",
+        "y-2",
+        "y-3"
+      ],
+      "4": [
+        "0",
+        "x+1",
+        "x+2",
+        "x+3",
+        "x-1",
+        "x-2",
+        "x-3",
+        "y+1",
+        "y+2",
+        "y+3",
+        "y-1",
+        "y-2",
+        "y-3"
+      ]
+    },
+    "trial_shape_counts": {
+      "num_distinct_length_tuples": 39,
+      "all_four_equal": 300,
+      "min_position_rows": 517,
+      "max_position_rows": 605
+    },
+    "unit": "raw source Cartesian coordinate unit, not stated in metadata; no conversion",
+    "time_alignment": "row-index assumption only; no timestamps; not a validated dynamic error",
+    "fit_method": "training slot 1-3 mean residual, equal weights per trial; no other model, no actuation",
+    "training_bias_xyz": [
+      -0.00008277068082400081,
+      -0.00006750665481822602,
+      -0.00003793796163917272
+    ],
+    "train_baseline": {
+      "trials": 225,
+      "rows": 119571,
+      "bias_xyz": [
+        -0.00008277068082400081,
+        -0.00006750665481822602,
+        -0.00003793796163917272
+      ],
+      "trial_equal_mean_norm": 0.0021082664077760258,
+      "trial_equal_rms_norm": 0.0032911160832269004,
+      "pooled_rms_norm": 0.0032944141366030217,
+      "max_norm": 0.01534099410077449
+    },
+    "train_offset": {
+      "trials": 225,
+      "rows": 119571,
+      "bias_xyz": [
+        -1.0023298500993422e-18,
+        1.846757700466976e-19,
+        -1.3841948902668408e-18
+      ],
+      "trial_equal_mean_norm": 0.00209271243051631,
+      "trial_equal_rms_norm": 0.0032891636703412347,
+      "pooled_rms_norm": 0.003292434844844775,
+      "max_norm": 0.015426875028290295
+    },
+    "holdout_baseline": {
+      "trials": 75,
+      "rows": 40104,
+      "bias_xyz": [
+        -0.00013211663738396762,
+        -0.00007846858763077159,
+        0.00001218357690953057
+      ],
+      "trial_equal_mean_norm": 0.0020773644345983794,
+      "trial_equal_rms_norm": 0.0032707381392730744,
+      "pooled_rms_norm": 0.0032714550934234837,
+      "max_norm": 0.012517546245171221
+    },
+    "holdout_offset": {
+      "trials": 75,
+      "rows": 40104,
+      "bias_xyz": [
+        -0.00004934595655996822,
+        -0.000010961932812545449,
+        0.00005012153854870197
+      ],
+      "trial_equal_mean_norm": 0.002057385282630639,
+      "trial_equal_rms_norm": 0.0032678792460947913,
+      "pooled_rms_norm": 0.00326856940930851,
+      "max_norm": 0.012475955862190097
+    },
+    "holdout_per_condition": {
+      "0": {
+        "baseline": {
+          "trials": 11,
+          "rows": 5987,
+          "bias_xyz": [
+            -0.00046850077325041195,
+            -0.00006402516975858747,
+            -0.00004026451869614423
+          ],
+          "trial_equal_mean_norm": 0.00220375755064829,
+          "trial_equal_rms_norm": 0.0033859095817539097,
+          "pooled_rms_norm": 0.0033875032073228386,
+          "max_norm": 0.012517546245171221
+        },
+        "offset": {
+          "trials": 11,
+          "rows": 5987,
+          "bias_xyz": [
+            -0.0003857300924264201,
+            0.0000034814850596385372,
+            -0.000002326557056972654
+          ],
+          "trial_equal_mean_norm": 0.0021699274756773186,
+          "trial_equal_rms_norm": 0.003374607459432504,
+          "pooled_rms_norm": 0.0033762006997549395,
+          "max_norm": 0.012475955862190097
+        }
+      },
+      "x+1": {
+        "baseline": {
+          "trials": 6,
+          "rows": 3252,
+          "bias_xyz": [
+            -0.00015564320196622604,
+            -0.00013721702531598122,
+            -0.00004694706305814725
+          ],
+          "trial_equal_mean_norm": 0.00205189643266241,
+          "trial_equal_rms_norm": 0.0032808233852402637,
+          "pooled_rms_norm": 0.003278811069319225,
+          "max_norm": 0.01206366316671682
+        },
+        "offset": {
+          "trials": 6,
+          "rows": 3252,
+          "bias_xyz": [
+            -0.00007287252114222452,
+            -0.00006971037049775473,
+            -0.00000900910141897722
+          ],
+          "trial_equal_mean_norm": 0.002022868274873847,
+          "trial_equal_rms_norm": 0.0032754840625555896,
+          "pooled_rms_norm": 0.0032734772667459273,
+          "max_norm": 0.012025600223251366
+        }
+      },
+      "x+2": {
+        "baseline": {
+          "trials": 6,
+          "rows": 3171,
+          "bias_xyz": [
+            -0.000133121272930082,
+            -0.0000936052213249855,
+            0.00001386627072373363
+          ],
+          "trial_equal_mean_norm": 0.0020640019169341907,
+          "trial_equal_rms_norm": 0.003247477850482641,
+          "pooled_rms_norm": 0.003246106665833175,
+          "max_norm": 0.011453733190536611
+        },
+        "offset": {
+          "trials": 6,
+          "rows": 3171,
+          "bias_xyz": [
+            -0.00005035059210608119,
+            -0.00002609856650675938,
+            0.00005180423236290561
+          ],
+          "trial_equal_mean_norm": 0.0020412660419382206,
+          "trial_equal_rms_norm": 0.0032442775622525876,
+          "pooled_rms_norm": 0.003242884316899602,
+          "max_norm": 0.011412988143116861
+        }
+      },
+      "x+3": {
+        "baseline": {
+          "trials": 4,
+          "rows": 2108,
+          "bias_xyz": [
+            -0.00004999249605452015,
+            -0.000037021760805992536,
+            0.00004886685786343489
+          ],
+          "trial_equal_mean_norm": 0.0020087302904013725,
+          "trial_equal_rms_norm": 0.0031730689516600544,
+          "pooled_rms_norm": 0.003173338094536901,
+          "max_norm": 0.011930859147605433
+        },
+        "offset": {
+          "trials": 4,
+          "rows": 2108,
+          "bias_xyz": [
+            0.00003277818476948056,
+            0.000030484894012233328,
+            0.00008680481950260555
+          ],
+          "trial_equal_mean_norm": 0.001998219502507675,
+          "trial_equal_rms_norm": 0.0031735859144830557,
+          "pooled_rms_norm": 0.0031738542558515004,
+          "max_norm": 0.011892248040060387
+        }
+      },
+      "x-1": {
+        "baseline": {
+          "trials": 6,
+          "rows": 3240,
+          "bias_xyz": [
+            -0.000007656702898253847,
+            -0.0001284854310161804,
+            0.00006726686298472086
+          ],
+          "trial_equal_mean_norm": 0.002056451285007765,
+          "trial_equal_rms_norm": 0.0033136143258130344,
+          "pooled_rms_norm": 0.003313704009092627,
+          "max_norm": 0.011830886526376627
+        },
+        "offset": {
+          "trials": 6,
+          "rows": 3240,
+          "bias_xyz": [
+            0.00007511397792574797,
+            -0.00006097877619795403,
+            0.00010520482462389361
+          ],
+          "trial_equal_mean_norm": 0.002036785478140207,
+          "trial_equal_rms_norm": 0.0033135142242407007,
+          "pooled_rms_norm": 0.003313602933445379,
+          "max_norm": 0.011789802818709174
+        }
+      },
+      "x-2": {
+        "baseline": {
+          "trials": 6,
+          "rows": 3244,
+          "bias_xyz": [
+            0.00006495199073681783,
+            -0.00012673740379198884,
+            0.0001490933329015095
+          ],
+          "trial_equal_mean_norm": 0.0020436566195356034,
+          "trial_equal_rms_norm": 0.0032140236203830356,
+          "pooled_rms_norm": 0.0032137600484308504,
+          "max_norm": 0.011101106656545554
+        },
+        "offset": {
+          "trials": 6,
+          "rows": 3244,
+          "bias_xyz": [
+            0.00014772267156081938,
+            -0.00005923074897376263,
+            0.0001870312945406793
+          ],
+          "trial_equal_mean_norm": 0.0020295307167275943,
+          "trial_equal_rms_norm": 0.0032167917020376694,
+          "pooled_rms_norm": 0.0032165258675321087,
+          "max_norm": 0.011058512599167136
+        }
+      },
+      "x-3": {
+        "baseline": {
+          "trials": 4,
+          "rows": 2105,
+          "bias_xyz": [
+            -0.00042297343509985197,
+            0.0000013882697947208011,
+            -0.00005608888866983755
+          ],
+          "trial_equal_mean_norm": 0.002188541775222689,
+          "trial_equal_rms_norm": 0.003276336531049285,
+          "pooled_rms_norm": 0.003276532750570059,
+          "max_norm": 0.011412228704332913
+        },
+        "offset": {
+          "trials": 4,
+          "rows": 2105,
+          "bias_xyz": [
+            -0.00034020275427586004,
+            0.00006889492461294843,
+            -0.000018150927030666618
+          ],
+          "trial_equal_mean_norm": 0.002163324722665793,
+          "trial_equal_rms_norm": 0.003266977276928786,
+          "pooled_rms_norm": 0.0032671740939217426,
+          "max_norm": 0.011371905111877963
+        }
+      },
+      "y+1": {
+        "baseline": {
+          "trials": 6,
+          "rows": 3180,
+          "bias_xyz": [
+            -0.00002001626527260392,
+            -0.00012717635653994457,
+            -0.00003612271264453417
+          ],
+          "trial_equal_mean_norm": 0.0020982387768204752,
+          "trial_equal_rms_norm": 0.0033348970314603854,
+          "pooled_rms_norm": 0.0033349053298114824,
+          "max_norm": 0.011456107585039522
+        },
+        "offset": {
+          "trials": 6,
+          "rows": 3180,
+          "bias_xyz": [
+            0.00006275441555139763,
+            -0.000059669701721718785,
+            0.000001815248994637668
+          ],
+          "trial_equal_mean_norm": 0.0020834234875773076,
+          "trial_equal_rms_norm": 0.0033333407819543326,
+          "pooled_rms_norm": 0.0033333396211193455,
+          "max_norm": 0.011415567263433473
+        }
+      },
+      "y+2": {
+        "baseline": {
+          "trials": 6,
+          "rows": 3188,
+          "bias_xyz": [
+            -0.000009508455700978035,
+            -0.00013657003453189284,
+            0.000031322876176207226
+          ],
+          "trial_equal_mean_norm": 0.0021235950183897036,
+          "trial_equal_rms_norm": 0.0033544839284181654,
+          "pooled_rms_norm": 0.0033542721074422944,
+          "max_norm": 0.01195366203303407
+        },
+        "offset": {
+          "trials": 6,
+          "rows": 3188,
+          "bias_xyz": [
+            0.00007326222512302422,
+            -0.00006906337971366727,
+            0.00006926083781537996
+          ],
+          "trial_equal_mean_norm": 0.002108958417089213,
+          "trial_equal_rms_norm": 0.0033537700705451316,
+          "pooled_rms_norm": 0.0033535230045073604,
+          "max_norm": 0.011912401757177584
+        }
+      },
+      "y+3": {
+        "baseline": {
+          "trials": 4,
+          "rows": 2105,
+          "bias_xyz": [
+            -0.000029874225053231685,
+            -0.00009055214051885645,
+            -0.000004983539623680016
+          ],
+          "trial_equal_mean_norm": 0.0018633289223533996,
+          "trial_equal_rms_norm": 0.002938214820330806,
+          "pooled_rms_norm": 0.0029385910112826943,
+          "max_norm": 0.011245248818945714
+        },
+        "offset": {
+          "trials": 4,
+          "rows": 2105,
+          "bias_xyz": [
+            0.000052896455770769395,
+            -0.000023045485700630594,
+            0.00003295442201549143
+          ],
+          "trial_equal_mean_norm": 0.001846242969411057,
+          "trial_equal_rms_norm": 0.0029374145874636074,
+          "pooled_rms_norm": 0.0029377923177657055,
+          "max_norm": 0.011210211792222678
+        }
+      },
+      "y-1": {
+        "baseline": {
+          "trials": 6,
+          "rows": 3235,
+          "bias_xyz": [
+            -0.00007412761669071429,
+            -0.000048968710169409745,
+            0.000007351859817438326
+          ],
+          "trial_equal_mean_norm": 0.0020032131869225384,
+          "trial_equal_rms_norm": 0.003246289837713682,
+          "pooled_rms_norm": 0.0032462436602479724,
+          "max_norm": 0.011739042592988577
+        },
+        "offset": {
+          "trials": 6,
+          "rows": 3235,
+          "bias_xyz": [
+            0.000008643064133286447,
+            0.00001853794464881613,
+            0.00004528982145660913
+          ],
+          "trial_equal_mean_norm": 0.001985176677357703,
+          "trial_equal_rms_norm": 0.0032454460938899344,
+          "pooled_rms_norm": 0.0032453999181875893,
+          "max_norm": 0.011701348432839357
+        }
+      },
+      "y-2": {
+        "baseline": {
+          "trials": 6,
+          "rows": 3201,
+          "bias_xyz": [
+            -0.00007434037419782202,
+            0.000026720884364714748,
+            0.00004274524405034681
+          ],
+          "trial_equal_mean_norm": 0.0021004395235859163,
+          "trial_equal_rms_norm": 0.0033228479993561463,
+          "pooled_rms_norm": 0.0033229317797121662,
+          "max_norm": 0.011937357328990365
+        },
+        "offset": {
+          "trials": 6,
+          "rows": 3201,
+          "bias_xyz": [
+            0.00000843030662617871,
+            0.00009422753918294161,
+            0.0000806832056895184
+          ],
+          "trial_equal_mean_norm": 0.002089839343585158,
+          "trial_equal_rms_norm": 0.003323960116025723,
+          "pooled_rms_norm": 0.0033240509559106183,
+          "max_norm": 0.011894211172828637
+        }
+      },
+      "y-3": {
+        "baseline": {
+          "trials": 4,
+          "rows": 2088,
+          "bias_xyz": [
+            -0.00007177681992336232,
+            -0.0000109722222222215,
+            0.000008510057471265077
+          ],
+          "trial_equal_mean_norm": 0.002017409756671439,
+          "trial_equal_rms_norm": 0.003123925630105965,
+          "pooled_rms_norm": 0.003123925630105965,
+          "max_norm": 0.010513700585426623
+        },
+        "offset": {
+          "trials": 4,
+          "rows": 2088,
+          "bias_xyz": [
+            0.00001099386090063842,
+            0.000056534432596004494,
+            0.00004644801911043692
+          ],
+          "trial_equal_mean_norm": 0.0020041136406934515,
+          "trial_equal_rms_norm": 0.003123946389639508,
+          "pooled_rms_norm": 0.003123946389639508,
+          "max_norm": 0.010474027400212855
+        }
+      }
+    },
+    "claims": {
+      "reference_not_simulation": true,
+      "actual_controller_reported_not_independent_external": true,
+      "force_torque_unit_unknown_not_used": true,
+      "quaternion_convention_unknown_not_used": true,
+      "images_read": false,
+      "hardware": false,
+      "trained_operational_model": false,
+      "transfer_permitted": false
+    }
+  },
+  "slosh": {
+    "source_url": "https://zenodo.org/records/16309247/files/Dataset_Time_Optimal_Trajectory_Planning_for_Anti_Sloshing_Robotic_Manipulation_of_Multiple_Liquid_Filled_Containers.zip?download=1",
+    "archive_sha256": "96d87aa21eac163f778cd3632151598540abfa111e64aa40c8ce60efb78ea8b0",
+    "archive_bytes": 128430,
+    "license": "CC-BY-4.0",
+    "version": "v1 2025-07-22; superseded v6 not downloaded due 18.4 GB size",
+    "series_pairs": 12,
+    "csv_parsed": 24,
+    "files_ignored": 14,
+    "method": "timestamp overlap; linear interpolation of supplied model to experimental timestamps; no extrapolation; no trajectory/model optimization",
+    "fit_method": "constant residual only statistical diagnostic, fit on ten series from 1A,1B,2A; holdout 2B entire family",
+    "offset_fit_mm": -4.209211184237377,
+    "training_baseline": {
+      "series": 10,
+      "samples_matched": 2626,
+      "mean_bias_mm": -4.209211184237377,
+      "mean_mae_mm": 5.2128825609903675,
+      "equal_series_rmse_mm": 11.320758498719167,
+      "max_abs_mm": 63.15776774193549
+    },
+    "training_corrected": {
+      "series": 10,
+      "samples_matched": 2626,
+      "mean_bias_mm": -3.552713678800501e-16,
+      "mean_mae_mm": 6.060764234396404,
+      "equal_series_rmse_mm": 10.509144313064374,
+      "max_abs_mm": 58.94855655769811
+    },
+    "holdout_baseline": {
+      "series": 2,
+      "samples_matched": 578,
+      "mean_bias_mm": -1.614696788851075,
+      "mean_mae_mm": 2.427130689551629,
+      "equal_series_rmse_mm": 3.2275974268400667,
+      "max_abs_mm": 11.62448819875776
+    },
+    "holdout_corrected": {
+      "series": 2,
+      "samples_matched": 578,
+      "mean_bias_mm": 2.5945143953863017,
+      "mean_mae_mm": 3.3095291012091965,
+      "equal_series_rmse_mm": 3.813350807057409,
+      "max_abs_mm": 9.044576246349177
+    },
+    "individual": [
+      {
+        "group": [
+          "1A",
+          "nonoptimized",
+          "EC"
+        ],
+        "experimental_samples": 189,
+        "model_samples": 345,
+        "overlap_samples": 189,
+        "overlap_s": [
+          0,
+          3.1362
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 189,
+          "mean_bias_mm": -1.6819767737350892,
+          "mean_mae_mm": 2.2191431790343765,
+          "equal_series_rmse_mm": 2.789105799196365,
+          "max_abs_mm": 6.65745411764706
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 189,
+          "mean_bias_mm": 2.5272344105022877,
+          "mean_mae_mm": 2.831248051982206,
+          "equal_series_rmse_mm": 3.367043073284531,
+          "max_abs_mm": 9.481320275146468
+        }
+      },
+      {
+        "group": [
+          "1A",
+          "nonoptimized",
+          "IC"
+        ],
+        "experimental_samples": 189,
+        "model_samples": 333,
+        "overlap_samples": 189,
+        "overlap_s": [
+          0,
+          3.1373
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 189,
+          "mean_bias_mm": -0.6568724003227336,
+          "mean_mae_mm": 1.7240368290896801,
+          "equal_series_rmse_mm": 2.08688848138504,
+          "max_abs_mm": 4.22966666666667
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 189,
+          "mean_bias_mm": 3.552338783914643,
+          "mean_mae_mm": 3.552338783914643,
+          "equal_series_rmse_mm": 4.067275872022449,
+          "max_abs_mm": 8.438877850904047
+        }
+      },
+      {
+        "group": [
+          "1A",
+          "optimized",
+          "EC"
+        ],
+        "experimental_samples": 189,
+        "model_samples": 151,
+        "overlap_samples": 189,
+        "overlap_s": [
+          0,
+          3.1363
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 189,
+          "mean_bias_mm": -1.01691686424758,
+          "mean_mae_mm": 1.3574430339288883,
+          "equal_series_rmse_mm": 1.8981749931408756,
+          "max_abs_mm": 5.5083
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 189,
+          "mean_bias_mm": 3.1922943199897973,
+          "mean_mae_mm": 3.2964124637913796,
+          "equal_series_rmse_mm": 3.57207102690209,
+          "max_abs_mm": 6.528641042057282
+        }
+      },
+      {
+        "group": [
+          "1A",
+          "optimized",
+          "IC"
+        ],
+        "experimental_samples": 189,
+        "model_samples": 151,
+        "overlap_samples": 189,
+        "overlap_s": [
+          0,
+          3.1372
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 189,
+          "mean_bias_mm": -0.8014868444882987,
+          "mean_mae_mm": 1.0565566265722242,
+          "equal_series_rmse_mm": 1.3072617420425614,
+          "max_abs_mm": 3.301124714828897
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 189,
+          "mean_bias_mm": 3.407724339749079,
+          "mean_mae_mm": 3.407724339749079,
+          "equal_series_rmse_mm": 3.5607776223795042,
+          "max_abs_mm": 6.26913737470983
+        }
+      },
+      {
+        "group": [
+          "1B",
+          "optimized",
+          "EC"
+        ],
+        "experimental_samples": 164,
+        "model_samples": 151,
+        "overlap_samples": 164,
+        "overlap_s": [
+          0,
+          2.7188
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 164,
+          "mean_bias_mm": -1.8124985406576952,
+          "mean_mae_mm": 2.0195000016039106,
+          "equal_series_rmse_mm": 2.5280743528908403,
+          "max_abs_mm": 7.635001639344252
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 164,
+          "mean_bias_mm": 2.3967126435796824,
+          "mean_mae_mm": 2.6774344062750988,
+          "equal_series_rmse_mm": 2.9749353723657386,
+          "max_abs_mm": 6.214542003909508
+        }
+      },
+      {
+        "group": [
+          "1B",
+          "optimized",
+          "IC"
+        ],
+        "experimental_samples": 164,
+        "model_samples": 151,
+        "overlap_samples": 164,
+        "overlap_s": [
+          0,
+          2.7192
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 164,
+          "mean_bias_mm": -2.7635770413841123,
+          "mean_mae_mm": 2.792929364054865,
+          "equal_series_rmse_mm": 3.0298554555192787,
+          "max_abs_mm": 5.543799999999999
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 164,
+          "mean_bias_mm": 1.4456341428532649,
+          "mean_mae_mm": 1.5240734834881149,
+          "equal_series_rmse_mm": 1.9059181757509067,
+          "max_abs_mm": 4.7668177416144
+        }
+      },
+      {
+        "group": [
+          "2A",
+          "nonoptimized",
+          "EC"
+        ],
+        "experimental_samples": 450,
+        "model_samples": 857,
+        "overlap_samples": 450,
+        "overlap_s": [
+          0,
+          7.4904
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 450,
+          "mean_bias_mm": -15.850976591362377,
+          "mean_mae_mm": 16.598466755195208,
+          "equal_series_rmse_mm": 22.94368818006842,
+          "max_abs_mm": 60.004014388489274
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 450,
+          "mean_bias_mm": -11.641765407125002,
+          "mean_mae_mm": 15.163979549826077,
+          "equal_series_rmse_mm": 20.265489636296127,
+          "max_abs_mm": 55.7948032042519
+        }
+      },
+      {
+        "group": [
+          "2A",
+          "nonoptimized",
+          "IC"
+        ],
+        "experimental_samples": 450,
+        "model_samples": 833,
+        "overlap_samples": 450,
+        "overlap_s": [
+          0,
+          7.4892
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 450,
+          "mean_bias_mm": -18.399247586193184,
+          "mean_mae_mm": 19.336705325603894,
+          "equal_series_rmse_mm": 26.471421833636672,
+          "max_abs_mm": 63.15776774193549
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 450,
+          "mean_bias_mm": -14.190036401955808,
+          "mean_mae_mm": 18.344823113440555,
+          "equal_series_rmse_mm": 23.73943965735358,
+          "max_abs_mm": 58.94855655769811
+        }
+      },
+      {
+        "group": [
+          "2A",
+          "optimized",
+          "EC"
+        ],
+        "experimental_samples": 321,
+        "model_samples": 151,
+        "overlap_samples": 321,
+        "overlap_s": [
+          0,
+          5.3359
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 321,
+          "mean_bias_mm": -0.9649577975037031,
+          "mean_mae_mm": 2.340496160381428,
+          "equal_series_rmse_mm": 3.033747016774804,
+          "max_abs_mm": 8.498979888268162
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 321,
+          "mean_bias_mm": 3.244253386733674,
+          "mean_mae_mm": 3.7439983697385135,
+          "equal_series_rmse_mm": 4.3356265346729,
+          "max_abs_mm": 9.507151966360258
+        }
+      },
+      {
+        "group": [
+          "2A",
+          "optimized",
+          "IC"
+        ],
+        "experimental_samples": 321,
+        "model_samples": 151,
+        "overlap_samples": 321,
+        "overlap_s": [
+          0,
+          5.3373
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 321,
+          "mean_bias_mm": 1.8563985975209998,
+          "mean_mae_mm": 2.683548334439196,
+          "equal_series_rmse_mm": 3.4965279103932145,
+          "max_abs_mm": 10.25650949720673
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 321,
+          "mean_bias_mm": 6.0656097817583765,
+          "mean_mae_mm": 6.0656097817583765,
+          "equal_series_rmse_mm": 6.750638021686817,
+          "max_abs_mm": 14.465720681444107
+        }
+      },
+      {
+        "group": [
+          "2B",
+          "optimized",
+          "EC"
+        ],
+        "experimental_samples": 289,
+        "model_samples": 151,
+        "overlap_samples": 289,
+        "overlap_s": [
+          0,
+          4.804
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 289,
+          "mean_bias_mm": -1.731525952523573,
+          "mean_mae_mm": 2.6066818457654826,
+          "equal_series_rmse_mm": 3.445647752151278,
+          "max_abs_mm": 8.369840809968837
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 289,
+          "mean_bias_mm": 2.477685231713804,
+          "mean_mae_mm": 3.330085170130296,
+          "equal_series_rmse_mm": 3.8746910089831896,
+          "max_abs_mm": 9.044576246349177
+        }
+      },
+      {
+        "group": [
+          "2B",
+          "optimized",
+          "IC"
+        ],
+        "experimental_samples": 289,
+        "model_samples": 151,
+        "overlap_samples": 289,
+        "overlap_s": [
+          0,
+          4.8039
+        ],
+        "baseline": {
+          "series": 1,
+          "samples_matched": 289,
+          "mean_bias_mm": -1.497867625178577,
+          "mean_mae_mm": 2.2475795333377753,
+          "equal_series_rmse_mm": 2.99370704438228,
+          "max_abs_mm": 11.62448819875776
+        },
+        "diagnostic_offset": {
+          "series": 1,
+          "samples_matched": 289,
+          "mean_bias_mm": 2.7113435590588,
+          "mean_mae_mm": 3.288973032288097,
+          "equal_series_rmse_mm": 3.7510076433240735,
+          "max_abs_mm": 7.415277014520383
+        }
+      }
+    ],
+    "scope": "container liquid height only; author-provided physical experiment/model, no independent validation; no robot accuracy claim",
+    "hardware": false,
+    "transferred": false,
+    "executed_third_party_code": false
+  },
+  "nist_raw_available": false,
+  "abstention": true,
+  "raw_images_or_video_read": false,
+  "hardware": false,
+  "imported": false
+}
