@@ -1,0 +1,52 @@
+{
+  "data_sha256": "513a7bb6c45ecb535c1d6e007c4f8aa9a7a354e9c5fae4041f1045641a46b780",
+  "source1": {
+    "rows": 12,
+    "cells": 84,
+    "observed_non_null": 62,
+    "missing_null": 22,
+    "observed_zeros": 2,
+    "force_minmax_N": [
+      0,
+      2.3
+    ],
+    "grasp_values": 12,
+    "uncertainty": null,
+    "scope": "data completeness, not physical gate"
+  },
+  "source2": {
+    "trials": 15,
+    "mean_force_N": 52.65866666666667,
+    "SD_force_N": 0.840185920467834,
+    "mean_displacement_mm": 26.750000000000004,
+    "SD_displacement_mm": 0.3348773762780296,
+    "force_mean_matches_to_2dp": true,
+    "displacement_mean_matches_to_2dp": false,
+    "force_SD_matches_to_4dp": false,
+    "displacement_SD_matches_to_4dp": false,
+    "mean_rounded_sim_absolute_diff_N": 3.6586666666666656,
+    "mean_published_error_pct": 7.474666666666667,
+    "egg_displacement_mean_mm": 14.300000000000002,
+    "egg_displacement_SD_mm": 0.953939201416945,
+    "sim_independent_predictions": 0,
+    "population_SD_force_N": 0.8116967140228892,
+    "population_SD_displacement_mm": 0.3235222815613579,
+    "population_SD_force_matches_4dp": true,
+    "population_SD_displacement_matches_4dp": true,
+    "reported_mean_displacement_diff_mm": -0.00999999999999801,
+    "published_error_mean_inconsistency_pp": 0.3346666666666671,
+    "model_comparison_status": "HOLD summary discrepancies; raw repeats unavailable; SD appears population denominator, not sample"
+  },
+  "source3": {
+    "reported_model_RMSE_N": 0.14,
+    "approx_max_force_N": 1.6,
+    "ratio_context_only": 0.08750000000000001,
+    "model_fit_not_independent_validation": true,
+    "raw_curve_points": 0
+  },
+  "source4": {
+    "status": "HOLD",
+    "converted_force_values": 0
+  },
+  "status": "documentary controls only"
+}
