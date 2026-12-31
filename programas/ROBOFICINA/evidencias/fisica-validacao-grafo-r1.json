@@ -1,0 +1,840 @@
+{
+  "schema": "roboficina.civil-draft-graph/1",
+  "nodes": [
+    {
+      "id": "project:roboficina",
+      "type": "project",
+      "status": "research_only"
+    },
+    {
+      "id": "source:cv-nist_accuracy",
+      "type": "source",
+      "url": "https://www.nist.gov/publications/helping-robots-stay-target",
+      "rights": "cite_only"
+    },
+    {
+      "id": "claim:cv-nist_accuracy",
+      "type": "source_report",
+      "text": "Repetição de pose não demonstra acurácia absoluta; ambas precisam de referência independente.",
+      "source_ids": [
+        "source:cv-nist_accuracy"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-nist_tolerance",
+      "type": "source",
+      "url": "https://www.nist.gov/publications/tolerances-and-uncertainty-robotic-systems",
+      "rights": "cite_only"
+    },
+    {
+      "id": "claim:cv-nist_tolerance",
+      "type": "source_report",
+      "text": "Troca de requisitos de tolerância e incerteza de medição entre projeto, processo e inspeção.",
+      "source_ids": [
+        "source:cv-nist_tolerance"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-nist_assembly",
+      "type": "source",
+      "url": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly",
+      "rights": "cite_only_no_assets"
+    },
+    {
+      "id": "claim:cv-nist_assembly",
+      "type": "source_report",
+      "text": "Tarefas de montagem permitem separar características da peça e condições do ensaio da pontuação.",
+      "source_ids": [
+        "source:cv-nist_assembly"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-nist_grasp",
+      "type": "source",
+      "url": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/grasping",
+      "rights": "cite_only_no_assets"
+    },
+    {
+      "id": "claim:cv-nist_grasp",
+      "type": "source_report",
+      "text": "Ensaios de dedos e de mão podem ser avaliados independentemente de braço/percepção; instrumento independente estabelece referência externa.",
+      "source_ids": [
+        "source:cv-nist_grasp"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-nist_soft",
+      "type": "source",
+      "url": "https://www.nist.gov/publications/fy24-soft-robotics-report",
+      "rights": "cite_only"
+    },
+    {
+      "id": "claim:cv-nist_soft",
+      "type": "source_report",
+      "text": "Materiais flexíveis levantam problemas específicos de metrologia; documentar amostra, instrumento e método, sem inferir módulo de Shore.",
+      "source_ids": [
+        "source:cv-nist_soft"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-nist_fullpose",
+      "type": "source",
+      "url": "https://www.nist.gov/publications/using-full-pose-measurement-serial-robot-calibration",
+      "rights": "cite_only"
+    },
+    {
+      "id": "claim:cv-nist_fullpose",
+      "type": "source_report",
+      "text": "Simulações indicaram redução de erro angular ao calibrar com pose completa; não confundir com prova experimental.",
+      "source_ids": [
+        "source:cv-nist_fullpose"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-nist_hybrid",
+      "type": "source",
+      "url": "https://www.nist.gov/publications/unified-parameterization-and-calibration-serial-parallel-and-hybrid-manipulators",
+      "rights": "cite_only"
+    },
+    {
+      "id": "claim:cv-nist_hybrid",
+      "type": "source_report",
+      "text": "Estudo de manipulador híbrido de precisão industrial reportou valores RMS pós-calibração; apenas referência naquele equipamento.",
+      "source_ids": [
+        "source:cv-nist_hybrid"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-nist_data",
+      "type": "source",
+      "url": "https://catalog.data.gov/dataset/data-for-estimating-uncertainty-in-robot-kinematics-and-pose-measurements-with-expectation",
+      "rights": "NIST-license-linked; metadata-only; raw not acquired"
+    },
+    {
+      "id": "claim:cv-nist_data",
+      "type": "source_report",
+      "text": "Catálogo público descreve estimação e validação de incerteza; acesso ao landing JS não forneceu arquivos nesta rodada.",
+      "source_ids": [
+        "source:cv-nist_data"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-franka",
+      "type": "source",
+      "url": "https://github.com/taraknezevic/franka-friction-identification-dataset/blob/main/README.md",
+      "rights": "CC-BY-4.0 per README; metadata-only; cite submitter; submission not accepted-proof"
+    },
+    {
+      "id": "claim:cv-franka",
+      "type": "source_report",
+      "text": "Configurações diferentes por partição, trajetórias de referência, parâmetros estimados; não são todos pares medidos posteriori. Sem extrair dados brutos nesta rodada.",
+      "source_ids": [
+        "source:cv-franka"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-modern_robotics",
+      "type": "source",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/8-9-actuation-gearing-and-friction/",
+      "rights": "cite_only"
+    },
+    {
+      "id": "claim:cv-modern_robotics",
+      "type": "source_report",
+      "text": "Transmissão mecânica inclui relações cinemáticas, inércias equivalentes e perdas; relação ideal não atesta eficiência ou folga.",
+      "source_ids": [
+        "source:cv-modern_robotics"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-mujoco_compute",
+      "type": "source",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation.html",
+      "rights": "cite_only"
+    },
+    {
+      "id": "claim:cv-mujoco_compute",
+      "type": "source_report",
+      "text": "Contato e fricção mudam com modelo, parâmetros e cone; solver precisa ser declarado e não dá coeficiente universal.",
+      "source_ids": [
+        "source:cv-mujoco_compute"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-mujoco_model",
+      "type": "source",
+      "url": "https://mujoco.readthedocs.io/en/latest/modeling.html",
+      "rights": "cite_only"
+    },
+    {
+      "id": "claim:cv-mujoco_model",
+      "type": "source_report",
+      "text": "Parâmetros do contato e resposta dependem de geometria, carga e dinâmica; medir deslizamento e documentar timestep.",
+      "source_ids": [
+        "source:cv-mujoco_model"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-ros_mock",
+      "type": "source",
+      "url": "https://control.ros.org/humble/doc/ros2_control/hardware_interface/doc/mock_components_userdoc.html",
+      "rights": "cite_only"
+    },
+    {
+      "id": "claim:cv-ros_mock",
+      "type": "source_report",
+      "text": "Mock substitui componente real e testa integração de interfaces, não valida física nem controlador físico.",
+      "source_ids": [
+        "source:cv-ros_mock"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-mathworks_hil",
+      "type": "source",
+      "url": "https://www.mathworks.com/help/simulink/slref/simulink-concepts-model-development-processes.html",
+      "rights": "cite_only"
+    },
+    {
+      "id": "claim:cv-mathworks_hil",
+      "type": "source_report",
+      "text": "HIL combina controlador físico e planta simulada em tempo real; SIL e HIL têm evidência diferente. Não conectar hardware neste candidato.",
+      "source_ids": [
+        "source:cv-mathworks_hil"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-pololu_ref",
+      "type": "source",
+      "url": "https://www.pololu.com/product/2367/specs",
+      "rights": "public technical fact only; no images, price, CAD or license grant"
+    },
+    {
+      "id": "claim:cv-pololu_ref",
+      "type": "source_report",
+      "text": "Referência de especificação nominal de motor comercial 6 V; valores extrapolados de stall não são ensaio seguro nem limite contínuo. Inconsistência dimensional 25/26 mm: hold.",
+      "source_ids": [
+        "source:cv-pololu_ref"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "source:cv-fdm_cross",
+      "type": "source",
+      "url": "https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/candidate/roboficina-fdm-evidence-20261231/programas/ROBOFICINA/evidencias/fdm-tolerancias-r1.md",
+      "rights": "own candidate; independent sibling branch"
+    },
+    {
+      "id": "claim:cv-fdm_cross",
+      "type": "source_report",
+      "text": "Consultar FDM R1/R2/R3 para tolerâncias e corpos de prova; não duplicar nem importar aqui.",
+      "source_ids": [
+        "source:cv-fdm_cross"
+      ],
+      "transfer_permitted": false
+    },
+    {
+      "id": "measurement:cv-ref-voltage",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-voltage",
+        "source": "pololu_ref",
+        "quantity": "voltage",
+        "value": 6,
+        "unit": "V",
+        "kind": "nominal",
+        "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+        "uncertainty": null,
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-pololu_ref"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-no-load-speed",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-no-load-speed",
+        "source": "pololu_ref",
+        "quantity": "angular_speed",
+        "value": 220,
+        "unit": "rpm",
+        "kind": "nominal",
+        "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+        "uncertainty": {
+          "type": "vendor_typical_relative_range",
+          "fraction": 0.2
+        },
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-pololu_ref"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-no-load-current",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-no-load-current",
+        "source": "pololu_ref",
+        "quantity": "current",
+        "value": 0.07,
+        "unit": "A",
+        "kind": "nominal",
+        "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+        "uncertainty": {
+          "type": "vendor_typical_relative_range",
+          "fraction": 0.5
+        },
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-pololu_ref"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-ratio",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-ratio",
+        "source": "pololu_ref",
+        "quantity": "ratio",
+        "value": 100.37,
+        "unit": "1",
+        "kind": "nominal",
+        "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+        "uncertainty": null,
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-pololu_ref"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-stall-torque",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-stall-torque",
+        "source": "pololu_ref",
+        "quantity": "torque",
+        "value": 0.94,
+        "unit": "kgf.cm",
+        "kind": "extrapolated",
+        "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+        "uncertainty": null,
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-pololu_ref"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-stall-current",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-stall-current",
+        "source": "pololu_ref",
+        "quantity": "current",
+        "value": 0.67,
+        "unit": "A",
+        "kind": "extrapolated",
+        "context": "Pololu 2367, nominal 6 V, catálogo, não calibração local",
+        "uncertainty": null,
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-pololu_ref"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-hybrid-pos",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-hybrid-pos",
+        "source": "nist_hybrid",
+        "quantity": "position_rms",
+        "value": 91.1,
+        "unit": "um",
+        "kind": "published_aggregate",
+        "context": "NIST 2021, manipulador híbrido de componentes industriais de precisão, métrica após calibração",
+        "uncertainty": null,
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-nist_hybrid"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-hybrid-rot",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-hybrid-rot",
+        "source": "nist_hybrid",
+        "quantity": "orientation_rms",
+        "value": 71.2,
+        "unit": "urad",
+        "kind": "published_aggregate",
+        "context": "NIST 2021, manipulador híbrido de componentes industriais de precisão, métrica após calibração",
+        "uncertainty": null,
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-nist_hybrid"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-nist-data-pos",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-nist-data-pos",
+        "source": "nist_data",
+        "quantity": "position_error",
+        "value": 6.4,
+        "unit": "um",
+        "kind": "published_aggregate",
+        "context": "NIST mds2-3049, valor publicado no resumo do dataset; sem dados raw examinados",
+        "uncertainty": null,
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-nist_data"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-nist-data-rot",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-nist-data-rot",
+        "source": "nist_data",
+        "quantity": "rotation_error",
+        "value": 70.8,
+        "unit": "urad",
+        "kind": "published_aggregate",
+        "context": "NIST mds2-3049, valor publicado no resumo do dataset; sem dados raw examinados",
+        "uncertainty": null,
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-nist_data"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-franka-conditions",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-franka-conditions",
+        "source": "franka",
+        "quantity": "count_conditions",
+        "value": 315,
+        "unit": "count",
+        "kind": "metadata",
+        "context": "Franka Panda, corpus de submissão RO-MAN 2026, valores do README; sem leitura dos CSVs",
+        "uncertainty": null,
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-franka"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-franka-calibration",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-franka-calibration",
+        "source": "franka",
+        "quantity": "count_trajectories",
+        "value": 420,
+        "unit": "count",
+        "kind": "metadata",
+        "context": "Franka Panda, corpus de submissão RO-MAN 2026, valores do README; sem leitura dos CSVs",
+        "uncertainty": null,
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-franka"
+      ]
+    },
+    {
+      "id": "measurement:cv-ref-franka-validation",
+      "type": "reported_reference",
+      "data": {
+        "id": "ref-franka-validation",
+        "source": "franka",
+        "quantity": "count_trajectories",
+        "value": 105,
+        "unit": "count",
+        "kind": "metadata",
+        "context": "Franka Panda, corpus de submissão RO-MAN 2026, valores do README; sem leitura dos CSVs",
+        "uncertainty": null,
+        "transfer_permitted": false
+      },
+      "source_ids": [
+        "source:cv-franka"
+      ]
+    },
+    {
+      "id": "concept:cv-metricas",
+      "type": "concept",
+      "label": "metricas",
+      "status": "research_only"
+    },
+    {
+      "id": "concept:cv-metrologia",
+      "type": "concept",
+      "label": "metrologia",
+      "status": "research_only"
+    },
+    {
+      "id": "concept:cv-manipulacao",
+      "type": "concept",
+      "label": "manipulacao",
+      "status": "research_only"
+    },
+    {
+      "id": "concept:cv-materiais",
+      "type": "concept",
+      "label": "materiais",
+      "status": "research_only"
+    },
+    {
+      "id": "concept:cv-calibracao",
+      "type": "concept",
+      "label": "calibracao",
+      "status": "research_only"
+    },
+    {
+      "id": "concept:cv-atrito",
+      "type": "concept",
+      "label": "atrito",
+      "status": "research_only"
+    },
+    {
+      "id": "concept:cv-transmissao",
+      "type": "concept",
+      "label": "transmissao",
+      "status": "research_only"
+    },
+    {
+      "id": "concept:cv-contato",
+      "type": "concept",
+      "label": "contato",
+      "status": "research_only"
+    },
+    {
+      "id": "concept:cv-sil",
+      "type": "concept",
+      "label": "sil",
+      "status": "research_only"
+    },
+    {
+      "id": "concept:cv-hil",
+      "type": "concept",
+      "label": "hil",
+      "status": "research_only"
+    },
+    {
+      "id": "concept:cv-motor",
+      "type": "concept",
+      "label": "motor",
+      "status": "research_only"
+    }
+  ],
+  "edges": [
+    {
+      "source": "source:cv-nist_accuracy",
+      "predicate": "reports",
+      "target": "claim:cv-nist_accuracy"
+    },
+    {
+      "source": "claim:cv-nist_accuracy",
+      "predicate": "concerns",
+      "target": "concept:cv-metricas"
+    },
+    {
+      "source": "source:cv-nist_tolerance",
+      "predicate": "reports",
+      "target": "claim:cv-nist_tolerance"
+    },
+    {
+      "source": "claim:cv-nist_tolerance",
+      "predicate": "concerns",
+      "target": "concept:cv-metrologia"
+    },
+    {
+      "source": "source:cv-nist_assembly",
+      "predicate": "reports",
+      "target": "claim:cv-nist_assembly"
+    },
+    {
+      "source": "claim:cv-nist_assembly",
+      "predicate": "concerns",
+      "target": "concept:cv-manipulacao"
+    },
+    {
+      "source": "source:cv-nist_grasp",
+      "predicate": "reports",
+      "target": "claim:cv-nist_grasp"
+    },
+    {
+      "source": "claim:cv-nist_grasp",
+      "predicate": "concerns",
+      "target": "concept:cv-manipulacao"
+    },
+    {
+      "source": "source:cv-nist_soft",
+      "predicate": "reports",
+      "target": "claim:cv-nist_soft"
+    },
+    {
+      "source": "claim:cv-nist_soft",
+      "predicate": "concerns",
+      "target": "concept:cv-materiais"
+    },
+    {
+      "source": "source:cv-nist_fullpose",
+      "predicate": "reports",
+      "target": "claim:cv-nist_fullpose"
+    },
+    {
+      "source": "claim:cv-nist_fullpose",
+      "predicate": "concerns",
+      "target": "concept:cv-calibracao"
+    },
+    {
+      "source": "source:cv-nist_hybrid",
+      "predicate": "reports",
+      "target": "claim:cv-nist_hybrid"
+    },
+    {
+      "source": "claim:cv-nist_hybrid",
+      "predicate": "concerns",
+      "target": "concept:cv-calibracao"
+    },
+    {
+      "source": "source:cv-nist_data",
+      "predicate": "reports",
+      "target": "claim:cv-nist_data"
+    },
+    {
+      "source": "claim:cv-nist_data",
+      "predicate": "concerns",
+      "target": "concept:cv-calibracao"
+    },
+    {
+      "source": "source:cv-franka",
+      "predicate": "reports",
+      "target": "claim:cv-franka"
+    },
+    {
+      "source": "claim:cv-franka",
+      "predicate": "concerns",
+      "target": "concept:cv-atrito"
+    },
+    {
+      "source": "source:cv-modern_robotics",
+      "predicate": "reports",
+      "target": "claim:cv-modern_robotics"
+    },
+    {
+      "source": "claim:cv-modern_robotics",
+      "predicate": "concerns",
+      "target": "concept:cv-transmissao"
+    },
+    {
+      "source": "source:cv-mujoco_compute",
+      "predicate": "reports",
+      "target": "claim:cv-mujoco_compute"
+    },
+    {
+      "source": "claim:cv-mujoco_compute",
+      "predicate": "concerns",
+      "target": "concept:cv-contato"
+    },
+    {
+      "source": "source:cv-mujoco_model",
+      "predicate": "reports",
+      "target": "claim:cv-mujoco_model"
+    },
+    {
+      "source": "claim:cv-mujoco_model",
+      "predicate": "concerns",
+      "target": "concept:cv-contato"
+    },
+    {
+      "source": "source:cv-ros_mock",
+      "predicate": "reports",
+      "target": "claim:cv-ros_mock"
+    },
+    {
+      "source": "claim:cv-ros_mock",
+      "predicate": "concerns",
+      "target": "concept:cv-sil"
+    },
+    {
+      "source": "source:cv-mathworks_hil",
+      "predicate": "reports",
+      "target": "claim:cv-mathworks_hil"
+    },
+    {
+      "source": "claim:cv-mathworks_hil",
+      "predicate": "concerns",
+      "target": "concept:cv-hil"
+    },
+    {
+      "source": "source:cv-pololu_ref",
+      "predicate": "reports",
+      "target": "claim:cv-pololu_ref"
+    },
+    {
+      "source": "claim:cv-pololu_ref",
+      "predicate": "concerns",
+      "target": "concept:cv-motor"
+    },
+    {
+      "source": "source:cv-fdm_cross",
+      "predicate": "reports",
+      "target": "claim:cv-fdm_cross"
+    },
+    {
+      "source": "claim:cv-fdm_cross",
+      "predicate": "concerns",
+      "target": "concept:cv-materiais"
+    },
+    {
+      "source": "source:cv-pololu_ref",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-voltage"
+    },
+    {
+      "source": "source:cv-pololu_ref",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-no-load-speed"
+    },
+    {
+      "source": "source:cv-pololu_ref",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-no-load-current"
+    },
+    {
+      "source": "source:cv-pololu_ref",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-ratio"
+    },
+    {
+      "source": "source:cv-pololu_ref",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-stall-torque"
+    },
+    {
+      "source": "source:cv-pololu_ref",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-stall-current"
+    },
+    {
+      "source": "source:cv-nist_hybrid",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-hybrid-pos"
+    },
+    {
+      "source": "source:cv-nist_hybrid",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-hybrid-rot"
+    },
+    {
+      "source": "source:cv-nist_data",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-nist-data-pos"
+    },
+    {
+      "source": "source:cv-nist_data",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-nist-data-rot"
+    },
+    {
+      "source": "source:cv-franka",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-franka-conditions"
+    },
+    {
+      "source": "source:cv-franka",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-franka-calibration"
+    },
+    {
+      "source": "source:cv-franka",
+      "predicate": "reports",
+      "target": "measurement:cv-ref-franka-validation"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:cv-metricas"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:cv-metrologia"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:cv-manipulacao"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:cv-materiais"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:cv-calibracao"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:cv-atrito"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:cv-transmissao"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:cv-contato"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:cv-sil"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:cv-hil"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:cv-motor"
+    }
+  ],
+  "training": false,
+  "imported": false
+}
