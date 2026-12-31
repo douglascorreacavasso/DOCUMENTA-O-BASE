@@ -1,0 +1,31 @@
+{
+  "scope": "consultivo; no training/activation",
+  "rounds": {
+    "2": 7,
+    "3": 7,
+    "4": 8,
+    "5": 8
+  },
+  "unique_canonical_urls": 30,
+  "entities": 129,
+  "edges": 183,
+  "all_edges_resolved": true,
+  "hypotheses_unverified": 30,
+  "tests_unexecuted": 30,
+  "duplicate_check_round01": "URL and work title crosschecked manually; distinct sources from index 01",
+  "files": {
+    "RODADA-02.md": "4a30c6c058b84813f3ba487e6a4f698796a2342d5e85c7ef154694bb9350bea4",
+    "RODADA-03.md": "9e9615d5c14c48cb16d5e01a45b913f42a19a3e2895ba485367043d2d2e1611c",
+    "RODADA-04.md": "fe733a39da235069f15dc85fdaca146508f4d1cecc2fdabfcfec7ef72adf170e",
+    "RODADA-05.md": "85e1f22209a1d2fcc670990d268cc73303dd31250f26541630542e5068ad2397",
+    "por-programa/BIM.md": "c7e270822e345b832c19a995bdc2508764432198a599c6f0ae8215ffdff1fe99",
+    "por-programa/MNEMOS.md": "ee8021a12773aef1df69ff6394282bed35b65ee012a5ce9010e2659ee940a017",
+    "por-programa/MOTRIZ.md": "ac227d06d54b8d0aea35e865171fdbceaefc0249b37e5f68149dfeb977f73a2d",
+    "por-programa/PLAYER.md": "0495ae9c6ab4740e746255fbb88745a951aa1784b6e43facea185e638e1c7d78",
+    "por-programa/ROBOFICINA.md": "5d7ab09f78c8729c42e0d7e262a2a3f50dea8531c891bb44969ad42f76e83435",
+    "pre-processamento-neural/README.md": "fefd43fb0d6cd7a21963d910519187613ea9c34f211ceb790ac5e70fa80af8e8",
+    "pre-processamento-neural/entidades.jsonl": "eacdec86702a69ae3491acb6bdcf573e716aa796844aafefa9077b80d5469433",
+    "pre-processamento-neural/fontes.jsonl": "8e49bf9589e2bf3096c5b8639b471a6bdee7a5e64115dd051d2438e5304a9548",
+    "pre-processamento-neural/relacoes.jsonl": "ccbf51a3914c8da5846dda09b955380d94600d1d0d745a76f2ca7d07b7d5c99c"
+  }
+}
