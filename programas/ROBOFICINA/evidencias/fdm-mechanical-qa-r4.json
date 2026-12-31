@@ -1,0 +1,59 @@
+{
+  "data_sha256": "18fd1b7a7a191fae837fb7e197730dc4c3896279e0940e57eb504f3839b04408",
+  "tensile_replicates": {
+    "UTS": {
+      "sample_count": 54,
+      "min": 14.8,
+      "max": 33.1,
+      "mean_max_abs_diff": 0.02666666666666373,
+      "SD_max_abs_diff": 0.030940107675851536,
+      "mean_rounding_pass_0_055": 18,
+      "SD_rounding_pass_0_065": 18
+    },
+    "elongation": {
+      "sample_count": 54,
+      "min": 1.6,
+      "max": 4.2,
+      "mean_max_abs_diff": 0.020000000000000018,
+      "SD_max_abs_diff": 0.039999999999999925,
+      "mean_rounding_pass_0_055": 18,
+      "SD_rounding_pass_0_065": 18
+    }
+  },
+  "porosity_tensile": {
+    "groups": 5,
+    "n_tensile": 15,
+    "XCT_observations": 8,
+    "positive_physical_range_checks": 5
+  },
+  "flex_tensile": {
+    "groups": 9,
+    "n_tensile": 27,
+    "yield_le_UTS_checks": 9,
+    "distinct_flex_values": [
+      30,
+      45,
+      60
+    ],
+    "status": "HOLD flexural due source quantization, apparent E and UTS calibration caveats"
+  },
+  "creep": {
+    "runs": 39,
+    "condition_count": 27,
+    "group_count_histogram": {
+      "1": 24,
+      "5": 3
+    },
+    "exact_12x_rate_matches": 25,
+    "rate_as_published_minmax": [
+      0.064,
+      0.113
+    ],
+    "reported_rupture_h_minmax": [
+      1.176,
+      2.25
+    ],
+    "status": "HOLD rate and relation pending units and original records"
+  },
+  "scope": "independent data checks only, no optimization or physical approval"
+}
