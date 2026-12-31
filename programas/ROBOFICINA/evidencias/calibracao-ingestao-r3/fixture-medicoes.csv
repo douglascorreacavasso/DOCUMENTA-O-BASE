@@ -1,0 +1,5 @@
+session_id,trial_id,group_id,split,sample_index,timestamp_s,quantity,measured,reference,unit,uncertainty,uncertainty_basis
+synthetic:pose_x:0,synthetic-trial-0,fictional-pose_x-config-0,calibration,0,0.0,pose_x,1.0,1.0,m,0.01,"invented positive fixture, not measured"
+synthetic:pose_x:0,synthetic-trial-0,fictional-pose_x-config-0,calibration,1,0.2,pose_x,1.01,1.01,m,0.01,"invented positive fixture, not measured"
+synthetic:pose_x:1,synthetic-trial-1,fictional-pose_x-config-1,validation,0,0.0,pose_x,1.0,1.0,m,0.01,"invented positive fixture, not measured"
+synthetic:pose_x:1,synthetic-trial-1,fictional-pose_x-config-1,validation,1,0.2,pose_x,1.01,1.01,m,0.01,"invented positive fixture, not measured"
