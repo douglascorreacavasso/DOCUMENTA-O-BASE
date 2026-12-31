@@ -1,0 +1,202 @@
+{
+  "schema": "roboficina.civil-sources/1",
+  "sources": [
+    {
+      "id": "nist_accuracy",
+      "url": "https://www.nist.gov/publications/helping-robots-stay-target",
+      "owner": "NIST",
+      "type": "article",
+      "rights": "cite_only",
+      "claim": "Repetição de pose não demonstra acurácia absoluta; ambas precisam de referência independente.",
+      "topic": "metricas",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "nist_tolerance",
+      "url": "https://www.nist.gov/publications/tolerances-and-uncertainty-robotic-systems",
+      "owner": "NIST",
+      "type": "conference",
+      "rights": "cite_only",
+      "claim": "Troca de requisitos de tolerância e incerteza de medição entre projeto, processo e inspeção.",
+      "topic": "metrologia",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "nist_assembly",
+      "url": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly",
+      "owner": "NIST",
+      "type": "benchmark",
+      "rights": "cite_only_no_assets",
+      "claim": "Tarefas de montagem permitem separar características da peça e condições do ensaio da pontuação.",
+      "topic": "manipulacao",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "nist_grasp",
+      "url": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/grasping",
+      "owner": "NIST",
+      "type": "benchmark",
+      "rights": "cite_only_no_assets",
+      "claim": "Ensaios de dedos e de mão podem ser avaliados independentemente de braço/percepção; instrumento independente estabelece referência externa.",
+      "topic": "manipulacao",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "nist_soft",
+      "url": "https://www.nist.gov/publications/fy24-soft-robotics-report",
+      "owner": "NISTIR 8508",
+      "type": "report",
+      "rights": "cite_only",
+      "claim": "Materiais flexíveis levantam problemas específicos de metrologia; documentar amostra, instrumento e método, sem inferir módulo de Shore.",
+      "topic": "materiais",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "nist_fullpose",
+      "url": "https://www.nist.gov/publications/using-full-pose-measurement-serial-robot-calibration",
+      "owner": "NIST 2022",
+      "type": "research",
+      "rights": "cite_only",
+      "claim": "Simulações indicaram redução de erro angular ao calibrar com pose completa; não confundir com prova experimental.",
+      "topic": "calibracao",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "nist_hybrid",
+      "url": "https://www.nist.gov/publications/unified-parameterization-and-calibration-serial-parallel-and-hybrid-manipulators",
+      "owner": "NIST 2021",
+      "type": "research",
+      "rights": "cite_only",
+      "claim": "Estudo de manipulador híbrido de precisão industrial reportou valores RMS pós-calibração; apenas referência naquele equipamento.",
+      "topic": "calibracao",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "nist_data",
+      "url": "https://catalog.data.gov/dataset/data-for-estimating-uncertainty-in-robot-kinematics-and-pose-measurements-with-expectation",
+      "owner": "NIST mds2-3049",
+      "type": "dataset",
+      "rights": "NIST-license-linked; metadata-only; raw not acquired",
+      "claim": "Catálogo público descreve estimação e validação de incerteza; acesso ao landing JS não forneceu arquivos nesta rodada.",
+      "topic": "calibracao",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "franka",
+      "url": "https://github.com/taraknezevic/franka-friction-identification-dataset/blob/main/README.md",
+      "owner": "Franka Friction Identification Dataset",
+      "type": "dataset",
+      "rights": "CC-BY-4.0 per README; metadata-only; cite submitter; submission not accepted-proof",
+      "claim": "Configurações diferentes por partição, trajetórias de referência, parâmetros estimados; não são todos pares medidos posteriori. Sem extrair dados brutos nesta rodada.",
+      "topic": "atrito",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "modern_robotics",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/8-9-actuation-gearing-and-friction/",
+      "owner": "Northwestern Modern Robotics, 8.9",
+      "type": "education",
+      "rights": "cite_only",
+      "claim": "Transmissão mecânica inclui relações cinemáticas, inércias equivalentes e perdas; relação ideal não atesta eficiência ou folga.",
+      "topic": "transmissao",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "mujoco_compute",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation.html",
+      "owner": "MuJoCo",
+      "type": "documentation",
+      "rights": "cite_only",
+      "claim": "Contato e fricção mudam com modelo, parâmetros e cone; solver precisa ser declarado e não dá coeficiente universal.",
+      "topic": "contato",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "mujoco_model",
+      "url": "https://mujoco.readthedocs.io/en/latest/modeling.html",
+      "owner": "MuJoCo",
+      "type": "documentation",
+      "rights": "cite_only",
+      "claim": "Parâmetros do contato e resposta dependem de geometria, carga e dinâmica; medir deslizamento e documentar timestep.",
+      "topic": "contato",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "ros_mock",
+      "url": "https://control.ros.org/humble/doc/ros2_control/hardware_interface/doc/mock_components_userdoc.html",
+      "owner": "ros2_control Humble",
+      "type": "documentation",
+      "rights": "cite_only",
+      "claim": "Mock substitui componente real e testa integração de interfaces, não valida física nem controlador físico.",
+      "topic": "sil",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "mathworks_hil",
+      "url": "https://www.mathworks.com/help/simulink/slref/simulink-concepts-model-development-processes.html",
+      "owner": "MathWorks",
+      "type": "documentation",
+      "rights": "cite_only",
+      "claim": "HIL combina controlador físico e planta simulada em tempo real; SIL e HIL têm evidência diferente. Não conectar hardware neste candidato.",
+      "topic": "hil",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "pololu_ref",
+      "url": "https://www.pololu.com/product/2367/specs",
+      "owner": "Pololu 2367",
+      "type": "manufacturer",
+      "rights": "public technical fact only; no images, price, CAD or license grant",
+      "claim": "Referência de especificação nominal de motor comercial 6 V; valores extrapolados de stall não são ensaio seguro nem limite contínuo. Inconsistência dimensional 25/26 mm: hold.",
+      "topic": "motor",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    },
+    {
+      "id": "fdm_cross",
+      "url": "https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/candidate/roboficina-fdm-evidence-20261231/programas/ROBOFICINA/evidencias/fdm-tolerancias-r1.md",
+      "owner": "Suplemento próprio FDM R1",
+      "type": "cross_reference",
+      "rights": "own candidate; independent sibling branch",
+      "claim": "Consultar FDM R1/R2/R3 para tolerâncias e corpos de prova; não duplicar nem importar aqui.",
+      "topic": "materiais",
+      "reviewed_on": "2026-12-31",
+      "epistemic": "source_report",
+      "transfer_permitted": false
+    }
+  ],
+  "counts": {
+    "external_links": 15,
+    "cross_references": 1,
+    "baseline_dedup_not_claimed": true
+  }
+}
