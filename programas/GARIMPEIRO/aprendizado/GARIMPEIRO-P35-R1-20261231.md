@@ -1,0 +1,17 @@
+# GARIMPEIRO P35 — aprendizagem verificada R1
+Estado: regras candidatas para revisão do grafo; programa e imagens permanecem pacote local. Nenhum código novo, corpus real, dado privado, scraping ou operação externa publicados.
+
+41/41 testes Windows (1,460s), incluindo 300 registros sintéticos em duas origens com 150 textos únicos e 150 duplicatas eliminadas da contagem, imutabilidade, revisão, as-of, escopos, conflito, rollback, concorrência, amostra pequena/concentrada, prévia reexecutada e exportação sem texto. Smoke Qt próprio WA_DontShowOnScreen em três vistas, exportação local revisável. Demo: 54 registros/52 textos únicos/2 duplicatas/48 classificados/4 abstenções; seis grupos de oito textos.
+
+Benchmark congelado: 168 exemplos, 42 famílias sintéticas textuais distintas das famílias da demonstração. Baseline primeira palavra-chave com mesma lista: precisão 57,14%, recall 100%, FP 72, cobertura 100%. Regras contextuais: precisão 85,71%, recall 100%, FP 16, 56 abstenções, cobertura 66,67%, acurácia 90,48%. Redução 77,78% de falsos positivos neste corpus, **não** garantida em dados reais. Falsos positivos preservados: reclamação já corrigida, elogio usado com intensificador, negação posterior, ausência de problema com custo. Não reajustar em holdout. Corpus SHA cf5a20fe333239bbc37aad455d764e8436163e8b563c392d4a4260121e3b5b2b; análise 31feafe8e9a92be7c8320db88442a4e3c64dbb7773b30dcf30e4d89ff0c0d743; oportunidade 31aa4a36fa23cc0ff0a05d626b8465f365c716702ef649bf680fd5c1d8b16707; manifesto d7373ebcadeea02073155da0c7d1413a84ce87d45f1a215729a3dc85d83a0ff1.
+
+## Regras transferíveis
+1. Não confundir GARIMPO HTML com GARIMPEIRO feedback. MARKETRON util normalizador pinado via FOTRIZ p_num SHA c637d0fbfca51d6f9078c55289e2e513dd3ca78934ec1caeb32faa4019576601: concordância 4/4 sondas sintéticas, apenas diagnóstico. Não replicar motor ou presumir MRC/MERCÚRIO/Pesquisador/NEURONA instalados.
+2. Aceitar somente corpus declarado sintético ou previamente anonimizado e autorizado para análise local. Rejeitar campos de perfil/pessoa, origem ausente e padrões explícitos de identificador; filtro de padrões não garante anonimização.
+3. Identidade de fonte, registro, revisão, data de referência e data de disponibilidade são diferentes. As-of nunca consulta revisão futura; versões imutáveis, relação temporal válida e escopo separado. Aplicação da pesquisa R15 sem consulta a FRED/IBGE/BCB reais.
+4. Dedup de conteúdo normalizado mede textos únicos, NÃO pessoas. Origem cruzada não se soma; manter todas referências. Mesmo texto com natureza ou interpretação conflitante abstém. Não afirmar fato externo: opinião, observação relatada e incerteza permanecem separados.
+5. Abstenção em categoria ambígua/negada quando reconhecida supera classificação compulsória no corpus. Registrar precisão, recall, cobertura, TP/FP/FN/TN e erros remanescentes. Classificação lexical não é generalização semântica.
+6. Gate exploratório explícito: ≥20 textos únicos total, ≥3 no grupo, ≥2 fontes/estratos, concentração ≤80%, método não desconhecido/conveniência; não verifica representatividade. Nenhuma promessa de demanda/vendas.
+7. Exportação ALQUIMISTA só agregados, escopo local/revisável, sem texto ou identificadores, reexecutar análise antes de exportar e negar prévia alterada. Não afirmar ponte consumidora integrada.
+
+Adoção futura via registro nativo de aprendizado com condição, contraexemplo, fonte, teste e revisão; sem autoativação. Próximo gate: rotulagem independente, melhoria de negadores/ironia em corpus novo e fontes autorizadas.
