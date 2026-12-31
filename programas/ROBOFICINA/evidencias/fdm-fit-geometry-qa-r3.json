@@ -1,0 +1,199 @@
+{
+  "dataset_sha256": "21b7216934e975d32b181f7d8edc96bd321bdc39c90d44c23fb8cb50e71e7e69",
+  "joint": {
+    "n_rows": 27,
+    "condition_count": 9,
+    "full_factorial_cells_expected": 27,
+    "unobserved_cells": 18,
+    "arc_pass": 27,
+    "delta_min_mm": -0.33,
+    "delta_max_mm": -0.03,
+    "mean_abs_delta_mm": 0.18333,
+    "within_group_sample_SD_min_max_mm": [
+      0.00577,
+      0.03606
+    ],
+    "leave_one_condition_out": [
+      {
+        "group": [
+          "0.8",
+          "0.8",
+          "0.14"
+        ],
+        "reference_n": 24,
+        "holdout_n": 3,
+        "holdout_mean_delta_mm": -0.3,
+        "within_holdout_SD_mm": 0.01
+      },
+      {
+        "group": [
+          "0.8",
+          "1.2",
+          "0.19"
+        ],
+        "reference_n": 24,
+        "holdout_n": 3,
+        "holdout_mean_delta_mm": -0.30667,
+        "within_holdout_SD_mm": 0.03215
+      },
+      {
+        "group": [
+          "0.8",
+          "2",
+          "0.29"
+        ],
+        "reference_n": 24,
+        "holdout_n": 3,
+        "holdout_mean_delta_mm": -0.20667,
+        "within_holdout_SD_mm": 0.03055
+      },
+      {
+        "group": [
+          "0.6",
+          "0.8",
+          "0.19"
+        ],
+        "reference_n": 24,
+        "holdout_n": 3,
+        "holdout_mean_delta_mm": -0.03333,
+        "within_holdout_SD_mm": 0.00577
+      },
+      {
+        "group": [
+          "0.6",
+          "1.2",
+          "0.29"
+        ],
+        "reference_n": 24,
+        "holdout_n": 3,
+        "holdout_mean_delta_mm": -0.09667,
+        "within_holdout_SD_mm": 0.02517
+      },
+      {
+        "group": [
+          "0.6",
+          "2",
+          "0.14"
+        ],
+        "reference_n": 24,
+        "holdout_n": 3,
+        "holdout_mean_delta_mm": -0.10333,
+        "within_holdout_SD_mm": 0.02517
+      },
+      {
+        "group": [
+          "1",
+          "0.8",
+          "0.29"
+        ],
+        "reference_n": 24,
+        "holdout_n": 3,
+        "holdout_mean_delta_mm": -0.06667,
+        "within_holdout_SD_mm": 0.00577
+      },
+      {
+        "group": [
+          "1",
+          "1.2",
+          "0.14"
+        ],
+        "reference_n": 24,
+        "holdout_n": 3,
+        "holdout_mean_delta_mm": -0.24,
+        "within_holdout_SD_mm": 0.03606
+      },
+      {
+        "group": [
+          "1",
+          "2",
+          "0.19"
+        ],
+        "reference_n": 24,
+        "holdout_n": 3,
+        "holdout_mean_delta_mm": -0.29667,
+        "within_holdout_SD_mm": 0.02517
+      }
+    ],
+    "no_model_fitted": true
+  },
+  "geometry": {
+    "n_specimens": 30,
+    "aggregate_features": 7,
+    "raw_rows": 0,
+    "technical_repeat_not_independent": true,
+    "summary_in_range_pass": 7,
+    "feature_controls": [
+      {
+        "feature": "pin_diameter_X",
+        "nominal_mm": 4,
+        "delta_mean_mm": 0.003,
+        "sample_SE_approx_mm": 0.00858,
+        "range_observed_mm": [
+          3.894,
+          4.086
+        ]
+      },
+      {
+        "feature": "pin_diameter_Y",
+        "nominal_mm": 4,
+        "delta_mean_mm": 0.016,
+        "sample_SE_approx_mm": 0.0073,
+        "range_observed_mm": [
+          3.927,
+          4.112
+        ]
+      },
+      {
+        "feature": "hole_diameter_X",
+        "nominal_mm": 4,
+        "delta_mean_mm": -0.028,
+        "sample_SE_approx_mm": 0.00676,
+        "range_observed_mm": [
+          3.894,
+          4.052
+        ]
+      },
+      {
+        "feature": "hole_diameter_Y",
+        "nominal_mm": 4,
+        "delta_mean_mm": -0.073,
+        "sample_SE_approx_mm": 0.00803,
+        "range_observed_mm": [
+          3.832,
+          3.998
+        ]
+      },
+      {
+        "feature": "lateral_hole_diameter",
+        "nominal_mm": 3,
+        "delta_mean_mm": -0.148,
+        "sample_SE_approx_mm": 0.00511,
+        "range_observed_mm": [
+          2.8,
+          2.91
+        ]
+      },
+      {
+        "feature": "lateral_square_width",
+        "nominal_mm": 3,
+        "delta_mean_mm": -0.086,
+        "sample_SE_approx_mm": 0.00584,
+        "range_observed_mm": [
+          2.869,
+          2.977
+        ]
+      },
+      {
+        "feature": "lateral_square_height",
+        "nominal_mm": 3,
+        "delta_mean_mm": -0.082,
+        "sample_SE_approx_mm": 0.00475,
+        "range_observed_mm": [
+          2.866,
+          2.955
+        ]
+      }
+    ]
+  },
+  "status": "PASS descriptive controls only, no physical certification"
+}
