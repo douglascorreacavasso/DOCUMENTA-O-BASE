@@ -1,0 +1,37 @@
+{
+  "rodadas": {
+    "13": 8,
+    "14": 8,
+    "15": 9,
+    "16": 8
+  },
+  "fontes": 33,
+  "entidades": 146,
+  "relacoes": 200,
+  "programas": 14,
+  "arquivos": {
+    "programas/ARENA/pesquisa-online-20261231/rodada-15.md": "788d665d8e0abb927896e98440297d19a9a91b176412b522c123365c5b22ff42",
+    "programas/BIM/pesquisa-online-20261231/rodada-16.md": "4fbfd0a367920870ede158bb9e65a441f820f5ba6ee2b80940b94ff40cdfa3aa",
+    "programas/DETETIVE/pesquisa-online-20261231/rodada-16.md": "109ff9ad61920910f4b639526b58f4d0a672094a8816ab6fce7ebcbb71a6704b",
+    "programas/ECONOMISTA/pesquisa-online-20261231/rodada-15.md": "0dd46c3329804adf1296663314865db102b4b33ee97803236c0229895515c156",
+    "programas/FOTRIZ/pesquisa-online-20261231/rodada-16.md": "b806c9a0177a1d679099f448d44a1fa6a9cab1b3fb656f4b40f006962fbfcdea",
+    "programas/GARIMPEIRO/pesquisa-online-20261231/rodada-15.md": "bc8e7cdded449d9b863c9870d8ac3e057e47fb5558bd2345f7f498bd79c29c70",
+    "programas/GESTOR-DE-ABAS/pesquisa-online-20261231/rodada-16.md": "5eb00e95f9ceeb526d41e9d7c6c7a4196cc5fb0a7264b032c71a2d93445c1d29",
+    "programas/IMPOSTOS/pesquisa-online-20261231/rodada-15.md": "5ac4c1b3910f915a66330a2b09bb36c8f7946a68843f37067a60a7ed34a59a11",
+    "programas/MOTRIZ/pesquisa-online-20261231/rodada-14.md": "ac370fe08901c524616fe4c37de68fd53ad79bedaa23d24e87954111234f3c2c",
+    "programas/OFÍCIO/pesquisa-online-20261231/rodada-13.md": "64cbe6deda7d9556bf3205d9581a6e71a920d420e010423f3e4378d12f39fabf",
+    "programas/QUÍRON/pesquisa-online-20261231/rodada-13.md": "e44af42977e02892347c101fc811b6b43c38db8fba073021f1d3d325366906a8",
+    "programas/RIP/pesquisa-online-20261231/rodada-16.md": "ab335bae4ac2dc8190e14d095ead32f8649ff4b9aaedfc1a0d0e9b8e2272ba30",
+    "programas/VISAMOVI/pesquisa-online-20261231/rodada-13.md": "8ee8c46ad61b2ceed2ddac49f7e1a6f0321feea0321960d0ac5f683077e7143e",
+    "programas/VIZI/pesquisa-online-20261231/rodada-14.md": "1c86981de27cdb1c142ac6450436f0af9766a72e1e8c3cda395cf393faab7885",
+    "projetos-em-planejamento/pesquisa-online-20261231/rodada-13.md": "5571ee5bc3a527002c671edce52b4f88275c3f38be7f01632e72325566163831",
+    "projetos-em-planejamento/pesquisa-online-20261231/rodada-14.md": "fded9ad4dfcfc0af838c8c5f8597c732f3d900f31078b1188096f2ce13b41936",
+    "projetos-em-planejamento/pesquisa-online-20261231/rodada-15.md": "45c21f61c249a4538beb8069d01350b9f91bf5e900090d3e8e37c39c6785047b",
+    "projetos-em-planejamento/pesquisa-online-20261231/rodada-16.md": "9c308cc5cf6f4125146cc734578f3f13c81595a3db7d418aae4d78b08a5bd941",
+    "rascunhos-preprocessamento/rodadas-13-16/README.md": "bb6ef78d3f954e756feefeac63bac6d284be287f0ce06fd8e2a7a76e4fac6c57",
+    "rascunhos-preprocessamento/rodadas-13-16/entidades.jsonl": "81e4544360bd15a27b8759247a25d7ddf008d2588998224690b2d80d94286b20",
+    "rascunhos-preprocessamento/rodadas-13-16/fontes.jsonl": "5e261469d6ba3369f549ea30c91d3bebced777a2374a1d0a74a53b684b810c96",
+    "rascunhos-preprocessamento/rodadas-13-16/relacoes.jsonl": "c4a6e6ddce87c3b21a73c83d0f4df915a70fc34b39bbe8317bf7feaad66b1903"
+  },
+  "integridade": "ids unicos; arestas resolvidas; sem fontes duplicadas"
+}
