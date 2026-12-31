@@ -1,0 +1,8 @@
+# Rodada 01 — texturas, shaders e intercâmbio de jogos
+## Fontes primárias
+- [Khronos glTF 2.0](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html): formato contém referências distintas a imagens, amostradores e texturas. Coordenadas de textura normalizadas no atributo TEXCOORD_n, origem de imagem no alto à esquerda. Modelo material metálico/rugosidade. Usos diferentes exigem interpretação correta das cores, alpha, normal e amostragem.
+- [Godot — Introduction to shaders](https://docs.godotengine.org/en/stable/tutorials/shaders/introduction_to_shaders.html): etapas de vértice, fragmento e luz são invocadas em domínios diferentes. A separação permite testar material sem confundir malha e pixel.
+- [Godot — Importing images](https://docs.godotengine.org/en/latest/tutorials/assets_pipeline/importing_images.html): diferentes escolhas de compressão, filtragem e uso de memória produzem compromissos de qualidade. Texturas de pixel art pequenas podem perder nitidez com compressão inadequada. Avaliar versão estável antes da integração.
+
+## Aplicação
+Não criar outra engine. Reutilizar PLAYER, sua mesa de texturas e motores visuais. Uma estrutura de material deve armazenar referência, transformação UV, semântica de canal, amostrador, espaço de cor e modo alpha. Preparar fixtures de quadrante colorido, escala de UV, transparência, erro de espaço cromático e perda visual. Oráculo independente: canto e orientação corretos, textura não invertida, render com e sem transparência, erro e memória medidos. Compatibilidade glTF, rig e animações devem ser provas separadas. Não afirmar paridade por existir atlas.
