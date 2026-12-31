@@ -1,0 +1,4 @@
+# Rodada 12 — incerteza e rastreabilidade
+Fontes: [JCGM 100:2008 GUM](https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf), [JCGM VIM, metrological traceability](https://jcgm.bipm.org/vim/en/2.41.html).
+Uma estimativa de grandeza deve vir acompanhada da sua incerteza e condições. Rastreabilidade metrológica exige cadeia documentada de calibrações, não apenas hash de arquivo. Correlações entre entradas afetam propagação; sem informação suficiente um cálculo deve permanecer inconclusivo. 
+Aplicação: registro digital de medidas fictícias e seus campos de referência, instrumento, timestamp, unidade, intervalo/calibração, incerteza e método. Testar transformação reversível, combinação independente simples, covariância ausente, validade vencida e unidade sem conversão. Software não emite certificação física, não substitui laboratório; novo motor distinto de MÉTRON normalizador.
