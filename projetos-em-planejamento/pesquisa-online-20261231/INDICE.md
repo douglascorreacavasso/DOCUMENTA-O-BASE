@@ -1,5 +1,5 @@
 # Pesquisa online 20 rodadas — índice de controle
-Estado em 31/12/2026: rodadas 01–05, 10–12 consolidadas, 12 rodadas restantes (numeração por tema, execução paralela); 73 URLs canônicas únicas.
+Estado em 31/12/2026: rodadas 01–05, 10–12 consolidadas, 12 rodadas restantes (numeração por tema, execução paralela); 73 URLs canônicas únicas. Fontes primárias; cruzamento da mesma fonte por projetos não aumenta a contagem. Originais preservados.
 - ROBOFICINA: mecanismos civis flexíveis, SDM, pneumatics, inspiração em polvo.
 - MNEMOS: aprendizagem contínua, prática PyTorch, replay e avaliação.
 - PLAYER: UV, glTF, shaders, texturas.
@@ -33,7 +33,7 @@ Observações e hipóteses autorais; direitos não inferidos, nenhum hardware/tr
 Programas vinculados: BIM, MNEMOS, MOTRIZ, PLAYER. 8 URLs primárias distintas e novas neste índice. Documento central [rodada 05](rodada-05.md). Fontes: https://proceedings.neurips.cc/paper/2017/hash/f87522788a2be2d171666752f97ddebb-Abstract.html ; https://www.pnas.org/doi/10.1073/pnas.1611835114 ; https://proceedings.neurips.cc/paper_files/paper/2020/hash/b704ea2c39778f07c617f6b7ce480e9e-Abstract.html ; https://proceedings.neurips.cc/paper/2019/hash/15825aee15eb335cc13f9b559f166ee8-Abstract.html ; https://jmlr.org/papers/v24/23-0130.html ; https://proceedings.mlr.press/v70/guo17a.html ; https://proceedings.neurips.cc/paper/2019/hash/8558cb408c1d76621371888657d2eb1d-Abstract.html ; https://proceedings.mlr.press/v232/kessler23a.html .
 Observações e hipóteses autorais; direitos não inferidos, nenhum hardware/treino, nenhum teste de projeto executado.
 
-Rascunhos de grafo 02–05: `rascunhos-preprocessamento/rodadas-02-05/` (129 entidades, 183 relações, 30 hipóteses e 30 testes propostos). Nenhuma importação ou treinamento; partições somente após completar 20 rodadas. 63 URLs únicas consolidadas no total (9 + 30 + 12 + 12).
+Rascunhos de grafo 02–05: `rascunhos-preprocessamento/rodadas-02-05/` (129 entidades, 183 relações, 30 hipóteses e 30 testes propostos). Nenhuma importação ou treinamento; partições somente após completar 20 rodadas. 63 URLs únicas acumuladas até a rodada 11 (9 + 30 + 12 + 12), antes da rodada 12.
 
 ## Rodada 12 concluída
 Quatro projetos: ESPECTRO, METRON-METROLOGIA, NEUROSCAN, TÁTIL; 10 fontes únicas. Fontes: https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.welch.html ; https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.periodogram.html ; https://docs.scipy.org/doc/scipy/tutorial/signal.html ; https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf ; https://jcgm.bipm.org/vim/en/2.41.html ; https://mne.tools/stable/auto_tutorials/preprocessing/15_handling_bad_channels.html ; https://mne.tools/stable/documentation/cookbook.html ; https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.resample_poly.html ; https://docs.python.org/3.12/library/time.html ; https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.decimate.html . Sinais sintéticos/passivos e metrologia de referência; sem diagnóstico, atuação ou certificação.
