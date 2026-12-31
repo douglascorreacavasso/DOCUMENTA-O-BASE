@@ -1,0 +1,10 @@
+# Pesquisa online 20 rodadas — índice de controle
+Estado em 31/12/2026: rodada 01 iniciada/consolidada, 19 rodadas restantes. Fontes primárias com URL canônica; compartilhamento de uma fonte por vários projetos não aumenta a contagem. Documentos originais não substituídos.
+- ROBOFICINA: mecanismos civis flexíveis, SDM, pneumatics, inspiração em polvo.
+- MNEMOS: aprendizagem contínua, prática PyTorch, replay e avaliação.
+- PLAYER: UV, glTF, shaders, texturas.
+- FOTON: interpretação cromática, alpha e provas de transformação.
+- Fontes da rodada (9 URLs únicas): https://softroboticstoolkit.com/book/sdm-fingers ; https://softroboticstoolkit.com/resources-for-educators/soft-gripper ; https://arxiv.org/abs/2610.25585 ; https://docs.pytorch.org/tutorials/beginner/introyt/trainingyt ; https://papers.nips.cc/paper_files/paper/2019/hash/fa7cdfad1a5aaf8370ebeda47a1ff1c3-Abstract.html ; https://papers.nips.cc/paper_files/paper/2022/hash/3013680bf2d072b5f3851aec70b39a59-Abstract-Conference.html ; https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html ; https://docs.godotengine.org/en/stable/tutorials/shaders/introduction_to_shaders.html ; https://docs.godotengine.org/en/latest/tutorials/assets_pipeline/importing_images.html .
+## Próximas frentes
+Rodadas 02–05 aprofundar articulação, transmissão, musculatura civil, materiais, treinamento neural e avaliação; 06–09 história/taxonomia e design de jogos, eventos, gráficos e paletas; 10–14 competências do caderno R3 (autoria, CAD civil, simulação, edição, finanças somente contabilização, etc.); 15–20 ampliar evidências e lacunas com fontes não repetidas, cruzando por projeto.
+Ao final, pasta interna `pre-processamento-neural/` por programa: JSONL de entidades (tipos explícitos), relações (IDs estáveis, fonte e nível de evidência), inventário de URL/hash, partições de treino/avaliação, schema, validador e recibo de testes. Pesquisas e relações não são pesos treinados nem importação no grafo vivo. Evitar reprodução de fontes protegidas; resumos autorais e links, não PDFs/licenças não verificados. Nenhuma ação em hardware ou dados pessoais.
