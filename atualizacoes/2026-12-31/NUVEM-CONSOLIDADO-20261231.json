@@ -1,0 +1,1280 @@
+{
+  "schema": "portfolio-cloud-snapshot/1",
+  "observed_at": "2026-12-31T17:44:18.863Z",
+  "policy": {
+    "no_merge": true,
+    "local_install_verified": false,
+    "neural_training_claim": false,
+    "counts_no_dedup_runs": true,
+    "counts_not_unique_tests": true
+  },
+  "pull_requests": [
+    {
+      "repo": "MOTRIZ-Fabrica-de-Motores",
+      "number": 26,
+      "url": "https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/pull/26",
+      "head_sha": "6a7e5742c72556ac071e51ba5dd14d388818dad2",
+      "head_branch": "research/reconciliacao-publica-nao-destrutiva-20261231",
+      "base_sha": "69247f4dbddd80b3333acfb703d7577d6b853690",
+      "base_branch": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 6,
+      "status": "verde",
+      "summary": "Reconciliação pública atômica, prévia somente leitura, mantém catálogo e pesos; 6/6 source/HTTP + 1 catálogo, replay 401→425 preservado. Não equivale a quantidade live.",
+      "ci": [
+        {
+          "name": "MOTRIZ 0.5.1 - Unificacao funcional",
+          "head_sha": "6a7e5742c72556ac071e51ba5dd14d388818dad2",
+          "id": 53010071547,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/actions/runs/53010071547",
+          "event": "pull_request"
+        },
+        {
+          "name": "MOTRIZ R24 generation source candidate",
+          "head_sha": "6a7e5742c72556ac071e51ba5dd14d388818dad2",
+          "id": 53010071266,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/actions/runs/53010071266",
+          "event": "pull_request"
+        },
+        {
+          "name": "MOTRIZ - Reconciliacao publica nao destrutiva",
+          "head_sha": "6a7e5742c72556ac071e51ba5dd14d388818dad2",
+          "id": 53010071418,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/actions/runs/53010071418",
+          "event": "pull_request"
+        }
+      ]
+    },
+    {
+      "repo": "BIM---o-Jarvis",
+      "number": 17,
+      "url": "https://github.com/douglascorreacavasso/BIM---o-Jarvis/pull/17",
+      "head_sha": "b47d38dba6e4caf0dbe68a6cc4581474bc4c4267",
+      "head_branch": "candidate/bim-feed-recovery-r3-20261231",
+      "base_sha": "e7be397fb30eacdb8d532dfefba72700699ad921",
+      "base_branch": "candidate/bim-native-conversation-feed-r2",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 5,
+      "status": "verde",
+      "summary": "Feed e recibos R3, 15/15 fixtures no Linux e Windows; não altera autorização ou supervisor instalado.",
+      "ci": [
+        {
+          "name": "BIM — recuperação do feed consultivo",
+          "head_sha": "b47d38dba6e4caf0dbe68a6cc4581474bc4c4267",
+          "id": 53009504733,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/BIM---o-Jarvis/actions/runs/53009504733",
+          "event": "pull_request"
+        },
+        {
+          "name": "Verificar BIM local",
+          "head_sha": "b47d38dba6e4caf0dbe68a6cc4581474bc4c4267",
+          "id": 53009504610,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/BIM---o-Jarvis/actions/runs/53009504610",
+          "event": "pull_request"
+        },
+        {
+          "name": "Verificar BIM local",
+          "head_sha": "b47d38dba6e4caf0dbe68a6cc4581474bc4c4267",
+          "id": 53009485493,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/BIM---o-Jarvis/actions/runs/53009485493",
+          "event": "push"
+        }
+      ]
+    },
+    {
+      "repo": "New-API",
+      "number": 4,
+      "url": "https://github.com/douglascorreacavasso/New-API/pull/4",
+      "head_sha": "f869102980522a8530e36aa41c33f9b874b7e1db",
+      "head_branch": "candidate/rip-cloner-metadata-r2-20261231",
+      "base_sha": "6b2f7f2e62e6d863c79e65d23ef4d170df5acc30",
+      "base_branch": "candidate/rip-cloner-live-api-20261230",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 5,
+      "status": "verde",
+      "summary": "Contrato RIP metadados, dedup Windows/Unicode; 9/9 por plataforma, falha CRLF anterior preservada e corrigida.",
+      "ci": [
+        {
+          "name": "New API — contrato de metadados RIP",
+          "head_sha": "f869102980522a8530e36aa41c33f9b874b7e1db",
+          "id": 53010022327,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/New-API/actions/runs/53010022327",
+          "event": "pull_request"
+        }
+      ]
+    },
+    {
+      "repo": "-MPETO",
+      "number": 2,
+      "url": "https://github.com/douglascorreacavasso/-MPETO/pull/2",
+      "head_sha": "3a756d91888d085cd5b542844043a09507a04821",
+      "head_branch": "candidate/d28-peer-gate-20261231",
+      "base_sha": "0760bb6e72e8721d6603466fb85ddcbed709ebd7",
+      "base_branch": "candidate/triade-d1-20261228",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 3,
+      "status": "verde",
+      "summary": "Gate cruzado 473 unittest (219 ÍMPETO + 105 EXEGESE + 145 Executor + 4 novos; baterias de contrato adicionais). Não somar novamente os testes compartilhados.",
+      "ci": [
+        {
+          "name": "D28 — gate cruzado de versões exatas",
+          "head_sha": "3a756d91888d085cd5b542844043a09507a04821",
+          "id": 53010331372,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/-MPETO/actions/runs/53010331372",
+          "event": "pull_request"
+        }
+      ]
+    },
+    {
+      "repo": "EXEGESE",
+      "number": 2,
+      "url": "https://github.com/douglascorreacavasso/EXEGESE/pull/2",
+      "head_sha": "f334c7ba96e76b6d40dd39ccb6537548517af605",
+      "head_branch": "candidate/d28-portable-regression-20261231",
+      "base_sha": "db22548cb1d124191d5e4c174feed0df36417a8b",
+      "base_branch": "candidate/triade-d1-20261228",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 2,
+      "status": "verde",
+      "summary": "Regressão portátil independente 105/105 (incluída na bateria ÍMPETO), runtime intacto.",
+      "ci": [
+        {
+          "name": "EXEGESE D28 — regressão portátil",
+          "head_sha": "f334c7ba96e76b6d40dd39ccb6537548517af605",
+          "id": 53010245634,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/EXEGESE/actions/runs/53010245634",
+          "event": "pull_request"
+        }
+      ]
+    },
+    {
+      "repo": "EXECUTOR-UNIVERSAL",
+      "number": 2,
+      "url": "https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/2",
+      "head_sha": "d9c5a410abc8dda8982d7f779e0820aba0b4194c",
+      "head_branch": "candidate/d28-portable-regression-20261231",
+      "base_sha": "34aa0c3ab208afc69506f96478467e46c6148393",
+      "base_branch": "candidate/triade-d1-20261228",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 2,
+      "status": "verde",
+      "summary": "Regressão portátil independente 145/145 (incluída na bateria ÍMPETO), sem ampliar autoridade.",
+      "ci": [
+        {
+          "name": "Executor D28 — regressão portátil",
+          "head_sha": "d9c5a410abc8dda8982d7f779e0820aba0b4194c",
+          "id": 53010235055,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/actions/runs/53010235055",
+          "event": "pull_request"
+        }
+      ]
+    },
+    {
+      "repo": "Mesa3D",
+      "number": 43,
+      "url": "https://github.com/douglascorreacavasso/Mesa3D/pull/43",
+      "head_sha": "578dec8903d83e63835eb65290b0bd6a35a1f201",
+      "head_branch": "dot/bestiario-r10-evidencias-20261231",
+      "base_sha": "89159f21069f30b2468e57427464a0c6533942a3",
+      "base_branch": "feat/usb-direto-r9-20261230",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 8,
+      "status": "verde",
+      "summary": "Bestiário R10: 30 consultas + 12 verificações, Chromium isolado; nenhum POST/hardware/impressão.",
+      "ci": [
+        {
+          "name": "Mesa3D navigation",
+          "head_sha": "578dec8903d83e63835eb65290b0bd6a35a1f201",
+          "id": 53009814660,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814660",
+          "event": "pull_request"
+        },
+        {
+          "name": "Bestiário R10 - consulta consultiva",
+          "head_sha": "578dec8903d83e63835eb65290b0bd6a35a1f201",
+          "id": 53009814867,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814867",
+          "event": "pull_request"
+        },
+        {
+          "name": "Robin family cold qualification - synthetic only",
+          "head_sha": "578dec8903d83e63835eb65290b0bd6a35a1f201",
+          "id": 53009814626,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814626",
+          "event": "pull_request"
+        },
+        {
+          "name": "BLU3 firmware catalog and physical evidence",
+          "head_sha": "578dec8903d83e63835eb65290b0bd6a35a1f201",
+          "id": 53009814684,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814684",
+          "event": "pull_request"
+        },
+        {
+          "name": "Robin serial read-only regression",
+          "head_sha": "578dec8903d83e63835eb65290b0bd6a35a1f201",
+          "id": 53009814698,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814698",
+          "event": "pull_request"
+        },
+        {
+          "name": "Mesa3D - UX integrada",
+          "head_sha": "578dec8903d83e63835eb65290b0bd6a35a1f201",
+          "id": 53009814640,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814640",
+          "event": "pull_request"
+        }
+      ]
+    },
+    {
+      "repo": "ROBOFICINA",
+      "number": 18,
+      "url": "https://github.com/douglascorreacavasso/ROBOFICINA/pull/18",
+      "head_sha": "318cfae79a1bbc1d53a736cc1b2ada849180c84a",
+      "head_branch": "dot/r55-ficha-cad-consultiva-20261231",
+      "base_sha": "1f512ba1d336a97ff749a5dbe517da3564a6186e",
+      "base_branch": "dot/design-conhecimento-consultivo-r1",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 6,
+      "status": "verde",
+      "summary": "R55 ficha CAD consultiva: 11 unittest, Chromium e quatro fichas isoladas; sem fabricar robôs ou usar modelos privados.",
+      "ci": [
+        {
+          "name": "ROBOFICINA - ficha CAD consultiva R55",
+          "head_sha": "318cfae79a1bbc1d53a736cc1b2ada849180c84a",
+          "id": 53010311481,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/ROBOFICINA/actions/runs/53010311481",
+          "event": "pull_request"
+        }
+      ]
+    },
+    {
+      "repo": "PLAYER---criar-jogos",
+      "number": 6,
+      "url": "https://github.com/douglascorreacavasso/PLAYER---criar-jogos/pull/6",
+      "head_sha": "1c5a218569f4749c9fbec434cacd5943743e2571",
+      "head_branch": "cloud/atlas-campanhas-gate-20261231",
+      "base_sha": "ca83371a46b9b42981d6a4acd64a8b328fb60033",
+      "base_branch": "biblioteca/atlas-r7",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 7,
+      "status": "falha parcial",
+      "summary": "Ledger Atlas 675 perfis/1.350 etapas no teste focal; gate amplo e instalador ainda falharam neste head.",
+      "ci": [
+        {
+          "name": "PLAYER quality gate",
+          "head_sha": "1c5a218569f4749c9fbec434cacd5943743e2571",
+          "id": 53010020181,
+          "status": "completed",
+          "conclusion": "failure",
+          "url": "https://github.com/douglascorreacavasso/PLAYER---criar-jogos/actions/runs/53010020181",
+          "event": "pull_request"
+        },
+        {
+          "name": "Atlas R7 — ledger de campanhas",
+          "head_sha": "1c5a218569f4749c9fbec434cacd5943743e2571",
+          "id": 53010020318,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/PLAYER---criar-jogos/actions/runs/53010020318",
+          "event": "pull_request"
+        },
+        {
+          "name": "PLAYER R45 - Windows installer candidate",
+          "head_sha": "1c5a218569f4749c9fbec434cacd5943743e2571",
+          "id": 53010016525,
+          "status": "completed",
+          "conclusion": "failure",
+          "url": "https://github.com/douglascorreacavasso/PLAYER---criar-jogos/actions/runs/53010016525",
+          "event": "push"
+        }
+      ]
+    },
+    {
+      "repo": "FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico",
+      "number": 4,
+      "url": "https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/pull/4",
+      "head_sha": "1b0666a3276eed15a881eaba268bc53c334bd146",
+      "head_branch": "cloud/auditoria-cena-20261231",
+      "base_sha": "61770b4df0bf1512536c19e9ef42e7aa15913f3f",
+      "base_branch": "candidate/motriz-visual-foton-0121",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 4,
+      "status": "verde",
+      "summary": "Auditoria RGB/composição e região luminosa, 58/58 source, área não avaliada explicitada; não aplica wallpapers nem prova qualidade cinematográfica.",
+      "ci": [
+        {
+          "name": "Testes",
+          "head_sha": "1b0666a3276eed15a881eaba268bc53c334bd146",
+          "id": 53010434119,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/actions/runs/53010434119",
+          "event": "pull_request"
+        },
+        {
+          "name": "FOTON R24 source contract",
+          "head_sha": "1b0666a3276eed15a881eaba268bc53c334bd146",
+          "id": 53010434414,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/actions/runs/53010434414",
+          "event": "pull_request"
+        },
+        {
+          "name": "FOTON R24 source contract",
+          "head_sha": "1b0666a3276eed15a881eaba268bc53c334bd146",
+          "id": 53010429949,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/actions/runs/53010429949",
+          "event": "push"
+        },
+        {
+          "name": "Testes",
+          "head_sha": "1b0666a3276eed15a881eaba268bc53c334bd146",
+          "id": 53010430007,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/actions/runs/53010430007",
+          "event": "push"
+        }
+      ]
+    },
+    {
+      "repo": "CIS",
+      "number": 5,
+      "url": "https://github.com/douglascorreacavasso/CIS/pull/5",
+      "head_sha": "ca1838ea067039e07aa3b50c46a5499f4b80115d",
+      "head_branch": "cloud/design-quality-20261231",
+      "base_sha": "cabebf1467f7aedd142925360672efe6a7530eca",
+      "base_branch": "candidate/motriz-visual-r1-20261229",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 3,
+      "status": "em curso",
+      "summary": "Auditor Lab a/b + geometria, 9 testes cloud; somente evidência de controle, não infere função/CSS; fluxo amplo ainda em CI.",
+      "ci": [
+        {
+          "name": "CIS - tres fluxos de sites",
+          "head_sha": "ca1838ea067039e07aa3b50c46a5499f4b80115d",
+          "id": 53010601223,
+          "status": "in_progress",
+          "conclusion": null,
+          "url": "https://github.com/douglascorreacavasso/CIS/actions/runs/53010601223",
+          "event": "pull_request"
+        },
+        {
+          "name": "MOTRIZ visual native palette",
+          "head_sha": "ca1838ea067039e07aa3b50c46a5499f4b80115d",
+          "id": 53010600861,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/CIS/actions/runs/53010600861",
+          "event": "pull_request"
+        },
+        {
+          "name": "MOTRIZ visual native palette",
+          "head_sha": "ca1838ea067039e07aa3b50c46a5499f4b80115d",
+          "id": 53010595899,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/CIS/actions/runs/53010595899",
+          "event": "push"
+        }
+      ]
+    },
+    {
+      "repo": "ORFEU",
+      "number": 4,
+      "url": "https://github.com/douglascorreacavasso/ORFEU/pull/4",
+      "head_sha": "51117753bc739c4da0db7bf087c3c78bfbeb1d48",
+      "head_branch": "candidate/cloud-quality-storage-20261231",
+      "base_sha": "b7ac1b6ebefd36c666595ed71ecad82ab81eeb90",
+      "base_branch": "fix/orfeu-split-mining-storage-20261230",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 4,
+      "status": "falha parcial",
+      "summary": "Qualidade/espectro da fonte em armazenamento dividido, 5/5 HTTP PCM não musical; storage/build verdes, auditoria/capturas falhou no mesmo head.",
+      "ci": [
+        {
+          "name": "ORFEU - split mining storage checks",
+          "head_sha": "51117753bc739c4da0db7bf087c3c78bfbeb1d48",
+          "id": 53010078716,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/ORFEU/actions/runs/53010078716",
+          "event": "pull_request"
+        },
+        {
+          "name": "ORFEU - instalação limpa e pacote",
+          "head_sha": "51117753bc739c4da0db7bf087c3c78bfbeb1d48",
+          "id": 53010072870,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/ORFEU/actions/runs/53010072870",
+          "event": "push"
+        },
+        {
+          "name": "ORFEU - auditoria e capturas reais",
+          "head_sha": "51117753bc739c4da0db7bf087c3c78bfbeb1d48",
+          "id": 53010072929,
+          "status": "completed",
+          "conclusion": "failure",
+          "url": "https://github.com/douglascorreacavasso/ORFEU/actions/runs/53010072929",
+          "event": "push"
+        }
+      ]
+    },
+    {
+      "repo": "ESCRIBA",
+      "number": 2,
+      "url": "https://github.com/douglascorreacavasso/ESCRIBA/pull/2",
+      "head_sha": "bb6e6712f88153740627bc3010777b9930d1be19",
+      "head_branch": "candidate/cloud-grafo-proveniencia-v3-20261231",
+      "base_sha": "3b90f3f979fefe6d00b6828752a49ea3cc851768",
+      "base_branch": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 4,
+      "status": "verde",
+      "summary": "Grafo de evidências e cache verificável sem traduzir símbolos; quatro smoke scripts; CI confirmada.",
+      "ci": [
+        {
+          "name": "ESCRIBA - grafo de evidências",
+          "head_sha": "bb6e6712f88153740627bc3010777b9930d1be19",
+          "id": 53010359210,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/ESCRIBA/actions/runs/53010359210",
+          "event": "pull_request"
+        }
+      ]
+    },
+    {
+      "repo": "RIP-STUDIO-Planejamento-da-arquitetura-unificada",
+      "number": 7,
+      "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/pull/7",
+      "head_sha": "f5b18291e39dca21e15109cd7158c2ee26ce6aa7",
+      "head_branch": "candidate/cloud-seed-provenance-20261231",
+      "base_sha": "5b930d6796a02345948508a7e98d7245e3c7ad8b",
+      "base_branch": "candidate/rip-learning-seed-20261230",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 3,
+      "status": "verde",
+      "summary": "Proveniência seed 321 registros e colisão do catálogo, 14/14 cloud, smoke Electron e instalador candidato CI.",
+      "ci": [
+        {
+          "name": "Core checks",
+          "head_sha": "f5b18291e39dca21e15109cd7158c2ee26ce6aa7",
+          "id": 53009749281,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/actions/runs/53009749281",
+          "event": "pull_request"
+        },
+        {
+          "name": "Electron Windows smoke",
+          "head_sha": "f5b18291e39dca21e15109cd7158c2ee26ce6aa7",
+          "id": 53009749246,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/actions/runs/53009749246",
+          "event": "pull_request"
+        },
+        {
+          "name": "Core checks",
+          "head_sha": "f5b18291e39dca21e15109cd7158c2ee26ce6aa7",
+          "id": 53009745578,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/actions/runs/53009745578",
+          "event": "push"
+        },
+        {
+          "name": "Electron Windows smoke",
+          "head_sha": "f5b18291e39dca21e15109cd7158c2ee26ce6aa7",
+          "id": 53009745570,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/actions/runs/53009745570",
+          "event": "push"
+        },
+        {
+          "name": "Windows installer candidate",
+          "head_sha": "f5b18291e39dca21e15109cd7158c2ee26ce6aa7",
+          "id": 53009745619,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/actions/runs/53009745619",
+          "event": "push"
+        }
+      ]
+    },
+    {
+      "repo": "MRC",
+      "number": 8,
+      "url": "https://github.com/douglascorreacavasso/MRC/pull/8",
+      "head_sha": "a3b352cc7062c9e01e2001cda4b66a84ef484dbd",
+      "head_branch": "candidate/auditoria-integridade-recibos-20261231",
+      "base_sha": "644f66a843729eb77014f0c6216ab8d5825edba0",
+      "base_branch": "candidate/mrc-varredura-controle-geral-20261229",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 5,
+      "status": "verde",
+      "summary": "Receita e recibo externos: 5/10 base →10/10 candidato; só integridade, sem prognóstico.",
+      "ci": [
+        {
+          "name": "MRC - regressao isolada candidata",
+          "head_sha": "a3b352cc7062c9e01e2001cda4b66a84ef484dbd",
+          "id": 53010320183,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/MRC/actions/runs/53010320183",
+          "event": "pull_request"
+        },
+        {
+          "name": "MRC - regressao isolada candidata",
+          "head_sha": "a3b352cc7062c9e01e2001cda4b66a84ef484dbd",
+          "id": 53010313620,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/MRC/actions/runs/53010313620",
+          "event": "push"
+        }
+      ]
+    },
+    {
+      "repo": "ASTRAL",
+      "number": 2,
+      "url": "https://github.com/douglascorreacavasso/ASTRAL/pull/2",
+      "head_sha": "c0e0368a74758ec2025db180526e403c6f635e08",
+      "head_branch": "candidate/fuso-civil-utc-20261231",
+      "base_sha": "f76b9890673ce21251d68bcfb99ecab5118c801c",
+      "base_branch": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 4,
+      "status": "verde",
+      "summary": "Fuso civil e data UTC: 1/8 base→8/8 candidato; interpretação simbólica, efemérides preservadas.",
+      "ci": [
+        {
+          "name": "ASTRAL - regressao isolada candidata",
+          "head_sha": "c0e0368a74758ec2025db180526e403c6f635e08",
+          "id": 53010333461,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/ASTRAL/actions/runs/53010333461",
+          "event": "pull_request"
+        },
+        {
+          "name": "ASTRAL - regressao isolada candidata",
+          "head_sha": "c0e0368a74758ec2025db180526e403c6f635e08",
+          "id": 53010321777,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/ASTRAL/actions/runs/53010321777",
+          "event": "push"
+        }
+      ]
+    },
+    {
+      "repo": "MYSITE-1.0",
+      "number": 2,
+      "url": "https://github.com/douglascorreacavasso/MYSITE-1.0/pull/2",
+      "head_sha": "77530ba4c7af54303578e7f37afb637feca43547",
+      "head_branch": "candidate/atlas-busca-acessivel-20261231",
+      "base_sha": "4fd88fac65d126848fefd738b127cf8ab1339ef3",
+      "base_branch": "master",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 8,
+      "status": "verde",
+      "summary": "Busca Atlas: 24 links intactos, 3/11 base→11/11 Node e oito casos Chromium CI.",
+      "ci": [
+        {
+          "name": "Atlas - busca acessível candidata",
+          "head_sha": "77530ba4c7af54303578e7f37afb637feca43547",
+          "id": 53010238866,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/MYSITE-1.0/actions/runs/53010238866",
+          "event": "pull_request"
+        },
+        {
+          "name": "Atlas - busca acessível candidata",
+          "head_sha": "77530ba4c7af54303578e7f37afb637feca43547",
+          "id": 53010232506,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/douglascorreacavasso/MYSITE-1.0/actions/runs/53010232506",
+          "event": "push"
+        }
+      ]
+    },
+    {
+      "repo": "DOCUMENTA-O-BASE",
+      "number": 22,
+      "url": "https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/pull/22",
+      "head_sha": "91533a791bea3454c5dea595286cafd7e892e503",
+      "head_branch": "docs/nuvem-lote-a-20261231",
+      "base_sha": "53244089aaaf1fa8aac6d931bace28bf456b1fe5",
+      "base_branch": "main",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "changed_files": 1,
+      "status": "sem CI (documentação)",
+      "summary": "Registro aditivo de lote A e presente consolidação; head anterior ao próprio snapshot indicado; sem CI exigida para documento.",
+      "ci": []
+    }
+  ],
+  "defensive_review": {
+    "repo": "Decepticon",
+    "upstream": "BitterSecurity/Decepticon",
+    "head_sha": "a2b83cc3acfe2be96b1b4e2a3fb588fd2cb9b829",
+    "modified": false,
+    "executed": false
+  },
+  "final_handoff": {
+    "observed_at": "2026-12-31T18:22:02Z",
+    "software_projects": 17,
+    "successful_runs": 42,
+    "projects_all_ci_success": 17,
+    "pr_count_including_documentation": 18,
+    "merge": false,
+    "physical_install_verified": false,
+    "software": [
+      {
+        "repo": "MOTRIZ-Fabrica-de-Motores",
+        "number": 26,
+        "head_sha": "6a7e5742c72556ac071e51ba5dd14d388818dad2",
+        "head_branch": "research/reconciliacao-publica-nao-destrutiva-20261231",
+        "base_branch": "main",
+        "base_sha": "69247f4dbddd80b3333acfb703d7577d6b853690",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/pull/26",
+        "ci": [
+          {
+            "id": 53010071547,
+            "name": "MOTRIZ 0.5.1 - Unificacao funcional",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/actions/runs/53010071547"
+          },
+          {
+            "id": 53010071266,
+            "name": "MOTRIZ R24 generation source candidate",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/actions/runs/53010071266"
+          },
+          {
+            "id": 53010071418,
+            "name": "MOTRIZ - Reconciliacao publica nao destrutiva",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/MOTRIZ-Fabrica-de-Motores/actions/runs/53010071418"
+          }
+        ]
+      },
+      {
+        "repo": "BIM---o-Jarvis",
+        "number": 17,
+        "head_sha": "b47d38dba6e4caf0dbe68a6cc4581474bc4c4267",
+        "head_branch": "candidate/bim-feed-recovery-r3-20261231",
+        "base_branch": "candidate/bim-native-conversation-feed-r2",
+        "base_sha": "e7be397fb30eacdb8d532dfefba72700699ad921",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/BIM---o-Jarvis/pull/17",
+        "ci": [
+          {
+            "id": 53009504733,
+            "name": "BIM — recuperação do feed consultivo",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/BIM---o-Jarvis/actions/runs/53009504733"
+          },
+          {
+            "id": 53009504610,
+            "name": "Verificar BIM local",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/BIM---o-Jarvis/actions/runs/53009504610"
+          },
+          {
+            "id": 53009485493,
+            "name": "Verificar BIM local",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/BIM---o-Jarvis/actions/runs/53009485493"
+          }
+        ]
+      },
+      {
+        "repo": "New-API",
+        "number": 4,
+        "head_sha": "f869102980522a8530e36aa41c33f9b874b7e1db",
+        "head_branch": "candidate/rip-cloner-metadata-r2-20261231",
+        "base_branch": "candidate/rip-cloner-live-api-20261230",
+        "base_sha": "6b2f7f2e62e6d863c79e65d23ef4d170df5acc30",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/New-API/pull/4",
+        "ci": [
+          {
+            "id": 53010022327,
+            "name": "New API — contrato de metadados RIP",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/New-API/actions/runs/53010022327"
+          }
+        ]
+      },
+      {
+        "repo": "-MPETO",
+        "number": 2,
+        "head_sha": "3a756d91888d085cd5b542844043a09507a04821",
+        "head_branch": "candidate/d28-peer-gate-20261231",
+        "base_branch": "candidate/triade-d1-20261228",
+        "base_sha": "0760bb6e72e8721d6603466fb85ddcbed709ebd7",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/-MPETO/pull/2",
+        "ci": [
+          {
+            "id": 53010331372,
+            "name": "D28 — gate cruzado de versões exatas",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/-MPETO/actions/runs/53010331372"
+          }
+        ]
+      },
+      {
+        "repo": "EXEGESE",
+        "number": 2,
+        "head_sha": "f334c7ba96e76b6d40dd39ccb6537548517af605",
+        "head_branch": "candidate/d28-portable-regression-20261231",
+        "base_branch": "candidate/triade-d1-20261228",
+        "base_sha": "db22548cb1d124191d5e4c174feed0df36417a8b",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/EXEGESE/pull/2",
+        "ci": [
+          {
+            "id": 53010245634,
+            "name": "EXEGESE D28 — regressão portátil",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/EXEGESE/actions/runs/53010245634"
+          }
+        ]
+      },
+      {
+        "repo": "EXECUTOR-UNIVERSAL",
+        "number": 2,
+        "head_sha": "d9c5a410abc8dda8982d7f779e0820aba0b4194c",
+        "head_branch": "candidate/d28-portable-regression-20261231",
+        "base_branch": "candidate/triade-d1-20261228",
+        "base_sha": "34aa0c3ab208afc69506f96478467e46c6148393",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/pull/2",
+        "ci": [
+          {
+            "id": 53010235055,
+            "name": "Executor D28 — regressão portátil",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/EXECUTOR-UNIVERSAL/actions/runs/53010235055"
+          }
+        ]
+      },
+      {
+        "repo": "Mesa3D",
+        "number": 43,
+        "head_sha": "578dec8903d83e63835eb65290b0bd6a35a1f201",
+        "head_branch": "dot/bestiario-r10-evidencias-20261231",
+        "base_branch": "feat/usb-direto-r9-20261230",
+        "base_sha": "89159f21069f30b2468e57427464a0c6533942a3",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/Mesa3D/pull/43",
+        "ci": [
+          {
+            "id": 53009814660,
+            "name": "Mesa3D navigation",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814660"
+          },
+          {
+            "id": 53009814867,
+            "name": "Bestiário R10 - consulta consultiva",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814867"
+          },
+          {
+            "id": 53009814626,
+            "name": "Robin family cold qualification - synthetic only",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814626"
+          },
+          {
+            "id": 53009814684,
+            "name": "BLU3 firmware catalog and physical evidence",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814684"
+          },
+          {
+            "id": 53009814698,
+            "name": "Robin serial read-only regression",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814698"
+          },
+          {
+            "id": 53009814640,
+            "name": "Mesa3D - UX integrada",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/Mesa3D/actions/runs/53009814640"
+          }
+        ]
+      },
+      {
+        "repo": "ROBOFICINA",
+        "number": 18,
+        "head_sha": "318cfae79a1bbc1d53a736cc1b2ada849180c84a",
+        "head_branch": "dot/r55-ficha-cad-consultiva-20261231",
+        "base_branch": "dot/design-conhecimento-consultivo-r1",
+        "base_sha": "1f512ba1d336a97ff749a5dbe517da3564a6186e",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/ROBOFICINA/pull/18",
+        "ci": [
+          {
+            "id": 53010311481,
+            "name": "ROBOFICINA - ficha CAD consultiva R55",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/ROBOFICINA/actions/runs/53010311481"
+          }
+        ]
+      },
+      {
+        "repo": "PLAYER---criar-jogos",
+        "number": 6,
+        "head_sha": "3ec6a6b85397a4b002ca50949b0aa87298309dd0",
+        "head_branch": "cloud/atlas-campanhas-gate-20261231",
+        "base_branch": "biblioteca/atlas-r7",
+        "base_sha": "ca83371a46b9b42981d6a4acd64a8b328fb60033",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/PLAYER---criar-jogos/pull/6",
+        "ci": [
+          {
+            "id": 53015725497,
+            "name": "Atlas R7 — ledger de campanhas",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/PLAYER---criar-jogos/actions/runs/53015725497"
+          },
+          {
+            "id": 53015725478,
+            "name": "PLAYER quality gate",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/PLAYER---criar-jogos/actions/runs/53015725478"
+          },
+          {
+            "id": 53015720296,
+            "name": "PLAYER R45 - Windows installer candidate",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/PLAYER---criar-jogos/actions/runs/53015720296"
+          },
+          {
+            "id": 53015720320,
+            "name": "PLAYER R44 - native block interchange",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/PLAYER---criar-jogos/actions/runs/53015720320"
+          }
+        ]
+      },
+      {
+        "repo": "FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico",
+        "number": 4,
+        "head_sha": "1b0666a3276eed15a881eaba268bc53c334bd146",
+        "head_branch": "cloud/auditoria-cena-20261231",
+        "base_branch": "candidate/motriz-visual-foton-0121",
+        "base_sha": "61770b4df0bf1512536c19e9ef42e7aa15913f3f",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/pull/4",
+        "ci": [
+          {
+            "id": 53010434119,
+            "name": "Testes",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/actions/runs/53010434119"
+          },
+          {
+            "id": 53010434414,
+            "name": "FOTON R24 source contract",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/actions/runs/53010434414"
+          },
+          {
+            "id": 53010430007,
+            "name": "Testes",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/actions/runs/53010430007"
+          },
+          {
+            "id": 53010429949,
+            "name": "FOTON R24 source contract",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/FOTON-Studio-Est-dio-de-Efeitos-e-Mimetismo-Fotogr-fico/actions/runs/53010429949"
+          }
+        ]
+      },
+      {
+        "repo": "CIS",
+        "number": 5,
+        "head_sha": "ca1838ea067039e07aa3b50c46a5499f4b80115d",
+        "head_branch": "cloud/design-quality-20261231",
+        "base_branch": "candidate/motriz-visual-r1-20261229",
+        "base_sha": "cabebf1467f7aedd142925360672efe6a7530eca",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/CIS/pull/5",
+        "ci": [
+          {
+            "id": 53010601223,
+            "name": "CIS - tres fluxos de sites",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/CIS/actions/runs/53010601223"
+          },
+          {
+            "id": 53010600861,
+            "name": "MOTRIZ visual native palette",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/CIS/actions/runs/53010600861"
+          },
+          {
+            "id": 53010595899,
+            "name": "MOTRIZ visual native palette",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/CIS/actions/runs/53010595899"
+          }
+        ]
+      },
+      {
+        "repo": "ORFEU",
+        "number": 4,
+        "head_sha": "f2d32578f59f91e51468531f675627bf1a004801",
+        "head_branch": "candidate/cloud-quality-storage-20261231",
+        "base_branch": "fix/orfeu-split-mining-storage-20261230",
+        "base_sha": "b7ac1b6ebefd36c666595ed71ecad82ab81eeb90",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/ORFEU/pull/4",
+        "ci": [
+          {
+            "id": 53012246917,
+            "name": "ORFEU - split mining storage checks",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/ORFEU/actions/runs/53012246917"
+          },
+          {
+            "id": 53012238430,
+            "name": "ORFEU - auditoria e capturas reais",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/ORFEU/actions/runs/53012238430"
+          }
+        ]
+      },
+      {
+        "repo": "ESCRIBA",
+        "number": 2,
+        "head_sha": "bb6e6712f88153740627bc3010777b9930d1be19",
+        "head_branch": "candidate/cloud-grafo-proveniencia-v3-20261231",
+        "base_branch": "main",
+        "base_sha": "3b90f3f979fefe6d00b6828752a49ea3cc851768",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/ESCRIBA/pull/2",
+        "ci": [
+          {
+            "id": 53010359210,
+            "name": "ESCRIBA - grafo de evidências",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/ESCRIBA/actions/runs/53010359210"
+          }
+        ]
+      },
+      {
+        "repo": "RIP-STUDIO-Planejamento-da-arquitetura-unificada",
+        "number": 7,
+        "head_sha": "f5b18291e39dca21e15109cd7158c2ee26ce6aa7",
+        "head_branch": "candidate/cloud-seed-provenance-20261231",
+        "base_branch": "candidate/rip-learning-seed-20261230",
+        "base_sha": "5b930d6796a02345948508a7e98d7245e3c7ad8b",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/pull/7",
+        "ci": [
+          {
+            "id": 53009749281,
+            "name": "Core checks",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/actions/runs/53009749281"
+          },
+          {
+            "id": 53009749246,
+            "name": "Electron Windows smoke",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/actions/runs/53009749246"
+          },
+          {
+            "id": 53009745578,
+            "name": "Core checks",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/actions/runs/53009745578"
+          },
+          {
+            "id": 53009745570,
+            "name": "Electron Windows smoke",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/actions/runs/53009745570"
+          },
+          {
+            "id": 53009745619,
+            "name": "Windows installer candidate",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/RIP-STUDIO-Planejamento-da-arquitetura-unificada/actions/runs/53009745619"
+          }
+        ]
+      },
+      {
+        "repo": "MRC",
+        "number": 8,
+        "head_sha": "a3b352cc7062c9e01e2001cda4b66a84ef484dbd",
+        "head_branch": "candidate/auditoria-integridade-recibos-20261231",
+        "base_branch": "candidate/mrc-varredura-controle-geral-20261229",
+        "base_sha": "644f66a843729eb77014f0c6216ab8d5825edba0",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/MRC/pull/8",
+        "ci": [
+          {
+            "id": 53010320183,
+            "name": "MRC - regressao isolada candidata",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/MRC/actions/runs/53010320183"
+          },
+          {
+            "id": 53010313620,
+            "name": "MRC - regressao isolada candidata",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/MRC/actions/runs/53010313620"
+          }
+        ]
+      },
+      {
+        "repo": "ASTRAL",
+        "number": 2,
+        "head_sha": "c0e0368a74758ec2025db180526e403c6f635e08",
+        "head_branch": "candidate/fuso-civil-utc-20261231",
+        "base_branch": "main",
+        "base_sha": "f76b9890673ce21251d68bcfb99ecab5118c801c",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/ASTRAL/pull/2",
+        "ci": [
+          {
+            "id": 53010333461,
+            "name": "ASTRAL - regressao isolada candidata",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/ASTRAL/actions/runs/53010333461"
+          },
+          {
+            "id": 53010321777,
+            "name": "ASTRAL - regressao isolada candidata",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/ASTRAL/actions/runs/53010321777"
+          }
+        ]
+      },
+      {
+        "repo": "MYSITE-1.0",
+        "number": 2,
+        "head_sha": "77530ba4c7af54303578e7f37afb637feca43547",
+        "head_branch": "candidate/atlas-busca-acessivel-20261231",
+        "base_branch": "master",
+        "base_sha": "4fd88fac65d126848fefd738b127cf8ab1339ef3",
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "url": "https://github.com/douglascorreacavasso/MYSITE-1.0/pull/2",
+        "ci": [
+          {
+            "id": 53010238866,
+            "name": "Atlas - busca acessível candidata",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/MYSITE-1.0/actions/runs/53010238866"
+          },
+          {
+            "id": 53010232506,
+            "name": "Atlas - busca acessível candidata",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/douglascorreacavasso/MYSITE-1.0/actions/runs/53010232506"
+          }
+        ]
+      }
+    ],
+    "documentation": {
+      "repo": "DOCUMENTA-O-BASE",
+      "number": 22,
+      "base_branch": "main",
+      "base_sha": "53244089aaaf1fa8aac6d931bace28bf456b1fe5",
+      "pre_append_head": "ec1b43af49f36a1d6f6d1720c56da48defbf2dfa"
+    },
+    "player_installer": {
+      "prior_cancelled_run": 53010794199,
+      "validated_run": 53015720296,
+      "artifact_id": 18350618638,
+      "artifact_bytes": 18214096,
+      "artifact_sha256": "39a9921c2d7b3f223c41c3706577fe87e2dfed9e50e801bfa56f4a35f9f95e57",
+      "setup_bytes": 18662666,
+      "setup_sha256": "281BE77EA3F1C38940F606258E4254B08F42206A175C449EB560CEEE29B98045",
+      "upgrade_and_rollback_preserve_data": true
+    },
+    "orfeu": {
+      "current_capture": 53012238430,
+      "current_storage": 53012246917,
+      "prior_installer": 53011482699
+    },
+    "motriz": {
+      "last_local_count": 632,
+      "replay_seed_before": 401,
+      "replay_seed_after": 425,
+      "local_registrations_pending": [
+        "ALVORADA",
+        "CONTORNO",
+        "BIELA"
+      ],
+      "pending_pr": 25,
+      "no_new_local_count_claim": true
+    }
+  }
+}
