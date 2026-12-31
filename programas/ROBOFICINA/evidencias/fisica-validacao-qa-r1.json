@@ -1,0 +1,47 @@
+{
+  "checks": [
+    "16 source ids distinct",
+    "16 source URLs distinct",
+    "13 records valid",
+    "records unique",
+    "um conversion",
+    "urad conversion",
+    "rpm conversion",
+    "kgf.cm conversion",
+    "unknown uncertainty retained",
+    "different groups",
+    "leakage",
+    "empty group",
+    "missing sources",
+    "promote",
+    "unsupported local measured",
+    "invalid unit",
+    "unknown incorrectly numeric",
+    "bad uncertainty",
+    "unpaired",
+    "bias not MAE",
+    "zero difference only synthetic"
+  ],
+  "passed": 21,
+  "fixture_a": {
+    "n": 3,
+    "bias": 0,
+    "mae": 0.6666666666666666,
+    "rmse": 0.816496580927726,
+    "maxAbs": 1,
+    "synthetic": true,
+    "physical_validation": false
+  },
+  "fixture_b": {
+    "n": 3,
+    "bias": 0,
+    "mae": 0,
+    "rmse": 0,
+    "maxAbs": 0,
+    "synthetic": true,
+    "physical_validation": false
+  },
+  "training": false,
+  "hardware": false,
+  "imported": false
+}
