@@ -1,0 +1,190 @@
+[
+  {
+    "schema": "roboficina.measurement-intake/1",
+    "session_id": "synthetic:pose_x:0",
+    "scope": "synthetic_fixture",
+    "source": {
+      "kind": "synthetic_fixture",
+      "uri": "fixture:fictional/no-real-data",
+      "version": "1",
+      "rights": "own_synthetic",
+      "artifact_sha256": "47443363586ca3ae07363e1c26e0c81e6563574539ab0a0da1c485ee4ff4e54f",
+      "retrieved_on": "2026-12-31"
+    },
+    "equipment_id": "invented-bench",
+    "part_batch": "synthetic-batch",
+    "procedure": {
+      "id": "fixture-procedure",
+      "revision": "1",
+      "method": "invented values only",
+      "sampling": "time_series",
+      "reference_coordinate_frame": "invented-frame",
+      "uncertainty_method": "invented uncertainty",
+      "measured_quantity": "pose_x",
+      "acquired_on": "2026-12-31"
+    },
+    "condition": {
+      "environment_description": "synthetic",
+      "temperature_K": 293.15,
+      "surface_description": "synthetic",
+      "load_condition": "synthetic",
+      "configuration_family": "fictional-pose_x-config-0"
+    },
+    "instrument": {
+      "id": "imaginary-sensor",
+      "type": "fixture",
+      "calibration_sha256": "6e399bf13dd2160c7a6fef4ae74db99def64fea817e9c3f508bf3551348fea43",
+      "calibration_scope": "pose_x",
+      "calibrated_on": "2026-12-01",
+      "valid_until": "2027-01-31",
+      "resolution": 0.001,
+      "resolution_unit": "m"
+    },
+    "reference": {
+      "id": "imaginary-independent-reference",
+      "independence": "declared_independent",
+      "method": "fixture only",
+      "provenance_sha256": "d2b098b42a4e745e7fc7ead5d0c81fc0948ad35562099ebae4f9f773c213a8ef",
+      "uncertainty": 0.002,
+      "uncertainty_unit": "m",
+      "coordinate_frame": "invented-frame"
+    },
+    "drift_policy": {
+      "method": "pre_post_reference_residual",
+      "limit": 0.02,
+      "unit": "m",
+      "pre_check": 0.01,
+      "post_check": 0.015,
+      "evidence_sha256": "e6f0bf83620e415da5868d46af36ce43d066b22fc7ec75f6da3044eba6e620da"
+    },
+    "split_policy": {
+      "group_key": "configuration_family",
+      "frozen_before_evaluation": true,
+      "assignment_sha256": "2257d36825a28340d4a24b9bcc7973d9ab0b3f51f7d582de71c3b232a329b360"
+    },
+    "rows": [
+      {
+        "session_id": "synthetic:pose_x:0",
+        "trial_id": "synthetic-trial-0",
+        "group_id": "fictional-pose_x-config-0",
+        "split": "calibration",
+        "sample_index": 0,
+        "timestamp_s": 0.0,
+        "quantity": "pose_x",
+        "measured": 1.0,
+        "reference": 1.0,
+        "unit": "m",
+        "uncertainty": 0.01,
+        "uncertainty_basis": "invented positive fixture, not measured"
+      },
+      {
+        "session_id": "synthetic:pose_x:0",
+        "trial_id": "synthetic-trial-0",
+        "group_id": "fictional-pose_x-config-0",
+        "split": "calibration",
+        "sample_index": 1,
+        "timestamp_s": 0.2,
+        "quantity": "pose_x",
+        "measured": 1.01,
+        "reference": 1.01,
+        "unit": "m",
+        "uncertainty": 0.01,
+        "uncertainty_basis": "invented positive fixture, not measured"
+      }
+    ]
+  },
+  {
+    "schema": "roboficina.measurement-intake/1",
+    "session_id": "synthetic:pose_x:1",
+    "scope": "synthetic_fixture",
+    "source": {
+      "kind": "synthetic_fixture",
+      "uri": "fixture:fictional/no-real-data",
+      "version": "1",
+      "rights": "own_synthetic",
+      "artifact_sha256": "f9b9cd9eb5be98efbd347c13c9eea2cdf6fdcc3ffe97dfd36e193affe49cfeb3",
+      "retrieved_on": "2026-12-31"
+    },
+    "equipment_id": "invented-bench",
+    "part_batch": "synthetic-batch",
+    "procedure": {
+      "id": "fixture-procedure",
+      "revision": "1",
+      "method": "invented values only",
+      "sampling": "time_series",
+      "reference_coordinate_frame": "invented-frame",
+      "uncertainty_method": "invented uncertainty",
+      "measured_quantity": "pose_x",
+      "acquired_on": "2026-12-31"
+    },
+    "condition": {
+      "environment_description": "synthetic",
+      "temperature_K": 293.15,
+      "surface_description": "synthetic",
+      "load_condition": "synthetic",
+      "configuration_family": "fictional-pose_x-config-1"
+    },
+    "instrument": {
+      "id": "imaginary-sensor",
+      "type": "fixture",
+      "calibration_sha256": "6e399bf13dd2160c7a6fef4ae74db99def64fea817e9c3f508bf3551348fea43",
+      "calibration_scope": "pose_x",
+      "calibrated_on": "2026-12-01",
+      "valid_until": "2027-01-31",
+      "resolution": 0.001,
+      "resolution_unit": "m"
+    },
+    "reference": {
+      "id": "imaginary-independent-reference",
+      "independence": "declared_independent",
+      "method": "fixture only",
+      "provenance_sha256": "d2b098b42a4e745e7fc7ead5d0c81fc0948ad35562099ebae4f9f773c213a8ef",
+      "uncertainty": 0.002,
+      "uncertainty_unit": "m",
+      "coordinate_frame": "invented-frame"
+    },
+    "drift_policy": {
+      "method": "pre_post_reference_residual",
+      "limit": 0.02,
+      "unit": "m",
+      "pre_check": 0.01,
+      "post_check": 0.015,
+      "evidence_sha256": "e6f0bf83620e415da5868d46af36ce43d066b22fc7ec75f6da3044eba6e620da"
+    },
+    "split_policy": {
+      "group_key": "configuration_family",
+      "frozen_before_evaluation": true,
+      "assignment_sha256": "f018e764f51412ebe8b1d594f475e7b5c9b8be7ba844a6bff99e2bc5ebc34b27"
+    },
+    "rows": [
+      {
+        "session_id": "synthetic:pose_x:1",
+        "trial_id": "synthetic-trial-1",
+        "group_id": "fictional-pose_x-config-1",
+        "split": "validation",
+        "sample_index": 0,
+        "timestamp_s": 0.0,
+        "quantity": "pose_x",
+        "measured": 1.0,
+        "reference": 1.0,
+        "unit": "m",
+        "uncertainty": 0.01,
+        "uncertainty_basis": "invented positive fixture, not measured"
+      },
+      {
+        "session_id": "synthetic:pose_x:1",
+        "trial_id": "synthetic-trial-1",
+        "group_id": "fictional-pose_x-config-1",
+        "split": "validation",
+        "sample_index": 1,
+        "timestamp_s": 0.2,
+        "quantity": "pose_x",
+        "measured": 1.01,
+        "reference": 1.01,
+        "unit": "m",
+        "uncertainty": 0.01,
+        "uncertainty_basis": "invented positive fixture, not measured"
+      }
+    ]
+  }
+]
