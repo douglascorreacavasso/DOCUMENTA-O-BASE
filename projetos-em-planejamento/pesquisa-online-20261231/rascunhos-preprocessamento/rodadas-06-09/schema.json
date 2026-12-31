@@ -1,0 +1,77 @@
+{
+  "schema_version": "research-ingestion-sketch/1",
+  "entity_types": {
+    "source": [
+      "id",
+      "title",
+      "origin",
+      "url",
+      "rights_status",
+      "access_level",
+      "source_family",
+      "split_hint",
+      "url_sha256",
+      "note_sha256"
+    ],
+    "concept": [
+      "id",
+      "label",
+      "round"
+    ],
+    "project": [
+      "id",
+      "label"
+    ],
+    "observation": [
+      "id",
+      "text",
+      "evidence_status",
+      "source_id"
+    ],
+    "proposal": [
+      "id",
+      "project_id",
+      "text",
+      "evidence_status",
+      "source_id"
+    ],
+    "test_plan": [
+      "id",
+      "project_id",
+      "text",
+      "status",
+      "source_id"
+    ]
+  },
+  "edge_types": {
+    "supported_by": [
+      "observation",
+      "source"
+    ],
+    "describes": [
+      "observation",
+      "concept"
+    ],
+    "proposed_for": [
+      "proposal",
+      "project"
+    ],
+    "motivated_by": [
+      "proposal",
+      "observation"
+    ],
+    "would_test": [
+      "test_plan",
+      "proposal"
+    ]
+  },
+  "status_policy": {
+    "observation": "reported_in_primary_source",
+    "proposal": "hypothesis_not_validated",
+    "test_plan": "not_run"
+  },
+  "partitions": "group by source_family; keep sources, observations, proposals and tests together; review before training",
+  "source_hash_scope": "URL and own note, not remote document",
+  "training_performed": false,
+  "graph_imported": false
+}

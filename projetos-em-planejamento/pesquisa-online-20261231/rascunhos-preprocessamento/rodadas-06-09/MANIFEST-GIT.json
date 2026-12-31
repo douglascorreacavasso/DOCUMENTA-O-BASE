@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "source_package_sha256": "3746fe0716d9bcbf120aa5cf21ccdaeb836d8e06c5865e4295b243f16b62f09d",
+  "source_set": {
+    "before": 73,
+    "added": 41,
+    "total": 114,
+    "normalized_intersection": 0,
+    "review": "URLs canonicalizadas e revisão manual de títulos, obras e temas."
+  },
+  "files": [
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rodada-06.md",
+      "git_blob_sha": "662fda013db57d98aabbdde535af3b0f3a82a348"
+    },
+    {
+      "path": "programas/PLAYER/pesquisa-online-20261231/rodada-06.md",
+      "git_blob_sha": "fa7affe72f49cc90f9573ed63b545187abe89ecd"
+    },
+    {
+      "path": "programas/RIP/pesquisa-online-20261231/rodada-06.md",
+      "git_blob_sha": "24243128e14453fb9b584e7b219919e88df13103"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rodada-07.md",
+      "git_blob_sha": "5ea01c7b9ac6bfbb9f2629045e886b7fcb9da0ab"
+    },
+    {
+      "path": "programas/PLAYER/pesquisa-online-20261231/rodada-07.md",
+      "git_blob_sha": "3dd2eae0d446fa973f0e174687490409f48ac69e"
+    },
+    {
+      "path": "programas/RIP/pesquisa-online-20261231/rodada-07.md",
+      "git_blob_sha": "2cf1bce7e0f2a4a8632efc8a97b0c7de203b79bb"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rodada-08.md",
+      "git_blob_sha": "34151825da09c24d7794d1a0d613039c5948877c"
+    },
+    {
+      "path": "programas/PLAYER/pesquisa-online-20261231/rodada-08.md",
+      "git_blob_sha": "eff3dcf743e1983be5f92db9337be85546107d6e"
+    },
+    {
+      "path": "programas/FOTON/pesquisa-online-20261231/rodada-08.md",
+      "git_blob_sha": "71c05fdc716ccc4237ef41c9ae602fab20e97846"
+    },
+    {
+      "path": "programas/CROMAVEU/pesquisa-online-20261231/rodada-08.md",
+      "git_blob_sha": "cc7aef889446d3f91413eb23afdbbcf1a53c212d"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rodada-09.md",
+      "git_blob_sha": "abbb7d8bb0f67bfa8036f1a599efca6f6cdba7b0"
+    },
+    {
+      "path": "programas/PLAYER/pesquisa-online-20261231/rodada-09.md",
+      "git_blob_sha": "42f1de5e33ca26a109b1b632e5bc0522a3235339"
+    },
+    {
+      "path": "programas/FOTON/pesquisa-online-20261231/rodada-09.md",
+      "git_blob_sha": "748b2cc7cca4ce55a2ccff0acf80142ffc5ac158"
+    },
+    {
+      "path": "programas/CROMAVEU/pesquisa-online-20261231/rodada-09.md",
+      "git_blob_sha": "4662cd74f7ea6158d6ca3e3c9225fe0725b7c129"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/CROMAVEU/entities.jsonl",
+      "git_blob_sha": "8298a464cbfe2499f2dabc20b3849ec1348c7574"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/CROMAVEU/edges.jsonl",
+      "git_blob_sha": "81b41525015c60935d86c90ec0efbfb2c86b506e"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/FOTON/entities.jsonl",
+      "git_blob_sha": "09ca5d191b4dcee81d9afa11174eea14870818fb"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/FOTON/edges.jsonl",
+      "git_blob_sha": "7ba8b1a53b737527807da5cb40aff2987eecf773"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/PLAYER/entities.jsonl",
+      "git_blob_sha": "c5d7f2695acf9f7a459007eabc8e724efa2a901c"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/PLAYER/edges.jsonl",
+      "git_blob_sha": "55fb18a95e9ced7d8124d7909286d017f0aa1d0e"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/RIP/entities.jsonl",
+      "git_blob_sha": "b866418090b335a78206a9eb782e9140ec2f20bd"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/RIP/edges.jsonl",
+      "git_blob_sha": "12989087eda9ec252c3b946e505dc305d60814d8"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/entities.jsonl",
+      "git_blob_sha": "128b0cd351ab18d276b7364a1354283fa69447cf"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/edges.jsonl",
+      "git_blob_sha": "a32bd8afd9e7171f6f53e34f16e02cce7ab20d5e"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/schema.json",
+      "git_blob_sha": "79851a854a6791a379a708b7948811d744bab4cb"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/sources.jsonl",
+      "git_blob_sha": "8164cd0dd3828b4fbe370d9d2e3b4b44d1e5aa5d"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/INDICE-06-09.md",
+      "git_blob_sha": "3e1e69440b2172cc9c38116c7e1298adfc1e4705"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/source_notes.json",
+      "git_blob_sha": "72e07274cec861cca3b206310f6b371201afc7ed"
+    },
+    {
+      "path": "projetos-em-planejamento/pesquisa-online-20261231/rascunhos-preprocessamento/rodadas-06-09/RECIBO-VALIDACAO.json",
+      "git_blob_sha": "f34ef150f0141a6ce00fbed42cc6b934d038ea2b"
+    }
+  ],
+  "note": "Somente rascunhos; as visualizações por projeto não representam novas fontes nem importação ou treinamento."
+}

@@ -1,0 +1,29 @@
+{
+  "rounds": {
+    "06": 9,
+    "07": 11,
+    "08": 9,
+    "09": 12
+  },
+  "source_count": 41,
+  "source_access_levels": {
+    "indexed_excerpt": 6,
+    "page": 29,
+    "abstract": 5,
+    "article": 1
+  },
+  "entity_count": 279,
+  "edge_count": 310,
+  "project_node_counts": {
+    "PLAYER": 186,
+    "RIP": 51,
+    "FOTON": 71,
+    "CROMAVÉU": 76
+  },
+  "unique_urls": true,
+  "overlap_prior_9": 0,
+  "foreign_keys_valid": true,
+  "partitions_no_family_leak": true,
+  "training_performed": false,
+  "tests_executed": false
+}
