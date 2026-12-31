@@ -1,0 +1,421 @@
+{
+  "schema": "fdm-reference-observations-r3",
+  "status": "candidate_documentary_only",
+  "physical_approval": false,
+  "sources": [
+    {
+      "id": "doi:10.3390/pr9060925",
+      "authors": [
+        "Daniel-Constantin Anghel",
+        "Daniela Monica Iordache",
+        "Alin Daniel Rizea",
+        "Nicolae-Doru Stanescu"
+      ],
+      "url": "https://www.mdpi.com/2227-9717/9/6/925",
+      "license": "CC-BY-4.0",
+      "source_table": 3,
+      "observation_type": "one table row per reported printed sample, mean of repeated directional measurements",
+      "material": "Z-ABS",
+      "printer_model": "Zortrax M200",
+      "nominal_test_geometry": "civil cylindrical pair coupon",
+      "measurement_instrument": "CMM Zeiss Contura G3; accuracy declared 1 µm; measured clearance considered accurate to 0.01 mm by authors",
+      "direction_deg": [
+        0,
+        45,
+        90,
+        135
+      ],
+      "repeats_per_direction": null,
+      "expanded_uncertainty_mm": null,
+      "load_N": null,
+      "source_design_claim": "27 experiments",
+      "observed_distinct_conditions": 9,
+      "observed_samples": 27,
+      "samples_per_condition": 3,
+      "source_limits": "per-condition measured replicas, no directional raw figures, no load, no full factorial; no transfers or optimization",
+      "rows": [
+        {
+          "id": 1,
+          "infill_fraction": 0.8,
+          "nominal_clearance_mm": 0.8,
+          "layer_mm": 0.14,
+          "observed_clearance_mm": 0.51,
+          "published_arc": 0.36,
+          "source_line": 612
+        },
+        {
+          "id": 2,
+          "infill_fraction": 0.8,
+          "nominal_clearance_mm": 0.8,
+          "layer_mm": 0.14,
+          "observed_clearance_mm": 0.5,
+          "published_arc": 0.38,
+          "source_line": 613
+        },
+        {
+          "id": 3,
+          "infill_fraction": 0.8,
+          "nominal_clearance_mm": 0.8,
+          "layer_mm": 0.14,
+          "observed_clearance_mm": 0.49,
+          "published_arc": 0.39,
+          "source_line": 614
+        },
+        {
+          "id": 4,
+          "infill_fraction": 0.8,
+          "nominal_clearance_mm": 1.2,
+          "layer_mm": 0.19,
+          "observed_clearance_mm": 0.87,
+          "published_arc": 0.28,
+          "source_line": 615
+        },
+        {
+          "id": 5,
+          "infill_fraction": 0.8,
+          "nominal_clearance_mm": 1.2,
+          "layer_mm": 0.19,
+          "observed_clearance_mm": 0.93,
+          "published_arc": 0.23,
+          "source_line": 616
+        },
+        {
+          "id": 6,
+          "infill_fraction": 0.8,
+          "nominal_clearance_mm": 1.2,
+          "layer_mm": 0.19,
+          "observed_clearance_mm": 0.88,
+          "published_arc": 0.27,
+          "source_line": 617
+        },
+        {
+          "id": 7,
+          "infill_fraction": 0.8,
+          "nominal_clearance_mm": 2,
+          "layer_mm": 0.29,
+          "observed_clearance_mm": 1.76,
+          "published_arc": 0.12,
+          "source_line": 618
+        },
+        {
+          "id": 8,
+          "infill_fraction": 0.8,
+          "nominal_clearance_mm": 2,
+          "layer_mm": 0.29,
+          "observed_clearance_mm": 1.8,
+          "published_arc": 0.1,
+          "source_line": 619
+        },
+        {
+          "id": 9,
+          "infill_fraction": 0.8,
+          "nominal_clearance_mm": 2,
+          "layer_mm": 0.29,
+          "observed_clearance_mm": 1.82,
+          "published_arc": 0.09,
+          "source_line": 620
+        },
+        {
+          "id": 10,
+          "infill_fraction": 0.6,
+          "nominal_clearance_mm": 0.8,
+          "layer_mm": 0.19,
+          "observed_clearance_mm": 0.77,
+          "published_arc": 0.04,
+          "source_line": 621
+        },
+        {
+          "id": 11,
+          "infill_fraction": 0.6,
+          "nominal_clearance_mm": 0.8,
+          "layer_mm": 0.19,
+          "observed_clearance_mm": 0.76,
+          "published_arc": 0.05,
+          "source_line": 622
+        },
+        {
+          "id": 12,
+          "infill_fraction": 0.6,
+          "nominal_clearance_mm": 0.8,
+          "layer_mm": 0.19,
+          "observed_clearance_mm": 0.77,
+          "published_arc": 0.04,
+          "source_line": 623
+        },
+        {
+          "id": 13,
+          "infill_fraction": 0.6,
+          "nominal_clearance_mm": 1.2,
+          "layer_mm": 0.29,
+          "observed_clearance_mm": 1.08,
+          "published_arc": 0.1,
+          "source_line": 624
+        },
+        {
+          "id": 14,
+          "infill_fraction": 0.6,
+          "nominal_clearance_mm": 1.2,
+          "layer_mm": 0.29,
+          "observed_clearance_mm": 1.13,
+          "published_arc": 0.06,
+          "source_line": 625
+        },
+        {
+          "id": 15,
+          "infill_fraction": 0.6,
+          "nominal_clearance_mm": 1.2,
+          "layer_mm": 0.29,
+          "observed_clearance_mm": 1.1,
+          "published_arc": 0.08,
+          "source_line": 626
+        },
+        {
+          "id": 16,
+          "infill_fraction": 0.6,
+          "nominal_clearance_mm": 2,
+          "layer_mm": 0.14,
+          "observed_clearance_mm": 1.92,
+          "published_arc": 0.04,
+          "source_line": 627
+        },
+        {
+          "id": 17,
+          "infill_fraction": 0.6,
+          "nominal_clearance_mm": 2,
+          "layer_mm": 0.14,
+          "observed_clearance_mm": 1.87,
+          "published_arc": 0.06,
+          "source_line": 628
+        },
+        {
+          "id": 18,
+          "infill_fraction": 0.6,
+          "nominal_clearance_mm": 2,
+          "layer_mm": 0.14,
+          "observed_clearance_mm": 1.9,
+          "published_arc": 0.05,
+          "source_line": 629
+        },
+        {
+          "id": 19,
+          "infill_fraction": 1,
+          "nominal_clearance_mm": 0.8,
+          "layer_mm": 0.29,
+          "observed_clearance_mm": 0.73,
+          "published_arc": 0.09,
+          "source_line": 630
+        },
+        {
+          "id": 20,
+          "infill_fraction": 1,
+          "nominal_clearance_mm": 0.8,
+          "layer_mm": 0.29,
+          "observed_clearance_mm": 0.74,
+          "published_arc": 0.08,
+          "source_line": 631
+        },
+        {
+          "id": 21,
+          "infill_fraction": 1,
+          "nominal_clearance_mm": 0.8,
+          "layer_mm": 0.29,
+          "observed_clearance_mm": 0.73,
+          "published_arc": 0.09,
+          "source_line": 632
+        },
+        {
+          "id": 22,
+          "infill_fraction": 1,
+          "nominal_clearance_mm": 1.2,
+          "layer_mm": 0.14,
+          "observed_clearance_mm": 0.92,
+          "published_arc": 0.23,
+          "source_line": 633
+        },
+        {
+          "id": 23,
+          "infill_fraction": 1,
+          "nominal_clearance_mm": 1.2,
+          "layer_mm": 0.14,
+          "observed_clearance_mm": 0.97,
+          "published_arc": 0.19,
+          "source_line": 634
+        },
+        {
+          "id": 24,
+          "infill_fraction": 1,
+          "nominal_clearance_mm": 1.2,
+          "layer_mm": 0.14,
+          "observed_clearance_mm": 0.99,
+          "published_arc": 0.18,
+          "source_line": 635
+        },
+        {
+          "id": 25,
+          "infill_fraction": 1,
+          "nominal_clearance_mm": 2,
+          "layer_mm": 0.19,
+          "observed_clearance_mm": 1.73,
+          "published_arc": 0.14,
+          "source_line": 636
+        },
+        {
+          "id": 26,
+          "infill_fraction": 1,
+          "nominal_clearance_mm": 2,
+          "layer_mm": 0.19,
+          "observed_clearance_mm": 1.7,
+          "published_arc": 0.15,
+          "source_line": 637
+        },
+        {
+          "id": 27,
+          "infill_fraction": 1,
+          "nominal_clearance_mm": 2,
+          "layer_mm": 0.19,
+          "observed_clearance_mm": 1.68,
+          "published_arc": 0.16,
+          "source_line": 638
+        }
+      ]
+    },
+    {
+      "id": "doi:10.3390/pr13123825",
+      "authors": [
+        "Abdulrahman M. Al-Ahmari",
+        "Moath Alatefi",
+        "Wadea Ameen"
+      ],
+      "url": "https://www.mdpi.com/2227-9717/13/12/3825",
+      "license": "CC-BY-4.0",
+      "source_table": 8,
+      "source_table_nominal": 2,
+      "observation_type": "published aggregate by feature, no individual records",
+      "geometry": "Moylan multifeature civil benchmark",
+      "material": "ABS",
+      "printer_model": "Stratasys Dimension Elite",
+      "layer_mm": 0.254,
+      "infill_fraction": 1,
+      "orientation": "horizontal",
+      "n_specimens": 30,
+      "technical_repeat_measurements_per_feature": 3,
+      "measurement_instrument": "bridge-type touch-probe CMM; minimum six perimeter points for diameter",
+      "measurement_uncertainty_mm": null,
+      "observed_raw_samples": 0,
+      "raw_supplement": "https://www.mdpi.com/article/10.3390/pr13123825/s1",
+      "raw_access": "HTTP403 cloud; no bypass",
+      "raw_sha256": null,
+      "source_limits": "same specimens for all seven features, no independent sample across features; no generalization",
+      "rows": [
+        {
+          "id": "QC1",
+          "feature": "pin_diameter_X",
+          "nominal_mm": 4,
+          "mean_mm": 4.003,
+          "std_mm": 0.047,
+          "max_mm": 4.086,
+          "min_mm": 3.894,
+          "skew": -0.544,
+          "n_specimens": 30,
+          "technical_repeats_per_feature": 3,
+          "source_table": 8
+        },
+        {
+          "id": "QC2",
+          "feature": "pin_diameter_Y",
+          "nominal_mm": 4,
+          "mean_mm": 4.016,
+          "std_mm": 0.04,
+          "max_mm": 4.112,
+          "min_mm": 3.927,
+          "skew": -0.075,
+          "n_specimens": 30,
+          "technical_repeats_per_feature": 3,
+          "source_table": 8
+        },
+        {
+          "id": "QC3",
+          "feature": "hole_diameter_X",
+          "nominal_mm": 4,
+          "mean_mm": 3.972,
+          "std_mm": 0.037,
+          "max_mm": 4.052,
+          "min_mm": 3.894,
+          "skew": -0.089,
+          "n_specimens": 30,
+          "technical_repeats_per_feature": 3,
+          "source_table": 8
+        },
+        {
+          "id": "QC4",
+          "feature": "hole_diameter_Y",
+          "nominal_mm": 4,
+          "mean_mm": 3.927,
+          "std_mm": 0.044,
+          "max_mm": 3.998,
+          "min_mm": 3.832,
+          "skew": -0.093,
+          "n_specimens": 30,
+          "technical_repeats_per_feature": 3,
+          "source_table": 8
+        },
+        {
+          "id": "QC5",
+          "feature": "lateral_hole_diameter",
+          "nominal_mm": 3,
+          "mean_mm": 2.852,
+          "std_mm": 0.028,
+          "max_mm": 2.91,
+          "min_mm": 2.8,
+          "skew": -0.284,
+          "n_specimens": 30,
+          "technical_repeats_per_feature": 3,
+          "source_table": 8
+        },
+        {
+          "id": "QC6",
+          "feature": "lateral_square_width",
+          "nominal_mm": 3,
+          "mean_mm": 2.914,
+          "std_mm": 0.032,
+          "max_mm": 2.977,
+          "min_mm": 2.869,
+          "skew": 0.297,
+          "n_specimens": 30,
+          "technical_repeats_per_feature": 3,
+          "source_table": 8
+        },
+        {
+          "id": "QC7",
+          "feature": "lateral_square_height",
+          "nominal_mm": 3,
+          "mean_mm": 2.918,
+          "std_mm": 0.026,
+          "max_mm": 2.955,
+          "min_mm": 2.866,
+          "skew": -0.525,
+          "n_specimens": 30,
+          "technical_repeats_per_feature": 3,
+          "source_table": 8
+        }
+      ]
+    }
+  ],
+  "graph_model": {
+    "nodes": [
+      "source",
+      "process",
+      "condition",
+      "specimen (reported row only)",
+      "feature",
+      "aggregate_observation"
+    ],
+    "edges": [
+      "source->reported specimen or aggregate",
+      "specimen->condition",
+      "aggregate->feature",
+      "feature or condition->source process"
+    ],
+    "admission": "reference-only, abstain for unseen conditions or target geometry; no robot-specific recommendation"
+  }
+}
