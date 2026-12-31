@@ -1,5 +1,5 @@
 # Pesquisa online 20 rodadas — índice de controle
-Estado em 31/12/2026: **20/20 rodadas concluídas**, 176 URLs canônicas únicas (143 anteriores + 33 novas das rodadas 13–16). Fontes primárias; compartilhamento entre programas não duplica contagem. Documentos originais preservados. Pré-processamento consolidado ainda pendente.
+Estado em 31/12/2026: **20/20 rodadas concluídas**, 184 URLs canônicas únicas (176 das rodadas originais + 8 dos complementos de escopo R16/R18). Fontes primárias; compartilhamento entre programas não duplica contagem. Documentos originais preservados. Pré-processamento consolidado ainda pendente.
 - ROBOFICINA: mecanismos civis flexíveis, SDM, pneumatics, inspiração em polvo.
 - MNEMOS: aprendizagem contínua, prática PyTorch, replay e avaliação.
 - PLAYER: UV, glTF, shaders, texturas.
@@ -85,3 +85,8 @@ Programas vinculados: BIM, DETETIVE, FOTRIZ, GESTOR-DE-ABAS, RIP. 8 fontes prim�
 Notas autorais e hipóteses não validadas, ensaios sintéticos somente propostos. Sem importação em grafo vivo, treinamento ou alterações em programas.
 
 Rascunhos 13–16: `rascunhos-preprocessamento/rodadas-13-16/` (146 entidades, 200 relações, 33 hipóteses/testes). 176 fontes acumuladas; JSON Schema 2020-12 pertence à rodada 16, referência cruzada em R19 sem nova contagem. A validação global e as partições finais ainda estão pendentes.
+
+## Complementos de escopo às rodadas 16 e 18 (não novas rodadas)
+- P16, mimetismo funcional Canva/Canvas: [nota CROMAVÉU](/programas/CROMAVEU/pesquisa-online-20261231/rodada-18-complemento.md); 4 fontes primárias inéditas: https://www.canva.dev/docs/apps/design-editing/ ; https://html.spec.whatwg.org/multipage/canvas.html ; https://www.w3.org/TR/css-transforms-1/ ; https://www.w3.org/TR/pointerevents/ . Somente capacidades próprias de editor, sem copiar interfaces, código, modelos ou assets protegidos.
+- A13, MÃOS: [nota MÃOS](/programas/MAOS/pesquisa-online-20261231/rodada-16-complemento.md); 4 fontes primárias inéditas: https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-uiautomationoverview ; https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-controlpatternsoverview ; https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/ ; https://www.w3.org/TR/webdriver1/ . Somente interação conceitual em fixture sintética autorizada, sem acesso a desktop, credenciais, sessões reais ou contorno de proteções.
+A auditoria de 49 títulos do R3 (43 do caderno + 6 adicionais) identifica 33 com pesquisa temática direta, algumas parciais, e 16 com referências cruzadas explícitas, não pesquisa independente de cada módulo. Nenhuma lacuna temática sem referência após complementos; isso não significa funcionalidade completa, implementação, integração, teste ou instalação. 184 URLs únicas no total, 20 rodadas (não 22); preparação neural consolidada e validação final ainda pendentes.
