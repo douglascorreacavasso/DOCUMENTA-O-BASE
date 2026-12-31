@@ -1,5 +1,5 @@
 # Pesquisa online 20 rodadas — índice de controle
-Estado em 31/12/2026: rodadas 01–12 consolidadas, 8 rodadas restantes (numeração por tema, execução paralela); 114 URLs canônicas únicas. Fontes primárias; cruzamento da mesma fonte por projetos não aumenta a contagem. Originais preservados.
+Estado em 31/12/2026: rodadas 01–12 e 17–20 consolidadas, 4 restantes (13–16 em publicação coordenada); 143 URLs canônicas únicas. Fontes primárias; compartilhamento entre projetos não duplica contagem. Documentos originais preservados.
 - ROBOFICINA: mecanismos civis flexíveis, SDM, pneumatics, inspiração em polvo.
 - MNEMOS: aprendizagem contínua, prática PyTorch, replay e avaliação.
 - PLAYER: UV, glTF, shaders, texturas.
@@ -55,3 +55,15 @@ Programas vinculados: PLAYER, FOTON, CROMAVÉU. 12 fontes primárias únicas, no
 Notas autorais e hipóteses com nível de acesso explicitado; sem testes de projeto, cópia de assets ou treinamento.
 
 Rascunhos de grafo 06–09: `rascunhos-preprocessamento/rodadas-06-09/` (279 entidades e 310 relações; propostas não validadas e testes não executados). Partições sugeridas por família não são partições finais. 114 fontes únicas acumuladas; nenhuma interseção normalizada com as 73 existentes e nenhuma obra duplicada identificada na revisão temática. A fonte W3C Compositing Level 1 e a obra CSS Color Level 4 já pertencem à rodada 09 e só poderão ser cruzadas nas próximas rodadas, sem nova contagem.
+
+## Rodada 17 concluída
+2 documentos por programa, 8 fontes adicionais únicas. Fontes: https://learn.microsoft.com/en-us/sql/relational-databases/system-catalog-views/sys-sql-expression-dependencies-transact-sql ; https://learn.microsoft.com/sql/t-sql/statements/set-showplan-xml-transact-sql?view=sql-server-ver17 ; https://www.sqlite.org/c3ref/set_authorizer.html ; https://learn.microsoft.com/en-us/sql/reporting-services/report-design/tablix-data-region-areas-report-builder-and-ssrs ; https://learn.microsoft.com/en-us/sql/reporting-services/report-design/understanding-groups-report-builder-and-ssrs ; https://learn.microsoft.com/en-us/sql/reporting-services/report-design/expression-scope-for-totals-aggregates-and-built-in-collections?view=fabric-sqldb ; https://learn.microsoft.com/en-us/sql/reporting-services/report-design/controlling-row-and-column-headings-report-builder-and-ssrs?view=sql-server-ver17 ; https://www.w3.org/TR/css-page/ . Referências cruzadas a rodadas anteriores (ou R16 reservada) não contadas. Sem treinamento nem execução de hipóteses.
+
+## Rodada 18 concluída
+3 documentos por programa, 7 fontes adicionais únicas. Fontes: https://www.w3.org/TR/SVG2/render.html ; https://wiki.inkscape.org/wiki/Potrace ; https://docs.opencv.org/5.0/js_tutorials/js_imgproc/js_grabcut/js_grabcut.html ; https://www.w3.org/TR/web-animations-1/ ; https://www.w3.org/TR/mediaqueries-5/ ; https://www.mltframework.org/docs/mlt%2B%2B/ ; https://ffmpeg.org/ffmpeg-filters.html . Referências cruzadas a rodadas anteriores (ou R16 reservada) não contadas. Sem treinamento nem execução de hipóteses.
+
+## Rodada 19 concluída
+3 documentos por programa, 8 fontes adicionais únicas. Fontes: https://www.w3.org/TR/skos-reference/ ; https://www.w3.org/TR/shacl/ ; https://www.rfc-editor.org/rfc/rfc8785.html ; https://spdx.github.io/spdx-spec/v2.3.1/SPDX-license-expressions/ ; https://creativecommons.org/faq/ ; https://jsonlines.org/ ; https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupKFold.html ; https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupShuffleSplit.html . Referências cruzadas a rodadas anteriores (ou R16 reservada) não contadas. Sem treinamento nem execução de hipóteses.
+
+## Rodada 20 concluída
+2 documentos por programa, 6 fontes adicionais únicas. Fontes: https://papers.nips.cc/paper_files/paper/2017/hash/5dd9db5e033da9c6fb5ba83c7a7ebea9-Abstract.html ; https://arxiv.org/abs/1703.06103 ; https://pytorch-geometric.readthedocs.io/en/stable/tutorial/heterogeneous.html ; https://ogb.stanford.edu/docs/linkprop/ ; https://ogb.stanford.edu/docs/leader_rules/ ; https://pytorch-geometric.readthedocs.io/en/2.5.3/generated/torch_geometric.transforms.RandomLinkSplit.html . Referências cruzadas a rodadas anteriores (ou R16 reservada) não contadas. Sem treinamento nem execução de hipóteses.
