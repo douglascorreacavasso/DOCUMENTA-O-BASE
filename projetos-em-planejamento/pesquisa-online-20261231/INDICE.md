@@ -1,5 +1,5 @@
 # Pesquisa online 20 rodadas — índice de controle
-Estado em 31/12/2026: rodada 01 iniciada/consolidada, 19 rodadas restantes. Fontes primárias com URL canônica; compartilhamento de uma fonte por vários projetos não aumenta a contagem. Documentos originais não substituídos.
+Estado em 31/12/2026: rodadas 01 e 10 consolidadas, 18 rodadas restantes (numeração por tema, execução paralela). Fontes primárias com URL canônica; compartilhamento de uma fonte por vários projetos não aumenta a contagem. Documentos originais não substituídos.
 - ROBOFICINA: mecanismos civis flexíveis, SDM, pneumatics, inspiração em polvo.
 - MNEMOS: aprendizagem contínua, prática PyTorch, replay e avaliação.
 - PLAYER: UV, glTF, shaders, texturas.
@@ -8,3 +8,7 @@ Estado em 31/12/2026: rodada 01 iniciada/consolidada, 19 rodadas restantes. Font
 ## Próximas frentes
 Rodadas 02–05 aprofundar articulação, transmissão, musculatura civil, materiais, treinamento neural e avaliação; 06–09 história/taxonomia e design de jogos, eventos, gráficos e paletas; 10–14 competências do caderno R3 (autoria, CAD civil, simulação, edição, finanças somente contabilização, etc.); 15–20 ampliar evidências e lacunas com fontes não repetidas, cruzando por projeto.
 Ao final, pasta interna `pre-processamento-neural/` por programa: JSONL de entidades (tipos explícitos), relações (IDs estáveis, fonte e nível de evidência), inventário de URL/hash, partições de treino/avaliação, schema, validador e recibo de testes. Pesquisas e relações não são pesos treinados nem importação no grafo vivo. Evitar reprodução de fontes protegidas; resumos autorais e links, não PDFs/licenças não verificados. Nenhuma ação em hardware ou dados pessoais.
+
+## Rodada 10 concluída
+Quatro projetos: PROFDIGITAL, FCONSTRUTOR, EDIFICA-STUDIO, FINANCEIRO; 12 URLs únicas, sem repetição com rodada 01. Fontes: https://ies.ed.gov/ncee/wwc/PracticeGuide/1 ; https://www.w3.org/TR/webvtt/ ; https://www.w3.org/WAI/media/av/captions/ ; https://simpy.readthedocs.io/en/stable/index.html ; https://simpy.readthedocs.io/en/4.1.0/topical_guides/resources.html ; https://docs.python.org/3/library/heapq.html ; https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcRelVoidsElement.htm ; https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcOpeningElement.htm ; https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcLocalPlacement.htm ; https://www.sqlite.org/atomiccommit.html ; https://www.sqlite.org/foreignkeys.html ; https://www.sqlite.org/lang_transaction.html .
+Os resultados foram repassados para os respectivos desenvolvedores quando pertinentes. Não são provas de implementação, conformidade ou certificação.
