@@ -1,5 +1,5 @@
 # Pesquisa online 20 rodadas — índice de controle
-Estado em 31/12/2026: rodadas 01 e 10 consolidadas, 18 rodadas restantes (numeração por tema, execução paralela). Fontes primárias com URL canônica; compartilhamento de uma fonte por vários projetos não aumenta a contagem. Documentos originais não substituídos.
+Estado em 31/12/2026: rodadas 01, 10 e 11 consolidadas, 17 rodadas restantes (numeração por tema, execução paralela). Fontes primárias com URL canônica; compartilhamento de uma fonte por vários projetos não aumenta a contagem. Documentos originais não substituídos.
 - ROBOFICINA: mecanismos civis flexíveis, SDM, pneumatics, inspiração em polvo.
 - MNEMOS: aprendizagem contínua, prática PyTorch, replay e avaliação.
 - PLAYER: UV, glTF, shaders, texturas.
@@ -12,3 +12,7 @@ Ao final, pasta interna `pre-processamento-neural/` por programa: JSONL de entid
 ## Rodada 10 concluída
 Quatro projetos: PROFDIGITAL, FCONSTRUTOR, EDIFICA-STUDIO, FINANCEIRO; 12 URLs únicas, sem repetição com rodada 01. Fontes: https://ies.ed.gov/ncee/wwc/PracticeGuide/1 ; https://www.w3.org/TR/webvtt/ ; https://www.w3.org/WAI/media/av/captions/ ; https://simpy.readthedocs.io/en/stable/index.html ; https://simpy.readthedocs.io/en/4.1.0/topical_guides/resources.html ; https://docs.python.org/3/library/heapq.html ; https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcRelVoidsElement.htm ; https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcOpeningElement.htm ; https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcLocalPlacement.htm ; https://www.sqlite.org/atomiccommit.html ; https://www.sqlite.org/foreignkeys.html ; https://www.sqlite.org/lang_transaction.html .
 Os resultados foram repassados para os respectivos desenvolvedores quando pertinentes. Não são provas de implementação, conformidade ou certificação.
+
+## Rodada 11 concluída
+Cinco projetos: ARQUÉ, AXIOMA, JANUS causal, SINERGIA, ACASO; 12 URLs únicas (sem repetição nas rodadas 01 e 10). Fontes: https://www.bipm.org/en/web/guest/measurement-units/si-base-units ; https://www.bipm.org/en/measurement-units/si-defining-constants ; https://www.bipm.org/en/si-base-units/kelvin ; https://www.w3.org/TR/prov-o/ ; https://www.w3.org/TR/prov-dm/ ; https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2024/01/hernanrobins_WhatIf_2jan24.pdf ; https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html ; https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.permutation_test.html ; https://itl.nist.gov/div898/handbook/pri/section3/pri333.htm ; https://itl.nist.gov/div898/handbook/pri/section4/pri43.htm ; https://www.cos.io/initiatives/prereg ; https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.false_discovery_control.html .
+Hipóteses e testes propostos, sem inferir causalidade, eficácia ou previsão.
