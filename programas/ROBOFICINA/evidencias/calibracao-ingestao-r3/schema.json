@@ -1,0 +1,148 @@
+{
+  "schema": "roboficina.measurement-intake/1",
+  "scope": "offline documentary civil measurement QC only; not approval for operation or integration",
+  "quantity_units": {
+    "mass": [
+      "kg"
+    ],
+    "geometry_length": [
+      "m"
+    ],
+    "geometry_angle": [
+      "rad"
+    ],
+    "time": [
+      "s"
+    ],
+    "pose_x": [
+      "m"
+    ],
+    "pose_y": [
+      "m"
+    ],
+    "pose_z": [
+      "m"
+    ],
+    "pose_orientation": [
+      "rad"
+    ],
+    "torque": [
+      "N.m"
+    ],
+    "current": [
+      "A"
+    ],
+    "friction_coefficient": [
+      "1"
+    ],
+    "backlash_linear": [
+      "m"
+    ],
+    "backlash_angular": [
+      "rad"
+    ]
+  },
+  "required_session": [
+    "schema",
+    "session_id",
+    "scope",
+    "source",
+    "equipment_id",
+    "part_batch",
+    "procedure",
+    "condition",
+    "instrument",
+    "reference",
+    "drift_policy",
+    "split_policy",
+    "rows"
+  ],
+  "source_required": [
+    "kind",
+    "uri",
+    "version",
+    "rights",
+    "artifact_sha256",
+    "retrieved_on"
+  ],
+  "procedure_required": [
+    "id",
+    "revision",
+    "method",
+    "sampling",
+    "reference_coordinate_frame",
+    "uncertainty_method",
+    "measured_quantity",
+    "acquired_on"
+  ],
+  "conditions_required": [
+    "environment_description",
+    "temperature_K",
+    "surface_description",
+    "load_condition",
+    "configuration_family"
+  ],
+  "instrument_required": [
+    "id",
+    "type",
+    "calibration_sha256",
+    "calibration_scope",
+    "calibrated_on",
+    "valid_until",
+    "resolution",
+    "resolution_unit"
+  ],
+  "reference_required": [
+    "id",
+    "independence",
+    "method",
+    "provenance_sha256",
+    "uncertainty",
+    "uncertainty_unit",
+    "coordinate_frame"
+  ],
+  "drift_policy_required": [
+    "method",
+    "limit",
+    "unit",
+    "pre_check",
+    "post_check",
+    "evidence_sha256"
+  ],
+  "split_policy_required": [
+    "group_key",
+    "frozen_before_evaluation",
+    "assignment_sha256"
+  ],
+  "row_columns": [
+    "session_id",
+    "trial_id",
+    "group_id",
+    "split",
+    "sample_index",
+    "timestamp_s",
+    "quantity",
+    "measured",
+    "reference",
+    "unit",
+    "uncertainty",
+    "uncertainty_basis"
+  ],
+  "rules": [
+    "Unknown fields null, never zero or inferred. No automatic transfer.",
+    "All units SI, explicit conversions recorded upstream; source unit unknown remains null, not guessed.",
+    "Calibration/reference provenance hashes identify evidence bytes; hash alone not authenticity.",
+    "Comparison requires independent reference and same frame. Source-published model vs experiment may be screened as documentary, not independent physical certification.",
+    "Time series require finite timestamps, increasing within trial; static rows timestamp null allowed, with acquisition date in procedure.",
+    "Before/after drift documented with predeclared criterion and units; no default zero or tolerance from source.",
+    "Holdout group is physical configuration family across all data, aliases resolved upstream; no same group in calibration and validation. Group assignment frozen and hash bound.",
+    "All sessions/rows must share appropriate quantity contract; no arbitrary scripts or external I/O.",
+    "Positive fixture passes structural QC only, never grants autonomous operation, certification, or promotion."
+  ],
+  "states": [
+    "hold_quality",
+    "structurally_reviewable_fixture",
+    "structurally_reviewable_declared_local"
+  ],
+  "no_promotion": true
+}
