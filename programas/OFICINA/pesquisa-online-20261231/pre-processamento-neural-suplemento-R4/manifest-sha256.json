@@ -1,0 +1,13 @@
+{
+  "programas/OFICINA/pesquisa-online-20261231/pre-processamento-neural-suplemento-R4/README.md": "69b32cea250cfbefbb29c358277e356458800c6862f795defa52deca18ba71e2",
+  "programas/OFICINA/pesquisa-online-20261231/pre-processamento-neural-suplemento-R4/edges.jsonl": "a11b63d89002137768119980f718d09c7fd5c54813d8ca7699147121ea6df5dc",
+  "programas/OFICINA/pesquisa-online-20261231/pre-processamento-neural-suplemento-R4/entities.jsonl": "174dce3b0ca9d309f53277ea3028c29d5257d0fc177cda196bdf16a05210eea2",
+  "programas/OFICINA/pesquisa-online-20261231/pre-processamento-neural-suplemento-R4/receipt.json": "8c66c1a257546a66415bea22e278dd3a14f537db6bef263baa03fa7c9bb6d950",
+  "programas/OFICINA/pesquisa-online-20261231/pre-processamento-neural-suplemento-R4/research.py": "704cf5d78387e5e2d09938479066f19691b08e6a59e2bc1994804246a5ad8e05",
+  "programas/OFICINA/pesquisa-online-20261231/pre-processamento-neural-suplemento-R4/schema.json": "5baece50f1bf7fd8f73252e0ab4c4e9eef6dd5182ca59402079e4199c3f72d85",
+  "programas/OFICINA/pesquisa-online-20261231/pre-processamento-neural-suplemento-R4/source-groups.jsonl": "b4e164456e0c754a67e04b03e816df88c8fd755a07c9022d83d9ad2ebb9c8d5e",
+  "programas/OFICINA/pesquisa-online-20261231/pre-processamento-neural-suplemento-R4/sources.jsonl": "603dc7016414ed5080208d39ead7dcae1c4be7f8e01bd26324f4fe537a9da2f3",
+  "programas/OFICINA/pesquisa-online-20261231/pre-processamento-neural-suplemento-R4/split.jsonl": "dea4653214329be5ef010dc2047a15c4fe6ba9ab452499c6573fa1ab1a9a58bf",
+  "programas/OFICINA/pesquisa-online-20261231/pre-processamento-neural-suplemento-R4/test_research.py": "74ef3572ec9bc141b7397f725b7cc602c0f1f46d126192da6738dcad4b8ba97f",
+  "programas/OFICINA/pesquisa-online-20261231/pre-processamento-neural-suplemento-R4/verify_dataset.py": "8cb90886fe0b4412cc3449c3d6e796de6fcc38d21c541f6b8ddfbd3508edbee6"
+}
