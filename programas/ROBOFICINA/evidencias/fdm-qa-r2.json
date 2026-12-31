@@ -1,0 +1,71 @@
+{
+  "groups": 231,
+  "aggregate_axis_observations": 693,
+  "expected_groups": 231,
+  "groups_unique": 231,
+  "raw_replicates_available": 0,
+  "n_per_group": [
+    10
+  ],
+  "absolute_delta_mismatch_gt_0_011": 0,
+  "mean_based_sign_contradictions_gt_0_015mm": 53,
+  "mean_based_mpe_approx_difference_gt_0_2pp": 241,
+  "per_axis": {
+    "Z": {
+      "nominal_mm": 3.25,
+      "min_group_mean_delta_mm": -0.09,
+      "max_group_mean_delta_mm": 0.12,
+      "mean_absolute_group_mean_delta_mm": 0.025844,
+      "groups_gt_0_10_mm": 2
+    },
+    "C": {
+      "nominal_mm": 63.5,
+      "min_group_mean_delta_mm": -0.32,
+      "max_group_mean_delta_mm": 0.35,
+      "mean_absolute_group_mean_delta_mm": 0.134805,
+      "groups_gt_0_10_mm": 128
+    },
+    "E": {
+      "nominal_mm": 12.7,
+      "min_group_mean_delta_mm": -0.11,
+      "max_group_mean_delta_mm": 0.19,
+      "mean_absolute_group_mean_delta_mm": 0.04039,
+      "groups_gt_0_10_mm": 19
+    }
+  },
+  "per_orientation": {
+    "F": {
+      "groups": 77,
+      "mean_abs_delta_mm_by_axis": [
+        0.033506,
+        0.115714,
+        0.035195
+      ]
+    },
+    "H": {
+      "groups": 77,
+      "mean_abs_delta_mm_by_axis": [
+        0.022208,
+        0.088182,
+        0.053506
+      ]
+    },
+    "V": {
+      "groups": 77,
+      "mean_abs_delta_mm_by_axis": [
+        0.021818,
+        0.200519,
+        0.032468
+      ]
+    }
+  },
+  "mpe_sign_mismatch_by_axis": {
+    "Z": 0,
+    "C": 0,
+    "E": 53
+  },
+  "notes": "Threshold ±0.10 mm is arbitrary QA illustration of published group means, not per-part pass-rate/tolerance; computed SD approximate because SE rounded.",
+  "dataset_sha256": "c8863cbeb3a3e032d414207b9988b0a37f8d1536c54f4bbcbff5470378c83d36",
+  "metadata_sha256": "60dab2f46f6832a6d7eba0512a379aaebb40b151430abe6cd386bbe6e610b8ca",
+  "published_source_representation_hash": "d9f4a5ed729a4d5fa8b2bb802803a1830a62cd173f2e407e9f5b54b4c5b10e1b"
+}
