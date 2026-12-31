@@ -1,0 +1,96 @@
+{
+  "schema": "roboficina.calibration-qa/1",
+  "passed": 43,
+  "checks": [
+    "positive fixture structural only",
+    "unit:mass",
+    "unit:geometry_length",
+    "unit:geometry_angle",
+    "unit:time",
+    "unit:pose_x",
+    "unit:pose_y",
+    "unit:pose_z",
+    "unit:pose_orientation",
+    "unit:torque",
+    "unit:current",
+    "unit:friction_coefficient",
+    "unit:backlash_linear",
+    "unit:backlash_angular",
+    "missing unit",
+    "wrong unit",
+    "non-independent ref",
+    "same sensor ref",
+    "missing timestamp",
+    "duplicate timestamps",
+    "drift excessive",
+    "missing drift",
+    "missing uncertainty",
+    "zero uncertainty not missing",
+    "missing calibration hash",
+    "calibration expired",
+    "frame mismatch",
+    "group not frozen",
+    "assignment tampered",
+    "bad source scope",
+    "duplicate index",
+    "missing reference",
+    "bool not numeric",
+    "configuration leakage",
+    "wrong calibration scope",
+    "fixture content mutation",
+    "malformed scope",
+    "CSV projection exact",
+    "CSV altered measurement rejected",
+    "CSV changed header rejected",
+    "copper real gaps",
+    "slosh actual scope and metadata",
+    "actual R2 never promoted"
+  ],
+  "fixture_positive": {
+    "state": "structurally_reviewable_fixture",
+    "issues": [],
+    "sessions": 2,
+    "groups": 2,
+    "promotion": false,
+    "independent_evidence_authenticated": false,
+    "physical_certification": false,
+    "actions": []
+  },
+  "r2_actual_gaps": {
+    "copper": [
+      "unit_missing",
+      "timestamps_missing",
+      "reference_not_independent",
+      "reference_not_simulation",
+      "no_transfer",
+      "sensor_calibration_evidence_missing",
+      "drift_evidence_missing"
+    ],
+    "slosh": [
+      "independent_reference_not_proven",
+      "no_transfer",
+      "sensor_calibration_evidence_missing",
+      "drift_evidence_missing",
+      "not_robot_pose"
+    ],
+    "passes": {
+      "copper": [
+        "hash_verified",
+        "group_holdout_by_slot",
+        "matched_numeric_shape"
+      ],
+      "slosh": [
+        "hash_verified",
+        "group_holdout_by_trajectory",
+        "units_and_timestamps_documented"
+      ]
+    },
+    "state": "documentary_only",
+    "promotion": false
+  },
+  "hardware": false,
+  "runtime_changed": false,
+  "promoted": false,
+  "r2_git_blob": "c9f2e3ec928e7d87fac834649ad77267c2fb2c89",
+  "r2_commit": "7c8c9f8640854ba0a7cc0329d5b6dfd7ac8eaf63"
+}
