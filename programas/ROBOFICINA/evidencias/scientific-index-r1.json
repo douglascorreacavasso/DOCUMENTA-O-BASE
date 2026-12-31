@@ -1,0 +1,941 @@
+{
+  "schema": "roboficina.scientific-documentary-index/1",
+  "state": "candidate_documentary_only",
+  "physical_approval": false,
+  "transfer_permitted": false,
+  "repo": "douglascorreacavasso/DOCUMENTA-O-BASE",
+  "unit_policy": "exact source units retained; no implicit conversions, no merging independent replicates and correlated observations",
+  "counts": {
+    "dossiers": 8,
+    "files": 35,
+    "source_entries": 48,
+    "canonical_source_keys": 47,
+    "external_source_keys": 46,
+    "internal_cross_refs": 1,
+    "independent_studies": null,
+    "qa_hash_pairs": 5
+  },
+  "dossiers": [
+    {
+      "id": "fdm1",
+      "kind": "source_review",
+      "status": "citation_reference_HOLD",
+      "counts": {
+        "source_entries": 17,
+        "raw_admitted": 0
+      },
+      "limits": [
+        "FDM-DIM-2019 reused in R2, same DOI",
+        "source conflict and restricted licenses retained",
+        "Mendeley/Zenodo raw pending, no raw values"
+      ]
+    },
+    {
+      "id": "fdm2",
+      "kind": "published_aggregates",
+      "status": "REFERENCE_ONLY_MPE_HOLD",
+      "counts": {
+        "groups": 231,
+        "aggregate_axis_means": 693,
+        "source_specimens_reported": 2310,
+        "source_individual_measurements_reported": 6930,
+        "raw_replicates_available": 0
+      },
+      "limits": [
+        "three axes same specimen, no independent pooling",
+        "53 E-axis MPE sign contradictions; 241 approximate differences; not corrected",
+        "resolution/SE not expanded uncertainty"
+      ]
+    },
+    {
+      "id": "fdm3",
+      "kind": "specimen_summaries_and_multigeometry_aggregates",
+      "status": "REFERENCE_ONLY",
+      "counts": {
+        "joint_specimen_rows": 27,
+        "joint_distinct_conditions": 9,
+        "joint_factorial_unobserved_cells": 18,
+        "geometry_specimens_reported": 30,
+        "geometry_aggregate_features": 7,
+        "geometry_raw_records": 0
+      },
+      "limits": [
+        "nine conditions × three samples; not full 27-cell factorial",
+        "three technical readings/feature not new independent bodies",
+        "geometry features same bodies; no raw covariance",
+        "no force/cargo for joint"
+      ]
+    },
+    {
+      "id": "fdm4",
+      "kind": "published_sample_values_and_aggregates",
+      "status": "REFERENCE_ONLY_FIELD_HOLD",
+      "counts": {
+        "tensile_subject_rows": 54,
+        "tensile_values_two_outcomes": 108,
+        "tensile_groups": 18,
+        "porosity_tensile_groups": 5,
+        "porosity_tensile_specimens": 15,
+        "XCT_observations": 8,
+        "flex_groups": 9,
+        "flex_tensile_specimens": 27,
+        "creep_runs": 39,
+        "creep_conditions": 27
+      },
+      "limits": [
+        "54 bodies, not 108",
+        "XCT subset cannot be paired automatically with tensile bodies",
+        "flex/P/E apparent/calibration HOLD",
+        "source temperature anomaly HOLD",
+        "creep rate 25/39 arithmetic repeats, unit and independence HOLD"
+      ]
+    },
+    {
+      "id": "soft1",
+      "kind": "published_observed_cells_and_aggregates",
+      "status": "REFERENCE_ONLY_FIELD_HOLD",
+      "counts": {
+        "force_angle_cells": 84,
+        "measured_force_angle_cells": 62,
+        "missing_null": 22,
+        "observed_zero_subset": 2,
+        "additional_grasp_values": 12,
+        "finray_force_displacement_pairs": 15,
+        "egg_displacement_observations": 3,
+        "origami_raw_points": 0,
+        "cable_calibrated_force_values": 0
+      },
+      "limits": [
+        "force cells not inferred independent trials; missing != zero",
+        "FinRay population SD vs sample, inconsistent summaries HOLD",
+        "one simulation repeated not 15 independent predictions",
+        "egg force unknown; origami RMSE reported not validation",
+        "cable a.u. calibration HOLD; pending raw archives metadata only"
+      ]
+    },
+    {
+      "id": "cal1",
+      "kind": "source_metadata_reference_values_synthetic_QA",
+      "status": "REFERENCE_ONLY_AND_SYNTHETIC_ONLY",
+      "counts": {
+        "external_links": 15,
+        "internal_cross_ref": 1,
+        "reference_records": 13,
+        "graph_nodes": 57,
+        "graph_edges": 56,
+        "qa_checks": 21
+      },
+      "limits": [
+        "supplier nominal/extrapolated not measured",
+        "NIST aggregates reference only, no raw",
+        "benchmark command references not measurement",
+        "synthetic QA not physical verification"
+      ]
+    },
+    {
+      "id": "cal2",
+      "kind": "derived_aggregate_controls_from_author_data",
+      "status": "HOLD_CORRECTION_REJECTED",
+      "counts": {
+        "copper_trials": 300,
+        "copper_train_trials": 225,
+        "copper_holdout_trials": 75,
+        "copper_row_pairs": 159675,
+        "copper_train_row_pairs": 119571,
+        "copper_holdout_row_pairs": 40104,
+        "slosh_series": 12,
+        "slosh_train_series": 10,
+        "slosh_holdout_series": 2,
+        "slosh_matched_points": 3204,
+        "slosh_train_points": 2626,
+        "slosh_holdout_points": 578
+      },
+      "limits": [
+        "row pairs not independent trials",
+        "copper raw coordinate unit missing: no mm conversion, no independent external reference/timestamps",
+        "shape & command reference distinct from physical calibration",
+        "liquid height not pose; no independent reference/calibration/drift",
+        "both correction candidates rejected; raw archives not retained"
+      ]
+    },
+    {
+      "id": "cal3",
+      "kind": "schema_template_synthetic_QA",
+      "status": "SYNTHETIC_ONLY_PROTOCOL",
+      "counts": {
+        "quantity_types": 13,
+        "qa_checks": 43,
+        "positive_fixture_sessions": 2,
+        "positive_fixture_groups": 2,
+        "physical_measurements": 0
+      },
+      "limits": [
+        "schema and gates only; no model/hardware/installation",
+        "actual R2 remains documentary_only",
+        "structure acceptance not independent authentication"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "group": "fdm1",
+      "commit": "08aa8d48f187fcd3d1a05d056bb272fce3b3319d",
+      "path": "programas/ROBOFICINA/evidencias/fdm-tolerancias-r1.md",
+      "git_blob_sha1": "bf8348d569a74292f4c9bd09f96ad5dc2b34c27b",
+      "sha256_utf8": "2d37cd013259a6ee73bf1f10ea22d12f255ce1cddbeac13df17a85d41e12d365",
+      "bytes_utf8": 14145,
+      "content_kind": "md"
+    },
+    {
+      "group": "fdm1",
+      "commit": "08aa8d48f187fcd3d1a05d056bb272fce3b3319d",
+      "path": "programas/ROBOFICINA/evidencias/fdm-sources-r1.json",
+      "git_blob_sha1": "48f2071f5a55c06ed9761b1625c00b2010697602",
+      "sha256_utf8": "5bd3be7782dfe32b2bd287aa16d6b4fea1ac6c76f91d4517a57eb453952e2934",
+      "bytes_utf8": 8488,
+      "content_kind": "json"
+    },
+    {
+      "group": "fdm2",
+      "commit": "73e9af5ca39954c4363f843f26aa53dd846d2d35",
+      "path": "programas/ROBOFICINA/evidencias/fdm-observations-r2.csv",
+      "git_blob_sha1": "272b20234d4ae5d71f977642e9d10455480b7f0e",
+      "sha256_utf8": "c8863cbeb3a3e032d414207b9988b0a37f8d1536c54f4bbcbff5470378c83d36",
+      "bytes_utf8": 32647,
+      "content_kind": "csv"
+    },
+    {
+      "group": "fdm2",
+      "commit": "73e9af5ca39954c4363f843f26aa53dd846d2d35",
+      "path": "programas/ROBOFICINA/evidencias/fdm-graph-r2.json",
+      "git_blob_sha1": "c5721a693b22a4f63b14edff07935ae0f9c3c1eb",
+      "sha256_utf8": "60dab2f46f6832a6d7eba0512a379aaebb40b151430abe6cd386bbe6e610b8ca",
+      "bytes_utf8": 6293,
+      "content_kind": "json"
+    },
+    {
+      "group": "fdm2",
+      "commit": "73e9af5ca39954c4363f843f26aa53dd846d2d35",
+      "path": "programas/ROBOFICINA/evidencias/fdm-qa-r2.json",
+      "git_blob_sha1": "8f381c77901c8f80ebc308a0276222c0e07c19a9",
+      "sha256_utf8": "a7b8fb84412676785f456bff76f7f0ea26be9566d118a2b120b99509d98d5d69",
+      "bytes_utf8": 1916,
+      "content_kind": "json"
+    },
+    {
+      "group": "fdm2",
+      "commit": "73e9af5ca39954c4363f843f26aa53dd846d2d35",
+      "path": "programas/ROBOFICINA/evidencias/fdm-dados-reais-r2.md",
+      "git_blob_sha1": "0814d7c66492960519ddfe0822eef531b81898d8",
+      "sha256_utf8": "2a5a044987d380711a1f55a306451acd293849937df0afcbbbb208d2760ff661",
+      "bytes_utf8": 4967,
+      "content_kind": "md"
+    },
+    {
+      "group": "fdm3",
+      "commit": "2b6108f042c8ad4a05b7c7e2fc0b15ed7e0fd421",
+      "path": "programas/ROBOFICINA/evidencias/fdm-fit-geometry-data-r3.json",
+      "git_blob_sha1": "f3d19da25edd760352acbd7fd4f617f9e26e44cd",
+      "sha256_utf8": "21b7216934e975d32b181f7d8edc96bd321bdc39c90d44c23fb8cb50e71e7e69",
+      "bytes_utf8": 12003,
+      "content_kind": "json"
+    },
+    {
+      "group": "fdm3",
+      "commit": "2b6108f042c8ad4a05b7c7e2fc0b15ed7e0fd421",
+      "path": "programas/ROBOFICINA/evidencias/fdm-fit-geometry-qa-r3.json",
+      "git_blob_sha1": "b8fcaad4f1e90d7b11c951faa5f5db42e8a24758",
+      "sha256_utf8": "fa1a0e1db02252617f0ca0ffbdbf69ea585e61158bafff6f6f963779bc2ba9da",
+      "bytes_utf8": 4414,
+      "content_kind": "json"
+    },
+    {
+      "group": "fdm3",
+      "commit": "2b6108f042c8ad4a05b7c7e2fc0b15ed7e0fd421",
+      "path": "programas/ROBOFICINA/evidencias/fdm-fit-geometry-r3.md",
+      "git_blob_sha1": "4cdd0680fba140a68530cfaa48de7b5d2c38386c",
+      "sha256_utf8": "298c62ae3644851c22b2424b0ad913c6766705ebcc1ef9e398257b153c97cee3",
+      "bytes_utf8": 4652,
+      "content_kind": "md"
+    },
+    {
+      "group": "fdm4",
+      "commit": "08b417d73201490e45f38cccbb86435ce1f2ec87",
+      "path": "programas/ROBOFICINA/evidencias/fdm-mechanical-data-r4.json",
+      "git_blob_sha1": "c581ea5aef09f051eeda3d5b63ddeef346fb2f93",
+      "sha256_utf8": "18fd1b7a7a191fae837fb7e197730dc4c3896279e0940e57eb504f3839b04408",
+      "bytes_utf8": 29400,
+      "content_kind": "json"
+    },
+    {
+      "group": "fdm4",
+      "commit": "08b417d73201490e45f38cccbb86435ce1f2ec87",
+      "path": "programas/ROBOFICINA/evidencias/fdm-mechanical-qa-r4.json",
+      "git_blob_sha1": "fadb46283e6f086d14d3760d38ee527b22bb2e0c",
+      "sha256_utf8": "dfb75034aaebeb309f88da45e33e115539232804da6e682264c6d70690a28db0",
+      "bytes_utf8": 1463,
+      "content_kind": "json"
+    },
+    {
+      "group": "fdm4",
+      "commit": "08b417d73201490e45f38cccbb86435ce1f2ec87",
+      "path": "programas/ROBOFICINA/evidencias/fdm-mechanical-r4.md",
+      "git_blob_sha1": "b54192a7d993a4267bbf1c15bfe6c23c6b0b5c79",
+      "sha256_utf8": "c6e641cd527e2be0a97a61eecc9d06f796449dfc05efb82dc79eb075072b8d6c",
+      "bytes_utf8": 4941,
+      "content_kind": "md"
+    },
+    {
+      "group": "soft1",
+      "commit": "ea09ac956c02cf4a6ac3056637938877d07de59e",
+      "path": "programas/ROBOFICINA/evidencias/soft-civil-data-r1.json",
+      "git_blob_sha1": "56271124c41fa3e5b171f94b1a650adf0bdea1f3",
+      "sha256_utf8": "513a7bb6c45ecb535c1d6e007c4f8aa9a7a354e9c5fae4041f1045641a46b780",
+      "bytes_utf8": 12207,
+      "content_kind": "json"
+    },
+    {
+      "group": "soft1",
+      "commit": "ea09ac956c02cf4a6ac3056637938877d07de59e",
+      "path": "programas/ROBOFICINA/evidencias/soft-civil-qa-r1.json",
+      "git_blob_sha1": "60bb7a6d16c766f0727217e53f1982855d5013ac",
+      "sha256_utf8": "85e41e97a5c87ccf16f47909c283bf1cc27de5cff00b3f0bf18d447ec15bcdbc",
+      "bytes_utf8": 1785,
+      "content_kind": "json"
+    },
+    {
+      "group": "soft1",
+      "commit": "ea09ac956c02cf4a6ac3056637938877d07de59e",
+      "path": "programas/ROBOFICINA/evidencias/soft-civil-evidence-r1.md",
+      "git_blob_sha1": "502ca83394fe850e5c93620b7e77a9377eb86ecc",
+      "sha256_utf8": "0f62f2f7e65f0cfb81efd91547b480308815e4049c6f019886763cbea11aea12",
+      "bytes_utf8": 6032,
+      "content_kind": "md"
+    },
+    {
+      "group": "cal1",
+      "commit": "3d312e9994716bd7398d199c05cfb73be625ae21",
+      "path": "programas/ROBOFICINA/evidencias/fisica-validacao-civil-r1.md",
+      "git_blob_sha1": "1a45846f4b99bbade80c1c529813e029a3057455",
+      "sha256_utf8": "164e82f538cf3c1970c72994d31adbfef475314d4f9f77293c91fb4e7ed74d89",
+      "bytes_utf8": 11964,
+      "content_kind": "md"
+    },
+    {
+      "group": "cal1",
+      "commit": "3d312e9994716bd7398d199c05cfb73be625ae21",
+      "path": "programas/ROBOFICINA/evidencias/fisica-validacao-sources-r1.json",
+      "git_blob_sha1": "e7db72ff152b78bda9bf0e8eea4c95c5015b8cc8",
+      "sha256_utf8": "d5f246619e22c714b60b30537e25633f214e38f2aae60bb9cf9148d5b05a44b5",
+      "bytes_utf8": 8614,
+      "content_kind": "json"
+    },
+    {
+      "group": "cal1",
+      "commit": "3d312e9994716bd7398d199c05cfb73be625ae21",
+      "path": "programas/ROBOFICINA/evidencias/fisica-validacao-dados-r1.json",
+      "git_blob_sha1": "e2a53697add1bdc6fde13f37af64d6c9f3bf5285",
+      "sha256_utf8": "5cc2b38fe8b8b014bc53779ffc94f71846f5ed44c9d50fca614e097e7379a284",
+      "bytes_utf8": 6180,
+      "content_kind": "json"
+    },
+    {
+      "group": "cal1",
+      "commit": "3d312e9994716bd7398d199c05cfb73be625ae21",
+      "path": "programas/ROBOFICINA/evidencias/fisica-validacao-grafo-r1.json",
+      "git_blob_sha1": "f62d65d160f252549d90da735eb62e84de34a4c7",
+      "sha256_utf8": "bb9bd1e14cca1ccaed50e8ea0494d38280160efd55273293ffa8d3ff33bbafda",
+      "bytes_utf8": 24352,
+      "content_kind": "json"
+    },
+    {
+      "group": "cal1",
+      "commit": "3d312e9994716bd7398d199c05cfb73be625ae21",
+      "path": "programas/ROBOFICINA/evidencias/fisica-validacao-qa-r1.mjs",
+      "git_blob_sha1": "0eed02635160d28ab1eda3e0fb348c3842a2f39b",
+      "sha256_utf8": "c383b032c8836a2185335f8dee5ff38ddd07967cbfc9e465987a3de4086737b7",
+      "bytes_utf8": 4561,
+      "content_kind": "mjs"
+    },
+    {
+      "group": "cal1",
+      "commit": "3d312e9994716bd7398d199c05cfb73be625ae21",
+      "path": "programas/ROBOFICINA/evidencias/fisica-validacao-qa-r1.json",
+      "git_blob_sha1": "61fbbce3d4adf7d6afc71db3c10056eebc7daf0e",
+      "sha256_utf8": "2cf36bee384ef07dc5f47e2a8972aa142bb1e1f968351ce26d6b2a81516e45f5",
+      "bytes_utf8": 951,
+      "content_kind": "json"
+    },
+    {
+      "group": "cal2",
+      "commit": "7c8c9f8640854ba0a7cc0329d5b6dfd7ac8eaf63",
+      "path": "programas/ROBOFICINA/evidencias/fisica-dados-reais-r2.md",
+      "git_blob_sha1": "7b4d1482e8e70fbbb61606840e521be11557ddf6",
+      "sha256_utf8": "885fe29dc38b8e76d9daa05a1821c978db4e2c26f5154b2aeb5a5482af825a0b",
+      "bytes_utf8": 5755,
+      "content_kind": "md"
+    },
+    {
+      "group": "cal2",
+      "commit": "7c8c9f8640854ba0a7cc0329d5b6dfd7ac8eaf63",
+      "path": "programas/ROBOFICINA/evidencias/fisica-dados-reais-r2.json",
+      "git_blob_sha1": "c9f2e3ec928e7d87fac834649ad77267c2fb2c89",
+      "sha256_utf8": "e0aa281c5132a8aaba65aab086a28ffd2b4202388da7cb93b12a2859a303e504",
+      "bytes_utf8": 27709,
+      "content_kind": "json"
+    },
+    {
+      "group": "cal2",
+      "commit": "7c8c9f8640854ba0a7cc0329d5b6dfd7ac8eaf63",
+      "path": "programas/ROBOFICINA/evidencias/fisica-dados-reais-r2-copper-qa.py",
+      "git_blob_sha1": "5c8a895029fe827331347d8150c617aba0da6a43",
+      "sha256_utf8": "a0f14a1e00bab57b27965e6feb8cd129f4945cfd8a63a21a76a52f5a8a6ce9b7",
+      "bytes_utf8": 4379,
+      "content_kind": "py"
+    },
+    {
+      "group": "cal2",
+      "commit": "7c8c9f8640854ba0a7cc0329d5b6dfd7ac8eaf63",
+      "path": "programas/ROBOFICINA/evidencias/fisica-dados-reais-r2-slosh-qa.py",
+      "git_blob_sha1": "422ae37cf5ba771d5764a3a8faf79a2a64723a69",
+      "sha256_utf8": "25d479106506f6fe765811197c3c78fb59f7f0d7ee31377121b22696e2f9e18f",
+      "bytes_utf8": 3470,
+      "content_kind": "py"
+    },
+    {
+      "group": "cal2",
+      "commit": "7c8c9f8640854ba0a7cc0329d5b6dfd7ac8eaf63",
+      "path": "programas/ROBOFICINA/evidencias/fisica-dados-reais-r2-grafo.json",
+      "git_blob_sha1": "71633538610d61909fcf493edd0f3205d12c15a6",
+      "sha256_utf8": "3474509c13d028ac72693f9f8effe8784e5384f738f468ecd4def3caa6251a32",
+      "bytes_utf8": 2248,
+      "content_kind": "json"
+    },
+    {
+      "group": "cal3",
+      "commit": "a5c5038b77a412c9f38cae8a1762cc3720e10086",
+      "path": "programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/README.md",
+      "git_blob_sha1": "b8a03a11645ba1e63aed33a2692cef41b66445b7",
+      "sha256_utf8": "79a223fa62cc929a9acd3d0074ab483536adeb0a71be8fbc4764fdc576c19637",
+      "bytes_utf8": 5554,
+      "content_kind": "md"
+    },
+    {
+      "group": "cal3",
+      "commit": "a5c5038b77a412c9f38cae8a1762cc3720e10086",
+      "path": "programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/schema.json",
+      "git_blob_sha1": "e91b47b095aae75605336c171c345d3930866648",
+      "sha256_utf8": "14b08e7466935b5cb4d86b8c1470ead7d91fb89e60cdd2f158fe01cb4cc88485",
+      "bytes_utf8": 3495,
+      "content_kind": "json"
+    },
+    {
+      "group": "cal3",
+      "commit": "a5c5038b77a412c9f38cae8a1762cc3720e10086",
+      "path": "programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/template-sessao.json",
+      "git_blob_sha1": "e3cf95e3f976b288fb2b4aeb41015bf4973d55b6",
+      "sha256_utf8": "5a5bd199aa8f1340e3e677248fd32a36b1da1a53f8967dfec0b2c73b95e0b4d1",
+      "bytes_utf8": 1421,
+      "content_kind": "json"
+    },
+    {
+      "group": "cal3",
+      "commit": "a5c5038b77a412c9f38cae8a1762cc3720e10086",
+      "path": "programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/template-medicoes.csv",
+      "git_blob_sha1": "d0ea6e66b7d13c3d41d5029c6f6caff3c85230a2",
+      "sha256_utf8": "89ca995a37abc6edaf99bf0ed3309b135d8f81b3b9e48e545d19a0f6c4169c91",
+      "bytes_utf8": 123,
+      "content_kind": "csv"
+    },
+    {
+      "group": "cal3",
+      "commit": "a5c5038b77a412c9f38cae8a1762cc3720e10086",
+      "path": "programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/fixture-sessoes.json",
+      "git_blob_sha1": "3e3572c652f588a83adfd5005b26ebe98504e88a",
+      "sha256_utf8": "632656d3da9a252dfa890f80fcd04f76c8f6eba58d5355f8b1a4ef0c44b13841",
+      "bytes_utf8": 6255,
+      "content_kind": "json"
+    },
+    {
+      "group": "cal3",
+      "commit": "a5c5038b77a412c9f38cae8a1762cc3720e10086",
+      "path": "programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/fixture-medicoes.csv",
+      "git_blob_sha1": "f25b657e8d154811970e60487f2853e673893f0d",
+      "sha256_utf8": "999fd5119c0ce0ea35c19f552fc68c96ca7358504a6a0d711f8fd8acc4313106",
+      "bytes_utf8": 705,
+      "content_kind": "csv"
+    },
+    {
+      "group": "cal3",
+      "commit": "a5c5038b77a412c9f38cae8a1762cc3720e10086",
+      "path": "programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/gate.py",
+      "git_blob_sha1": "e8b9ac21fa983d725ede8187d5e5b6caef179451",
+      "sha256_utf8": "cadba31671931043ccf6101facb08fd6b5491c5822ef1e137b26ec8c78616a96",
+      "bytes_utf8": 11648,
+      "content_kind": "py"
+    },
+    {
+      "group": "cal3",
+      "commit": "a5c5038b77a412c9f38cae8a1762cc3720e10086",
+      "path": "programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/test_gate.py",
+      "git_blob_sha1": "a9e976c89157347d6ee7e50fe55a39145e4603c9",
+      "sha256_utf8": "5bbb33a49791d63d1efc5848c646ebd7a2ef3e44bb795a2b047f447dfdb58061",
+      "bytes_utf8": 7943,
+      "content_kind": "py"
+    },
+    {
+      "group": "cal3",
+      "commit": "a5c5038b77a412c9f38cae8a1762cc3720e10086",
+      "path": "programas/ROBOFICINA/evidencias/calibracao-ingestao-r3/qa.json",
+      "git_blob_sha1": "93b707249493927ed8aff592b32c70917756a040",
+      "sha256_utf8": "12ea756c81079cd28fd83653c0c7d86a3c5fb88afe4795c947ec109dd822a1eb",
+      "bytes_utf8": 2440,
+      "content_kind": "json"
+    }
+  ],
+  "sources": [
+    {
+      "d": "fdm1",
+      "id": "FDM-NIST-ARTIFACT",
+      "uri": "https://www.nist.gov/el/intelligent-systems-division-73500/production-systems-group/nist-additive-manufacturing-test",
+      "rights": "Public domain per NIST disclaimer; cite source; no warranty",
+      "state": "reference_only",
+      "canonical": "https://www.nist.gov/el/intelligent-systems-division-73500/production-systems-group/nist-additive-manufacturing-test"
+    },
+    {
+      "d": "fdm1",
+      "id": "FDM-DIM-2019",
+      "uri": "https://www.mdpi.com/2504-4494/3/1/6",
+      "doi": "10.3390/jmmp3010006",
+      "rights": "Article CC BY 4.0; supplement terms to verify",
+      "state": "reference_only",
+      "canonical": "doi:10.3390/jmmp3010006"
+    },
+    {
+      "d": "fdm1",
+      "id": "FDM-FIT-2023",
+      "uri": "https://www.mdpi.com/2227-9717/11/10/2810",
+      "doi": "10.3390/pr11102810",
+      "rights": "CC BY 4.0 article",
+      "state": "conflict_hold",
+      "canonical": "doi:10.3390/pr11102810"
+    },
+    {
+      "d": "fdm1",
+      "id": "FDM-ARTIFACT-2021",
+      "uri": "https://pubmed.ncbi.nlm.nih.gov/34522727/",
+      "doi": "10.1016/j.dib.2021.107286",
+      "rights": "Article CC BY-NC-ND 4.0, raw data separate terms not verified",
+      "state": "citation_only",
+      "canonical": "doi:10.1016/j.dib.2021.107286"
+    },
+    {
+      "d": "fdm1",
+      "id": "FDM-PC-AMB2018-03",
+      "uri": "https://www.nist.gov/ambench/amb2018-03-description",
+      "doi": "10.1007/s40192-020-00188-y",
+      "rights": "Article/individual data terms not fully verified; citation and aggregate discussion only",
+      "state": "reference_only",
+      "canonical": "doi:10.1007/s40192-020-00188-y"
+    },
+    {
+      "d": "fdm1",
+      "id": "FDM-PC-PLA-AMB2022-06",
+      "uri": "https://www.nist.gov/ambench/direct-am-bench-data-links-and-referencing-guidance",
+      "rights": "Reference metadata only",
+      "state": "conflict_hold",
+      "canonical": "https://www.nist.gov/ambench/direct-am-bench-data-links-and-referencing-guidance"
+    },
+    {
+      "d": "fdm1",
+      "id": "FDM-MENDELEY-2026",
+      "uri": "https://data.mendeley.com/datasets/zd6td6svd6/1",
+      "doi": "10.17632/zd6td6svd6.1",
+      "rights": "CC BY 4.0",
+      "state": "raw_pending",
+      "canonical": "doi:10.17632/zd6td6svd6.1"
+    },
+    {
+      "d": "fdm1",
+      "id": "FDM-PLA-PETG-ZENODO",
+      "uri": "https://zenodo.org/records/19233671",
+      "doi": "10.5281/zenodo.19233671",
+      "rights": "CC BY 4.0 record",
+      "state": "raw_pending",
+      "canonical": "doi:10.5281/zenodo.19233671"
+    },
+    {
+      "d": "fdm1",
+      "id": "FDM-RESTRICTED-ZENODO",
+      "uri": "https://zenodo.org/records/21342820",
+      "doi": "10.5281/zenodo.21342820",
+      "rights": "CC BY 4.0 metadata but files restricted; newer version inaccessible",
+      "state": "citation_only",
+      "canonical": "doi:10.5281/zenodo.21342820"
+    },
+    {
+      "d": "fdm1",
+      "id": "FDM-TPU-2023",
+      "uri": "https://link.springer.com/article/10.1007/s40964-023-00418-7",
+      "doi": "10.1007/s40964-023-00418-7",
+      "rights": "CC BY 4.0 article",
+      "state": "reference_only",
+      "canonical": "doi:10.1007/s40964-023-00418-7"
+    },
+    {
+      "d": "fdm1",
+      "id": "FDM-TPU-COF-2026",
+      "uri": "https://www.mdpi.com/2227-7080/14/9/536",
+      "doi": "10.3390/technologies14090536",
+      "rights": "CC BY article; supplementary terms check",
+      "state": "reference_only",
+      "canonical": "doi:10.3390/technologies14090536"
+    },
+    {
+      "d": "fdm1",
+      "id": "FDM-TPU82A-2021",
+      "uri": "https://www.mdpi.com/2073-4360/13/15/2519",
+      "doi": "10.3390/polym13152519",
+      "rights": "Article access verified; no redistribution intended, verify terms before ingestion",
+      "state": "citation_only",
+      "canonical": "doi:10.3390/polym13152519"
+    },
+    {
+      "d": "fdm1",
+      "id": "METRO-JCGM106",
+      "uri": "https://www.bipm.org/en/doi/10.59161/JCGM106-2012",
+      "doi": "10.59161/JCGM106-2012",
+      "rights": "Reference only, no standard text copied",
+      "state": "citation_only",
+      "canonical": "doi:10.59161/jcgm106-2012"
+    },
+    {
+      "d": "fdm1",
+      "id": "GEOM-3MF-CORE",
+      "uri": "https://github.com/3MFConsortium/spec_core",
+      "rights": "Core specification repo BSD-2-Clause; verify version and sample licences",
+      "state": "citation_only",
+      "canonical": "https://github.com/3MFConsortium/spec_core"
+    },
+    {
+      "d": "fdm1",
+      "id": "GEOM-CGAL-PMP",
+      "uri": "https://doc.cgal.org/6.2/Polygon_mesh_processing/index.html",
+      "rights": "Package GPL; no code redistributed; licence review before use in suite",
+      "state": "citation_only",
+      "canonical": "https://doc.cgal.org/6.2/Polygon_mesh_processing/index.html"
+    },
+    {
+      "d": "fdm1",
+      "id": "SIM-ASME-VV10",
+      "uri": "https://www.asme.org/codes-standards/find-codes-standards/standard-for-verification-and-validation-in-computational-solid-mechanics/2019",
+      "rights": "Commercial standard; only publisher summary consulted",
+      "state": "citation_only",
+      "canonical": "https://www.asme.org/codes-standards/find-codes-standards/standard-for-verification-and-validation-in-computational-solid-mechanics/2019"
+    },
+    {
+      "d": "fdm1",
+      "id": "SIM-NIST-AM-METRO",
+      "uri": "https://www.nist.gov/programs-projects/metrology-am-model-validation",
+      "rights": "Reference public NIST page, no derived files",
+      "state": "citation_only",
+      "canonical": "https://www.nist.gov/programs-projects/metrology-am-model-validation"
+    },
+    {
+      "d": "fdm2",
+      "id": "doi:10.3390/jmmp3010006",
+      "uri": "https://www.mdpi.com/2504-4494/3/1/6",
+      "doi": "10.3390/jmmp3010006",
+      "rights": "CC-BY-4.0",
+      "state": "aggregate_reference_MPE_HOLD",
+      "canonical": "doi:10.3390/jmmp3010006"
+    },
+    {
+      "d": "fdm3",
+      "id": "doi:10.3390/pr9060925",
+      "uri": "https://www.mdpi.com/2227-9717/9/6/925",
+      "doi": "10.3390/pr9060925",
+      "rights": "CC-BY-4.0",
+      "state": "documentary_reference_with_field_level_HOLD",
+      "canonical": "doi:10.3390/pr9060925"
+    },
+    {
+      "d": "fdm3",
+      "id": "doi:10.3390/pr13123825",
+      "uri": "https://www.mdpi.com/2227-9717/13/12/3825",
+      "doi": "10.3390/pr13123825",
+      "rights": "CC-BY-4.0",
+      "state": "documentary_reference_with_field_level_HOLD",
+      "canonical": "doi:10.3390/pr13123825"
+    },
+    {
+      "d": "fdm4",
+      "id": "doi:10.3390/polym15224370",
+      "uri": "https://www.mdpi.com/2073-4360/15/22/4370",
+      "doi": "10.3390/polym15224370",
+      "rights": "CC-BY-4.0",
+      "state": "documentary_reference_with_field_level_HOLD",
+      "canonical": "doi:10.3390/polym15224370"
+    },
+    {
+      "d": "fdm4",
+      "id": "doi:10.3390/polym11071154",
+      "uri": "https://www.mdpi.com/2073-4360/11/7/1154",
+      "doi": "10.3390/polym11071154",
+      "rights": "CC-BY-4.0",
+      "state": "documentary_reference_with_field_level_HOLD",
+      "canonical": "doi:10.3390/polym11071154"
+    },
+    {
+      "d": "fdm4",
+      "id": "doi:10.3390/polym18151821",
+      "uri": "https://www.mdpi.com/2073-4360/18/15/1821",
+      "doi": "10.3390/polym18151821",
+      "rights": "CC-BY-4.0",
+      "state": "documentary_reference_with_field_level_HOLD",
+      "canonical": "doi:10.3390/polym18151821"
+    },
+    {
+      "d": "fdm4",
+      "id": "doi:10.3390/polym12122962",
+      "uri": "https://www.mdpi.com/2073-4360/12/12/2962",
+      "doi": "10.3390/polym12122962",
+      "rights": "CC-BY-4.0",
+      "state": "documentary_reference_with_field_level_HOLD",
+      "canonical": "doi:10.3390/polym12122962"
+    },
+    {
+      "d": "soft1",
+      "id": "doi:10.3390/s22124532",
+      "uri": "https://www.mdpi.com/1424-8220/22/12/4532",
+      "doi": "10.3390/s22124532",
+      "rights": "CC-BY-4.0",
+      "state": "documentary_reference_with_field_level_HOLD",
+      "canonical": "doi:10.3390/s22124532"
+    },
+    {
+      "d": "soft1",
+      "id": "doi:10.3390/s25185782",
+      "uri": "https://www.mdpi.com/1424-8220/25/18/5782",
+      "doi": "10.3390/s25185782",
+      "rights": "CC-BY-4.0",
+      "state": "documentary_reference_with_field_level_HOLD",
+      "canonical": "doi:10.3390/s25185782"
+    },
+    {
+      "d": "soft1",
+      "id": "doi:10.3390/act15060320",
+      "uri": "https://www.mdpi.com/2076-0825/15/6/320",
+      "doi": "10.3390/act15060320",
+      "rights": "CC-BY-4.0",
+      "state": "documentary_reference_with_field_level_HOLD",
+      "canonical": "doi:10.3390/act15060320"
+    },
+    {
+      "d": "soft1",
+      "id": "doi:10.3390/electronics15040848",
+      "uri": "https://www.mdpi.com/2079-9292/15/4/848",
+      "doi": "10.3390/electronics15040848",
+      "rights": "CC-BY-4.0",
+      "state": "HOLD",
+      "canonical": "doi:10.3390/electronics15040848"
+    },
+    {
+      "d": "soft1",
+      "id": "doi:10.5281/zenodo.3627901",
+      "uri": "https://zenodo.org/records/3627901",
+      "doi": "10.5281/zenodo.3627901",
+      "rights": "CC-BY-4.0",
+      "state": "metadata_HOLD",
+      "canonical": "doi:10.5281/zenodo.3627901"
+    },
+    {
+      "d": "soft1",
+      "id": "doi:10.18150/2ZXUYC",
+      "uri": "https://doi.org/10.18150/2ZXUYC",
+      "doi": "10.18150/2ZXUYC",
+      "rights": "CC-BY-4.0",
+      "state": "metadata_HOLD",
+      "canonical": "doi:10.18150/2zxuyc"
+    },
+    {
+      "d": "cal1",
+      "id": "nist_accuracy",
+      "uri": "https://www.nist.gov/publications/helping-robots-stay-target",
+      "rights": "cite_only",
+      "state": "citation_or_reference_only",
+      "canonical": "https://www.nist.gov/publications/helping-robots-stay-target"
+    },
+    {
+      "d": "cal1",
+      "id": "nist_tolerance",
+      "uri": "https://www.nist.gov/publications/tolerances-and-uncertainty-robotic-systems",
+      "rights": "cite_only",
+      "state": "citation_or_reference_only",
+      "canonical": "https://www.nist.gov/publications/tolerances-and-uncertainty-robotic-systems"
+    },
+    {
+      "d": "cal1",
+      "id": "nist_assembly",
+      "uri": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly",
+      "rights": "cite_only_no_assets",
+      "state": "citation_or_reference_only",
+      "canonical": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly"
+    },
+    {
+      "d": "cal1",
+      "id": "nist_grasp",
+      "uri": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/grasping",
+      "rights": "cite_only_no_assets",
+      "state": "citation_or_reference_only",
+      "canonical": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/grasping"
+    },
+    {
+      "d": "cal1",
+      "id": "nist_soft",
+      "uri": "https://www.nist.gov/publications/fy24-soft-robotics-report",
+      "rights": "cite_only",
+      "state": "citation_or_reference_only",
+      "canonical": "https://www.nist.gov/publications/fy24-soft-robotics-report"
+    },
+    {
+      "d": "cal1",
+      "id": "nist_fullpose",
+      "uri": "https://www.nist.gov/publications/using-full-pose-measurement-serial-robot-calibration",
+      "rights": "cite_only",
+      "state": "citation_or_reference_only",
+      "canonical": "https://www.nist.gov/publications/using-full-pose-measurement-serial-robot-calibration"
+    },
+    {
+      "d": "cal1",
+      "id": "nist_hybrid",
+      "uri": "https://www.nist.gov/publications/unified-parameterization-and-calibration-serial-parallel-and-hybrid-manipulators",
+      "rights": "cite_only",
+      "state": "citation_or_reference_only",
+      "canonical": "https://www.nist.gov/publications/unified-parameterization-and-calibration-serial-parallel-and-hybrid-manipulators"
+    },
+    {
+      "d": "cal1",
+      "id": "nist_data",
+      "uri": "https://catalog.data.gov/dataset/data-for-estimating-uncertainty-in-robot-kinematics-and-pose-measurements-with-expectation",
+      "rights": "NIST-license-linked; metadata-only; raw not acquired",
+      "state": "citation_or_reference_only",
+      "canonical": "https://catalog.data.gov/dataset/data-for-estimating-uncertainty-in-robot-kinematics-and-pose-measurements-with-expectation"
+    },
+    {
+      "d": "cal1",
+      "id": "franka",
+      "uri": "https://github.com/taraknezevic/franka-friction-identification-dataset/blob/main/README.md",
+      "rights": "CC-BY-4.0 per README; metadata-only; cite submitter; submission not accepted-proof",
+      "state": "citation_or_reference_only",
+      "canonical": "https://github.com/taraknezevic/franka-friction-identification-dataset/blob/main/README.md"
+    },
+    {
+      "d": "cal1",
+      "id": "modern_robotics",
+      "uri": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/8-9-actuation-gearing-and-friction/",
+      "rights": "cite_only",
+      "state": "citation_or_reference_only",
+      "canonical": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/8-9-actuation-gearing-and-friction"
+    },
+    {
+      "d": "cal1",
+      "id": "mujoco_compute",
+      "uri": "https://mujoco.readthedocs.io/en/stable/computation.html",
+      "rights": "cite_only",
+      "state": "citation_or_reference_only",
+      "canonical": "https://mujoco.readthedocs.io/en/stable/computation.html"
+    },
+    {
+      "d": "cal1",
+      "id": "mujoco_model",
+      "uri": "https://mujoco.readthedocs.io/en/latest/modeling.html",
+      "rights": "cite_only",
+      "state": "citation_or_reference_only",
+      "canonical": "https://mujoco.readthedocs.io/en/latest/modeling.html"
+    },
+    {
+      "d": "cal1",
+      "id": "ros_mock",
+      "uri": "https://control.ros.org/humble/doc/ros2_control/hardware_interface/doc/mock_components_userdoc.html",
+      "rights": "cite_only",
+      "state": "citation_or_reference_only",
+      "canonical": "https://control.ros.org/humble/doc/ros2_control/hardware_interface/doc/mock_components_userdoc.html"
+    },
+    {
+      "d": "cal1",
+      "id": "mathworks_hil",
+      "uri": "https://www.mathworks.com/help/simulink/slref/simulink-concepts-model-development-processes.html",
+      "rights": "cite_only",
+      "state": "citation_or_reference_only",
+      "canonical": "https://www.mathworks.com/help/simulink/slref/simulink-concepts-model-development-processes.html"
+    },
+    {
+      "d": "cal1",
+      "id": "pololu_ref",
+      "uri": "https://www.pololu.com/product/2367/specs",
+      "rights": "public technical fact only; no images, price, CAD or license grant",
+      "state": "citation_or_reference_only",
+      "canonical": "https://www.pololu.com/product/2367/specs"
+    },
+    {
+      "d": "cal1",
+      "id": "fdm_cross",
+      "uri": "https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/candidate/roboficina-fdm-evidence-20261231/programas/ROBOFICINA/evidencias/fdm-tolerancias-r1.md",
+      "rights": "own candidate; independent sibling branch",
+      "state": "cross_reference_not_new_source",
+      "canonical": "internal:fdm1"
+    },
+    {
+      "d": "cal2",
+      "id": "copper",
+      "uri": "https://zenodo.org/records/6364950/files/insertion-dataset.zip?download=1",
+      "doi": "10.5281/zenodo.6364950",
+      "rights": "CC-BY-4.0",
+      "state": "documentary_only_correction_rejected",
+      "canonical": "doi:10.5281/zenodo.6364950"
+    },
+    {
+      "d": "cal2",
+      "id": "slosh",
+      "uri": "https://zenodo.org/records/16309247/files/Dataset_Time_Optimal_Trajectory_Planning_for_Anti_Sloshing_Robotic_Manipulation_of_Multiple_Liquid_Filled_Containers.zip?download=1",
+      "doi": "10.5281/zenodo.16309247",
+      "rights": "CC-BY-4.0",
+      "state": "documentary_only_correction_rejected",
+      "canonical": "doi:10.5281/zenodo.16309247"
+    }
+  ],
+  "duplicate_policy": {
+    "canonical_Doi": "case-normalized exact DOI, else published URL",
+    "explicit_duplicate": [
+      {
+        "canonical": "doi:10.3390/jmmp3010006",
+        "dossiers": [
+          "fdm1",
+          "fdm2"
+        ],
+        "rule": "one source identity; FDM R1 citation + R2 observed aggregate only"
+      }
+    ],
+    "cross_ref": "cal1 fdm_cross refers to fdm1, not external source",
+    "related": "aliases/related URLs are not asserted independent; Mendeley metadata in R1 and R2 prose one pending source"
+  },
+  "query_contract": {
+    "intended": "source discovery and evidence-status lookup only",
+    "response_fields": [
+      "dossier_id",
+      "source_id",
+      "file_commit",
+      "git_blob_sha1",
+      "scope",
+      "measurement_kind",
+      "unit",
+      "uncertainty",
+      "hold_reason",
+      "eligibility"
+    ],
+    "eligibility": "REFERENCE_ONLY | HOLD | SYNTHETIC_ONLY | INDETERMINATE",
+    "default": "INDETERMINATE",
+    "rule": "do not flatten aggregate, replicates, raw points, references, and QA as same sample count; no auto promotion; field-level HOLD wins; no DADOS or active graph modification"
+  }
+}
