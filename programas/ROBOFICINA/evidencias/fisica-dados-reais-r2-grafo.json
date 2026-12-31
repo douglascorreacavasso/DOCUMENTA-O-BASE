@@ -1,0 +1,89 @@
+{
+  "schema": "roboficina.civil-validation-r2.graph/1",
+  "nodes": [
+    {
+      "id": "dataset:zenodo-6364950",
+      "type": "dataset",
+      "url": "https://doi.org/10.5281/zenodo.6364950",
+      "license": "CC-BY-4.0",
+      "sha256": "15e5af2cba6ee3fd559ab7c9c66884e3105e59b7dde49c3430df2ae8327b625c"
+    },
+    {
+      "id": "dataset:zenodo-16309247-v1",
+      "type": "dataset",
+      "url": "https://doi.org/10.5281/zenodo.16309247",
+      "license": "CC-BY-4.0",
+      "sha256": "96d87aa21eac163f778cd3632151598540abfa111e64aa40c8ce60efb78ea8b0"
+    },
+    {
+      "id": "assessment:copper-r2",
+      "type": "documentary_assessment",
+      "status": "rejected_transfer",
+      "reference_vs_measurement": true,
+      "actual_sim_vs_real": false
+    },
+    {
+      "id": "assessment:slosh-r2",
+      "type": "documentary_assessment",
+      "status": "rejected_transfer",
+      "model_vs_experiment": true,
+      "variable": "liquid height only"
+    },
+    {
+      "id": "concept:group-holdout",
+      "type": "concept"
+    },
+    {
+      "id": "concept:non-promotion",
+      "type": "concept"
+    },
+    {
+      "id": "project:roboficina",
+      "type": "project"
+    }
+  ],
+  "edges": [
+    {
+      "source": "dataset:zenodo-6364950",
+      "predicate": "supports_analysis",
+      "target": "assessment:copper-r2"
+    },
+    {
+      "source": "dataset:zenodo-16309247-v1",
+      "predicate": "supports_analysis",
+      "target": "assessment:slosh-r2"
+    },
+    {
+      "source": "assessment:copper-r2",
+      "predicate": "uses",
+      "target": "concept:group-holdout"
+    },
+    {
+      "source": "assessment:slosh-r2",
+      "predicate": "uses",
+      "target": "concept:group-holdout"
+    },
+    {
+      "source": "assessment:copper-r2",
+      "predicate": "supports",
+      "target": "concept:non-promotion"
+    },
+    {
+      "source": "assessment:slosh-r2",
+      "predicate": "supports",
+      "target": "concept:non-promotion"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:group-holdout"
+    },
+    {
+      "source": "project:roboficina",
+      "predicate": "researches",
+      "target": "concept:non-promotion"
+    }
+  ],
+  "imported": false,
+  "trained": false
+}
